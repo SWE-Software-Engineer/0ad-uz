@@ -50,6 +50,35 @@ brew uninstall --cask 0-ad
 
 If you installed from the DMG, move **0 A.D.** from **Applications** to the Trash. Settings and saved games live in `~/Library/Application Support/0ad`.
 
+## Playing in Uzbek
+
+The game is fully translated into Uzbek: menus, settings, buildings, units, technologies, maps, the tutorial and the history texts, 6,976 strings in all. The translation ships as a separate mod called `uzbek`; the game itself is not modified. Voices stay as they are.
+
+![0 A.D. in Uzbek](media/uzbekcha.jpg)
+
+**With the script:**
+
+1. Install the game first (see above) and start it once, then quit.
+2. Download this repository (green **Code → Download ZIP** button) and unzip it.
+3. Open **Terminal**, type `cd ` (with a trailing space), drag the unzipped folder into the Terminal window and press Enter.
+4. Run:
+
+```bash
+./install-uzbek.sh
+```
+
+5. Start 0 A.D.
+
+**By hand:**
+
+1. Copy the `mods/uzbek` folder into `~/Library/Application Support/0ad/mods/`.
+2. In the game open **Settings → Mod Selection**, enable **uzbek**, then **Save and Restart**.
+3. Pick **oʻzbek** under **Settings → Language**.
+
+**Back to English:** `./install-uzbek.sh --remove`
+
+The mod is ignored in multiplayer compatibility checks, so you can still play with people who do not have it.
+
 ## How to play
 
 Full guide: [docs/how-to-play.md](docs/how-to-play.md)
@@ -73,7 +102,7 @@ Everyone must run the same game version (0.28.0). The game runs on Windows, Linu
 
 ## Our own changes
 
-0 A.D. is changed through mods: small folders of scripts and data files that the game loads on top of the original, with no need to rebuild the engine. Any changes we make will be published in the [`mods/`](mods/) folder of this repository.
+0 A.D. is changed through mods: small folders of scripts and data files that the game loads on top of the original, with no need to rebuild the engine. Any changes we make will be published in the [`mods/`](mods/) folder of this repository. There is one mod so far: [`mods/uzbek`](mods/uzbek), the full Uzbek translation. The translated strings live in [`translations/uz`](translations/uz); after editing them, `python3 tools/build_po.py translations/pot translations/uz mods/uzbek/l10n` rebuilds the mod.
 
 ## About
 

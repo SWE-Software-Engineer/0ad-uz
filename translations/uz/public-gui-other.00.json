@@ -1,0 +1,4126 @@
+[
+{
+"i": 0,
+"uz": "FPS: %(fps)4s"
+},
+{
+"i": 1,
+"uz": "%(userDesc)s - %(templateName)s"
+},
+{
+"i": 2,
+"uz": "Tezkor tugma belgilanmagan: %(hotkeyName)s"
+},
+{
+"i": 3,
+"uz": "O'yinchi nomlarini avtomatik to'ldirish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 4,
+"uz": "Tab"
+},
+{
+"i": 5,
+"uz": "Yuklash to'xtatildi"
+},
+{
+"i": 6,
+"uz": "Tabiat"
+},
+{
+"i": 7,
+"uz": "Yig'ilma: %(buildDate)s (%(version)s)"
+},
+{
+"i": 8,
+"uz": "%(playerName)s (%(civ)s, %(AIdescription)s)"
+},
+{
+"i": 9,
+"uz": "%(playerName)s (%(civ)s, %(AIdescription)s, %(state)s)"
+},
+{
+"i": 10,
+"uz": "%(playerName)s (%(AIdescription)s)"
+},
+{
+"i": 11,
+"uz": "%(playerName)s (%(AIdescription)s, %(state)s)"
+},
+{
+"i": 12,
+"uz": "%(playerName)s (TARMOQDA EMAS)"
+},
+{
+"i": 13,
+"uz": "%(playerName)s (TARMOQDA EMAS, %(state)s)"
+},
+{
+"i": 14,
+"uz": "%(playerName)s (%(civ)s)"
+},
+{
+"i": 15,
+"uz": "%(playerName)s (%(civ)s, %(state)s)"
+},
+{
+"i": 16,
+"uz": "%(playerName)s"
+},
+{
+"i": 17,
+"uz": "%(playerName)s (%(state)s)"
+},
+{
+"i": 18,
+"uz": "Noma'lum sivilizatsiya"
+},
+{
+"i": 19,
+"uz": "mag'lub bo'ldi"
+},
+{
+"i": 20,
+"uz": "g'olib bo'ldi"
+},
+{
+"i": 21,
+"uz": "Jamoasiz"
+},
+{
+"i": 22,
+"uz": "%(team)s-jamoa"
+},
+{
+"i": 23,
+"uz": "%(team)s:\n%(playerDescriptions)s"
+},
+{
+"i": 24,
+"uz": "Kuzatuvchilar"
+},
+{
+"i": 25,
+"uz": "Cheksiz o'yin"
+},
+{
+"i": 26,
+"uz": "Hamma mag'lub bo'lsa ham, g'olib aniqlanmaydi."
+},
+{
+"i": 27,
+"uz": "Mo'jiza (%(min)s daqiqa)"
+},
+{
+"i": 28,
+"uz": "Yodgorlikni egallash (%(min)s daqiqa)"
+},
+{
+"i": 29,
+"uz": "Yodgorliklar soni"
+},
+{
+"i": 30,
+"uz": "Qahramonni yashirish"
+},
+{
+"i": 31,
+"uz": "Qahramonlarni binolar ichiga joylash mumkin."
+},
+{
+"i": 32,
+"uz": "Himoyasiz qahramonlar"
+},
+{
+"i": 33,
+"uz": "Qahramonlarni binolar ichiga joylab bo'lmaydi, shu sababli ular bosqinlarga qarshi zaif."
+},
+{
+"i": 34,
+"uz": "Qat'iy jamoalar"
+},
+{
+"i": 35,
+"uz": "O'yinchilar boshlang'ich jamoalarni o'zgartira olmaydi."
+},
+{
+"i": 36,
+"uz": "Diplomatiya"
+},
+{
+"i": 37,
+"uz": "O'yinchilar ittifoq tuzishi va ittifoqchilarga urush e'lon qilishi mumkin."
+},
+{
+"i": 38,
+"uz": "Oxirgi omon qolgan"
+},
+{
+"i": 39,
+"uz": "O'yinda faqat bir o'yinchi g'olib bo'la oladi. Qolgan o'yinchilar ittifoqchi bo'lsa, o'yin faqat bittasi qolguncha davom etadi."
+},
+{
+"i": 40,
+"uz": "Ittifoqchilar g'alabasi"
+},
+{
+"i": 41,
+"uz": "Bir o'yinchi g'olib bo'lsa, uning ittifoqchilari ham g'olib bo'ladi. Faqat bitta ittifoqchilar guruhi qolsa, ular g'olib hisoblanadi."
+},
+{
+"i": 42,
+"uz": "Sulh"
+},
+{
+"i": 43,
+"uz": "o'chirilgan"
+},
+{
+"i": 44,
+"uz": "Birinchi daqiqa davomida boshqa o'yinchilar betaraf bo'lib turadi."
+},
+{
+"i": 45,
+"uz": "Dastlabki %(min)s daqiqa davomida boshqa o'yinchilar betaraf bo'lib turadi."
+},
+{
+"i": 46,
+"uz": "Tasodifiy xarita"
+},
+{
+"i": 47,
+"uz": "Ro'yxatdan tasodifiy xarita tanlash."
+},
+{
+"i": 48,
+"uz": "Xarita nomi"
+},
+{
+"i": 49,
+"uz": "Xarita tavsifi"
+},
+{
+"i": 50,
+"uz": "Xarita turi"
+},
+{
+"i": 51,
+"uz": "Xarita o'lchami"
+},
+{
+"i": 52,
+"uz": "Tasodifiy joylashuv"
+},
+{
+"i": 53,
+"uz": "O'yinchilar joylashuvini ro'yxatdan tasodifiy tanlash."
+},
+{
+"i": 54,
+"uz": "Tasodifiy tabiat zonasi"
+},
+{
+"i": 55,
+"uz": "Tabiat zonasini ro'yxatdan tasodifiy tanlash."
+},
+{
+"i": 56,
+"uz": "Ko'chmanchi rejimi"
+},
+{
+"i": 57,
+"uz": "Fuqarolik markazlari"
+},
+{
+"i": 58,
+"uz": "O'yinchilar o'yinni bir nechta odam bilangina boshlaydi va shahar qurish uchun qulay joyni o'zlari topishi kerak."
+},
+{
+"i": 59,
+"uz": "O'yinchilar o'yinni Fuqarolik markazi bilan boshlaydi."
+},
+{
+"i": 60,
+"uz": "Boshlang'ich resurslar"
+},
+{
+"i": 61,
+"uz": "Har bir o'yinchiga"
+},
+{
+"i": 62,
+"uz": "%(startingResourcesTitle)s (%(amount)s)"
+},
+{
+"i": 63,
+"uz": "Aholi chegarasi turi"
+},
+{
+"i": 64,
+"uz": "Har bir o'yinchiga"
+},
+{
+"i": 65,
+"uz": "Cheksiz"
+},
+{
+"i": 66,
+"uz": "Xazinalar"
+},
+{
+"i": 67,
+"uz": "O'chirilgan"
+},
+{
+"i": 68,
+"uz": "Xaritada belgilanganidek."
+},
+{
+"i": 69,
+"uz": "O'rganilgan xarita"
+},
+{
+"i": 70,
+"uz": "Ochiq xarita"
+},
+{
+"i": 71,
+"uz": "Ittifoqchilar ko'rishi"
+},
+{
+"i": 72,
+"uz": "Chit-kodlar"
+},
+{
+"i": 73,
+"uz": "Bu o'yinning g'olibi aniqlangach, lobbidagi reyting ochkosi shunga qarab o'zgaradi."
+},
+{
+"i": 74,
+"uz": "Reytingli o'yin"
+},
+{
+"i": 75,
+"uz": "o'chirilgan"
+},
+{
+"i": 76,
+"uz": "%(label)s %(details)s"
+},
+{
+"i": 77,
+"uz": "yoqilgan"
+},
+{
+"i": 78,
+"uz": "G'olib"
+},
+{
+"i": 79,
+"uz": "Mag'lub"
+},
+{
+"i": 80,
+"uz": "%(AIdifficulty)s %(AIbehavior)s %(AIname)s"
+},
+{
+"i": 81,
+"uz": "Server bilan aloqa uzilmoqda (%(seconds)ss)"
+},
+{
+"i": 82,
+"uz": "%(player)s bilan aloqa uzilmoqda (%(seconds)ss)"
+},
+{
+"i": 83,
+"uz": "Server bilan aloqa yomon (%(milliseconds)sms)"
+},
+{
+"i": 84,
+"uz": "%(player)s bilan aloqa yomon (%(milliseconds)sms)"
+},
+{
+"i": 85,
+"uz": "Noma'lum xato yuz berdi."
+},
+{
+"i": 86,
+"uz": "Ulanish so'rovining kutish vaqti tugadi."
+},
+{
+"i": 87,
+"uz": "O'yin ochuvchi (xost) o'yinni tugatdi."
+},
+{
+"i": 88,
+"uz": "Tarmoq protokoli versiyasi noto'g'ri."
+},
+{
+"i": 89,
+"uz": "O'yin yuklanmoqda, keyinroq qayta urinib ko'ring."
+},
+{
+"i": 90,
+"uz": "O'yin allaqachon boshlangan, kuzatuvchilarga ruxsat yo'q."
+},
+{
+"i": 91,
+"uz": "Siz o'yindan chiqarib yuborildingiz."
+},
+{
+"i": 92,
+"uz": "Siz bloklandingiz."
+},
+{
+"i": 93,
+"uz": "Bu o'yinchi nomi band. Agar aloqangiz uzilgan bo'lsa, bir necha soniyadan so'ng qayta urinib ko'ring."
+},
+{
+"i": 94,
+"uz": "Server to'la."
+},
+{
+"i": 95,
+"uz": "Lobbi orqali xavfsiz tekshiruvdan o'tib bo'lmadi. O'yinga lobbi orqali qo'shiling."
+},
+{
+"i": 96,
+"uz": "Xato: server mijozga noyob identifikator ajrata olmadi."
+},
+{
+"i": 97,
+"uz": "Xato: mijoz buyruqlari kutilmagan o'yin yurishi uchun tayyor bo'lib qoldi."
+},
+{
+"i": 98,
+"uz": "Xato: mijoz kutilmagan o'yin yurishini hisoblab chiqdi."
+},
+{
+"i": 99,
+"uz": "Parol noto'g'ri."
+},
+{
+"i": 100,
+"uz": "enet STUN mijozi uchun bo'sh port topilmadi."
+},
+{
+"i": 101,
+"uz": "STUN manzili topilmadi."
+},
+{
+"i": 102,
+"uz": "O'yin dvigateli versiyalari har xil yoki har xil modlar yuklangan."
+},
+{
+"i": 103,
+"uz": "\\[Yaroqsiz qiymat %(id)s]"
+},
+{
+"i": 104,
+"uz": "Server nomi yoki IP manzili hamda port raqamini to'g'ri kiritganingizga ishonch hosil qiling.\n\n"
+},
+{
+"i": 105,
+"uz": "Hali urinib ko'rmagan bo'lsangiz, qayta ulanib ko'ring yoki boshqa xostlarga ulaning.\nAgar muammo yo'qolmasa yoki tez-tez takrorlansa, batafsil yo'l-yo'riq va muammolarni bartaraf etish bo'yicha maslahatlar uchun rasmiy \"Ko'p beriladigan savollar\" sahifasiga kiring."
+},
+{
+"i": 106,
+"uz": "Dvigatel versiyalari har xil: mijoz versiyasi: %(clientMismatch)s, server versiyasi: %(serverMismatch)s"
+},
+{
+"i": 107,
+"uz": "Har xil modlar yoqilgan yoki modlar boshqa tartibda yoqilgan. Mijoz modi: '%(clientMismatch)s' Server modi: '%(serverMismatch)s'"
+},
+{
+"i": 108,
+"uz": "Ulanishdagi nomuvofiqlikning noma'lum turi: %(mismatchType)s"
+},
+{
+"i": 109,
+"uz": "Server bilan aloqa uzildi."
+},
+{
+"i": 110,
+"uz": "Serverga ulanib bo'lmadi."
+},
+{
+"i": 111,
+"uz": "Aloqa uzildi"
+},
+{
+"i": 112,
+"uz": "Ulanish xatosi"
+},
+{
+"i": 113,
+"uz": "Savol-javoblarni ochish"
+},
+{
+"i": 114,
+"uz": "Yopish"
+},
+{
+"i": 115,
+"uz": "Mijozlarni faqat o'yin ochuvchi (xost) chiqarib yubora oladi!"
+},
+{
+"i": 116,
+"uz": "Tarmoqsiz o'yin! Hech kimni chiqarib yuborib yoki bloklab bo'lmaydi."
+},
+{
+"i": 117,
+"uz": "Tarmoqsiz o'yin! Chiqarib yuboriladigan yoki bloklanadigan tomoshabinlar yo'q."
+},
+{
+"i": 118,
+"uz": "Foydalanuvchilar (%(num)s): %(users)s"
+},
+{
+"i": 119,
+"uz": ", "
+},
+{
+"i": 120,
+"uz": "Erkin mashq"
+},
+{
+"i": 121,
+"uz": "Juda oson"
+},
+{
+"i": 122,
+"uz": "Oson"
+},
+{
+"i": 123,
+"uz": "O'rtacha"
+},
+{
+"i": 124,
+"uz": "Qiyin"
+},
+{
+"i": 125,
+"uz": "Juda qiyin"
+},
+{
+"i": 126,
+"uz": "Tasodifiy"
+},
+{
+"i": 127,
+"uz": "Muvozanatli"
+},
+{
+"i": 128,
+"uz": "Mudofaachi"
+},
+{
+"i": 129,
+"uz": "Hujumkor"
+},
+{
+"i": 130,
+"uz": "Erkin jang"
+},
+{
+"i": 131,
+"uz": "Relyefi va o'yinchilar soni oldindan belgilangan xarita. Qolgan o'yin sozlamalarini o'zingiz erkin tanlaysiz."
+},
+{
+"i": 132,
+"uz": "Tasodifiy"
+},
+{
+"i": 133,
+"uz": "Har safar resurslari boshqacha joylashgan betakror xarita yaratiladi. O'yinchilar va jamoalar sonini o'zingiz erkin tanlaysiz."
+},
+{
+"i": 134,
+"uz": "Ssenariy"
+},
+{
+"i": 135,
+"uz": "Relyefi va o'yin sozlamalari oldindan belgilangan xarita."
+},
+{
+"i": 136,
+"uz": "Noma'lum"
+},
+{
+"i": 137,
+"uz": "Noma'lum"
+},
+{
+"i": 138,
+"uz": "Standart"
+},
+{
+"i": 139,
+"uz": "Noma'lum"
+},
+{
+"i": 140,
+"uz": "Standart"
+},
+{
+"i": 141,
+"uz": "Noma'lum"
+},
+{
+"i": 142,
+"uz": "%(populationCapacity)s (%(populationCapacityType)s)"
+},
+{
+"i": 143,
+"uz": "Noma'lum g'alaba sharti"
+},
+{
+"i": 144,
+"uz": "Bir bo'lim o'ngga o'tish uchun pastga aylantiring yoki %(hotkey)s tugmasini bosing."
+},
+{
+"i": 145,
+"uz": "Bir bo'lim chapga o'tish uchun yuqoriga aylantiring yoki %(hotkey)s tugmasini bosing."
+},
+{
+"i": 146,
+"uz": "Bir bo'lim pastga o'tish uchun pastga aylantiring yoki %(hotkey)s tugmasini bosing."
+},
+{
+"i": 147,
+"uz": "Bir bo'lim yuqoriga o'tish uchun yuqoriga aylantiring yoki %(hotkey)s tugmasini bosing."
+},
+{
+"i": 148,
+"uz": "%(amount)s %(resourceType)s"
+},
+{
+"i": 149,
+"uz": "%(previousAmounts)s va %(lastAmount)s"
+},
+{
+"i": 150,
+"uz": "%(time)s %(second)s"
+},
+{
+"i": 151,
+"uz": "soniya"
+},
+{
+"i": 152,
+"uz": "Sog'liq:"
+},
+{
+"i": 153,
+"uz": "%(healthLabel)s %(current)s / %(max)s"
+},
+{
+"i": 154,
+"uz": "%(captureLabel)s %(current)s / %(max)s"
+},
+{
+"i": 155,
+"uz": "Egallash ochkolari:"
+},
+{
+"i": 156,
+"uz": "%(percentage)s%%"
+},
+{
+"i": 157,
+"uz": "%(label)s\n%(details)s"
+},
+{
+"i": 158,
+"uz": "Bardoshlilik:"
+},
+{
+"i": 159,
+"uz": "Zarar:"
+},
+{
+"i": 160,
+"uz": "%(damage)s %(damageType)s %(resistancePercentage)s"
+},
+{
+"i": 161,
+"uz": "(%(resistancePercentage)s)"
+},
+{
+"i": 162,
+"uz": "Egallash:"
+},
+{
+"i": 163,
+"uz": "Egallash"
+},
+{
+"i": 164,
+"uz": "Holat ta'sirlari:"
+},
+{
+"i": 165,
+"uz": "%(name)s ta'sirini to'sadi"
+},
+{
+"i": 166,
+"uz": "%(name)s %(details)s"
+},
+{
+"i": 167,
+"uz": "Davomiyligini qisqartirish: %(durationReduction)s%%"
+},
+{
+"i": 168,
+"uz": "To'sish: %(blockPercentage)s%%"
+},
+{
+"i": 169,
+"uz": "To'sish: %(blockPercentage)s%%, davomiyligini qisqartirish: %(durationReduction)s%%"
+},
+{
+"i": 170,
+"uz": "O'q otishi uchun ichiga jangchi joylang"
+},
+{
+"i": 171,
+"uz": "Oraliq:"
+},
+{
+"i": 172,
+"uz": "Tezlik:"
+},
+{
+"i": 173,
+"uz": "%(projectileCount)s %(projectileName)s"
+},
+{
+"i": 174,
+"uz": "ta o'q"
+},
+{
+"i": 175,
+"uz": "%(projectileString)s / %(attackRateString)s"
+},
+{
+"i": 176,
+"uz": "%(rangeLabel)s %(minRange)s dan %(maxRange)s gacha (%(relativeRange)s) %(rangeUnit)s"
+},
+{
+"i": 177,
+"uz": "%(rangeLabel)s %(maxRange)s (%(relativeRange)s) %(rangeUnit)s"
+},
+{
+"i": 178,
+"uz": "%(rangeLabel)s %(minRange)s dan %(maxRange)s gacha %(rangeUnit)s"
+},
+{
+"i": 179,
+"uz": "%(rangeLabel)s %(maxRange)s %(rangeUnit)s"
+},
+{
+"i": 180,
+"uz": "Masofa:"
+},
+{
+"i": 181,
+"uz": "+%(number)s"
+},
+{
+"i": 182,
+"uz": "metr"
+},
+{
+"i": 183,
+"uz": "metr"
+},
+{
+"i": 184,
+"uz": "%(damage)s %(damageType)s"
+},
+{
+"i": 185,
+"uz": "%(amount)s %(name)s"
+},
+{
+"i": 186,
+"uz": "%(splashShape)s shaklidagi sochma zarar"
+},
+{
+"i": 187,
+"uz": "%(label)s: %(effects)s"
+},
+{
+"i": 188,
+"uz": "O'zinikilarga zarar: %(enabled)s"
+},
+{
+"i": 189,
+"uz": "Ha"
+},
+{
+"i": 190,
+"uz": "Yo'q"
+},
+{
+"i": 191,
+"uz": "%(name)s ta'sirini beradi"
+},
+{
+"i": 192,
+"uz": "%(attackType)s"
+},
+{
+"i": 193,
+"uz": "%(attackLabel)s: %(effects)s, %(range)s, %(rate)s%(statusEffects)s%(splash)s"
+},
+{
+"i": 194,
+"uz": "Hujum:"
+},
+{
+"i": 195,
+"uz": "%(statusName)s: %(statusInfo)s %(stackability)s"
+},
+{
+"i": 196,
+"uz": "%(statusName)s: %(statusInfo)s"
+},
+{
+"i": 197,
+"uz": "%(durName)s: %(duration)s"
+},
+{
+"i": 198,
+"uz": "Davomiyligi"
+},
+{
+"i": 199,
+"uz": "(uzaytiriladi)"
+},
+{
+"i": 200,
+"uz": "(almashtiriladi)"
+},
+{
+"i": 201,
+"uz": "(jamlanadi)"
+},
+{
+"i": 202,
+"uz": "%(stackability)s"
+},
+{
+"i": 203,
+"uz": "%(label)s: %(garrisonLimit)s"
+},
+{
+"i": 204,
+"uz": "Ichkariga sig'adigan jangchilar soni"
+},
+{
+"i": 205,
+"uz": "%(healRateLabel)s %(value)s %(health)s / %(second)s"
+},
+{
+"i": 206,
+"uz": "Davolash:"
+},
+{
+"i": 207,
+"uz": "sog'liq"
+},
+{
+"i": 208,
+"uz": "%(label)s: %(garrisonSize)s %(extraSize)s"
+},
+{
+"i": 209,
+"uz": "Ichkarida egallaydigan joyi"
+},
+{
+"i": 210,
+"uz": "+ "
+},
+{
+"i": 211,
+"uz": "%(label)s: %(turretsLimit)s"
+},
+{
+"i": 212,
+"uz": "Otish joylari"
+},
+{
+"i": 213,
+"uz": "%(label)s: %(value)s"
+},
+{
+"i": 214,
+"uz": "O'qlar soni chegarasi"
+},
+{
+"i": 215,
+"uz": "Asosiy"
+},
+{
+"i": 216,
+"uz": "Har bir jangchiga"
+},
+{
+"i": 217,
+"uz": "Ta'mirlovchilar soni:"
+},
+{
+"i": 218,
+"uz": "Ta'mirlash tugashiga qolgan vaqt:"
+},
+{
+"i": 219,
+"uz": "Ta'mirlashni %(second)s soniyaga tezlashtirish uchun yana bir ishchi qo'shing."
+},
+{
+"i": 220,
+"uz": "Ta'mirlashni %(second)s soniyada tugatish uchun ishchi qo'shing."
+},
+{
+"i": 221,
+"uz": "Quruvchilar soni:"
+},
+{
+"i": 222,
+"uz": "Qurilish tugashiga qolgan vaqt:"
+},
+{
+"i": 223,
+"uz": "Qurilishni %(second)s soniyaga tezlashtirish uchun yana bir ishchi qo'shing."
+},
+{
+"i": 224,
+"uz": "Qurilishni %(second)s soniyada tugatish uchun ishchi qo'shing."
+},
+{
+"i": 225,
+"uz": "%(component)s %(cost)s"
+},
+{
+"i": 226,
+"uz": "Yig'ish tezligi:"
+},
+{
+"i": 227,
+"uz": "%(resourceIcon)s %(rate)s"
+},
+{
+"i": 228,
+"uz": "%(label)s %(component)s %(amount)s"
+},
+{
+"i": 229,
+"uz": "Resurs zaxirasi:"
+},
+{
+"i": 230,
+"uz": "∞"
+},
+{
+"i": 231,
+"uz": "Mukofot:"
+},
+{
+"i": 232,
+"uz": "%(resourceIcon)s %(reward)s"
+},
+{
+"i": 233,
+"uz": "Resurs oqimi:"
+},
+{
+"i": 234,
+"uz": "%(resources)s / %(time)s"
+},
+{
+"i": 235,
+"uz": "Ta'minot xarajati:"
+},
+{
+"i": 236,
+"uz": "%(resourceIcon)s %(minimum)s dan %(resourceIcon)s %(maximum)s gacha"
+},
+{
+"i": 237,
+"uz": "Devorlar:  %(costs)s"
+},
+{
+"i": 238,
+"uz": "Minoralar:  %(costs)s"
+},
+{
+"i": 239,
+"uz": "%(label)s %(costs)s"
+},
+{
+"i": 240,
+"uz": "Narxi:"
+},
+{
+"i": 241,
+"uz": "%(technology)s talab qilinadi"
+},
+{
+"i": 242,
+"uz": "%(label)s %(bonus)s"
+},
+{
+"i": 243,
+"uz": "Aholi qo'shimchasi:"
+},
+{
+"i": 244,
+"uz": "Resurslar yetarli emas:"
+},
+{
+"i": 245,
+"uz": "%(label)s %(speeds)s"
+},
+{
+"i": 246,
+"uz": "Tezlik:"
+},
+{
+"i": 247,
+"uz": "%(speed)s %(movementType)s"
+},
+{
+"i": 248,
+"uz": "Yurish"
+},
+{
+"i": 249,
+"uz": "Yugurish"
+},
+{
+"i": 250,
+"uz": "Tezlanish"
+},
+{
+"i": 251,
+"uz": "%(label)s %(val)s %(unit)s"
+},
+{
+"i": 252,
+"uz": "sog'liq"
+},
+{
+"i": 253,
+"uz": "%(auralabel)s %(aurainfo)s"
+},
+{
+"i": 254,
+"uz": "%(auraname)s:"
+},
+{
+"i": 255,
+"uz": "Ta'sir doirasi:"
+},
+{
+"i": 256,
+"uz": "%(primaryName)s (%(secondaryName)s)"
+},
+{
+"i": 257,
+"uz": "%(primaryName)s"
+},
+{
+"i": 258,
+"uz": "Toifalar:"
+},
+{
+"i": 259,
+"uz": "%(component)s %(loot)s"
+},
+{
+"i": 260,
+"uz": "O'lja:"
+},
+{
+"i": 261,
+"uz": "%(label)s %(icons)s"
+},
+{
+"i": 262,
+"uz": "Topshiriladigan resurslar:"
+},
+{
+"i": 263,
+"uz": "Ko'rsatish uchun sichqonchaning chap tugmasini bosing."
+},
+{
+"i": 264,
+"uz": "Kuzatib borish uchun sichqonchaning chap tugmasini bosing."
+},
+{
+"i": 265,
+"uz": "Batafsil ma'lumot uchun sichqonchaning o'ng tugmasini bosing."
+},
+{
+"i": 266,
+"uz": "Batafsil ma'lumot uchun bosing."
+},
+{
+"i": 267,
+"uz": "mln"
+},
+{
+"i": 268,
+"uz": "ming"
+},
+{
+"i": 269,
+"uz": "%(nick)s — %(name)s"
+},
+{
+"i": 270,
+"uz": "0 A.D. ijodkorlari"
+},
+{
+"i": 271,
+"uz": "Grafika"
+},
+{
+"i": 272,
+"uz": "Bosh rassom"
+},
+{
+"i": 273,
+"uz": "2D grafika"
+},
+{
+"i": 274,
+"uz": "3D grafika"
+},
+{
+"i": 275,
+"uz": "Ovoz"
+},
+{
+"i": 276,
+"uz": "Ovoz bo'limi rahbarlari"
+},
+{
+"i": 277,
+"uz": "Ovoz rahbari"
+},
+{
+"i": 278,
+"uz": "Bosh bastakor"
+},
+{
+"i": 279,
+"uz": "Musiqa"
+},
+{
+"i": 280,
+"uz": "Qo'shimcha musiqa, zarbli cholg'ular, jembe, semplash"
+},
+{
+"i": 281,
+"uz": "Qo'shimcha musiqa"
+},
+{
+"i": 282,
+"uz": "Kaxon"
+},
+{
+"i": 283,
+"uz": "Violonchel"
+},
+{
+"i": 284,
+"uz": "Kelt arfasi"
+},
+{
+"i": 285,
+"uz": "Dijeridu"
+},
+{
+"i": 286,
+"uz": "Jembe"
+},
+{
+"i": 287,
+"uz": "Chang"
+},
+{
+"i": 288,
+"uz": "Nay"
+},
+{
+"i": 289,
+"uz": "Doira, darbuka, riq, tom-tomlar"
+},
+{
+"i": 290,
+"uz": "Gitara"
+},
+{
+"i": 291,
+"uz": "Hendpan"
+},
+{
+"i": 292,
+"uz": "Arfa"
+},
+{
+"i": 293,
+"uz": "Shruti-boks"
+},
+{
+"i": 294,
+"uz": "Tin-visllar"
+},
+{
+"i": 295,
+"uz": "Karnay"
+},
+{
+"i": 296,
+"uz": "Alt, skripka"
+},
+{
+"i": 297,
+"uz": "Ovozlar"
+},
+{
+"i": 298,
+"uz": "Napata tili"
+},
+{
+"i": 299,
+"uz": "Yunon tili"
+},
+{
+"i": 300,
+"uz": "Lotin tili"
+},
+{
+"i": 301,
+"uz": "Fors tili"
+},
+{
+"i": 302,
+"uz": "Tovush"
+},
+{
+"i": 303,
+"uz": "Muvozanatlash"
+},
+{
+"i": 304,
+"uz": "Rahbar"
+},
+{
+"i": 305,
+"uz": "Hamjamiyat va boshqaruv"
+},
+{
+"i": 306,
+"uz": "Homiylar"
+},
+{
+"i": 307,
+"uz": "Pledgie xayriya yig'imi 1"
+},
+{
+"i": 308,
+"uz": "Pledgie xayriya yig'imi 2"
+},
+{
+"i": 309,
+"uz": "Indiegogo 2013 kampaniyasi\n1000 dan ortiq xayriya qiluvchi (!), jumladan:"
+},
+{
+"i": 310,
+"uz": "Tarixiy manbalar"
+},
+{
+"i": 311,
+"uz": "Xaritalar"
+},
+{
+"i": 312,
+"uz": "Xarita yaratish"
+},
+{
+"i": 313,
+"uz": "Tasodifiy xarita skriptlari"
+},
+{
+"i": 314,
+"uz": "Dasturlash"
+},
+{
+"i": 315,
+"uz": "Dasturlash bo'limi rahbarlari"
+},
+{
+"i": 316,
+"uz": "Alohida minnatdorchilik"
+},
+{
+"i": 317,
+"uz": "Alohida e'tirof"
+},
+{
+"i": 318,
+"uz": "Xotirasiga"
+},
+{
+"i": 319,
+"uz": "Alohida minnatdorchilik:"
+},
+{
+"i": 320,
+"uz": "0 A.D. asoschisi"
+},
+{
+"i": 321,
+"uz": "Loyiha rahbarlari"
+},
+{
+"i": 322,
+"uz": "Bosh dizaynerlar"
+},
+{
+"i": 323,
+"uz": "0 A.D. ni ro'yobga chiqargan butun hamjamiyatga ham rahmat."
+},
+{
+"i": 324,
+"uz": "Ushbu loyihani ishlab chiqish jarayonida birorta ham tarixchi zarar ko'rmadi."
+},
+{
+"i": 325,
+"uz": "Tarjimonlar"
+},
+{
+"i": 326,
+"uz": "Afrikaans"
+},
+{
+"i": 327,
+"uz": "Alban tili"
+},
+{
+"i": 328,
+"uz": "Qadimgi yunon tili"
+},
+{
+"i": 329,
+"uz": "Arab tili"
+},
+{
+"i": 330,
+"uz": "Arab tili (Jazoir)"
+},
+{
+"i": 331,
+"uz": "Arab tili (Misr)"
+},
+{
+"i": 332,
+"uz": "Arman tili"
+},
+{
+"i": 333,
+"uz": "Arpitan tili"
+},
+{
+"i": 334,
+"uz": "Asturiya tili"
+},
+{
+"i": 335,
+"uz": "Ozarbayjon tili"
+},
+{
+"i": 336,
+"uz": "Bengal tili"
+},
+{
+"i": 337,
+"uz": "Bask tili"
+},
+{
+"i": 338,
+"uz": "Bavariya tili"
+},
+{
+"i": 339,
+"uz": "Belarus tili"
+},
+{
+"i": 340,
+"uz": "Breton tili"
+},
+{
+"i": 341,
+"uz": "Bolgar tili"
+},
+{
+"i": 342,
+"uz": "Birma tili"
+},
+{
+"i": 343,
+"uz": "Katalan tili"
+},
+{
+"i": 344,
+"uz": "Xitoy tili"
+},
+{
+"i": 345,
+"uz": "Xitoy tili (an'anaviy, Tayvan)"
+},
+{
+"i": 346,
+"uz": "Xorvat tili"
+},
+{
+"i": 347,
+"uz": "Chex tili"
+},
+{
+"i": 348,
+"uz": "Daniya tili"
+},
+{
+"i": 349,
+"uz": "Golland tili"
+},
+{
+"i": 350,
+"uz": "Ingliz tili (Buyuk Britaniya)"
+},
+{
+"i": 351,
+"uz": "Esperanto"
+},
+{
+"i": 352,
+"uz": "Eston tili"
+},
+{
+"i": 353,
+"uz": "Farer tili"
+},
+{
+"i": 354,
+"uz": "Filippin tili"
+},
+{
+"i": 355,
+"uz": "Filippin tili (Filippin)"
+},
+{
+"i": 356,
+"uz": "Fin tili"
+},
+{
+"i": 357,
+"uz": "Fransuz tili"
+},
+{
+"i": 358,
+"uz": "Fransuz tili (Kanada)"
+},
+{
+"i": 359,
+"uz": "Galisiy tili"
+},
+{
+"i": 360,
+"uz": "Gruzin tili"
+},
+{
+"i": 361,
+"uz": "Nemis tili"
+},
+{
+"i": 362,
+"uz": "Nemis tili (Shveytsariya)"
+},
+{
+"i": 363,
+"uz": "Gujarot tili"
+},
+{
+"i": 364,
+"uz": "Ibroniy tili"
+},
+{
+"i": 365,
+"uz": "Hind tili"
+},
+{
+"i": 366,
+"uz": "Venger tili"
+},
+{
+"i": 367,
+"uz": "Indonez tili"
+},
+{
+"i": 368,
+"uz": "Irland tili"
+},
+{
+"i": 369,
+"uz": "Italyan tili"
+},
+{
+"i": 370,
+"uz": "Yapon tili"
+},
+{
+"i": 371,
+"uz": "Kannada tili"
+},
+{
+"i": 372,
+"uz": "Karel tili"
+},
+{
+"i": 373,
+"uz": "Koreys tili"
+},
+{
+"i": 374,
+"uz": "Kurd tili"
+},
+{
+"i": 375,
+"uz": "Latish tili"
+},
+{
+"i": 376,
+"uz": "Mumtoz xitoy tili"
+},
+{
+"i": 377,
+"uz": "Litva tili"
+},
+{
+"i": 378,
+"uz": "Lojban"
+},
+{
+"i": 379,
+"uz": "Lyuksemburg tili"
+},
+{
+"i": 380,
+"uz": "Makedon tili"
+},
+{
+"i": 381,
+"uz": "Malay tili"
+},
+{
+"i": 382,
+"uz": "Malayalam tili"
+},
+{
+"i": 383,
+"uz": "Mapuche tili"
+},
+{
+"i": 384,
+"uz": "Marathi tili"
+},
+{
+"i": 385,
+"uz": "Mo'g'ul tili"
+},
+{
+"i": 386,
+"uz": "Nepal tili"
+},
+{
+"i": 387,
+"uz": "Norveg tili (bukmol)"
+},
+{
+"i": 388,
+"uz": "Oksitan tili"
+},
+{
+"i": 389,
+"uz": "Polyak tili"
+},
+{
+"i": 390,
+"uz": "Portugal tili (Braziliya)"
+},
+{
+"i": 391,
+"uz": "Portugal tili (Portugaliya)"
+},
+{
+"i": 392,
+"uz": "Rumin tili"
+},
+{
+"i": 393,
+"uz": "Rus tili"
+},
+{
+"i": 394,
+"uz": "Shotland gel tili"
+},
+{
+"i": 395,
+"uz": "Serb tili"
+},
+{
+"i": 396,
+"uz": "Sileziya tili"
+},
+{
+"i": 397,
+"uz": "Singal tili"
+},
+{
+"i": 398,
+"uz": "Slovak tili"
+},
+{
+"i": 399,
+"uz": "Sloven tili"
+},
+{
+"i": 400,
+"uz": "Ispan tili"
+},
+{
+"i": 401,
+"uz": "Ispan tili (Argentina)"
+},
+{
+"i": 402,
+"uz": "Ispan tili (Chili)"
+},
+{
+"i": 403,
+"uz": "Ispan tili (Meksika)"
+},
+{
+"i": 404,
+"uz": "Sunda tili"
+},
+{
+"i": 405,
+"uz": "Shved tili"
+},
+{
+"i": 406,
+"uz": "Tamil tili (Hindiston)"
+},
+{
+"i": 407,
+"uz": "Tatar tili"
+},
+{
+"i": 408,
+"uz": "Telugu tili"
+},
+{
+"i": 409,
+"uz": "Tay tili"
+},
+{
+"i": 410,
+"uz": "Turk tili"
+},
+{
+"i": 411,
+"uz": "Ukrain tili"
+},
+{
+"i": 412,
+"uz": "Urdu tili"
+},
+{
+"i": 413,
+"uz": "O'zbek tili"
+},
+{
+"i": 414,
+"uz": "Vyetnam tili"
+},
+{
+"i": 415,
+"uz": "Uels tili"
+},
+{
+"i": 416,
+"uz": "Kompyuter raqibning standart darajasi tajribali o'yinchi uchun unchalik qiyin bo'lmasa-da, o'yinning asosiy qoidalarini hali o'zlashtirmagan yangi o'yinchilar uchun ancha og'ir. Yangi boshlovchilarga avval pastroq darajadagi kompyuter raqibga (Erkin mashq yoki Juda oson) qarshi o'ynash tavsiya etiladi. Darajani o'zgartirish uchun yuqoridagi tanlash panelida kerakli o'yinchi yonidagi tishli g'ildirak belgisini bosing."
+},
+{
+"i": 417,
+"uz": "Boshqa tezkor tugmalar"
+},
+{
+"i": 418,
+"uz": "#%i"
+},
+{
+"i": 419,
+"uz": " (saqlash uchun bosib turing)"
+},
+{
+"i": 420,
+"uz": "Yangi tezkor tugmani kiriting, saqlash uchun bosib turing."
+},
+{
+"i": 421,
+"uz": "(belgilanmagan)"
+},
+{
+"i": 422,
+"uz": "Quyidagi bilan to'qnashishi mumkin: "
+},
+{
+"i": 423,
+"uz": "Barcha tezkor tugmalar"
+},
+{
+"i": 424,
+"uz": "Mavjud barcha tezkor tugmalar."
+},
+{
+"i": 425,
+"uz": "Barcha tezkor tugmalar standart holatga qaytarilsinmi?\nDIQQAT: buni ortga qaytarib bo'lmaydi."
+},
+{
+"i": 426,
+"uz": "Tasdiqlash"
+},
+{
+"i": 427,
+"uz": "Izoh mavjud emas."
+},
+{
+"i": 428,
+"uz": "Turkum:"
+},
+{
+"i": 429,
+"uz": "Saralash:"
+},
+{
+"i": 430,
+"uz": "Nomi"
+},
+{
+"i": 431,
+"uz": "Tugma"
+},
+{
+"i": 432,
+"uz": "Tiklash"
+},
+{
+"i": 433,
+"uz": "Foydalanuvchi sozlamalarini o'yinning standart holatiga qaytaradi"
+},
+{
+"i": 434,
+"uz": "O'zgarishlarni saqlaydi"
+},
+{
+"i": 435,
+"uz": "Saqlanmagan o'zgarishlar yo'qoladi"
+},
+{
+"i": 436,
+"uz": "Tezkor tugma"
+},
+{
+"i": 437,
+"uz": "Tezkor tugma tavsifi"
+},
+{
+"i": 438,
+"uz": "O'zgartirish uchun istalgan tugmani bosing.\\n Ko'pi bilan 4 ta turli tezkor tugma belgilash mumkin."
+},
+{
+"i": 439,
+"uz": "Tezkor tugmani belgilash uchun bosing"
+},
+{
+"i": 440,
+"uz": "Tezkor tugmani o'chirish uchun bosing"
+},
+{
+"i": 441,
+"uz": "Qabul qilish"
+},
+{
+"i": 442,
+"uz": "Tezkor tugmalarni o'zgartirib, oynani yopish"
+},
+{
+"i": 443,
+"uz": "Tezkor tugmalar o'zgartirilmaydi"
+},
+{
+"i": 444,
+"uz": "Kamera"
+},
+{
+"i": 445,
+"uz": "Kameraga oid tezkor tugmalar."
+},
+{
+"i": 446,
+"uz": "Kamerani tiklash"
+},
+{
+"i": 447,
+"uz": "Kamera burilishini standart holatga qaytarish."
+},
+{
+"i": 448,
+"uz": "Jangchini kuzatib borish"
+},
+{
+"i": 449,
+"uz": "Tanlanganlar ichidagi birinchi jangchini kuzatib borish."
+},
+{
+"i": 450,
+"uz": "Yig'ilish nuqtasini ko'rsatish"
+},
+{
+"i": 451,
+"uz": "Kamerani tanlangan binoning yig'ilish nuqtasiga qaratish."
+},
+{
+"i": 452,
+"uz": "Oxirgi hujum xabari joyini ko'rsatish"
+},
+{
+"i": 453,
+"uz": "Kamerani hujum haqidagi oxirgi xabar joyiga qaratish."
+},
+{
+"i": 454,
+"uz": "Tepadan ko'rinishni yoqish/o'chirish"
+},
+{
+"i": 455,
+"uz": "Odatiy ko'rinish bilan tepadan (qush parvozi balandligidan) ko'rinish orasida almashish."
+},
+{
+"i": 456,
+"uz": "Yaqinlashtirish"
+},
+{
+"i": 457,
+"uz": "Kamerani yaqinlashtirish."
+},
+{
+"i": 458,
+"uz": "Uzoqlashtirish"
+},
+{
+"i": 459,
+"uz": "Kamerani uzoqlashtirish."
+},
+{
+"i": 460,
+"uz": "Yaqinlashtirish (bosqichma-bosqich)"
+},
+{
+"i": 461,
+"uz": "Kamerani yaqinlashtirish — ta'siri FPS ga bog'liq."
+},
+{
+"i": 462,
+"uz": "Uzoqlashtirish (bosqichma-bosqich)"
+},
+{
+"i": 463,
+"uz": "Kamerani uzoqlashtirish — ta'siri FPS ga bog'liq."
+},
+{
+"i": 464,
+"uz": "Yuqoriga burish"
+},
+{
+"i": 465,
+"uz": "Kamerani yuqoriga qaraydigan qilib burish."
+},
+{
+"i": 466,
+"uz": "Pastga burish"
+},
+{
+"i": 467,
+"uz": "Kamerani pastga qaraydigan qilib burish."
+},
+{
+"i": 468,
+"uz": "Kamerani yer atrofida soat mili bo'yicha aylantirish."
+},
+{
+"i": 469,
+"uz": "Kamerani yer atrofida soat miliga qarshi aylantirish."
+},
+{
+"i": 470,
+"uz": "Kamerani yer atrofida soat mili bo'yicha aylantirish — ta'siri FPS ga bog'liq."
+},
+{
+"i": 471,
+"uz": "Kamerani yer atrofida soat miliga qarshi aylantirish — ta'siri FPS ga bog'liq."
+},
+{
+"i": 472,
+"uz": "Kamerani surish"
+},
+{
+"i": 473,
+"uz": "Sichqonchani harakatlantirib xaritani surishni yoqish."
+},
+{
+"i": 474,
+"uz": "Chapga surish/burish"
+},
+{
+"i": 475,
+"uz": "Chapga surish yoki burish."
+},
+{
+"i": 476,
+"uz": "O'ngga surish/burish"
+},
+{
+"i": 477,
+"uz": "O'ngga surish yoki burish."
+},
+{
+"i": 478,
+"uz": "Yuqoriga surish/burish"
+},
+{
+"i": 479,
+"uz": "Oldinga surish yoki yuqoriga burish."
+},
+{
+"i": 480,
+"uz": "Pastga surish/burish"
+},
+{
+"i": 481,
+"uz": "Orqaga surish yoki pastga burish."
+},
+{
+"i": 482,
+"uz": "Surish tezligini oshirish"
+},
+{
+"i": 483,
+"uz": "Kamerani surish tezligini oshirish."
+},
+{
+"i": 484,
+"uz": "Surish tezligini kamaytirish"
+},
+{
+"i": 485,
+"uz": "Kamerani surish tezligini kamaytirish."
+},
+{
+"i": 486,
+"uz": "Burish tezligini oshirish"
+},
+{
+"i": 487,
+"uz": "Kamerani burish tezligini oshirish."
+},
+{
+"i": 488,
+"uz": "Burish tezligini kamaytirish"
+},
+{
+"i": 489,
+"uz": "Kamerani burish tezligini kamaytirish."
+},
+{
+"i": 490,
+"uz": "Yaqinlashtirish tezligini oshirish"
+},
+{
+"i": 491,
+"uz": "Kamerani yaqinlashtirish-uzoqlashtirish tezligini oshirish."
+},
+{
+"i": 492,
+"uz": "Yaqinlashtirish tezligini kamaytirish"
+},
+{
+"i": 493,
+"uz": "Kamerani yaqinlashtirish-uzoqlashtirish tezligini kamaytirish."
+},
+{
+"i": 494,
+"uz": "1-kameraga sakrash"
+},
+{
+"i": 495,
+"uz": "Kameraning 1-holatiga sakrash (qarang: “Kameraning 1-holatini belgilash”)."
+},
+{
+"i": 496,
+"uz": "2-kameraga sakrash"
+},
+{
+"i": 497,
+"uz": "Kameraning 2-holatiga sakrash (qarang: “Kameraning 2-holatini belgilash”)."
+},
+{
+"i": 498,
+"uz": "3-kameraga sakrash"
+},
+{
+"i": 499,
+"uz": "Kameraning 3-holatiga sakrash (qarang: “Kameraning 3-holatini belgilash”)."
+},
+{
+"i": 500,
+"uz": "4-kameraga sakrash"
+},
+{
+"i": 501,
+"uz": "Kameraning 4-holatiga sakrash (qarang: “Kameraning 4-holatini belgilash”)."
+},
+{
+"i": 502,
+"uz": "Kameraning 1-holatini belgilash"
+},
+{
+"i": 503,
+"uz": "Kamera sakraydigan 1-holatni belgilash."
+},
+{
+"i": 504,
+"uz": "Kameraning 2-holatini belgilash"
+},
+{
+"i": 505,
+"uz": "Kamera sakraydigan 2-holatni belgilash."
+},
+{
+"i": 506,
+"uz": "Kameraning 3-holatini belgilash"
+},
+{
+"i": 507,
+"uz": "Kamera sakraydigan 3-holatni belgilash."
+},
+{
+"i": 508,
+"uz": "Kameraning 4-holatini belgilash"
+},
+{
+"i": 509,
+"uz": "Kamera sakraydigan 4-holatni belgilash."
+},
+{
+"i": 510,
+"uz": "Soat mili bo'yicha aylantirish"
+},
+{
+"i": 511,
+"uz": "Soat miliga qarshi aylantirish"
+},
+{
+"i": 512,
+"uz": "Umumiy"
+},
+{
+"i": 513,
+"uz": "Umumiy tezkor tugmalar."
+},
+{
+"i": 514,
+"uz": "Yopish/Bekor qilish"
+},
+{
+"i": 515,
+"uz": "Joriy muloqot oynasini yopish yoki bekor qilish."
+},
+{
+"i": 516,
+"uz": "Tasdiqlash"
+},
+{
+"i": 517,
+"uz": "Joriy buyruqni tasdiqlash."
+},
+{
+"i": 518,
+"uz": "To'xtatib turish/Davom ettirish"
+},
+{
+"i": 519,
+"uz": "O'yinni to'xtatib turish yoki davom ettirish."
+},
+{
+"i": 520,
+"uz": "Ekran surati"
+},
+{
+"i": 521,
+"uz": "PNG formatida ekran suratini olish."
+},
+{
+"i": 522,
+"uz": "Katta ekran surati"
+},
+{
+"i": 523,
+"uz": "BMP formatida katta ekran suratini olish."
+},
+{
+"i": 524,
+"uz": "To'liq ekranni yoqish/o'chirish"
+},
+{
+"i": 525,
+"uz": "To'liq ekran va oyna rejimi orasida almashish."
+},
+{
+"i": 526,
+"uz": "Suv belgisini yoqish/o'chirish"
+},
+{
+"i": 527,
+"uz": "Rasmiy ekran suratlari uchun mahsulot/kompaniya suv belgisini yoqish yoki o'chirish."
+},
+{
+"i": 528,
+"uz": "Sim karkas rejimini yoqish/o'chirish"
+},
+{
+"i": 529,
+"uz": "Sim karkas rejimini yoqish yoki o'chirish."
+},
+{
+"i": 530,
+"uz": "Xotiraga nusxalash"
+},
+{
+"i": 531,
+"uz": "Almashish xotirasiga nusxalash."
+},
+{
+"i": 532,
+"uz": "Xotiradan qo'yish"
+},
+{
+"i": 533,
+"uz": "Almashish xotirasidan qo'yish."
+},
+{
+"i": 534,
+"uz": "Xotiraga kesib olish"
+},
+{
+"i": 535,
+"uz": "Tanlangan matnni kesib, almashish xotirasiga nusxalash."
+},
+{
+"i": 536,
+"uz": "Ish stoliga chiqish uchun maxsus tugma"
+},
+{
+"i": 537,
+"uz": "O'yindan ish stoliga chiqish uchun maxsus tezkor tugma. Tizimning o'z tugmalari (Alt+F4 / Cmd+Q va h.k.) doim ishlaydi."
+},
+{
+"i": 538,
+"uz": "Konsolni ochish/yopish"
+},
+{
+"i": 539,
+"uz": "Konsolni ochish yoki yopish."
+},
+{
+"i": 540,
+"uz": "Profilerni yoqish/o'chirish"
+},
+{
+"i": 541,
+"uz": "Real vaqt profilerini yoqish yoki o'chirish."
+},
+{
+"i": 542,
+"uz": "Profilni saqlash"
+},
+{
+"i": 543,
+"uz": "Profilerning joriy ma'lumotlarini logs/profile.txt fayliga saqlash."
+},
+{
+"i": 544,
+"uz": "Profiler2 ni yoqish/o'chirish"
+},
+{
+"i": 545,
+"uz": "Yangi profilerning HTTP/GPU rejimlarini almashtirish."
+},
+{
+"i": 546,
+"uz": "Keyingi bo'lim"
+},
+{
+"i": 547,
+"uz": "Keyingi bo'limni ko'rsatish."
+},
+{
+"i": 548,
+"uz": "Oldingi bo'lim"
+},
+{
+"i": 549,
+"uz": "Oldingi bo'limni ko'rsatish."
+},
+{
+"i": 550,
+"uz": "Keyingi element"
+},
+{
+"i": 551,
+"uz": "Keyingi elementni ko'rsatish."
+},
+{
+"i": 552,
+"uz": "Oldingi element"
+},
+{
+"i": 553,
+"uz": "Oldingi elementni ko'rsatish."
+},
+{
+"i": 554,
+"uz": "Kursordan oldingisini o'chirish"
+},
+{
+"i": 555,
+"uz": "Kursordan chapdagi so'zni o'chirish."
+},
+{
+"i": 556,
+"uz": "Kursordan keyingisini o'chirish"
+},
+{
+"i": 557,
+"uz": "Kursordan o'ngdagi so'zni o'chirish."
+},
+{
+"i": 558,
+"uz": "Kursorni chapdagi so'zga o'tkazish"
+},
+{
+"i": 559,
+"uz": "Kursorni o'zidan chapdagi so'zning boshiga o'tkazish."
+},
+{
+"i": 560,
+"uz": "Kursorni o'ngdagi so'zga o'tkazish"
+},
+{
+"i": 561,
+"uz": "Kursorni o'zidan o'ngdagi so'zning boshiga o'tkazish."
+},
+{
+"i": 562,
+"uz": "Sichqonchani oynada ushlab turish"
+},
+{
+"i": 563,
+"uz": "Sichqonchani oyna chegarasi ichida ushlab turish yoki bo'shatish."
+},
+{
+"i": 564,
+"uz": "O'yinni sozlash"
+},
+{
+"i": 565,
+"uz": "O'yinni sozlash ekranida ishlaydigan tezkor tugmalar."
+},
+{
+"i": 566,
+"uz": "Xaritalar ro'yxatini ochish"
+},
+{
+"i": 567,
+"uz": "Xaritalar ro'yxatini ochish."
+},
+{
+"i": 568,
+"uz": "O'yin ichida"
+},
+{
+"i": 569,
+"uz": "O'yin ichidagi tezkor tugmalar."
+},
+{
+"i": 570,
+"uz": "Tanlanganlarni yo'q qilish"
+},
+{
+"i": 571,
+"uz": "Tanlangan jangchi yoki binolarni yo'q qilish."
+},
+{
+"i": 572,
+"uz": "Tasdiqsiz yo'q qilish"
+},
+{
+"i": 573,
+"uz": "Bino yoki jangchini yo'q qilishda tasdiq so'ralmaydi."
+},
+{
+"i": 574,
+"uz": "Jangchilarni to'xtatish"
+},
+{
+"i": 575,
+"uz": "Joriy harakatni to'xtatish."
+},
+{
+"i": 576,
+"uz": "Ishga qaytish"
+},
+{
+"i": 577,
+"uz": "Jangchi yana ishiga qaytadi."
+},
+{
+"i": 578,
+"uz": "Tashqariga chiqarish"
+},
+{
+"i": 579,
+"uz": "Bino yoki mexanik qurilma tanlanganda ichidagi jangchilarni tashqariga chiqarish."
+},
+{
+"i": 580,
+"uz": "Otish joylarini bo'shatish"
+},
+{
+"i": 581,
+"uz": "Otish joylaridagi jangchilarni tushirish."
+},
+{
+"i": 582,
+"uz": "Otish joyini tark etish"
+},
+{
+"i": 583,
+"uz": "Jangchiga otish joyini tark etishni buyurish."
+},
+{
+"i": 584,
+"uz": "Bir turdagilarni chiqarish"
+},
+{
+"i": 585,
+"uz": "Bosib turilsa, shu turdagi barcha jangchilar tashqariga chiqariladi."
+},
+{
+"i": 586,
+"uz": "Majburiy yurish"
+},
+{
+"i": 587,
+"uz": "Bosib turilsa, boshqa harakat (masalan, yig'ish) o'rniga ko'rsatilgan nuqtaga yuriladi."
+},
+{
+"i": 588,
+"uz": "Majburiy egallash"
+},
+{
+"i": 589,
+"uz": "Bosib turilsa, boshqa harakat (masalan, hujum) o'rniga egallanadi."
+},
+{
+"i": 590,
+"uz": "Majburiy hujum"
+},
+{
+"i": 591,
+"uz": "Bosib turilsa, boshqa harakat (masalan, egallash) o'rniga hujum qilinadi."
+},
+{
+"i": 592,
+"uz": "Hujum qilib yurish"
+},
+{
+"i": 593,
+"uz": "Bosib turib biror nuqta bosilsa, jangchilar yo'lda uchragan dushmanga hujum qilib boradi."
+},
+{
+"i": 594,
+"uz": "Hujum qilib yurish (faqat jangchilarga)"
+},
+{
+"i": 595,
+"uz": "Bosib turib biror nuqta bosilsa, jangchilar yo'lda faqat dushman jangchilariga hujum qilib boradi."
+},
+{
+"i": 596,
+"uz": "Ichkariga joylash"
+},
+{
+"i": 597,
+"uz": "Bosib turib bino bosilsa, jangchilar uning ichiga joylashadi."
+},
+{
+"i": 598,
+"uz": "Otish joyini egallash"
+},
+{
+"i": 599,
+"uz": "Bosib turib otish joyi bor inshoot bosilsa, jangchi o'sha joyni egallaydi."
+},
+{
+"i": 600,
+"uz": "Yig'ilish nuqtasi binoning o'zida"
+},
+{
+"i": 601,
+"uz": "Bosib turilsa, yig'ilish nuqtasi binoning o'ziga o'rnatiladi."
+},
+{
+"i": 602,
+"uz": "Qo'riqlash"
+},
+{
+"i": 603,
+"uz": "Bosib turib jangchi yoki bino bosilsa, u qo'riqlanadi (kuzatib boriladi)."
+},
+{
+"i": 604,
+"uz": "Soqchilik qilish"
+},
+{
+"i": 605,
+"uz": "Bosib turilsa, jangchi soqchilik qilib aylanib yuradi."
+},
+{
+"i": 606,
+"uz": "Ta'mirlash"
+},
+{
+"i": 607,
+"uz": "Bosib turib bino yoki mexanik qurilma bosilsa, u ta'mirlanadi."
+},
+{
+"i": 608,
+"uz": "Buyruqni navbatga qo'yish"
+},
+{
+"i": 609,
+"uz": "Bosib turilsa, yangi buyruq eskisini almashtirmaydi, balki navbatga qo'shiladi."
+},
+{
+"i": 610,
+"uz": "Buyruqni navbat boshiga qo'yish"
+},
+{
+"i": 611,
+"uz": "Bosib turilsa, avval shu buyruq bajariladi, keyin joriy buyruqqa qaytiladi."
+},
+{
+"i": 612,
+"uz": "Bitta jangchiga buyruq berish"
+},
+{
+"i": 613,
+"uz": "Bosib turilsa, buyruq tanlanganlardan faqat bittasiga beriladi."
+},
+{
+"i": 614,
+"uz": "To'p-to'p tayyorlash"
+},
+{
+"i": 615,
+"uz": "Bosib turilsa, jangchilar to'p-to'p qilib tayyorlanadi."
+},
+{
+"i": 616,
+"uz": "Ko'p miqdorda ayirboshlash"
+},
+{
+"i": 617,
+"uz": "Bosib turilsa, resurslar birdaniga ko'p miqdorda ayirboshlanadi."
+},
+{
+"i": 618,
+"uz": "Ko'p miqdorda o'lpon"
+},
+{
+"i": 619,
+"uz": "Bosib turilsa, resurslar birdaniga ko'p miqdorda o'lpon qilib yuboriladi."
+},
+{
+"i": 620,
+"uz": "Savdoni 100% qilish"
+},
+{
+"i": 621,
+"uz": "Bosib turilsa, tanlangan savdo resursi to'liq (100%) qilib o'rnatiladi."
+},
+{
+"i": 622,
+"uz": "Bir turdagilarni tanlovdan chiqarish"
+},
+{
+"i": 623,
+"uz": "Bosib turib guruh belgisi bosilsa, jangchilar tanlanmaydi, balki tanlovdan chiqariladi."
+},
+{
+"i": 624,
+"uz": "Binoni soat mili bo'yicha burish"
+},
+{
+"i": 625,
+"uz": "Joylashtirilayotgan bino ko'rinishini soat mili bo'yicha burish."
+},
+{
+"i": 626,
+"uz": "Binoni soat miliga qarshi burish"
+},
+{
+"i": 627,
+"uz": "Joylashtirilayotgan bino ko'rinishini soat miliga qarshi burish."
+},
+{
+"i": 628,
+"uz": "Chetga tekislashni yoqish/o'chirish"
+},
+{
+"i": 629,
+"uz": "Bosib turilsa, yangi bino yaqindagi mavjud binoga tekislab qo'yiladi."
+},
+{
+"i": 630,
+"uz": "Standart safni yoqish/o'chirish"
+},
+{
+"i": 631,
+"uz": "Safsiz holat bilan oxirgi ishlatilgan standart saf (dastlab — \"to'rtburchak\") orasida almashish."
+},
+{
+"i": 632,
+"uz": "1-jangchini navbatga qo'shish"
+},
+{
+"i": 633,
+"uz": "Birinchi turdagi jangchini navbatga qo'shish."
+},
+{
+"i": 634,
+"uz": "2-jangchini navbatga qo'shish"
+},
+{
+"i": 635,
+"uz": "Ikkinchi turdagi jangchini navbatga qo'shish."
+},
+{
+"i": 636,
+"uz": "3-jangchini navbatga qo'shish"
+},
+{
+"i": 637,
+"uz": "Uchinchi turdagi jangchini navbatga qo'shish."
+},
+{
+"i": 638,
+"uz": "4-jangchini navbatga qo'shish"
+},
+{
+"i": 639,
+"uz": "To'rtinchi turdagi jangchini navbatga qo'shish."
+},
+{
+"i": 640,
+"uz": "5-jangchini navbatga qo'shish"
+},
+{
+"i": 641,
+"uz": "Beshinchi turdagi jangchini navbatga qo'shish."
+},
+{
+"i": 642,
+"uz": "6-jangchini navbatga qo'shish"
+},
+{
+"i": 643,
+"uz": "Oltinchi turdagi jangchini navbatga qo'shish."
+},
+{
+"i": 644,
+"uz": "7-jangchini navbatga qo'shish"
+},
+{
+"i": 645,
+"uz": "Yettinchi turdagi jangchini navbatga qo'shish."
+},
+{
+"i": 646,
+"uz": "8-jangchini navbatga qo'shish"
+},
+{
+"i": 647,
+"uz": "Sakkizinchi turdagi jangchini navbatga qo'shish."
+},
+{
+"i": 648,
+"uz": "Avtomatik navbatni yoqish"
+},
+{
+"i": 649,
+"uz": "Tanlangan binolar uchun avtomatik navbatni yoqish."
+},
+{
+"i": 650,
+"uz": "Avtomatik navbatni o'chirish"
+},
+{
+"i": 651,
+"uz": "Tanlangan binolar uchun avtomatik navbatni o'chirish."
+},
+{
+"i": 652,
+"uz": "Signal (bosib turish)"
+},
+{
+"i": 653,
+"uz": "Bu tugma bosib turilganda kursor signal berish rejimiga o'tadi."
+},
+{
+"i": 654,
+"uz": "Signal (yoqish/o'chirish)"
+},
+{
+"i": 655,
+"uz": "Kursorni signal berish rejimiga o'tkazadi. Tugmani qo'yib yuborish mumkin."
+},
+{
+"i": 656,
+"uz": "Qurolga chaqirish"
+},
+{
+"i": 657,
+"uz": "Tanlangan jangchilar resurslarini topshirgach, ko'rsatilgan joyga hujum qilib boradi."
+},
+{
+"i": 658,
+"uz": "O'qni bir nishonga jamlash"
+},
+{
+"i": 659,
+"uz": "Yig'ilish nuqtasini o'rnatmasdan, bino o'qlarini faqat o'zingiz ko'rsatgan nishonga yo'naltirish."
+},
+{
+"i": 660,
+"uz": "O'yin ichidagi interfeys"
+},
+{
+"i": 661,
+"uz": "O'yin ichidagi interfeys uchun tezkor tugmalar."
+},
+{
+"i": 662,
+"uz": "Tezkor saqlash"
+},
+{
+"i": 663,
+"uz": "O'yinni vaqtincha saqlaydi, uni tezkor yuklash orqali qayta ochish mumkin. Tezkor saqlash har doim oldingi saqlangan o'yin ustidan yoziladi."
+},
+{
+"i": 664,
+"uz": "Tezkor yuklash"
+},
+{
+"i": 665,
+"uz": "Oxirgi tezkor saqlangan o'yinni yuklaydi. Tezkor saqlangan o'yin bo'lmasa, hech narsa qilmaydi."
+},
+{
+"i": 666,
+"uz": "Interfeysni ko'rsatish/yashirish"
+},
+{
+"i": 667,
+"uz": "O'yin ichidagi interfeysni ko'rsatish yoki yashirish."
+},
+{
+"i": 668,
+"uz": "Chatni ochish/yopish"
+},
+{
+"i": 669,
+"uz": "Chat oynasini ochish yoki yopish."
+},
+{
+"i": 670,
+"uz": "Jamoa chatini ochish/yopish"
+},
+{
+"i": 671,
+"uz": "Chat oynasini jamoa chati rejimida ochish yoki yopish."
+},
+{
+"i": 672,
+"uz": "Shaxsiy chatni ochish/yopish"
+},
+{
+"i": 673,
+"uz": "Chat oynasini ochib, oldingi shaxsiy suhbatdoshni tanlash."
+},
+{
+"i": 674,
+"uz": "Natijalarni ochish/yopish"
+},
+{
+"i": 675,
+"uz": "O'yin ichidagi natijalar oynasini ochish yoki yopish."
+},
+{
+"i": 676,
+"uz": "Lobbini ochish/yopish"
+},
+{
+"i": 677,
+"uz": "Ko'p kishilik o'yin lobbisini muloqot oynasida ko'rsatish."
+},
+{
+"i": 678,
+"uz": "Binolar daraxtini ochish/yopish"
+},
+{
+"i": 679,
+"uz": "Binolar daraxtini ochish yoki yopish."
+},
+{
+"i": 680,
+"uz": "Sivilizatsiya ma'lumotini ochish/yopish"
+},
+{
+"i": 681,
+"uz": "Sivilizatsiya haqidagi ma'lumotni ochish yoki yopish."
+},
+{
+"i": 682,
+"uz": "O'yin menyusini ochish/yopish"
+},
+{
+"i": 683,
+"uz": "O'yin ichidagi menyuni ochish yoki yopish."
+},
+{
+"i": 684,
+"uz": "Diplomatiyani ochish/yopish"
+},
+{
+"i": 685,
+"uz": "O'yin ichidagi diplomatiya sahifasini ochish yoki yopish."
+},
+{
+"i": 686,
+"uz": "Ayirboshlashni ochish/yopish"
+},
+{
+"i": 687,
+"uz": "O'yin ichidagi ayirboshlash/savdo sahifasini ochish yoki yopish."
+},
+{
+"i": 688,
+"uz": "O'yin sozlamalarini ochish/yopish"
+},
+{
+"i": 689,
+"uz": "O'yin ichidagi o'yin sozlamalari sahifasini ochish yoki yopish."
+},
+{
+"i": 690,
+"uz": "O'rgatuvchi darsni ochish/yopish"
+},
+{
+"i": 691,
+"uz": "O'yin ichidagi o'rgatuvchi dars panelini ochish yoki yopish."
+},
+{
+"i": 692,
+"uz": "FPS hisoblagichini yoqish/o'chirish"
+},
+{
+"i": 693,
+"uz": "“Soniyadagi kadrlar” hisoblagichini yoqish yoki o'chirish."
+},
+{
+"i": 694,
+"uz": "Haqiqiy vaqtni ko'rsatish/yashirish"
+},
+{
+"i": 695,
+"uz": "Kompyuterdagi joriy vaqtni ko'rsatish yoki yashirish."
+},
+{
+"i": 696,
+"uz": "O'yin vaqtini ko'rsatish/yashirish"
+},
+{
+"i": 697,
+"uz": "O'yin boshlanganidan beri o'tgan o'yin vaqtini ko'rsatadi."
+},
+{
+"i": 698,
+"uz": "Sulh hisoblagichini yoqish/o'chirish"
+},
+{
+"i": 699,
+"uz": "Sulh hisoblagichini yoqish yoki o'chirish."
+},
+{
+"i": 700,
+"uz": "Diplomatiya ranglarini yoqish/o'chirish"
+},
+{
+"i": 701,
+"uz": "Diplomatiya ranglarini yoqish yoki o'chirish."
+},
+{
+"i": 702,
+"uz": "Jangchilar siluetini yoqish/o'chirish"
+},
+{
+"i": 703,
+"uz": "Jangchilar siluetini yoqish yoki o'chirish."
+},
+{
+"i": 704,
+"uz": "Holat chiziqlarini ko'rsatish/yashirish"
+},
+{
+"i": 705,
+"uz": "Xaritadagi barcha bino va jangchilaringiz (tanlanmaganlari ham) uchun holat chiziqlarini, masalan, sog'liq ko'rsatkichini ko'rsatish yoki yashirish."
+},
+{
+"i": 706,
+"uz": "Qo'riqlovchilarni ajratib ko'rsatish"
+},
+{
+"i": 707,
+"uz": "Qo'riqlayotgan jangchilarni ajratib ko'rsatishni yoqish yoki o'chirish."
+},
+{
+"i": 708,
+"uz": "Qo'riqlanayotganlarni ajratib ko'rsatish"
+},
+{
+"i": 709,
+"uz": "Qo'riqlanayotgan jangchilarni ajratib ko'rsatishni yoqish yoki o'chirish."
+},
+{
+"i": 710,
+"uz": "Hujum masofasini ko'rsatish/yashirish"
+},
+{
+"i": 711,
+"uz": "Tanlangan mudofaa inshootlarining hujum masofasi chegarasini ko'rsatish yoki yashirish."
+},
+{
+"i": 712,
+"uz": "Aura doirasini ko'rsatish/yashirish"
+},
+{
+"i": 713,
+"uz": "Tanlangan jangchi va binolarning aura ta'sir doirasini ko'rsatish yoki yashirish."
+},
+{
+"i": 714,
+"uz": "Davolash doirasini ko'rsatish/yashirish"
+},
+{
+"i": 715,
+"uz": "Tanlangan jangchilarning davolash doirasini ko'rsatish yoki yashirish."
+},
+{
+"i": 716,
+"uz": "Dasturchi panelini ochish/yopish"
+},
+{
+"i": 717,
+"uz": "Dasturchi buyruqlari panelini ochish yoki yopish."
+},
+{
+"i": 718,
+"uz": "Oldinga tezlatish (vaqtni boshqarish)"
+},
+{
+"i": 719,
+"uz": "Tezlatilgan rejimni yoqadi. Buning uchun vaqtni boshqarish yoqilgan bo'lishi kerak."
+},
+{
+"i": 720,
+"uz": "Orqaga qaytarish (vaqtni boshqarish)"
+},
+{
+"i": 721,
+"uz": "Vaqtni orqaga qaytaradi. Buning uchun vaqtni boshqarish yoqilgan bo'lishi kerak."
+},
+{
+"i": 722,
+"uz": "Saqlangan o'yinni o'chirish"
+},
+{
+"i": 723,
+"uz": "Saqlangan o'yinni o'chirish (saqlash/yuklash oynalarida)."
+},
+{
+"i": 724,
+"uz": "Tasdiqsiz o'chirish"
+},
+{
+"i": 725,
+"uz": "Saqlangan o'yinni o'chirishda tasdiq so'ralmaydi."
+},
+{
+"i": 726,
+"uz": "Jangchilarni tanlash"
+},
+{
+"i": 727,
+"uz": "Jangchilar tanlovini o'zgartirishga oid tezkor tugmalar."
+},
+{
+"i": 728,
+"uz": "Tanlovni bekor qilish"
+},
+{
+"i": 729,
+"uz": "Barcha jangchilarni tanlovdan chiqarish va bino joylashtirishni bekor qilish."
+},
+{
+"i": 730,
+"uz": "Tanlovga qo'shish"
+},
+{
+"i": 731,
+"uz": "Jangchilarni tanlovga qo'shish."
+},
+{
+"i": 732,
+"uz": "Faqat harbiylarni tanlash"
+},
+{
+"i": 733,
+"uz": "Tanlovga faqat harbiy jangchilarni qo'shish."
+},
+{
+"i": 734,
+"uz": "Faqat harbiy bo'lmaganlarni tanlash"
+},
+{
+"i": 735,
+"uz": "Tanlovga faqat harbiy bo'lmaganlarni qo'shish."
+},
+{
+"i": 736,
+"uz": "Faqat bo'sh turganlarni tanlash"
+},
+{
+"i": 737,
+"uz": "Faqat bo'sh turgan jangchilarni tanlash."
+},
+{
+"i": 738,
+"uz": "Faqat yaradorlarni tanlash"
+},
+{
+"i": 739,
+"uz": "Faqat yarador jangchilarni tanlash."
+},
+{
+"i": 740,
+"uz": "Jangchilarni tanlovdan chiqarish"
+},
+{
+"i": 741,
+"uz": "Jangchilarni tanlovdan chiqarish."
+},
+{
+"i": 742,
+"uz": "Keyingi bo'sh ishchini tanlash"
+},
+{
+"i": 743,
+"uz": "Bo'sh turgan keyingi ishchini tanlash."
+},
+{
+"i": 744,
+"uz": "Keyingi bo'sh askarni tanlash"
+},
+{
+"i": 745,
+"uz": "Bo'sh turgan keyingi askarni tanlash."
+},
+{
+"i": 746,
+"uz": "Keyingi bo'sh jangchini tanlash"
+},
+{
+"i": 747,
+"uz": "Bo'sh turgan keyingi jangchini tanlash."
+},
+{
+"i": 748,
+"uz": "Keyingi bo'sh quruvchini tanlash"
+},
+{
+"i": 749,
+"uz": "Bo'sh turgan keyingi quruvchini tanlash."
+},
+{
+"i": 750,
+"uz": "Ekrandan tashqaridagilar ham"
+},
+{
+"i": 751,
+"uz": "Ekranda ko'rinmayotgan jangchilarni ham tanlovga qo'shish."
+},
+{
+"i": 752,
+"uz": "Yakka tanlash"
+},
+{
+"i": 753,
+"uz": "Bosib turilsa, jangchilar butun saf bilan emas, bittalab tanlanadi."
+},
+{
+"i": 754,
+"uz": "1-guruhni belgilash"
+},
+{
+"i": 755,
+"uz": "Joriy tanlovni 1-boshqaruv guruhi sifatida saqlash."
+},
+{
+"i": 756,
+"uz": "2-guruhni belgilash"
+},
+{
+"i": 757,
+"uz": "Joriy tanlovni 2-boshqaruv guruhi sifatida saqlash."
+},
+{
+"i": 758,
+"uz": "3-guruhni belgilash"
+},
+{
+"i": 759,
+"uz": "Joriy tanlovni 3-boshqaruv guruhi sifatida saqlash."
+},
+{
+"i": 760,
+"uz": "4-guruhni belgilash"
+},
+{
+"i": 761,
+"uz": "Joriy tanlovni 4-boshqaruv guruhi sifatida saqlash."
+},
+{
+"i": 762,
+"uz": "5-guruhni belgilash"
+},
+{
+"i": 763,
+"uz": "Joriy tanlovni 5-boshqaruv guruhi sifatida saqlash."
+},
+{
+"i": 764,
+"uz": "6-guruhni belgilash"
+},
+{
+"i": 765,
+"uz": "Joriy tanlovni 6-boshqaruv guruhi sifatida saqlash."
+},
+{
+"i": 766,
+"uz": "7-guruhni belgilash"
+},
+{
+"i": 767,
+"uz": "Joriy tanlovni 7-boshqaruv guruhi sifatida saqlash."
+},
+{
+"i": 768,
+"uz": "8-guruhni belgilash"
+},
+{
+"i": 769,
+"uz": "Joriy tanlovni 8-boshqaruv guruhi sifatida saqlash."
+},
+{
+"i": 770,
+"uz": "9-guruhni belgilash"
+},
+{
+"i": 771,
+"uz": "Joriy tanlovni 9-boshqaruv guruhi sifatida saqlash."
+},
+{
+"i": 772,
+"uz": "10-guruhni belgilash"
+},
+{
+"i": 773,
+"uz": "Joriy tanlovni 10-boshqaruv guruhi sifatida saqlash."
+},
+{
+"i": 774,
+"uz": "1-guruhni tanlash"
+},
+{
+"i": 775,
+"uz": "Joriy tanlovni 1-boshqaruv guruhiga almashtirish."
+},
+{
+"i": 776,
+"uz": "2-guruhni tanlash"
+},
+{
+"i": 777,
+"uz": "Joriy tanlovni 2-boshqaruv guruhiga almashtirish."
+},
+{
+"i": 778,
+"uz": "3-guruhni tanlash"
+},
+{
+"i": 779,
+"uz": "Joriy tanlovni 3-boshqaruv guruhiga almashtirish."
+},
+{
+"i": 780,
+"uz": "4-guruhni tanlash"
+},
+{
+"i": 781,
+"uz": "Joriy tanlovni 4-boshqaruv guruhiga almashtirish."
+},
+{
+"i": 782,
+"uz": "5-guruhni tanlash"
+},
+{
+"i": 783,
+"uz": "Joriy tanlovni 5-boshqaruv guruhiga almashtirish."
+},
+{
+"i": 784,
+"uz": "6-guruhni tanlash"
+},
+{
+"i": 785,
+"uz": "Joriy tanlovni 6-boshqaruv guruhiga almashtirish."
+},
+{
+"i": 786,
+"uz": "7-guruhni tanlash"
+},
+{
+"i": 787,
+"uz": "Joriy tanlovni 7-boshqaruv guruhiga almashtirish."
+},
+{
+"i": 788,
+"uz": "8-guruhni tanlash"
+},
+{
+"i": 789,
+"uz": "Joriy tanlovni 8-boshqaruv guruhiga almashtirish."
+},
+{
+"i": 790,
+"uz": "9-guruhni tanlash"
+},
+{
+"i": 791,
+"uz": "Joriy tanlovni 9-boshqaruv guruhiga almashtirish."
+},
+{
+"i": 792,
+"uz": "10-guruhni tanlash"
+},
+{
+"i": 793,
+"uz": "Joriy tanlovni 10-boshqaruv guruhiga almashtirish."
+},
+{
+"i": 794,
+"uz": "1-guruhni qo'shish"
+},
+{
+"i": 795,
+"uz": "1-boshqaruv guruhini joriy tanlovga qo'shish."
+},
+{
+"i": 796,
+"uz": "2-guruhni qo'shish"
+},
+{
+"i": 797,
+"uz": "2-boshqaruv guruhini joriy tanlovga qo'shish."
+},
+{
+"i": 798,
+"uz": "3-guruhni qo'shish"
+},
+{
+"i": 799,
+"uz": "3-boshqaruv guruhini joriy tanlovga qo'shish."
+},
+{
+"i": 800,
+"uz": "4-guruhni qo'shish"
+},
+{
+"i": 801,
+"uz": "4-boshqaruv guruhini joriy tanlovga qo'shish."
+},
+{
+"i": 802,
+"uz": "5-guruhni qo'shish"
+},
+{
+"i": 803,
+"uz": "5-boshqaruv guruhini joriy tanlovga qo'shish."
+},
+{
+"i": 804,
+"uz": "6-guruhni qo'shish"
+},
+{
+"i": 805,
+"uz": "6-boshqaruv guruhini joriy tanlovga qo'shish."
+},
+{
+"i": 806,
+"uz": "7-guruhni qo'shish"
+},
+{
+"i": 807,
+"uz": "7-boshqaruv guruhini joriy tanlovga qo'shish."
+},
+{
+"i": 808,
+"uz": "8-guruhni qo'shish"
+},
+{
+"i": 809,
+"uz": "8-boshqaruv guruhini joriy tanlovga qo'shish."
+},
+{
+"i": 810,
+"uz": "9-guruhni qo'shish"
+},
+{
+"i": 811,
+"uz": "9-boshqaruv guruhini joriy tanlovga qo'shish."
+},
+{
+"i": 812,
+"uz": "10-guruhni qo'shish"
+},
+{
+"i": 813,
+"uz": "10-boshqaruv guruhini joriy tanlovga qo'shish."
+},
+{
+"i": 814,
+"uz": "Tanlangan saqlangan o'yinni %(hotkey)s tugmasi bilan o'chirish mumkin."
+},
+{
+"i": 815,
+"uz": "O'chirishda tasdiqlash oynasi chiqmasligi uchun %(hotkey)s tugmasini bosib turing."
+},
+{
+"i": 816,
+"uz": "\"%(label)s\""
+},
+{
+"i": 817,
+"uz": "Saqlangan o'yin butunlay o'chirib tashlanadi, ishonchingiz komilmi?"
+},
+{
+"i": 818,
+"uz": "O'CHIRISH"
+},
+{
+"i": 819,
+"uz": "Modlar: %(mods)s"
+},
+{
+"i": 820,
+"uz": "yyyy-MM-dd HH:mm:ss"
+},
+{
+"i": 821,
+"uz": "%(dateString)s %(map)s - %(description)s"
+},
+{
+"i": 822,
+"uz": "%(dateString)s %(map)s"
+},
+{
+"i": 823,
+"uz": "Yuklash"
+},
+{
+"i": 824,
+"uz": "Bu saqlangan o'yin uchun 0 A.D. ning %(requiredCompatibleVersion)s yoki unga mos versiyasi kerak. Sizda %(currentVersion)s versiya ishlamoqda, u %(compatibleVersion)s gacha bo'lgan versiyalar bilan mos keladi."
+},
+{
+"i": 825,
+"uz": "Bu saqlangan o'yin uchun 0 A.D. ning eskiroq versiyasi kerak."
+},
+{
+"i": 826,
+"uz": "Bu saqlangan o'yin uchun modlarning boshqa ketma-ketligi kerak:"
+},
+{
+"i": 827,
+"uz": "Baribir davom etmoqchimisiz?"
+},
+{
+"i": 828,
+"uz": "Ogohlantirish"
+},
+{
+"i": 829,
+"uz": "O'yinni saqlash"
+},
+{
+"i": 830,
+"uz": "O'yinni yuklash"
+},
+{
+"i": 831,
+"uz": "Saqlash"
+},
+{
+"i": 832,
+"uz": "Saqlangan o'yin ustidan butunlay qayta yoziladi, ishonchingiz komilmi?"
+},
+{
+"i": 833,
+"uz": "USTIDAN YOZISH"
+},
+{
+"i": 834,
+"uz": "Sana / Vaqt"
+},
+{
+"i": 835,
+"uz": "Xarita turi"
+},
+{
+"i": 836,
+"uz": "Xarita nomi"
+},
+{
+"i": 837,
+"uz": "Tavsif"
+},
+{
+"i": 838,
+"uz": "Saqlangan o'yinlar topilmadi."
+},
+{
+"i": 839,
+"uz": "O'chirish"
+},
+{
+"i": 840,
+"uz": "Faqat mos keladigan saqlangan o'yinlar"
+},
+{
+"i": 841,
+"uz": "O'yinchilar:"
+},
+{
+"i": 842,
+"uz": "O'ynalgan vaqt:"
+},
+{
+"i": 843,
+"uz": "Xarita turi:"
+},
+{
+"i": 844,
+"uz": "Xarita o'lchami:"
+},
+{
+"i": 845,
+"uz": "G'alaba sharti:"
+},
+{
+"i": 846,
+"uz": "Til:"
+},
+{
+"i": 847,
+"uz": "Hududiy sozlama:"
+},
+{
+"i": 848,
+"uz": "Qo'shimcha"
+},
+{
+"i": 849,
+"uz": "Yo'q"
+},
+{
+"i": 850,
+"uz": "hududiy sozlama yaroqsiz"
+},
+{
+"i": 851,
+"uz": "Mamlakat:"
+},
+{
+"i": 852,
+"uz": "Yozuv:"
+},
+{
+"i": 853,
+"uz": "Til kodidan keyin keladigan, to'rt harfli ixtiyoriy yozuv kodi (ISO 15924 ro'yxati bo'yicha)"
+},
+{
+"i": 854,
+"uz": "Variant (ishlatilmaydi):"
+},
+{
+"i": 855,
+"uz": "Hali amalga oshirilmagan."
+},
+{
+"i": 856,
+"uz": "Kalit so'zlar (ishlatilmaydi):"
+},
+{
+"i": 857,
+"uz": "Yakuniy hududiy sozlama:"
+},
+{
+"i": 858,
+"uz": "Ishlatilgan lug'at fayllari:"
+},
+{
+"i": 859,
+"uz": "Avtomatik aniqlash"
+},
+{
+"i": 860,
+"uz": "Tasodifiy"
+},
+{
+"i": 861,
+"uz": "Tasodifiy tanlangan xarita."
+},
+{
+"i": 862,
+"uz": "Standart"
+},
+{
+"i": 863,
+"uz": "Dengiz va namoyish xaritalaridan tashqari barcha xaritalar."
+},
+{
+"i": 864,
+"uz": "Dengiz xaritalari"
+},
+{
+"i": 865,
+"uz": "Dushmanga yetib borish uchun kemalar kerak bo'ladigan xaritalar."
+},
+{
+"i": 866,
+"uz": "Namoyish xaritalari"
+},
+{
+"i": 867,
+"uz": "Bu xaritalarda o'ynab bo'lmaydi, ular faqat namoyish uchun mo'ljallangan."
+},
+{
+"i": 868,
+"uz": "Yangi xaritalar"
+},
+{
+"i": 869,
+"uz": "O'yinning shu nashrida ilk bor paydo bo'lgan xaritalar."
+},
+{
+"i": 870,
+"uz": "Ko'p kishilik o'yinga eng mos"
+},
+{
+"i": 871,
+"uz": "Ko'p kishilik o'yin uchun tavsiya etilgan xaritalar."
+},
+{
+"i": 872,
+"uz": "Voqeali xaritalar"
+},
+{
+"i": 873,
+"uz": "Oldindan dasturlangan voqealarga ega va dushman jangchilari paydo bo'lishi mumkin bo'lgan xaritalar."
+},
+{
+"i": 874,
+"uz": "Barcha xaritalar"
+},
+{
+"i": 875,
+"uz": "Tanlangan turdagi barcha xaritalar."
+},
+{
+"i": 876,
+"uz": "Xaritalar ro'yxati"
+},
+{
+"i": 877,
+"uz": "%(hotkey)s: Xaritalar ro'yxatini yopish."
+},
+{
+"i": 878,
+"uz": "Bekor qilish"
+},
+{
+"i": 879,
+"uz": "%(hotkey)s: Xaritalar ro'yxatini yopish va tanlovni bekor qilish."
+},
+{
+"i": 880,
+"uz": "+"
+},
+{
+"i": 881,
+"uz": "−"
+},
+{
+"i": 882,
+"uz": "Xarita qidirish:"
+},
+{
+"i": 883,
+"uz": "Xarita saralagichi:"
+},
+{
+"i": 884,
+"uz": "Tasodifiy xarita tanlash"
+},
+{
+"i": 885,
+"uz": "Tanlash"
+},
+{
+"i": 886,
+"uz": "Oldingi sahifaga o'tish."
+},
+{
+"i": 887,
+"uz": "Keyingi sahifaga o'tish."
+},
+{
+"i": 888,
+"uz": "Xarita ko'rinishini kattalashtirish."
+},
+{
+"i": 889,
+"uz": "Xarita ko'rinishini kichraytirish."
+},
+{
+"i": 890,
+"uz": "Xaritalar: %(mapCount)s"
+},
+{
+"i": 891,
+"uz": "Sahifa: %(currentPage)s/%(maxPage)s"
+},
+{
+"i": 892,
+"uz": "Xaritani tasodifiy tanlash."
+},
+{
+"i": 893,
+"uz": "Standart: %(value)s"
+},
+{
+"i": 894,
+"uz": "Eng kam: %(min)s, eng ko'p: %(max)s"
+},
+{
+"i": 895,
+"uz": "Eng kam: %(min)s"
+},
+{
+"i": 896,
+"uz": "Eng ko'p: %(max)s"
+},
+{
+"i": 897,
+"uz": "O'zgarishlar %(time)s soniyadan so'ng bekor qilinadi. O'zgarishlarni saqlab qolmoqchimisiz?"
+},
+{
+"i": 898,
+"uz": "Qiymat: %(val)s (eng kam: %(min)s, eng ko'p: %(max)s)"
+},
+{
+"i": 899,
+"uz": "Sozlamalarni tiklasangiz, saqlangan sozlamalaringiz o'chib ketadi. Davom etmoqchimisiz?"
+},
+{
+"i": 900,
+"uz": "Ayrim sozlamalarning qiymati yaroqsiz! Ularni saqlashga ishonchingiz komilmi?"
+},
+{
+"i": 901,
+"uz": "Saqlanmagan o'zgarishlaringiz bor, bu oynani yopmoqchimisiz?"
+},
+{
+"i": 902,
+"uz": "Umumiy"
+},
+{
+"i": 903,
+"uz": "Umumiy sozlamalarni o'zgartirish."
+},
+{
+"i": 904,
+"uz": "O'yinchi nomi (yakka o'yin)"
+},
+{
+"i": 905,
+"uz": "Yakka o'yinlarda sizga qanday murojaat qilinsin."
+},
+{
+"i": 906,
+"uz": "O'yinchi nomi (ko'p kishilik o'yin)"
+},
+{
+"i": 907,
+"uz": "Ko'p kishilik o'yinlarda (lobbidan tashqari) sizga qanday murojaat qilinsin."
+},
+{
+"i": 908,
+"uz": "Fonda to'xtatib turish"
+},
+{
+"i": 909,
+"uz": "O'yin oynasidan boshqa oynaga o'tilganda yakka o'yin to'xtatib turiladi."
+},
+{
+"i": 910,
+"uz": "Xush kelibsiz ekranini yoqish"
+},
+{
+"i": 911,
+"uz": "O'chirib qo'ysangiz ham, har safar yangi versiya chiqqanda xush kelibsiz ekrani baribir ko'rsatiladi. Uni istagan paytda bosh menyudan ochishingiz mumkin."
+},
+{
+"i": 912,
+"uz": "Grafika (umumiy)"
+},
+{
+"i": 913,
+"uz": "Ish tezligi bilan tasvir chiroyi o'rtasidagi muvozanatni sozlash."
+},
+{
+"i": 914,
+"uz": "Oyna rejimi"
+},
+{
+"i": 915,
+"uz": "0 A.D. ni oynada ishga tushirish."
+},
+{
+"i": 916,
+"uz": "Tasvir aniqligi miqyosi"
+},
+{
+"i": 917,
+"uz": "Kichik miqyosda tasvir tezroq chiziladi, lekin xiraroq chiqadi; katta miqyosda sekinroq chiziladi, lekin tasvir sifatliroq bo'ladi."
+},
+{
+"i": 918,
+"uz": "50%"
+},
+{
+"i": 919,
+"uz": "87.5%"
+},
+{
+"i": 920,
+"uz": "Kattalashtirish usuli"
+},
+{
+"i": 921,
+"uz": "Bu usul tasvirni kattalashtirishning tezligi va sifatini belgilaydi."
+},
+{
+"i": 922,
+"uz": "FidelityFX Super Resolution 1.0"
+},
+{
+"i": 923,
+"uz": "Mukammal kattalashtirish usuli. Yaxshiroq natija uchun FSR ni tekislash (antialiasing) yoqilgan holda ishlating. OpenGL bilan ishlatganda muammolar chiqishi mumkin, uning o'rniga Vulkan dan foydalangan ma'qul."
+},
+{
+"i": 924,
+"uz": "Bilineyn"
+},
+{
+"i": 925,
+"uz": "Bilineyn kattalashtirish usuli. Miqyosga qarab tasvir biroz xira chiqadi."
+},
+{
+"i": 926,
+"uz": "Piksel ko'rinishli"
+},
+{
+"i": 927,
+"uz": "Eng oddiy kattalashtirish usuli. Asosan o'ziga xos uslub berish uchun ishlatiladi."
+},
+{
+"i": 928,
+"uz": "Jangchilar silueti"
+},
+{
+"i": 929,
+"uz": "Binolar ortidagi jangchilarning tashqi chizig'ini ko'rsatish."
+},
+{
+"i": 930,
+"uz": "Zarrachalar"
+},
+{
+"i": 931,
+"uz": "Zarracha effektlarini yoqish."
+},
+{
+"i": 932,
+"uz": "VSync"
+},
+{
+"i": 933,
+"uz": "Tasvir yirtilishini bartaraf etish uchun vertikal sinxronlashni yoqish. O'YINNI QAYTA ISHGA TUSHIRISH KERAK"
+},
+{
+"i": 934,
+"uz": "Menyularda FPS ni cheklash"
+},
+{
+"i": 935,
+"uz": "Protsessor yukini kamaytirish uchun barcha menyularda kadr chizish tezligini cheklash. Cheklovni o'chirish uchun eng yuqori qiymatga qo'ying."
+},
+{
+"i": 936,
+"uz": "O'yinda FPS ni cheklash"
+},
+{
+"i": 937,
+"uz": "Protsessor yukini kamaytirish uchun o'yin vaqtida kadr chizish tezligini cheklash. Cheklovni o'chirish uchun eng yuqori qiymatga qo'ying."
+},
+{
+"i": 938,
+"uz": "225%"
+},
+{
+"i": 939,
+"uz": "250%"
+},
+{
+"i": 940,
+"uz": "Sichqoncha bilan tortish"
+},
+{
+"i": 941,
+"uz": "Sichqoncha necha piksel siljigandan keyin harakat tortish deb hisoblanishi."
+},
+{
+"i": 942,
+"uz": "Sichqoncha bilan surishni teskari qilish"
+},
+{
+"i": 943,
+"uz": "O'rta tugmani bosib tortganda xaritaning surilish yo'nalishini teskari qilish."
+},
+{
+"i": 944,
+"uz": "Sichqoncha bilan surish tezligi"
+},
+{
+"i": 945,
+"uz": "O'rta tugmani bosib turib tortganda xaritaning surilish tezligi."
+},
+{
+"i": 946,
+"uz": "To'liq ekranda sichqonchani ushlab turish"
+},
+{
+"i": 947,
+"uz": "To'liq ekran rejimida sichqonchani oyna chegarasi ichida ushlab turish. Bir nechta ekran bo'lganda sichqoncha boshqa ekranga chiqib ketmasligi uchun kerak."
+},
+{
+"i": 948,
+"uz": "Oyna rejimida sichqonchani ushlab turish"
+},
+{
+"i": 949,
+"uz": "Oyna rejimida sichqonchani oyna chegarasi ichida ushlab turish."
+},
+{
+"i": 950,
+"uz": "Grafika (qo'shimcha)"
+},
+{
+"i": 951,
+"uz": "Qo'shimcha grafika sozlamalarini o'zgartirish."
+},
+{
+"i": 952,
+"uz": "Tasvir chizish tizimi"
+},
+{
+"i": 953,
+"uz": "Tasvir chizish tizimini tanlang. Qurilmangiz qo'llab-quvvatlasa, Vulkan tavsiya etiladi. O'YINNI QAYTA ISHGA TUSHIRISH KERAK"
+},
+{
+"i": 954,
+"uz": "OpenGL"
+},
+{
+"i": 955,
+"uz": "GLSL bilan ishlaydigan standart OpenGL tizimi. O'YINNI QAYTA ISHGA TUSHIRISH KERAK"
+},
+{
+"i": 956,
+"uz": "OpenGL ARB (eskirgan)"
+},
+{
+"i": 957,
+"uz": "ARB sheyderlari bilan ishlaydigan eski OpenGL tizimi. U eskirgan va o'yinning kelgusi versiyalarida olib tashlanadi. O'YINNI QAYTA ISHGA TUSHIRISH KERAK"
+},
+{
+"i": 958,
+"uz": "Vulkan"
+},
+{
+"i": 959,
+"uz": "Zamonaviy API, yangilangan drayverlarni talab qiladi. O'YINNI QAYTA ISHGA TUSHIRISH KERAK"
+},
+{
+"i": 960,
+"uz": "GPU skinning"
+},
+{
+"i": 961,
+"uz": "Harakatlanuvchi modellar geometriyasini yangilash uchun videokartadan foydalanish. Bu tasvir chizishda protsessor yukini kamaytiradi, ayniqsa zamonaviy qurilmalarda."
+},
+{
+"i": 962,
+"uz": "Tekislash (antialiasing)"
+},
+{
+"i": 963,
+"uz": "Chetlardagi zinapoyasimon notekislikni kamaytiradi."
+},
+{
+"i": 964,
+"uz": "Tekislash ishlatilmaydi."
+},
+{
+"i": 965,
+"uz": "FXAA"
+},
+{
+"i": 966,
+"uz": "Tez, lekin oddiy tekislash."
+},
+{
+"i": 967,
+"uz": "MSAA (2×)"
+},
+{
+"i": 968,
+"uz": "Sekin, lekin yuqori sifatli tekislash, har bir pikselga ikkita namuna ishlatadi. GL3.3+ da ishlaydi."
+},
+{
+"i": 969,
+"uz": "MSAA (4×)"
+},
+{
+"i": 970,
+"uz": "Sekin, lekin yuqori sifatli tekislash, har bir pikselga to'rtta namuna ishlatadi. GL3.3+ da ishlaydi."
+},
+{
+"i": 971,
+"uz": "MSAA (8×)"
+},
+{
+"i": 972,
+"uz": "Sekin, lekin yuqori sifatli tekislash, har bir pikselga sakkizta namuna ishlatadi. GL3.3+ da ishlaydi."
+},
+{
+"i": 973,
+"uz": "MSAA (16×)"
+},
+{
+"i": 974,
+"uz": "Sekin, lekin yuqori sifatli tekislash, har bir pikselga o'n oltita namuna ishlatadi. GL3.3+ da ishlaydi."
+},
+{
+"i": 975,
+"uz": "Keskinlashtirish"
+},
+{
+"i": 976,
+"uz": "Tasvir xiraligini kamaytiradi."
+},
+{
+"i": 977,
+"uz": "Keskinlashtirish ishlatilmaydi."
+},
+{
+"i": 978,
+"uz": "FidelityFX CAS"
+},
+{
+"i": 979,
+"uz": "Kontrastga moslashuvchan keskinlashtirish — kontrastga asoslangan tezkor keskinlashtirish usuli."
+},
+{
+"i": 980,
+"uz": "Keskinlik darajasi"
+},
+{
+"i": 981,
+"uz": "Tanlangan usulning keskinlik darajasi."
+},
+{
+"i": 982,
+"uz": "Modellar sifati"
+},
+{
+"i": 983,
+"uz": "Modellar sifati sozlamasi."
+},
+{
+"i": 984,
+"uz": "Past"
+},
+{
+"i": 985,
+"uz": "Tezroq ishlashi uchun soddaroq modellar."
+},
+{
+"i": 986,
+"uz": "O'rtacha"
+},
+{
+"i": 987,
+"uz": "O'rtacha sifat va o'rtacha tezlik."
+},
+{
+"i": 988,
+"uz": "Yuqori"
+},
+{
+"i": 989,
+"uz": "Yuqori sifatli modellar."
+},
+{
+"i": 990,
+"uz": "Modellar ko'rinishining xilma-xilligi"
+},
+{
+"i": 991,
+"uz": "Jangchi va obyektlarning ko'rinishi tasodifiy tanlanadi. O'chirilsa, o'yin biroz tezroq ishlaydi."
+},
+{
+"i": 992,
+"uz": "Yo'q"
+},
+{
+"i": 993,
+"uz": "Hamma bir xil ko'rinadi."
+},
+{
+"i": 994,
+"uz": "Cheklangan"
+},
+{
+"i": 995,
+"uz": "Ko'rinishlar kamroq xilma-xil bo'ladi."
+},
+{
+"i": 996,
+"uz": "Odatiy"
+},
+{
+"i": 997,
+"uz": "Ko'rinishlar odatdagidek tasodifiy tanlanadi."
+},
+{
+"i": 998,
+"uz": "Sheyder effektlari"
+},
+{
+"i": 999,
+"uz": "Sheyder effektlari miqdori. O'YINNI QAYTA ISHGA TUSHIRISH KERAK"
+},
+{
+"i": 1000,
+"uz": "Sifat"
+},
+{
+"i": 1001,
+"uz": "Soya xaritasining aniqligi. Xotirasi kam videokartada yuqori qiymatlar o'yinni ishdan chiqarishi mumkin!"
+},
+{
+"i": 1002,
+"uz": "Past"
+},
+{
+"i": 1003,
+"uz": "O'rtacha"
+},
+{
+"i": 1004,
+"uz": "Yuqori"
+},
+{
+"i": 1005,
+"uz": "Juda yuqori"
+},
+{
+"i": 1006,
+"uz": "Silliqlash"
+},
+{
+"i": 1007,
+"uz": "Soyalarni silliq qiladi."
+},
+{
+"i": 1008,
+"uz": "Butun xaritani qamrash"
+},
+{
+"i": 1009,
+"uz": "YOQILGAN bo'lsa, soyalar butun xaritani qamraydi va soyalarning ko'rinish masofasi hisobga olinmaydi. Butun xaritaning ekran suratini olishda qo'l keladi."
+},
+{
+"i": 1010,
+"uz": "Ko'rinish masofasi"
+},
+{
+"i": 1011,
+"uz": "Kameradan ma'lum masofadan uzoqdagi soyalarni yashiradi."
+},
+{
+"i": 1012,
+"uz": "Suv effektlari"
+},
+{
+"i": 1013,
+"uz": "O'CHIRILGAN bo'lsa, suv eng past sozlamalarda chiziladi. Bunda suvga oid boshqa sozlamalar ta'sir qilmaydi."
+},
+{
+"i": 1014,
+"uz": "Yuqori sifatli suv effektlari"
+},
+{
+"i": 1015,
+"uz": "Suv uchun yuqoriroq sifatli effektlardan foydalanish: qirg'oq to'lqinlari, sohil ko'pigi va kemalar izi chiziladi."
+},
+{
+"i": 1016,
+"uz": "Suvdagi aks"
+},
+{
+"i": 1017,
+"uz": "Suvda atrofdagi narsalar ko'zgudagidek aks etadi."
+},
+{
+"i": 1018,
+"uz": "Suvda nur sinishi"
+},
+{
+"i": 1019,
+"uz": "Oddiy shaffoflik o'rniga suvda nurning haqiqiy sinishi xaritasidan foydalanish."
+},
+{
+"i": 1020,
+"uz": "Suvning haqiqiy chuqurligi"
+},
+{
+"i": 1021,
+"uz": "Tasvir chizish hisob-kitoblarida suvning haqiqiy chuqurligidan foydalanish."
+},
+{
+"i": 1022,
+"uz": "Teksturalar sifati"
+},
+{
+"i": 1023,
+"uz": "Teksturalar sifatini pasaytiradi: ular xiraroq bo'ladi, lekin o'yin tezroq ishlaydi."
+},
+{
+"i": 1024,
+"uz": "Past"
+},
+{
+"i": 1025,
+"uz": "Past"
+},
+{
+"i": 1026,
+"uz": "O'rtacha"
+},
+{
+"i": 1027,
+"uz": "O'rtacha"
+},
+{
+"i": 1028,
+"uz": "Yuqori"
+},
+{
+"i": 1029,
+"uz": "Yuqori"
+},
+{
+"i": 1030,
+"uz": "Teksturalarni anizotrop filtrlash"
+}
+]

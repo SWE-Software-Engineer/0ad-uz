@@ -1,0 +1,2562 @@
+[
+{
+"i": 1031,
+"uz": "Teksturalarni, ayniqsa yer yuzasini chiroyliroq qiladi. Agar anizotrop filtr qiymati qo'llab-quvvatlanmasa, u qo'llab-quvvatlanadigan eng yuqori qiymatga o'rnatiladi."
+},
+{
+"i": 1032,
+"uz": "1x"
+},
+{
+"i": 1033,
+"uz": "Ovoz sozlamalarini o'zgartirish."
+},
+{
+"i": 1034,
+"uz": "Umumiy ovoz balandligi"
+},
+{
+"i": 1035,
+"uz": "Umumiy ovoz kuchi."
+},
+{
+"i": 1036,
+"uz": "Musiqa balandligi"
+},
+{
+"i": 1037,
+"uz": "O'yin ichidagi musiqa kuchi."
+},
+{
+"i": 1038,
+"uz": "Muhit tovushlari balandligi"
+},
+{
+"i": 1039,
+"uz": "O'yin ichidagi muhit tovushlari kuchi."
+},
+{
+"i": 1040,
+"uz": "Harakat tovushlari balandligi"
+},
+{
+"i": 1041,
+"uz": "O'yin ichidagi birliklar harakati tovushlarining kuchi."
+},
+{
+"i": 1042,
+"uz": "Interfeys tovushlari balandligi"
+},
+{
+"i": 1043,
+"uz": "Interfeys tovushlari kuchi."
+},
+{
+"i": 1044,
+"uz": "Taxallus bildirishnomasi"
+},
+{
+"i": 1045,
+"uz": "Kimdir taxallusingizni yozganda ovozli bildirishnoma olish."
+},
+{
+"i": 1046,
+"uz": "O'yinni sozlashda yangi o'yinchi bildirishnomasi"
+},
+{
+"i": 1047,
+"uz": "O'yinni sozlash sahifasiga yangi o'yinchi qo'shilganda ovozli bildirishnoma olish."
+},
+{
+"i": 1048,
+"uz": "O'yinni sozlash"
+},
+{
+"i": 1049,
+"uz": "O'yinni sozlash sahifasiga tegishli sozlamalarni o'zgartirish."
+},
+{
+"i": 1050,
+"uz": "O'yin sozlamalari bo'yicha maslahatlarni yoqish"
+},
+{
+"i": 1051,
+"uz": "O'yinni sozlash paytida maslahatlarni ko'rsatish."
+},
+{
+"i": 1052,
+"uz": "Sozlamalar panelining sirpanishini yoqish"
+},
+{
+"i": 1053,
+"uz": "Sozlamalar paneli ochilganda, yopilganda yoki o'lchami o'zgarganda sirpanib chiqsin."
+},
+{
+"i": 1054,
+"uz": "O'yin sozlamalarini eslab qolish"
+},
+{
+"i": 1055,
+"uz": "Keyingi safar o'yin ochganda tez qayta ishlatish uchun o'yin sozlamalarini saqlash va tiklash."
+},
+{
+"i": 1056,
+"uz": "Standart SI qiyinlik darajasi"
+},
+{
+"i": 1057,
+"uz": "Sun'iy intellektning (SI) standart qiyinlik darajasi."
+},
+{
+"i": 1058,
+"uz": "Erkin maydon"
+},
+{
+"i": 1059,
+"uz": "Juda oson"
+},
+{
+"i": 1060,
+"uz": "Oson"
+},
+{
+"i": 1061,
+"uz": "O'rtacha"
+},
+{
+"i": 1062,
+"uz": "Qiyin"
+},
+{
+"i": 1063,
+"uz": "Juda qiyin"
+},
+{
+"i": 1064,
+"uz": "Standart SI xulq-atvori"
+},
+{
+"i": 1065,
+"uz": "Sun'iy intellektning (SI) standart xulq-atvori."
+},
+{
+"i": 1066,
+"uz": "Tasodifiy"
+},
+{
+"i": 1067,
+"uz": "Muvozanatli"
+},
+{
+"i": 1068,
+"uz": "Tajovuzkor"
+},
+{
+"i": 1069,
+"uz": "Mudofaachi"
+},
+{
+"i": 1070,
+"uz": "O'yinchilarni biriktirish"
+},
+{
+"i": 1071,
+"uz": "O'yinni sozlash paytida qo'shilayotgan o'yinchilarni bo'sh o'rinlarga avtomatik biriktirish."
+},
+{
+"i": 1072,
+"uz": "O'yinga qo'shilayotgan o'yinchilar bo'sh o'rin bo'lsa biriktiriladi."
+},
+{
+"i": 1073,
+"uz": "O'yinga qo'shilayotgan o'yinchilar faqat o'yin ochuvchining do'sti bo'lsa va bo'sh o'rin bo'lsagina biriktiriladi."
+},
+{
+"i": 1074,
+"uz": "O'yinchilar o'rinni faqat o'yin ochuvchi ularni o'zi biriktirgandagina oladi."
+},
+{
+"i": 1075,
+"uz": "Tarmoq / Lobbi"
+},
+{
+"i": 1076,
+"uz": "Ko'p kishilik o'yin sozlamalarini o'zgartirish."
+},
+{
+"i": 1077,
+"uz": "TLS shifrlash"
+},
+{
+"i": 1078,
+"uz": "Lobbi serveri bilan almashinadigan login va ma'lumotlarni TLS shifrlash yordamida himoyalash."
+},
+{
+"i": 1079,
+"uz": "Chat tarixi"
+},
+{
+"i": 1080,
+"uz": "Lobbiga kirganda yuklanadigan avvalgi xabarlar soni."
+},
+{
+"i": 1081,
+"uz": "O'yin reytingi ustuni"
+},
+{
+"i": 1082,
+"uz": "O'yinlar ro'yxatidagi ustunda ishtirok etayotgan o'yinchilarning o'rtacha reytingini ko'rsatish."
+},
+{
+"i": 1083,
+"uz": "Tarmoq ogohlantirishlari"
+},
+{
+"i": 1084,
+"uz": "Ko'p kishilik o'yinlarda qaysi o'yinchining aloqasi yomonligini ko'rsatish."
+},
+{
+"i": 1085,
+"uz": "Kuzatuvchilarning kech qo'shilishi"
+},
+{
+"i": 1086,
+"uz": "O'yin boshlanganidan keyin kuzatuvchi sifatida qo'shilishga hammaga yoki faqat do'stlarga ruxsat berish."
+},
+{
+"i": 1087,
+"uz": "Kuzatuvchilar chegarasi"
+},
+{
+"i": 1088,
+"uz": "Chegaraga yetilganda boshqa kuzatuvchilarning qo'shilishiga yo'l qo'ymaslik."
+},
+{
+"i": 1089,
+"uz": "Kuzatuvchilar uchun eng ko'p kechikish"
+},
+{
+"i": 1090,
+"uz": "O'yin ochganingizda, kuzatuvchilar shuncha yurishdan ko'proq kechiksa, o'yin pauza qilinadi. -1 qo'yilsa, kuzatuvchilar hisobga olinmaydi."
+},
+{
+"i": 1091,
+"uz": "(Kuzatuvchi) Kechikkanda tezlashtirish."
+},
+{
+"i": 1092,
+"uz": "O'yinni kuzatayotganda kechika boshlasangiz, jonli o'yinga yetib olish uchun avtomatik tezlashtirish."
+},
+{
+"i": 1093,
+"uz": "Chat va bildirishnomalar"
+},
+{
+"i": 1094,
+"uz": "O'yin ichidagi chatni sozlash."
+},
+{
+"i": 1095,
+"uz": "Chat vaqt belgisi"
+},
+{
+"i": 1096,
+"uz": "Chat xabari yuborilgan vaqtni ko'rsatish."
+},
+{
+"i": 1097,
+"uz": "Chatda hujum bildirishnomasi"
+},
+{
+"i": 1098,
+"uz": "Sizga boshqa o'yinchi hujum qilsa, chatda bildirishnoma ko'rsatish."
+},
+{
+"i": 1099,
+"uz": "Chatda o'lpon bildirishnomasi"
+},
+{
+"i": 1100,
+"uz": "Jamoalar qulflangan bo'lsa, ittifoqchi boshqa jamoadoshiga resurs o'lpon qilganda chatda bildirishnoma ko'rsatish; kuzatuvchi rejimida esa barcha o'lponlar ko'rsatiladi."
+},
+{
+"i": 1101,
+"uz": "Chatda ayirboshlash bildirishnomasi"
+},
+{
+"i": 1102,
+"uz": "O'yinchi resurs ayirboshlaganda kuzatuvchilarga chatda bildirishnoma ko'rsatish."
+},
+{
+"i": 1103,
+"uz": "Chatda signal bildirishnomasi"
+},
+{
+"i": 1104,
+"uz": "O'yinchi xaritada signal yuborganda chatda bildirishnoma ko'rsatish."
+},
+{
+"i": 1105,
+"uz": "Hech qachon"
+},
+{
+"i": 1106,
+"uz": "Signal haqidagi chat bildirishnomalarini o'chirish."
+},
+{
+"i": 1107,
+"uz": "Faqat kuzatuvchi sifatida"
+},
+{
+"i": 1108,
+"uz": "Signal haqidagi chat bildirishnomalarini faqat kuzatuvchi bo'lganingizda ko'rsatish."
+},
+{
+"i": 1109,
+"uz": "Har doim"
+},
+{
+"i": 1110,
+"uz": "Signal haqidagi chat bildirishnomalarini har doim ko'rsatish – o'yinchi sifatida ham, kuzatuvchi sifatida ham."
+},
+{
+"i": 1111,
+"uz": "Chatda bosqich bildirishnomasi"
+},
+{
+"i": 1112,
+"uz": "Siz yoki ittifoqchingiz yangi bosqichni boshlaganda, bekor qilganda yoki tugatganda chatda bildirishnoma ko'rsatish; kuzatuvchi rejimida esa barcha o'yinchilarning bosqichlari ko'rsatiladi."
+},
+{
+"i": 1113,
+"uz": "O'chirish"
+},
+{
+"i": 1114,
+"uz": "Tugallanganlar"
+},
+{
+"i": 1115,
+"uz": "Hammasi ko'rsatilsin"
+},
+{
+"i": 1116,
+"uz": "Ko'rinish"
+},
+{
+"i": 1117,
+"uz": "O'yin ichidagi ko'rinishni moslash."
+},
+{
+"i": 1118,
+"uz": "Batafsil izohlar"
+},
+{
+"i": 1119,
+"uz": "Binolarda tayyorlanadigan birliklar uchun batafsil izohlarni ko'rsatish."
+},
+{
+"i": 1120,
+"uz": "Obyektlarning nomlanishi"
+},
+{
+"i": 1121,
+"uz": "Obyekt nomlari qanday ko'rsatilishi."
+},
+{
+"i": 1122,
+"uz": "Avval asl nomlar"
+},
+{
+"i": 1123,
+"uz": "Asl nomlarni umumiy nomlardan oldin ko'rsatish."
+},
+{
+"i": 1124,
+"uz": "Avval umumiy nomlar"
+},
+{
+"i": 1125,
+"uz": "Umumiy nomlarni asl nomlardan oldin ko'rsatish."
+},
+{
+"i": 1126,
+"uz": "Faqat asl nomlar"
+},
+{
+"i": 1127,
+"uz": "Obyektlar uchun faqat asl nomlarni ko'rsatish."
+},
+{
+"i": 1128,
+"uz": "Faqat umumiy nomlar"
+},
+{
+"i": 1129,
+"uz": "Obyektlar uchun faqat umumiy nomlarni ko'rsatish."
+},
+{
+"i": 1130,
+"uz": "Resurslar va aholi izohini saralash"
+},
+{
+"i": 1131,
+"uz": "Resurslar va aholi izohida o'yinchilarni qiymat bo'yicha avtomatik saralash."
+},
+{
+"i": 1132,
+"uz": "Saralanmagan"
+},
+{
+"i": 1133,
+"uz": "O'sish tartibida"
+},
+{
+"i": 1134,
+"uz": "Kamayish tartibida"
+},
+{
+"i": 1135,
+"uz": "FPS ko'rsatkichi"
+},
+{
+"i": 1136,
+"uz": "O'ng yuqori burchakda soniyadagi kadrlar sonini ko'rsatish."
+},
+{
+"i": 1137,
+"uz": "Haqiqiy vaqt ko'rsatkichi"
+},
+{
+"i": 1138,
+"uz": "O'ng yuqori burchakda tizimning joriy vaqtini ko'rsatish."
+},
+{
+"i": 1139,
+"uz": "O'yin vaqti ko'rsatkichi"
+},
+{
+"i": 1140,
+"uz": "O'ng yuqori burchakda o'yinning joriy vaqtini ko'rsatish."
+},
+{
+"i": 1141,
+"uz": "Sulh vaqti ko'rsatkichi"
+},
+{
+"i": 1142,
+"uz": "Sulhning qolgan vaqtini doim ko'rsatish."
+},
+{
+"i": 1143,
+"uz": "Signalning ko'rinish muddati"
+},
+{
+"i": 1144,
+"uz": "Kichik xaritadagi signal belgilari necha soniya ko'rinib turishi."
+},
+{
+"i": 1145,
+"uz": "Kichik xarita belgilari"
+},
+{
+"i": 1146,
+"uz": "Kichik xaritada ba'zi obyektlar uchun maxsus belgilarni ko'rsatish."
+},
+{
+"i": 1147,
+"uz": "Holat chizig'i ustida unvon belgisi"
+},
+{
+"i": 1148,
+"uz": "Holat chiziqlari ustida unvon belgilarini ko'rsatish."
+},
+{
+"i": 1149,
+"uz": "Tajriba chizig'i"
+},
+{
+"i": 1150,
+"uz": "Har bir tanlangan birlik ustida tajriba chizig'ini ko'rsatish."
+},
+{
+"i": 1151,
+"uz": "Hujum masofasini ko'rsatish"
+},
+{
+"i": 1152,
+"uz": "Tanlangan mudofaa binolarining hujum masofasini ko'rsatish. (O'yin davomida tezkor tugma bilan ham yoqib-o'chirish mumkin.)"
+},
+{
+"i": 1153,
+"uz": "Aura masofasini ko'rsatish"
+},
+{
+"i": 1154,
+"uz": "Tanlangan birlik va binolar auralarining ta'sir doirasini ko'rsatish. (O'yin davomida tezkor tugma bilan ham yoqib-o'chirish mumkin.)"
+},
+{
+"i": 1155,
+"uz": "Davolash masofasini ko'rsatish"
+},
+{
+"i": 1156,
+"uz": "Tanlangan birliklarning davolash masofasini ko'rsatish. (O'yin davomida tezkor tugma bilan ham yoqib-o'chirish mumkin.)"
+},
+{
+"i": 1157,
+"uz": "Diplomatiya ranglari: o'zingiz"
+},
+{
+"i": 1158,
+"uz": "Diplomatiya ranglari yoqilganda o'z birliklaringizning rangi."
+},
+{
+"i": 1159,
+"uz": "Diplomatiya ranglari: ittifoqchi"
+},
+{
+"i": 1160,
+"uz": "Diplomatiya ranglari yoqilganda ittifoqchilarning rangi."
+},
+{
+"i": 1161,
+"uz": "Diplomatiya ranglari: betaraf"
+},
+{
+"i": 1162,
+"uz": "Diplomatiya ranglari yoqilganda betaraf o'yinchilarning rangi."
+},
+{
+"i": 1163,
+"uz": "Diplomatiya ranglari: dushman"
+},
+{
+"i": 1164,
+"uz": "Diplomatiya ranglari yoqilganda dushmanlarning rangi."
+},
+{
+"i": 1165,
+"uz": "O'yin jarayoni"
+},
+{
+"i": 1166,
+"uz": "O'yin jarayoniga ta'sir qiluvchi sozlamalarni o'zgartirish."
+},
+{
+"i": 1167,
+"uz": "Yarador birlikning sog'lig'i"
+},
+{
+"i": 1168,
+"uz": "Yarador birliklar tezkor tugmasi tanlangan birliklarni sog'lig'i foizi shu sondan pastga tushsa yarador deb hisoblaydi."
+},
+{
+"i": 1169,
+"uz": "To'da qilib tayyorlash hajmi"
+},
+{
+"i": 1170,
+"uz": "Standart holda bir to'dada tayyorlanadigan birliklar soni."
+},
+{
+"i": 1171,
+"uz": "Aylantirib to'dani oshirish nisbati"
+},
+{
+"i": 1172,
+"uz": "To'da hajmini 1 taga oshirish/kamaytirish uchun sichqoncha g'ildiragini necha marta aylantirish kerakligi."
+},
+{
+"i": 1173,
+"uz": "Chetlarga tekislash"
+},
+{
+"i": 1174,
+"uz": "Bu sozlama yangi binolarni yaqin atrofdagi binolar bilan bir tekisda joylashtirish imkonini beradi."
+},
+{
+"i": 1175,
+"uz": "Tekislashni yoqadigan tezkor tugma"
+},
+{
+"i": 1176,
+"uz": "Tezkor tugma bosib turilganda yangi binolar yaqin atrofdagi binolar bilan tekislanadi."
+},
+{
+"i": 1177,
+"uz": "Tekislashni o'chiradigan tezkor tugma"
+},
+{
+"i": 1178,
+"uz": "Tezkor tugma bosilmagan bo'lsa, yangi binolar yaqin atrofdagi binolar bilan tekislanadi."
+},
+{
+"i": 1179,
+"uz": "Boshqaruv guruhlariga a'zolik"
+},
+{
+"i": 1180,
+"uz": "Birliklar bir nechta boshqaruv guruhiga kirishi mumkinligini belgilang."
+},
+{
+"i": 1181,
+"uz": "Bitta"
+},
+{
+"i": 1182,
+"uz": "Birlik yoki bino boshqaruv guruhiga qo'shilganda, u boshqa boshqaruv guruhlaridan chiqariladi. Boshqaruv guruhlari alohida-alohida qo'shinlarni bildirishini istasangiz, shuni tanlang."
+},
+{
+"i": 1183,
+"uz": "Bir nechta"
+},
+{
+"i": 1184,
+"uz": "Birlik va binolar bir nechta boshqaruv guruhiga kirishi mumkin. Bu bir vaqtning o'zida alohida qo'shinlar uchun guruhlar va butun qo'shin uchun bitta guruh saqlashda qulay."
+},
+{
+"i": 1185,
+"uz": "Saflarni boshqarish"
+},
+{
+"i": 1186,
+"uz": "Saflar barcha buyruqlar uchun yoqilganmi yoki faqat “Yurish” va “Qo'riqlab aylanish” uchunmi — shuni belgilang."
+},
+{
+"i": 1187,
+"uz": "Faqat yurish/qo'riqlab aylanish"
+},
+{
+"i": 1188,
+"uz": "Boshqa buyruqlar mavjud saflarni tarqatib yuboradi."
+},
+{
+"i": 1189,
+"uz": "O'zgartirilmasin"
+},
+{
+"i": 1190,
+"uz": "Safdagi birliklar safda qoladi."
+},
+{
+"i": 1191,
+"uz": "Batalyon uslubidagi saflar"
+},
+{
+"i": 1192,
+"uz": "Saflar bir butun sifatida tanlanishi."
+},
+{
+"i": 1193,
+"uz": "Tuman"
+},
+{
+"i": 1194,
+"uz": "Tumanni yoqish."
+},
+{
+"i": 1195,
+"uz": "Tasvirga yakuniy ishlov berish"
+},
+{
+"i": 1196,
+"uz": "Ekran bo'yicha yakuniy ishlov berish filtrlaridan (HDR, Bloom, DOF va boshqalar) foydalanish."
+},
+{
+"i": 1197,
+"uz": "75%"
+},
+{
+"i": 1198,
+"uz": "100%"
+},
+{
+"i": 1199,
+"uz": "125%"
+},
+{
+"i": 1200,
+"uz": "150%"
+},
+{
+"i": 1201,
+"uz": "175%"
+},
+{
+"i": 1202,
+"uz": "200%"
+},
+{
+"i": 1203,
+"uz": "Soyalar"
+},
+{
+"i": 1204,
+"uz": "Soyalarni yoqish."
+},
+{
+"i": 1205,
+"uz": "Interfeys masshtabi"
+},
+{
+"i": 1206,
+"uz": "2x"
+},
+{
+"i": 1207,
+"uz": "4x"
+},
+{
+"i": 1208,
+"uz": "8x"
+},
+{
+"i": 1209,
+"uz": "16x"
+},
+{
+"i": 1210,
+"uz": "Hamma"
+},
+{
+"i": 1211,
+"uz": "Do'stlar"
+},
+{
+"i": 1212,
+"uz": "O'chirilgan"
+},
+{
+"i": 1213,
+"uz": "O'yin sozlamalari"
+},
+{
+"i": 1214,
+"uz": "Qaytarish"
+},
+{
+"i": 1215,
+"uz": "Avval saqlangan sozlamalarga qaytaradi"
+},
+{
+"i": 1216,
+"uz": "Saqlanmagan o'zgarishlar faqat shu seansga ta'sir qiladi"
+},
+{
+"i": 1217,
+"uz": "O'ynashni o'rganish"
+},
+{
+"i": 1218,
+"uz": "Qanday o'ynashni o'rganing, o'quv darsini boshlang, texnologiya daraxtlari va sivilizatsiyalar tarixi bilan tanishing."
+},
+{
+"i": 1219,
+"uz": "Qo'llanma"
+},
+{
+"i": 1220,
+"uz": "0 A.D. o'yin qo'llanmasini ochish."
+},
+{
+"i": 1221,
+"uz": "O'quv darsi"
+},
+{
+"i": 1222,
+"uz": "Kirish o'quv darsini boshlash."
+},
+{
+"i": 1223,
+"uz": "Maslahat va hiylalar"
+},
+{
+"i": 1224,
+"uz": "Oddiy maslahatlar, hiylalar va o'yin mexanikalari bilan tanishing."
+},
+{
+"i": 1225,
+"uz": "Binolar daraxti"
+},
+{
+"i": 1226,
+"uz": "%(hotkey)s: 0 A.D. dagi sivilizatsiyalarning binolar daraxtini ko'rish."
+},
+{
+"i": 1227,
+"uz": "Sivilizatsiya sharhi"
+},
+{
+"i": 1228,
+"uz": "%(hotkey)s: 0 A.D. dagi sivilizatsiyalar haqida bilib oling."
+},
+{
+"i": 1229,
+"uz": "Katafalklar sharhi"
+},
+{
+"i": 1230,
+"uz": "0 A.D. dagi katafalklarning bonuslarini solishtiring."
+},
+{
+"i": 1231,
+"uz": "Xaritalar sharhi"
+},
+{
+"i": 1232,
+"uz": "0 A.D. dagi turli xaritalarni ko'ring."
+},
+{
+"i": 1233,
+"uz": "Yurishni davom ettirish"
+},
+{
+"i": 1234,
+"uz": "Tarixiy harbiy yurishlar orqali tarixni qayta boshdan kechiring."
+},
+{
+"i": 1235,
+"uz": "Yakka o'yin"
+},
+{
+"i": 1236,
+"uz": "Yakka o'yinni boshlash, yuklash yoki takror ko'rish."
+},
+{
+"i": 1237,
+"uz": "O'yinlar"
+},
+{
+"i": 1238,
+"uz": "Yangi yakka o'yinni boshlash."
+},
+{
+"i": 1239,
+"uz": "Saqlangan o'yinni yuklash."
+},
+{
+"i": 1240,
+"uz": "Yangi yurish"
+},
+{
+"i": 1241,
+"uz": "Yurishni yuklash"
+},
+{
+"i": 1242,
+"uz": "Takror ko'rishlar"
+},
+{
+"i": 1243,
+"uz": "Avvalgi o'yinlarni qayta tomosha qilish."
+},
+{
+"i": 1244,
+"uz": "Ko'p kishilik o'yin"
+},
+{
+"i": 1245,
+"uz": "Ko'p kishilik o'yinda bir yoki bir nechta jonli o'yinchiga qarshi jang qiling."
+},
+{
+"i": 1246,
+"uz": "O'yin lobbisi"
+},
+{
+"i": 1247,
+"uz": "%(hotkey)s: Hammaga ko'rinadigan o'yinlarga qo'shilish, o'yin ochish va boshqa o'yinchilar bilan suhbatlashish uchun ko'p kishilik o'yin lobbisini ochish."
+},
+{
+"i": 1248,
+"uz": "Ko'p kishilik o'yin lobbisini ochish. \\[BU YIG'MADA O'CHIRILGAN]"
+},
+{
+"i": 1249,
+"uz": "IP orqali ulanish"
+},
+{
+"i": 1250,
+"uz": "Berilgan IP manzildagi mavjud ko'p kishilik o'yinga qo'shilish."
+},
+{
+"i": 1251,
+"uz": "Yangi o'yin ochish"
+},
+{
+"i": 1252,
+"uz": "Yangi ko'p kishilik o'yin ochish. Boshqa o'yinchilar IP manzilingiz orqali sizga to'g'ridan-to'g'ri ulana oladi."
+},
+{
+"i": 1253,
+"uz": "Saqlangan o'yinni ochish"
+},
+{
+"i": 1254,
+"uz": "Saqlangan o'yinni davom ettirish."
+},
+{
+"i": 1255,
+"uz": "Sozlamalar"
+},
+{
+"i": 1256,
+"uz": "O'yin sozlamalarini o'zgartirish."
+},
+{
+"i": 1257,
+"uz": "Sozlamalar"
+},
+{
+"i": 1258,
+"uz": "O'yin sozlamalarini moslash."
+},
+{
+"i": 1259,
+"uz": "Tezkor tugmalar"
+},
+{
+"i": 1260,
+"uz": "Tezkor tugmalarni moslash."
+},
+{
+"i": 1261,
+"uz": "Til"
+},
+{
+"i": 1262,
+"uz": "O'yin tilini tanlang."
+},
+{
+"i": 1263,
+"uz": "Modlarni tanlash"
+},
+{
+"i": 1264,
+"uz": "O'yin uchun modlarni tanlash va yuklab olish."
+},
+{
+"i": 1265,
+"uz": "Xush kelibsiz oynasi"
+},
+{
+"i": 1266,
+"uz": "Xush kelibsiz oynasini yana ko'rsatish. Uni adashib yashirib qo'ygan bo'lsangiz foydali."
+},
+{
+"i": 1267,
+"uz": "Ssenariy muharriri"
+},
+{
+"i": 1268,
+"uz": "Atlas ssenariy muharririni yangi oynada ochish. O'yinni buyruq satrida \"-editor\" argumenti bilan ishga tushirsangiz, bu ishonchliroq ishlaydi."
+},
+{
+"i": 1269,
+"uz": "Ssenariy muharriri mavjud emas yoki yuklanmadi. Qo'shimcha ma'lumot uchun o'yin jurnallariga qarang."
+},
+{
+"i": 1270,
+"uz": "Xato"
+},
+{
+"i": 1271,
+"uz": "Haqiqatan ham 0 A.D. dan chiqib, Ssenariy muharririni ochmoqchimisiz?"
+},
+{
+"i": 1272,
+"uz": "Mualliflar"
+},
+{
+"i": 1273,
+"uz": "0 A.D. mualliflari ro'yxatini ko'rsatish."
+},
+{
+"i": 1274,
+"uz": "Chiqish"
+},
+{
+"i": 1275,
+"uz": "O'yindan chiqish."
+},
+{
+"i": 1276,
+"uz": "Haqiqatan ham 0 A.D. dan chiqmoqchimisiz?"
+},
+{
+"i": 1277,
+"uz": "WILDFIRE GAMES"
+},
+{
+"i": 1278,
+"uz": "XXVIII nashr: Boiorix"
+},
+{
+"i": 1279,
+"uz": "Eslatma: bu o'yin hali ishlab chiqilmoqda va ko'p imkoniyatlar hozircha qo'shilmagan."
+},
+{
+"i": 1280,
+"uz": "Veb-sayt"
+},
+{
+"i": 1281,
+"uz": "Brauzeringizda play0ad.com saytini ochish uchun bosing."
+},
+{
+"i": 1282,
+"uz": "Chat"
+},
+{
+"i": 1283,
+"uz": "Brauzeringizda 0 A.D. IRC chatini ochish uchun bosing (webchat.quakenet.org saytidagi #0ad). Uni turli ishlar bilan band ko'ngillilar yuritadi, shuning uchun savolingizga javob olish biroz vaqt olishi mumkin. Buning o'rniga forumdan ham foydalanishingiz mumkin (Veb-saytga qarang)."
+},
+{
+"i": 1284,
+"uz": "Xato haqida xabar berish"
+},
+{
+"i": 1285,
+"uz": "Xato, o'yinning qulashi yoki nosozlik haqida xabar berish uchun 0 A.D. muammolar sahifasiga o'tish uchun bosing."
+},
+{
+"i": 1286,
+"uz": "Savol-javoblar"
+},
+{
+"i": 1287,
+"uz": "Brauzeringizda “Ko'p beriladigan savollar” sahifasiga o'tish uchun bosing."
+},
+{
+"i": 1288,
+"uz": "O'yinni tarjima qilish"
+},
+{
+"i": 1289,
+"uz": "Brauzeringizda 0 A.D. tarjima sahifasini ochish uchun bosing."
+},
+{
+"i": 1290,
+"uz": "Xayriya qilish"
+},
+{
+"i": 1291,
+"uz": "Xayriya qilib, loyiha xarajatlariga yordam bering."
+},
+{
+"i": 1292,
+"uz": "Shartlar"
+},
+{
+"i": 1293,
+"uz": "Iltimos, UserReporter foydalanish shartlarini o'qib chiqing va qabul qiling."
+},
+{
+"i": 1294,
+"uz": "Nashrlar"
+},
+{
+"i": 1295,
+"uz": "serverga ulanilmoqda"
+},
+{
+"i": 1296,
+"uz": "yuborilmoqda (%f%%)"
+},
+{
+"i": 1297,
+"uz": "yuborish muvaffaqiyatli yakunlandi"
+},
+{
+"i": 1298,
+"uz": "yuborib bo'lmadi (%(errorCode)s)"
+},
+{
+"i": 1299,
+"uz": "yuborib bo'lmadi (%(errorMessage)s)"
+},
+{
+"i": 1300,
+"uz": "Fikr-mulohaza yuborishni o'chirish"
+},
+{
+"i": 1301,
+"uz": "Fikr-mulohaza yuborishni yoqish"
+},
+{
+"i": 1302,
+"uz": "0 A.D. ni yaxshilashga yordam berganingiz uchun rahmat!"
+},
+{
+"i": 1303,
+"uz": "Fikr-mulohaza yuborish hozir yoqilgan."
+},
+{
+"i": 1304,
+"uz": "Holat: %(status)s."
+},
+{
+"i": 1305,
+"uz": "noma'lum"
+},
+{
+"i": 1306,
+"uz": "0 A.D. ni yaxshilashga yordam bering!"
+},
+{
+"i": 1307,
+"uz": "Siz bizga avtomatik ravishda ma'lumot yuborib turishingiz mumkin; bu bizga xatolarni tuzatish, tezlik va moslikni yaxshilashda yordam beradi."
+},
+{
+"i": 1308,
+"uz": "%(hotkey)s: Katafalk bonuslarini yopish."
+},
+{
+"i": 1309,
+"uz": "Katafalk bonuslari"
+},
+{
+"i": 1310,
+"uz": "\n     %(description)s"
+},
+{
+"i": 1311,
+"uz": "• %(name)s %(info_icon)s%(description)s"
+},
+{
+"i": 1312,
+"uz": "%(hotkey)s: Sivilizatsiya sharhini yopish."
+},
+{
+"i": 1313,
+"uz": "Sivilizatsiya bonuslari"
+},
+{
+"i": 1314,
+"uz": "Jamoa bonuslari"
+},
+{
+"i": 1315,
+"uz": "Qahramonlar"
+},
+{
+"i": 1316,
+"uz": "O'ziga xos binolar"
+},
+{
+"i": 1317,
+"uz": "O'ziga xos texnologiyalar"
+},
+{
+"i": 1318,
+"uz": "%(hotkey)s: Sivilizatsiya sharhiga o'tish."
+},
+{
+"i": 1319,
+"uz": "%(hotkey)s: Binolar daraxtiga o'tish."
+},
+{
+"i": 1320,
+"uz": "Sivilizatsiya:"
+},
+{
+"i": 1321,
+"uz": "%(health_min)s dan %(health_max)s gacha"
+},
+{
+"i": 1322,
+"uz": "%(listHeader)s %(listOfValues)s"
+},
+{
+"i": 1323,
+"uz": "Kim quradi:"
+},
+{
+"i": 1324,
+"uz": "Kim tayyorlaydi:"
+},
+{
+"i": 1325,
+"uz": "Qayerda tadqiq qilinadi:"
+},
+{
+"i": 1326,
+"uz": "Quradi:"
+},
+{
+"i": 1327,
+"uz": "Tadqiq qiladi:"
+},
+{
+"i": 1328,
+"uz": "Tayyorlaydi:"
+},
+{
+"i": 1329,
+"uz": "Nimaga yaxshilanadi:"
+},
+{
+"i": 1330,
+"uz": "Tayyorlovchi birliklar"
+},
+{
+"i": 1331,
+"uz": "%(hotkey)s: Binolar daraxtini yopish."
+},
+{
+"i": 1332,
+"uz": "%(hotkey)s: Maslahat va hiylalarni yopish."
+},
+{
+"i": 1333,
+"uz": "Oldingi"
+},
+{
+"i": 1334,
+"uz": "Oldingi maslahatga o'tish."
+},
+{
+"i": 1335,
+"uz": "Keyingi"
+},
+{
+"i": 1336,
+"uz": "Keyingi maslahatga o'tish."
+},
+{
+"i": 1337,
+"uz": "Oldingi rasmga o'tish."
+},
+{
+"i": 1338,
+"uz": "Keyingi rasmga o'tish."
+},
+{
+"i": 1339,
+"uz": "RIM HARBIY LAGERI"
+},
+{
+"i": 1340,
+"uz": "Betaraf yoki dushman hududida qurish mumkin. Dushman ortida yashirin baza qurish yoki dushman hududida qo'lga kiritilgan yutuqlarni mustahkamlash uchun qulay."
+},
+{
+"i": 1341,
+"uz": "Devorbuzarlar yasaydi va yuqori unvonli Fuqaro-askarlarni tayyorlaydi."
+},
+{
+"i": 1342,
+"uz": "Ko'rinib qolgan har qanday dushmanga o'q otadi."
+},
+{
+"i": 1343,
+"uz": "Himoya va qo'shimcha o'qlar uchun ichiga birliklarni joylang."
+},
+{
+"i": 1344,
+"uz": "KAMONCHI KEMALAR"
+},
+{
+"i": 1345,
+"uz": "Ko'pchilik sivilizatsiyalar uchun asosiy harbiy kema."
+},
+{
+"i": 1346,
+"uz": "Suv orqali 30 tagacha jangchini tashiydi."
+},
+{
+"i": 1347,
+"uz": "Yaqin jang qiladigan harbiy kemalarga, masalan, Taran kemalari va Olovli kemalarga qarshi yaxshi."
+},
+{
+"i": 1348,
+"uz": "Qamal kemalari va boshqa Kamonchi kemalar ularga bas keladi."
+},
+{
+"i": 1349,
+"uz": "AVTONAVBAT"
+},
+{
+"i": 1350,
+"uz": "Birliklarni avtomatik tayyorlash uchun avtonavbat funksiyasini yoqing."
+},
+{
+"i": 1351,
+"uz": "Resurslaringiz yetarli bo'lguncha ishlaydi, keyin to'xtaydi."
+},
+{
+"i": 1352,
+"uz": "KAZARMA"
+},
+{
+"i": 1353,
+"uz": "Barcha Fuqaro-piyodalarni tayyorlaydi. Ba'zi sivilizatsiyalar unda Saralangan jangchilarni tayyorlash imkonini ham ochishi mumkin."
+},
+{
+"i": 1354,
+"uz": "Birliklar ichida turganida tajriba orttiradi."
+},
+{
+"i": 1355,
+"uz": "Manzilgohingizni keyingi bosqichga ko'tarayotganda Fuqaro-askarlar tayyorlash uchun bittasini erta quring."
+},
+{
+"i": 1356,
+"uz": "Hujumingizni yangi kuchlar bilan to'ldirib turish uchun front chizig'i yaqinida quring."
+},
+{
+"i": 1357,
+"uz": "AYIRBOSHLASH"
+},
+{
+"i": 1358,
+"uz": "Bozor binosida o'yinchi bir resursni boshqa turdagi resursga almashtirishi mumkin."
+},
+{
+"i": 1359,
+"uz": "Narxlarga barcha o'yinchilar birgalikda ta'sir qiladi. Narxlarni muntazam tekshirib, buni o'z foydangizga ishlating."
+},
+{
+"i": 1360,
+"uz": "TO'DA QILIB TAYYORLASH"
+},
+{
+"i": 1361,
+"uz": "Tayyorlash panelida kerakli birlikni sichqonchaning chap tugmasi bilan bosayotganda “To'da qilib tayyorlash” tezkor tugmasini (standart holda SHIFT) bosib turing."
+},
+{
+"i": 1362,
+"uz": "Har safar to'daga shuncha birlik qo'shish uchun chap tugmani qayta-qayta bosing."
+},
+{
+"i": 1363,
+"uz": "Standart to'da hajmini o'yin sozlamalarida belgilang yoki o'yin davomida vaqtincha o'zgartirish uchun o'sha tezkor tugmani bosib turib sichqoncha g'ildiragini aylantiring."
+},
+{
+"i": 1364,
+"uz": "Eng yuqori samara uchun avtonavbat bilan birga ishlating."
+},
+{
+"i": 1365,
+"uz": "DEVORBUZARLAR"
+},
+{
+"i": 1366,
+"uz": "Istehkomlarni yorib o'tish uchun mo'ljallangan og'ir qamal qurollari."
+},
+{
+"i": 1367,
+"uz": "Qo'pol va sekin, ammo juda katta Ezuvchi zarar yetkazadi."
+},
+{
+"i": 1368,
+"uz": "Tezligini oshirish va askarlarni dushman o'qlari ostida pana qilib olib o'tish uchun ichiga askar joylang."
+},
+{
+"i": 1369,
+"uz": "O'qlarga deyarli bas keladi, ammo Qilichbozlar va Katapultalar ularni yengadi."
+},
+{
+"i": 1370,
+"uz": "BIOMLAR"
+},
+{
+"i": 1371,
+"uz": "Ba'zi tasodifiy xaritalarda biomlar xarita dunyoning qaysi mintaqasini aks ettirishini belgilash uchun ishlatiladi."
+},
+{
+"i": 1372,
+"uz": "Ular xaritalarning ko'rinishiga, shuningdek turli resurslarning mavjud miqdoriga ta'sir qiladi."
+},
+{
+"i": 1373,
+"uz": "BALLISTALAR"
+},
+{
+"i": 1374,
+"uz": "Birliklarga qarshi samarali, uzoqqa otadigan qamal qurollari."
+},
+{
+"i": 1375,
+"uz": "Qimmat va sekin, ammo o'yindagi eng katta Teshuvchi zararni yetkazadi."
+},
+{
+"i": 1376,
+"uz": "Osongina yo'q qilinishi mumkin, shuning uchun yonida doim qo'riqchilar bo'lsin."
+},
+{
+"i": 1377,
+"uz": "Ulardan zich piyoda saflarini parchalash va tor o'tish joylarini himoya qilish uchun foydalaning."
+},
+{
+"i": 1378,
+"uz": "JANGOVAR IT"
+},
+{
+"i": 1379,
+"uz": "Britlar Otxonada tayyorlay oladigan noyob it birligi."
+},
+{
+"i": 1380,
+"uz": "Sog'lig'i kam, ammo tez va dushmanga qo'rqmasdan tashlanadi."
+},
+{
+"i": 1381,
+"uz": "Binolarni egallay olmaydi va buza olmaydi."
+},
+{
+"i": 1382,
+"uz": "Ulardan qo'shiningizga yordamchi sifatida yoki tezkor bosqinlar uchun foydalaning."
+},
+{
+"i": 1383,
+"uz": "BINOLARNI BOSHQARISH"
+},
+{
+"i": 1384,
+"uz": "Binoning o'qlarini uning yig'ilish nuqtasidan mustaqil ravishda boshqarishingiz mumkin:"
+},
+{
+"i": 1385,
+"uz": "Barcha o'qlarni bitta birlik yoki binoga yo'naltirish uchun “Bir nishonga o'q uzish” tezkor tugmasi (standart holda “F”) bilan birga sichqonchaning o'ng tugmasini bosing. (Chapda)"
+},
+{
+"i": 1386,
+"uz": "Yig'ilish nuqtasini birlikka o'rnatish uchun shunchaki o'ng tugmani bosing. (O'ngda)"
+},
+{
+"i": 1387,
+"uz": "KARFAGEN MUQADDAS QO'SHINI"
+},
+{
+"i": 1388,
+"uz": "Karfagenliklarning Saralangan nayzachilari va Saralangan otliq nayzachilari."
+},
+{
+"i": 1389,
+"uz": "Boshqa ko'pchilik Saralangan jangchilardan farqli ravishda Ibodatxonada tayyorlanadi."
+},
+{
+"i": 1390,
+"uz": "Nayzachilarni dushman Otliqlariga qarshi ishlating. Otliqlarni esa Qamal qurollari va uzoqdan otuvchi Piyodalarga qarshi og'ir zarbdor kuch sifatida ishlating."
+},
+{
+"i": 1391,
+"uz": "KARFAGEN HARBIY KEMASOZLIK KORXONASI"
+},
+{
+"i": 1392,
+"uz": "Karfagenliklarning harbiy kemalar quradigan maxsus Bandargohi."
+},
+{
+"i": 1393,
+"uz": "Kemalarni sekin-asta ta'mirlash uchun ularni ichiga joylang."
+},
+{
+"i": 1394,
+"uz": "Boshqa Bandargohlardan ancha mustahkam, ammo qimmatroq ham."
+},
+{
+"i": 1395,
+"uz": "KATAPULTALAR"
+},
+{
+"i": 1396,
+"uz": "Uzoqqa otadigan qamal qurollari."
+},
+{
+"i": 1397,
+"uz": "Binolarga qarshi halokatli, ammo qimmat va sekin."
+},
+{
+"i": 1398,
+"uz": "Ko'chirish uchun aravaga yig'ing, hujum qilish uchun esa joyida turadigan qurol qilib yoying!"
+},
+{
+"i": 1399,
+"uz": "OTXONA"
+},
+{
+"i": 1400,
+"uz": "Otliq birliklarni tayyorlaydi va otliqlarga oid texnologiyalarni tadqiq qilish imkonini beradi."
+},
+{
+"i": 1401,
+"uz": "Birliklar bino ichida turganida tajriba orttiradi."
+},
+{
+"i": 1402,
+"uz": "KELTLARNING OG'IR KAMONCHI KEMASI"
+},
+{
+"i": 1403,
+"uz": "Britlar, Gallar va Iberlarning asosiy harbiy kemasi."
+},
+{
+"i": 1404,
+"uz": "40 tagacha birlikni tashiy oladi."
+},
+{
+"i": 1405,
+"uz": "Sog'lig'i va sig'imini oshirish uchun maxsus texnologiyalarni tadqiq qiling."
+},
+{
+"i": 1406,
+"uz": "SHAHAR DEVORLARI"
+},
+{
+"i": 1407,
+"uz": "Shahringizni himoya qilishga yordam beradigan mustahkam tosh devorlar."
+},
+{
+"i": 1408,
+"uz": "Mudofaani kuchaytirish va ko'rish masofasini oshirish uchun burjlarga uzoqdan otuvchi Piyodalarni joylang."
+},
+{
+"i": 1409,
+"uz": "Ularni Katapulta, Devorbuzar yoki Jangovar fillar kabi qamal qurollari bilan buzing."
+},
+{
+"i": 1410,
+"uz": "FUQAROLIK MARKAZI"
+},
+{
+"i": 1411,
+"uz": "Yangi manzilgohingizning poydevori."
+},
+{
+"i": 1412,
+"uz": "Ularni hali hech kim egallamagan hududda qurib, katta yerlarni o'zingizniki qiling."
+},
+{
+"i": 1413,
+"uz": "Barcha Ishchilarni tayyorlaydi: Tinch aholi, Fuqaro-piyodalar va Fuqaro-otliqlar."
+},
+{
+"i": 1414,
+"uz": "BOSHQARUV GURUHLARI"
+},
+{
+"i": 1415,
+"uz": "Joriy tanlovingizni tezkor tugmaga saqlash uchun (standart holda) CTRL va 0 dan 9 gacha bo'lgan raqamni bir vaqtda bosing."
+},
+{
+"i": 1416,
+"uz": "Boshqaruv guruhi yaratilgach, biriktirilgan raqamni bosib, uni tezda qayta tanlang."
+},
+{
+"i": 1417,
+"uz": "Ikki marta bosilsa, kamera ham tanlangan guruhga markazlashadi."
+},
+{
+"i": 1418,
+"uz": "STANDART SAF"
+},
+{
+"i": 1419,
+"uz": "Standart safni belgilash uchun belgi ustida o'ng tugmani bosing: yurish yoki qo'riqlab aylanish buyrug'ini olgan birliklar undan avtomatik foydalanadi."
+},
+{
+"i": 1420,
+"uz": "Standart sifatida “safsiz” tanlansa, o'chirib qo'yiladi."
+},
+{
+"i": 1421,
+"uz": "“Saflarni boshqarish” sozlamasi yurish va qo'riqlab aylanishdan boshqa buyruqlarda saflar tarqalishi yoki tarqalmasligini tanlash imkonini beradi."
+},
+{
+"i": 1422,
+"uz": "MUDOFAA MINORASI"
+},
+{
+"i": 1423,
+"uz": "Zaif joyni himoya qilish uchun shu mustahkam qorovul minoralarini quring."
+},
+{
+"i": 1424,
+"uz": "Ko'rish masofasi katta va ko'rinib qolgan har qanday dushmanga o'q otadi."
+},
+{
+"i": 1425,
+"uz": "O'q otish kuchini oshirish uchun ichiga Piyodalarni joylang."
+},
+{
+"i": 1426,
+"uz": "DIPLOMATIYA RANGLARI"
+},
+{
+"i": 1427,
+"uz": "Diplomatiya ranglarini kichik xarita yonidagi belgini bosib yoki Alt+X tugmalari bilan yoqing."
+},
+{
+"i": 1428,
+"uz": "Ittifoqchilar yashil, dushmanlar qizil, o'z birliklaringiz esa ko'k rangda ko'rsatiladi."
+},
+{
+"i": 1429,
+"uz": "BANDARGOH"
+},
+{
+"i": 1430,
+"uz": "Betaraf va ittifoqchi hududida qurish mumkin."
+},
+{
+"i": 1431,
+"uz": "Xo'jalik va harbiy ehtiyojlar uchun turli kemalar quradi."
+},
+{
+"i": 1432,
+"uz": "Resurs topshirish joyi vazifasini ham bajaradi."
+},
+{
+"i": 1433,
+"uz": "Dengiz va quruqlik Savdogarlari uchun savdo nuqtasi qilib belgilanishi mumkin."
+},
+{
+"i": 1434,
+"uz": "G'IRROMLIK QILMANG"
+},
+{
+"i": 1435,
+"uz": "Ko'p kishilik o'yinlarda g'irromlik qilish boshqalarning zavqini buzadi va o'z yutuqlaringizning qadrini tushiradi. Bo'shliqlardan foydalanish o'rniga mashq qilib, mahoratingizni oshirishga e'tibor qarating."
+},
+{
+"i": 1436,
+"uz": "FILXONA"
+},
+{
+"i": 1437,
+"uz": "Ba'zi sivilizatsiyalarda Fillarni tayyorlash uchun mavjud."
+},
+{
+"i": 1438,
+"uz": "ELCHIXONALAR VA YOLLANMA ASKARLAR LAGERLARI"
+},
+{
+"i": 1439,
+"uz": "Qo'shiningizga Yollanma askarlar yollash imkonini beradigan maxsus binolar."
+},
+{
+"i": 1440,
+"uz": "Yollanma askarlar resurs yig'a olmaydi, ammo faqat metallga tushadi, tez tayyorlanadi va Tajribali unvonidan boshlaydi."
+},
+{
+"i": 1441,
+"uz": "TAJRIBA VA UNVONLAR"
+},
+{
+"i": 1442,
+"uz": "Askarlar jang qilganda yoki o'zlari tayyorlangan binoga joylanganda tajriba orttiradi."
+},
+{
+"i": 1443,
+"uz": "Tajriba ularni unvonlar bo'ylab ko'taradi: “Oddiy” => “Tajribali” => “Sara”; unvon sog'liq chizig'i ustidagi belgi bilan ko'rsatiladi."
+},
+{
+"i": 1444,
+"uz": "Yuqori unvonlar birlikning zarari va chidamliligini oshiradi, ammo yig'ish tezligini pasaytiradi."
+},
+{
+"i": 1445,
+"uz": "Unvoni oshgani sari ularning tashqi ko'rinishi ham o'zgaradi — ya'ni qurol-aslahasi yaxshilanadi!"
+},
+{
+"i": 1446,
+"uz": "OLOVLI KEMA"
+},
+{
+"i": 1447,
+"uz": "Britlar, Gallar va Iberlarda mavjud."
+},
+{
+"i": 1448,
+"uz": "Yaqin atrofdagi kemalarga olov zarari yetkazadi, ammo vaqt o'tishi bilan o'zining ham sog'lig'i asta-sekin kamayadi."
+},
+{
+"i": 1449,
+"uz": "Bir nechtasini quring, dushman floti tomon yuboring, so'ng ularni yoqib, alangaga aylantiring."
+},
+{
+"i": 1450,
+"uz": "Qamal kemalariga qarshi juda yaxshi."
+},
+{
+"i": 1451,
+"uz": "BALIQ OVLASH"
+},
+{
+"i": 1452,
+"uz": "Mo'l hosil uchun dengizlarda baliq ovlang."
+},
+{
+"i": 1453,
+"uz": "Baliqchi qayiqlari ko'p oziq-ovqat tashiy oladi va dalada ishlayotgan Ishchilardan tezroq yig'adi."
+},
+{
+"i": 1454,
+"uz": "Ehtiyot bo'ling! Baliq tuganmas resurs emas! Biroq tinch qo'yilsa, asta-sekin yana ko'payadi."
+},
+{
+"i": 1455,
+"uz": "TEMIRCHILIK USTAXONASI"
+},
+{
+"i": 1456,
+"uz": "Barcha sivilizatsiyalar uchun tadqiqot binosi."
+},
+{
+"i": 1457,
+"uz": "Birliklaringiz uchun qimmatli qurol va sovut yaxshilanishlarini beradi."
+},
+{
+"i": 1458,
+"uz": "SAFLAR"
+},
+{
+"i": 1459,
+"uz": "Jang paytida tartibni saqlash uchun askarlaringizni safga tizing."
+},
+{
+"i": 1460,
+"uz": "Standart holda saflar bir butun sifatida tanlanadi, ammo buni o'yin sozlamalarida o'zgartirish mumkin."
+},
+{
+"i": 1461,
+"uz": "QAL'A"
+},
+{
+"i": 1462,
+"uz": "Odatda sivilizatsiyaning eng mustahkam binosi."
+},
+{
+"i": 1463,
+"uz": "Mudofaasining o'q otish kuchini oshirish uchun ichiga askar joylang."
+},
+{
+"i": 1464,
+"uz": "ERKIN JOYLASHTIRISH"
+},
+{
+"i": 1465,
+"uz": "Birliklaringizni taktik jihatdan to'g'ri joylashtirib, jang maydonida ustunlikka erishing!"
+},
+{
+"i": 1466,
+"uz": "Buning uchun bir nechta birlikni tanlang, sichqonchaning o'ng tugmasini bosib turing, istalgan chiziqni chizing, so'ng tugmani qo'yib yuboring."
+},
+{
+"i": 1467,
+"uz": "Endi birliklaringiz shu chiziq bo'ylab yoyiladi."
+},
+{
+"i": 1468,
+"uz": "MEVALAR"
+},
+{
+"i": 1469,
+"uz": "Olma, banan, uzum, xurmo va boshqalar..."
+},
+{
+"i": 1470,
+"uz": "Deyarli barcha xaritalarda uchraydigan ma'lum buta va daraxtlarda o'sadi hamda “oziq-ovqat” resursiga hisoblanadi."
+},
+{
+"i": 1471,
+"uz": "Tez yig'iladi va to'liq tugab qolmagan bo'lsa, vaqt o'tishi bilan asta-sekin qayta o'sadi. Ammo odatda juda oz miqdorda bo'ladi."
+},
+{
+"i": 1472,
+"uz": "Usta maslahati: eng ko'p hosil olish uchun bir joydagi mevani terayotganda Ishchilaringizni bir tekis taqsimlang."
+},
+{
+"i": 1473,
+"uz": "RESURS YIG'ISH"
+},
+{
+"i": 1474,
+"uz": "Resurs yig'ish uchun Ishchilardan foydalaning."
+},
+{
+"i": 1475,
+"uz": "Tinch aholi meva va g'alla yig'ishda eng yaxshi."
+},
+{
+"i": 1476,
+"uz": "Fuqaro-piyodalar yog'och, tosh va metall yig'ishda ustun."
+},
+{
+"i": 1477,
+"uz": "Fuqaro-otliqlar faqat go'sht yig'a oladi, ammo buni juda tez bajaradi."
+},
+{
+"i": 1478,
+"uz": "QAHRAMONLAR"
+},
+{
+"i": 1479,
+"uz": "Kserks, Leonid, Perikl, Gannibal, Ssipion va Boudikka kabi tarixiy shaxslar."
+},
+{
+"i": 1480,
+"uz": "Sog'lig'i juda ko'p va hujumi juda kuchli."
+},
+{
+"i": 1481,
+"uz": "Boshqa birlik yoki binolarning ko'rsatkichlarini o'zgartiradigan auralarga ega."
+},
+{
+"i": 1482,
+"uz": "Diqqat: har bir qahramonni bir o'yinda faqat bir marta yollash mumkin!"
+},
+{
+"i": 1483,
+"uz": "BO'SH TURGAN BIRLIKLARNI TANLASH"
+},
+{
+"i": 1484,
+"uz": "Faqat bo'sh turgan birliklarni tanlash uchun bo'sh birliklar tezkor tugmasini (standart holda “I”) bosib turib, sichqoncha bilan sohani belgilang."
+},
+{
+"i": 1485,
+"uz": "MAYOQ"
+},
+{
+"i": 1486,
+"uz": "Faqat Ptolemeylarda mavjud bo'lgan maxsus bino."
+},
+{
+"i": 1487,
+"uz": "Qirg'oqda qurilganda ko'rish masofangizni oshiradi."
+},
+{
+"i": 1488,
+"uz": "O'LJA"
+},
+{
+"i": 1489,
+"uz": "Birliklarni o'ldirganingizda yoki binolarni buzganingizda ma'lum miqdorda resurs, shuningdek ular tashiyotgan narsalarni qo'lga kiritasiz."
+},
+{
+"i": 1490,
+"uz": "XARITA SIGNALI"
+},
+{
+"i": 1491,
+"uz": "Xaritaning qayerida muhim narsa sodir bo'layotganini jamoangizga bildirish uchun shu imkoniyatdan foydalaning."
+},
+{
+"i": 1492,
+"uz": "Ular signalni o'z kichik xaritasida ham ko'radi."
+},
+{
+"i": 1493,
+"uz": "MAURIYALARNING ISHCHI FILI"
+},
+{
+"i": 1494,
+"uz": "Faqat Mauriyalarda, Qishloq bosqichidan boshlab mavjud."
+},
+{
+"i": 1495,
+"uz": "Ko'chma topshirish joyi vazifasini bajaradi va hududingizdan tashqarida resurslarni samarali yig'ish imkonini beradi."
+},
+{
+"i": 1496,
+"uz": "Bino ham qura oladi."
+},
+{
+"i": 1497,
+"uz": "MEROE PIRAMIDALARI"
+},
+{
+"i": 1498,
+"uz": "Kushitlarda mavjud bo'lgan maxsus binolar."
+},
+{
+"i": 1499,
+"uz": "Kichik piramidalar atrofidagi ishchilarning yig'ish tezligini oshiradi."
+},
+{
+"i": 1500,
+"uz": "Katta piramidalar atrofidagi askarlarning jangovar qobiliyatini oshiradi."
+},
+{
+"i": 1501,
+"uz": "KO'CHMANCHI REJIMI"
+},
+{
+"i": 1502,
+"uz": "Faqat “Tasodifiy” xarita turida mavjud."
+},
+{
+"i": 1503,
+"uz": "O'yinchilar xaritaga Fuqarolik markazisiz, tasodifiy joyga tashlanadi."
+},
+{
+"i": 1504,
+"uz": "O'yinchilar birinchi Fuqarolik markazini qura olishi uchun boshlang'ich resurslar “O'rtacha” qilib sozlangan bo'lishi kerak."
+},
+{
+"i": 1505,
+"uz": "Fuqarolik markazini darhol qurishga shoshilmang, avval bazangiz uchun qulay joyni qidirib ko'ring."
+},
+{
+"i": 1506,
+"uz": "BITTA BIRLIKKA BUYRUQ BERISH"
+},
+{
+"i": 1507,
+"uz": "“Bitta birlikka buyruq” tezkor tugmasini (standart holda ALT) bosib turib o'ng tugmani bossangiz, berilgan vazifani joriy tanlovdagi tasodifiy bitta birlikkina bajaradi."
+},
+{
+"i": 1508,
+"uz": "KUZATUV POSTLARI"
+},
+{
+"i": 1509,
+"uz": "Xaritaning katta qismlarini kuzatib turish uchun betaraf yoki o'z hududingizda quring."
+},
+{
+"i": 1510,
+"uz": "Arzon va tez quriladi, ammo zaif va osongina egallab olinadi."
+},
+{
+"i": 1511,
+"uz": "Ko'rish masofasini oshirish va hudud yemirilishi tufayli uni qo'ldan chiqarib yubormaslik uchun ichiga Piyodalarni joylang."
+},
+{
+"i": 1512,
+"uz": "YOG'OCH TO'SIQLAR"
+},
+{
+"i": 1513,
+"uz": "O'rtacha mudofaa uchun tez quriladigan, arzon yog'och devor."
+},
+{
+"i": 1514,
+"uz": "Ko'pchilik sivilizatsiyalarda Qishloq bosqichida mavjud."
+},
+{
+"i": 1515,
+"uz": "PAROL XAVFSIZLIGI"
+},
+{
+"i": 1516,
+"uz": "Parolingizni hech kimga, hatto do'stlaringiz yoki oila a'zolaringizga ham bermang. Parolni jamoat joyidagi yoki boshqalar ham ishlatadigan qurilmalarda kiritishda ehtiyot bo'ling."
+},
+{
+"i": 1517,
+"uz": "Wildfire Games xodimlari yoki moderatorlari sizdan hech qachon parolingizni so'ramaydi."
+},
+{
+"i": 1518,
+"uz": "AHAMONIYLAR ME'MORCHILIGI"
+},
+{
+"i": 1519,
+"uz": "Faqat Forslarga xos maxsus texnologiya."
+},
+{
+"i": 1520,
+"uz": "Binolarning sog'lig'i 25 foizga oshadi, ammo buning evaziga qurilish vaqti 20 foizga uzayadi."
+},
+{
+"i": 1521,
+"uz": "Forslarda binolar va mudofaaga oid boshqa ko'plab texnologiyalar ham mavjud."
+},
+{
+"i": 1522,
+"uz": "UZUN NAYZACHILAR"
+},
+{
+"i": 1523,
+"uz": "Kushitlar, Makedonlar, Ptolemeylar va Salavkiylarda mavjud."
+},
+{
+"i": 1524,
+"uz": "Sovuti og'ir, ammo hujum zarari kam."
+},
+{
+"i": 1525,
+"uz": "Otliqlarga qarshi yoki yaqin jang qiladigan boshqa Piyodalarni joyida ushlab turish uchun ishlating."
+},
+{
+"i": 1526,
+"uz": "SHUBHALI HAVOLALAR VA FISHING"
+},
+{
+"i": 1527,
+"uz": "Kutilmagan yoki shubhali havolalarni, ayniqsa login va parol so'raydiganlarini ochmang. Havolaning haqiqiyligini doim tekshiring."
+},
+{
+"i": 1528,
+"uz": "BUYRUQLARNI NAVBATGA QO'YISH"
+},
+{
+"i": 1529,
+"uz": "“Buyruqni navbatga qo'yish” tezkor tugmasini (standart holda SHIFT) bosib turib, o'ng tugmani bosish orqali birliklarga bir nechta vazifani ketma-ket bering."
+},
+{
+"i": 1530,
+"uz": "Bir vazifa tugagach, ular keyingisini avtomatik bajaradi."
+},
+{
+"i": 1531,
+"uz": "Birlik qo'lda berilgan yangi buyruqni olsa, navbat bekor bo'ladi."
+},
+{
+"i": 1532,
+"uz": "TARAN KEMASI"
+},
+{
+"i": 1533,
+"uz": "O'rta yer dengizi sivilizatsiyalarida mavjud bo'lgan kuchli va tez yaqin jang kemasi."
+},
+{
+"i": 1534,
+"uz": "Suv orqali 30 tagacha jangchini tez tashiydi."
+},
+{
+"i": 1535,
+"uz": "Tezligi va kuchli taran zarbasi tufayli Qamal kemalariga qarshi yaxshi."
+},
+{
+"i": 1536,
+"uz": "Kamonchi kemalar va Mudofaa minoralari unga bas keladi."
+},
+{
+"i": 1537,
+"uz": "FOYDALANISH SHARTLARI BUZILISHI HAQIDA XABAR BERING"
+},
+{
+"i": 1538,
+"uz": "Kimdir qoidalarni buzayotganini ko'rsangiz, bu haqda moderatorlardan biriga xabar bering."
+},
+{
+"i": 1539,
+"uz": "RESURS HISOBLAGICHI"
+},
+{
+"i": 1540,
+"uz": "Ekranning chap yuqori burchagida joylashgan."
+},
+{
+"i": 1541,
+"uz": "Xazinangizda har bir resursdan qancha to'planganini va hozir uni nechta birlik yig'ayotganini kuzatib boring."
+},
+{
+"i": 1542,
+"uz": "Hal qiluvchi paytda resurssiz qolmaslik uchun o'yin davomida unga ko'z tashlab turing."
+},
+{
+"i": 1543,
+"uz": "YO'QOTILGAN RESURSLAR"
+},
+{
+"i": 1544,
+"uz": "Ishchilar bir vaqtda bir turdan ortiq resurs tashiy olmaydi:"
+},
+{
+"i": 1545,
+"uz": "Ularni yangi resursga yuborishdan oldin qo'lidagi resursni topshirish joyiga tashlab kelishni buyuring."
+},
+{
+"i": 1546,
+"uz": "SAVANNA BIOMI"
+},
+{
+"i": 1547,
+"uz": "Asosan tekis, bir nechta suvloq va qoyali tepaliklari bor."
+},
+{
+"i": 1548,
+"uz": "Poda-poda hayvonlarga to'la, ov uchun juda mo'l."
+},
+{
+"i": 1549,
+"uz": "Barcha turdagi konlarga boy."
+},
+{
+"i": 1550,
+"uz": "Daraxtlar odatda siyrak, ammo ular orasida ko'p yog'och beradigan baobablar bor."
+},
+{
+"i": 1551,
+"uz": "YARADOR BIRLIKLARNI TANLASH"
+},
+{
+"i": 1552,
+"uz": "Faqat yarador birliklarni tanlash uchun “Faqat yarador birliklarni tanlash” tezkor tugmasini (standart holda “O”) bosib turib, sichqoncha bilan sohani belgilang."
+},
+{
+"i": 1553,
+"uz": "Chegarani Sozlamalar > O'yin jarayoni bo'limida belgilang."
+},
+{
+"i": 1554,
+"uz": "ZIYORATGOHLAR"
+},
+{
+"i": 1555,
+"uz": "Egallab olinadigan xarita obyektlari. Ularni qurib ham, buzib ham bo'lmaydi."
+},
+{
+"i": 1556,
+"uz": "Sara Tabiblarni tayyorlaydi va ichiga joylangan birliklarni davolaydi."
+},
+{
+"i": 1557,
+"uz": "QAMAL HARBIY KEMASI"
+},
+{
+"i": 1558,
+"uz": "Eng og'ir oddiy harbiy kema. Karfagenliklar, Ptolemeylar, Rimliklar, Salavkiylar va Xan xitoylarida mavjud."
+},
+{
+"i": 1559,
+"uz": "Kuchli ezuvchi zarari va uzoq otish masofasi tufayli Kamonchi kemalarga va qirg'oq yaqinidagi binolarga qarshi yaxshi."
+},
+{
+"i": 1560,
+"uz": "Taran kemalari va Olovli kemalar kabi yaqin jang kemalari hamda boshqa Qamal kemalari unga bas keladi."
+},
+{
+"i": 1561,
+"uz": "QAMAL MINORASI"
+},
+{
+"i": 1562,
+"uz": "Ko'rinib qolgan har qanday dushmanga o'q-nayza otadigan ko'chma minora."
+},
+{
+"i": 1563,
+"uz": "Bo'sh qamal minorasi hech narsa otmaydi. O'q otish kuchini eng yuqori darajaga yetkazish uchun ichiga 10 tagacha birlik joylang."
+},
+{
+"i": 1564,
+"uz": "Himoya uchun yana 10 tagacha birlik joylash mumkin, ammo ular o'q otish kuchini oshirmaydi."
+},
+{
+"i": 1565,
+"uz": "Devorbuzarlar va Otliq qilichbozlar unga bas keladi."
+},
+{
+"i": 1566,
+"uz": "Xan, Makedonlar, Ptolemeylar va Salavkiylarda mavjud."
+},
+{
+"i": 1567,
+"uz": "TEKISLASH"
+},
+{
+"i": 1568,
+"uz": "Binolarni joylashtirayotganda tekislash tezkor tugmasini bosib turib, ularni bir tekisda quring."
+},
+{
+"i": 1569,
+"uz": "Kelgusi qurilishlar uchun joyni tejaydi va bosqin qilayotgan dushmanning yo'lini to'sishda asqatadi."
+},
+{
+"i": 1570,
+"uz": "SPARTIATLAR"
+},
+{
+"i": 1571,
+"uz": "Spartaliklarda mavjud bo'lgan Saralangan piyoda nayzachilar."
+},
+{
+"i": 1572,
+"uz": "O'yindagi eng kuchli birliklardan biri."
+},
+{
+"i": 1573,
+"uz": "Ulardan dushman Otliqlarini qirish uchun yoki oddiy Piyodalaringizni qo'llab-quvvatlovchi zarbdor kuch sifatida foydalaning."
+},
+{
+"i": 1574,
+"uz": "NAYZACHILAR"
+},
+{
+"i": 1575,
+"uz": "O'yindagi har bir sivilizatsiyada mavjud bo'lgan asosiy yaqin jang Piyodalari."
+},
+{
+"i": 1576,
+"uz": "Hujum bonusi olish uchun Otliqlarga qarshi ishlating."
+},
+{
+"i": 1577,
+"uz": "Yaqin jangdagi yaxshigina chopuvchi zarari ularni oldingi saf uchun qulay qiladi."
+},
+{
+"i": 1578,
+"uz": "Uzoqdan otuvchi birliklar va Qilichbozlar ularga bas keladi, shuning uchun Nayzachilaringizni o'zingiz ham shunday birliklar yoki Otliqlar bilan qo'llab-quvvatlang."
+},
+{
+"i": 1579,
+"uz": "XUSHMUOMALA BO'LING"
+},
+{
+"i": 1580,
+"uz": "Internetda ham boshqalarga hayotdagidek muomala qiling. Hamdardlik qo'pol xulq-atvorning oldini oladi va mehmondo'st jamoa yaratishga yordam beradi."
+},
+{
+"i": 1581,
+"uz": "OMBOR"
+},
+{
+"i": 1582,
+"uz": "Oziq-ovqatdan boshqa resurslar (yog'och, tosh va metall) uchun arzon topshirish joyi."
+},
+{
+"i": 1583,
+"uz": "Ishchilaringizning yig'ish tezligini oshirish uchun texnologiyalarni tadqiq qiling."
+},
+{
+"i": 1584,
+"uz": "SINTAGMA"
+},
+{
+"i": 1585,
+"uz": "Makedon Uzun nayzachilari tuzadigan noyob tarixiy saf."
+},
+{
+"i": 1586,
+"uz": "Jangchilarni zich qatorlar va chuqur ustunlarga tizadi; oldinga cho'zilgan uzun nayzalar devori peshonadan hujum qilishga jur'at etgan har qanday nodon dushman askarini teshib tashlaydi."
+},
+{
+"i": 1587,
+"uz": "Qurshovga tushib qolmasligi uchun ularni chaqqonroq birliklar bilan qo'llab-quvvatlang."
+},
+{
+"i": 1588,
+"uz": "IBODATXONA"
+},
+{
+"i": 1589,
+"uz": "Barcha sivilizatsiyalarda mavjud bo'lgan Shaharcha bosqichi binosi."
+},
+{
+"i": 1590,
+"uz": "Jang maydonida askarlaringizni davolaydigan Tabiblarni tayyorlaydi."
+},
+{
+"i": 1591,
+"uz": "Davolashga oid bir qator foydali texnologiyalarni taklif etadi."
+},
+{
+"i": 1592,
+"uz": "Uning aurasi yaqin atrofdagi birliklarni davolaydi."
+},
+{
+"i": 1593,
+"uz": "Yanada tezroq davolash uchun yarador birliklarni ichiga joylang."
+},
+{
+"i": 1594,
+"uz": "HUDUD YEMIRILISHI"
+},
+{
+"i": 1595,
+"uz": "Ittifoqchi hudud markazidan (odatda Fuqarolik markazidan) juda uzoqda joylashgan binolar egallash ballarini asta-sekin yo'qotadi."
+},
+{
+"i": 1596,
+"uz": "Binoga bir nechta birlik joylab, yemirilishni sekinlashtiring yoki ortga qaytaring."
+},
+{
+"i": 1597,
+"uz": "Yemirilish tugagach, bino eng yaqin hudud markazi egasi bo'lgan o'yinchiga yoki Tabiatga o'tadi."
+},
+{
+"i": 1598,
+"uz": "HUDUDNI KENGAYTIRISH"
+},
+{
+"i": 1599,
+"uz": "Sal narida qolgan resurslarga yetib olish uchun hududingiz chetida bino quring."
+},
+{
+"i": 1600,
+"uz": "Ammo ehtiyot bo'ling: Fuqarolik markazingizdan uzoqroqdagi binolarni himoya qilish qiyinroq."
+},
+{
+"i": 1601,
+"uz": "TEATR"
+},
+{
+"i": 1602,
+"uz": "Ellin sivilizatsiyalarining maxsus binosi; u sizning nazoratingizda ekan, hududingizni kengaytiradi."
+},
+{
+"i": 1603,
+"uz": "SHAHAR QO'NG'IROG'I"
+},
+{
+"i": 1604,
+"uz": "Hujumga uchraganingizda oltin qo'ng'iroq bilan Tinch aholiga binolarga yashirinishni buyuring."
+},
+{
+"i": 1605,
+"uz": "Kumush qo'ng'iroq bilan birliklarga ishga qaytishni buyuring."
+},
+{
+"i": 1606,
+"uz": "Qo'ng'iroq Fuqarolik markazlarida va Topshirish joylarida mavjud."
+},
+{
+"i": 1607,
+"uz": "SAVDO"
+},
+{
+"i": 1608,
+"uz": "Quruqlikdagi savdo uchun Bozorda Savdogarlarni, dengiz savdosi uchun Bandargohda Savdo kemalarini tayyorlang."
+},
+{
+"i": 1609,
+"uz": "Savdogar yoki Savdo kemasini tanlab, ikkita savdo nuqtasi (Bandargoh yoki Bozor) ustida o'ng tugmani bosish orqali savdo yo'lini yarating. Masofa qancha uzoq bo'lsa, foyda shuncha ko'p!"
+},
+{
+"i": 1610,
+"uz": "Har bir resurs turidan qancha olishni belgilash uchun o'ng yuqori burchakdagi menyu yonida joylashgan “Ayirboshlash va savdo” oynasini oching."
+},
+{
+"i": 1611,
+"uz": "XAZINALAR"
+},
+{
+"i": 1612,
+"uz": "Yig'ib olinadigan sandiqlar, quruqlikda ochiq yotgan resurslar va dengizdagi cho'kkan kemalar."
+},
+{
+"i": 1613,
+"uz": "Bir zumda resurs beradi, shuning uchun xaritani o'rganayotganda ularga ko'z-quloq bo'lib yuring."
+},
+{
+"i": 1614,
+"uz": "O'LPONLAR"
+},
+{
+"i": 1615,
+"uz": "Ko'p kishilik o'yinlarda ittifoqchilarga resurs o'lpon qilish uchun diplomatiya panelidan (Ctrl-H) foydalaning."
+},
+{
+"i": 1616,
+"uz": "Standart holda 100 birlikdan yuboriladi. Shift bosib turilsa, 500 birlikdan yuboriladi."
+},
+{
+"i": 1617,
+"uz": "RUXSAT ETILMAGAN DASTURLAR"
+},
+{
+"i": 1618,
+"uz": "Ko'p kishilik o'yinlarda botlar, buzib kirish vositalari yoki ruxsat etilmagan dasturlardan foydalanmang. Bunday vositalar bloklanish yoki boshqa jazolarga olib kelishi mumkin."
+},
+{
+"i": 1619,
+"uz": "JANGOVAR FILLAR"
+},
+{
+"i": 1620,
+"uz": "Karfagenliklar, Kushitlar, Mauriyalar, Forslar, Ptolemeylar va Salavkiylarda mavjud."
+},
+{
+"i": 1621,
+"uz": "Afrika va Hindistondan keltirilgan, urushga o'rgatilgan ulkan hayvonlar."
+},
+{
+"i": 1622,
+"uz": "Oziq-ovqat va metall ko'p ketadi, ammo juda qudratli."
+},
+{
+"i": 1623,
+"uz": "Alohida birliklarga hujum qiladi, ammo yon-atrofdagilarga ham zarar yetkazadi. Ulardan zich saflarni parchalash uchun foydalaning."
+},
+{
+"i": 1624,
+"uz": "KITLAR"
+},
+{
+"i": 1625,
+"uz": "2000 oziq-ovqat beradigan okean resursi."
+},
+{
+"i": 1626,
+"uz": "Kit o'ldirilgach, uni Baliqchi qayiqlari yig'ib oladi."
+},
+{
+"i": 1627,
+"uz": "O'yin okeanlarida suzib yuradi va hujum qilinsa qochadi."
+},
+{
+"i": 1628,
+"uz": "MO'JIZA"
+},
+{
+"i": 1629,
+"uz": "O'yin oxirida quriladigan, barcha sivilizatsiyalarda mavjud bo'lgan qudratli va qimmat bino."
+},
+{
+"i": 1630,
+"uz": "O'sha madaniyat qadimda qurgan haqiqiy mahobatli inshootni aks ettiradi."
+},
+{
+"i": 1631,
+"uz": "“Shonli kengayish” texnologiyasini beradi; u eng yuqori aholi chegarangizni 20 foizga oshiradi."
+},
+{
+"i": 1632,
+"uz": "O'yinni sozlashda “Mo'jiza” g'alaba shartini yoqing va kim uni birinchi bo'lib qurishi (hamda ma'lum vaqt nazoratida ushlab turishi) uchun bellashing!"
+},
+{
+"i": 1633,
+"uz": "%(hotkey)s: Shablon ko'ruvchini yopish"
+},
+{
+"i": 1634,
+"uz": "Ma'lumot"
+},
+{
+"i": 1635,
+"uz": "Bu takror ko'rish uchun modlarning boshqa ketma-ketligi kerak:"
+},
+{
+"i": 1636,
+"uz": "Bu takror ko'rish o'yinning sizdagi versiyasiga mos emas!"
+},
+{
+"i": 1637,
+"uz": "Sizdagi versiya: %(version)s, %(compatibleVersion)s versiyasigacha mos keladi"
+},
+{
+"i": 1638,
+"uz": "Takror ko'rish versiyasi: %(version)s"
+},
+{
+"i": 1639,
+"uz": "Mos kelmaydigan takror ko'rish"
+},
+{
+"i": 1640,
+"uz": "Yakuniy ma'lumotlar mavjud emas."
+},
+{
+"i": 1641,
+"uz": "Haqiqatan ham bu takror ko'rishni butunlay o'chirib tashlamoqchimisiz?"
+},
+{
+"i": 1642,
+"uz": "Takror ko'rishni o'chirish"
+},
+{
+"i": 1643,
+"uz": "Istalgan"
+},
+{
+"i": 1644,
+"uz": "Istalgan"
+},
+{
+"i": 1645,
+"uz": "Istalgan"
+},
+{
+"i": 1646,
+"uz": "Istalgan"
+},
+{
+"i": 1647,
+"uz": "Istalgan"
+},
+{
+"i": 1648,
+"uz": "< %(max)s daq"
+},
+{
+"i": 1649,
+"uz": "> %(min)s daq"
+},
+{
+"i": 1650,
+"uz": "%(min)s - %(max)s daq"
+},
+{
+"i": 1651,
+"uz": "Istalgan"
+},
+{
+"i": 1652,
+"uz": "Yakka o'yin"
+},
+{
+"i": 1653,
+"uz": "Ko'p kishilik o'yin"
+},
+{
+"i": 1654,
+"uz": "Yurishlar"
+},
+{
+"i": 1655,
+"uz": "Istalgan g'alaba sharti"
+},
+{
+"i": 1656,
+"uz": "Reytingli va reytingsiz o'yinlar"
+},
+{
+"i": 1657,
+"uz": "Reytingli o'yinlar"
+},
+{
+"i": 1658,
+"uz": "Reytingsiz o'yinlar"
+},
+{
+"i": 1659,
+"uz": "Bir yoki bir nechta o'yinchi nomini to'liq yoki qisman yozib, takror ko'rishlarni saralang."
+},
+{
+"i": 1660,
+"uz": "Tanlangan takror ko'rishni %(hotkey)s tugmasi bilan o'chiring."
+},
+{
+"i": 1661,
+"uz": "O'yinchilar: %(numberOfPlayers)s"
+},
+{
+"i": 1662,
+"uz": "yyyy-MM-dd HH:mm"
+},
+{
+"i": 1663,
+"uz": "yyyy-MM"
+},
+{
+"i": 1664,
+"uz": "O'yinlarni takror ko'rish"
+},
+{
+"i": 1665,
+"uz": "O'yinchini qidirish"
+},
+{
+"i": 1666,
+"uz": "O'yinchilar"
+},
+{
+"i": 1667,
+"uz": "O'lcham"
+},
+{
+"i": 1668,
+"uz": "Aholi"
+},
+{
+"i": 1669,
+"uz": "Davomiyligi"
+},
+{
+"i": 1670,
+"uz": "Hozir tanlangan takror ko'rish faylining joylashuvi."
+}
+]

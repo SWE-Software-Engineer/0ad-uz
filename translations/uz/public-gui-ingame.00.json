@@ -1,0 +1,1566 @@
+[
+{
+"i": 0,
+"uz": "Bu maxfiy kod uchun sonli parametr kerak."
+},
+{
+"i": 1,
+"uz": "O'yin tezligini tanlang"
+},
+{
+"i": 2,
+"uz": "Bu menyuni ochish/yopish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 3,
+"uz": "Chat"
+},
+{
+"i": 4,
+"uz": "Saqlash"
+},
+{
+"i": 5,
+"uz": "Yakuniy hisobot"
+},
+{
+"i": 6,
+"uz": "Yakuniy hisobot oynasini ochish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 7,
+"uz": "Lobbi"
+},
+{
+"i": 8,
+"uz": "O'yindan chiqmasdan ko'p kishilik o'yin lobbisi sahifasini ochish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 9,
+"uz": "Sozlamalar"
+},
+{
+"i": 10,
+"uz": "Tezkor tugmalar"
+},
+{
+"i": 11,
+"uz": "Davom ettirish"
+},
+{
+"i": 12,
+"uz": "To'xtatib turish"
+},
+{
+"i": 13,
+"uz": "O'yinni to'xtatib turish yoki davom ettirish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 14,
+"uz": "Taslim bo'lish"
+},
+{
+"i": 15,
+"uz": "Chiqish"
+},
+{
+"i": 16,
+"uz": "Jonli efirdan kechikish: %(delay)ss"
+},
+{
+"i": 17,
+"uz": "Serverga ulanish tasdiqlandi."
+},
+{
+"i": 18,
+"uz": "Serverga ulandi."
+},
+{
+"i": 19,
+"uz": "Server bilan aloqa uzildi."
+},
+{
+"i": 20,
+"uz": "O'yinchilarning ulanishi kutilmoqda:"
+},
+{
+"i": 21,
+"uz": "O'yin boshqa o'yinchilar bilan sinxronlanmoqda…"
+},
+{
+"i": 22,
+"uz": ", "
+},
+{
+"i": 23,
+"uz": "%(time)s (%(speed)sx)"
+},
+{
+"i": 24,
+"uz": ", "
+},
+{
+"i": 25,
+"uz": "%(players)s to'xtatib turibdi"
+},
+{
+"i": 26,
+"uz": "O'yin to'xtatib turilibdi"
+},
+{
+"i": 27,
+"uz": "O'yinni davom ettirish uchun bosing"
+},
+{
+"i": 28,
+"uz": "m:ss"
+},
+{
+"i": 29,
+"uz": "Bu band to'xtatib turilibdi."
+},
+{
+"i": 30,
+"uz": "Hamma"
+},
+{
+"i": 31,
+"uz": "Ittifoqchilar"
+},
+{
+"i": 32,
+"uz": "Ittifoqchi"
+},
+{
+"i": 33,
+"uz": "Dushmanlar"
+},
+{
+"i": 34,
+"uz": "Dushman"
+},
+{
+"i": 35,
+"uz": "Kuzatuvchilar"
+},
+{
+"i": 36,
+"uz": "Kuzatuvchi"
+},
+{
+"i": 37,
+"uz": "Shaxsiy"
+},
+{
+"i": 38,
+"uz": "%(time)s %(message)s"
+},
+{
+"i": 39,
+"uz": "\\[%(time)s]"
+},
+{
+"i": 40,
+"uz": "HH:mm"
+},
+{
+"i": 41,
+"uz": "Chat va bildirishnomalar"
+},
+{
+"i": 42,
+"uz": "Chat xabarlari"
+},
+{
+"i": 43,
+"uz": "O'yinchilar chati"
+},
+{
+"i": 44,
+"uz": "Ittifoqchilar chati"
+},
+{
+"i": 45,
+"uz": "Dushmanlar chati"
+},
+{
+"i": 46,
+"uz": "Kuzatuvchilar chati"
+},
+{
+"i": 47,
+"uz": "Shaxsiy chat"
+},
+{
+"i": 48,
+"uz": "O'yin bildirishnomalari"
+},
+{
+"i": 49,
+"uz": "Tarmoq bildirishnomalari"
+},
+{
+"i": 50,
+"uz": "Yuboriladigan xabarni yozing."
+},
+{
+"i": 51,
+"uz": "Umumiy chatni ochish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 52,
+"uz": "Kuzatuvchilar chatini ochish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 53,
+"uz": "Ittifoqchilar chatini ochish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 54,
+"uz": "Avval tanlangan shaxsiy chatni ochish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 55,
+"uz": "%(player)s o'yinga qayta qo'shilmoqda."
+},
+{
+"i": 56,
+"uz": "%(player)s o'yinga qo'shilmoqda."
+},
+{
+"i": 57,
+"uz": "%(player)s o'yindan chiqib ketdi."
+},
+{
+"i": 58,
+"uz": "%(username)s bloklandi"
+},
+{
+"i": 59,
+"uz": "%(username)s chiqarib yuborildi"
+},
+{
+"i": 60,
+"uz": "%(player)s o'yinga qayta qo'shildi."
+},
+{
+"i": 61,
+"uz": "%(player)s o'yinga qo'shildi."
+},
+{
+"i": 62,
+"uz": "<%(user)s>"
+},
+{
+"i": 63,
+"uz": "(%(context)s) %(userTag)s %(message)s"
+},
+{
+"i": 64,
+"uz": "%(userTag)s %(message)s"
+},
+{
+"i": 65,
+"uz": "(%(context)s) * %(user)s %(message)s"
+},
+{
+"i": 66,
+"uz": "* %(user)s %(message)s"
+},
+{
+"i": 67,
+"uz": "%(icon)sChorvangizga %(attacker)s hujum qildi!"
+},
+{
+"i": 68,
+"uz": "%(icon)sSizga %(attacker)s hujum qildi!"
+},
+{
+"i": 69,
+"uz": "Hujumga uchragan birlikni ko'rish uchun bosing."
+},
+{
+"i": 70,
+"uz": "%(player)s %(amountGiven)s berib, %(amountGained)s ayirboshladi."
+},
+{
+"i": 71,
+"uz": "Siz endi %(player)s bilan ittifoqdasiz."
+},
+{
+"i": 72,
+"uz": "Siz endi %(player)s bilan urush holatidasiz."
+},
+{
+"i": 73,
+"uz": "Siz endi %(player)s ga nisbatan betarafsiz."
+},
+{
+"i": 74,
+"uz": "%(player)s endi siz bilan ittifoqda."
+},
+{
+"i": 75,
+"uz": "%(player)s endi siz bilan urush holatida."
+},
+{
+"i": 76,
+"uz": "%(player)s endi sizga nisbatan betaraf."
+},
+{
+"i": 77,
+"uz": "%(player)s endi %(player2)s bilan ittifoqda."
+},
+{
+"i": 78,
+"uz": "%(player)s endi %(player2)s bilan urush holatida."
+},
+{
+"i": 79,
+"uz": "%(player)s endi %(player2)s ga nisbatan betaraf."
+},
+{
+"i": 80,
+"uz": "%(player)s keyingi bosqichga o'tmoqda: %(phaseName)s."
+},
+{
+"i": 81,
+"uz": "%(player)s bosqichga o'tishni bekor qildi: %(phaseName)s."
+},
+{
+"i": 82,
+"uz": "%(player)s yangi bosqichga yetdi: %(phaseName)s."
+},
+{
+"i": 83,
+"uz": ", "
+},
+{
+"i": 84,
+"uz": "%(player)s sizga %(amounts)s yubordi."
+},
+{
+"i": 85,
+"uz": "Siz %(player2)s ga %(amounts)s yubordingiz."
+},
+{
+"i": 86,
+"uz": "%(player)s %(player2)s ga %(amounts)s yubordi."
+},
+{
+"i": 87,
+"uz": "%(icon)s%(player)s signal yubordi."
+},
+{
+"i": 88,
+"uz": "Signal berilgan joyni ko'rish uchun bosing."
+},
+{
+"i": 89,
+"uz": "Filtr:"
+},
+{
+"i": 90,
+"uz": "Chat tarixini saralash."
+},
+{
+"i": 91,
+"uz": "Kimga:"
+},
+{
+"i": 92,
+"uz": "Xabar kimga yuborilishini tanlang."
+},
+{
+"i": 93,
+"uz": "Matn:"
+},
+{
+"i": 94,
+"uz": "Bekor qilish"
+},
+{
+"i": 95,
+"uz": "Tarix"
+},
+{
+"i": 96,
+"uz": "Yuborish"
+},
+{
+"i": 97,
+"uz": "Dasturchi paneli ochildi."
+},
+{
+"i": 98,
+"uz": "Dasturchi paneli yopildi."
+},
+{
+"i": 99,
+"uz": "Barcha birliklarni boshqarish"
+},
+{
+"i": 100,
+"uz": "Nuqtai nazarni o'zgartirish"
+},
+{
+"i": 101,
+"uz": "Tanlov holatini ko'rsatish"
+},
+{
+"i": 102,
+"uz": "Yo'l topish qatlami"
+},
+{
+"i": 103,
+"uz": "Ierarxik yo'l topish qatlami"
+},
+{
+"i": 104,
+"uz": "To'siqlar qatlami"
+},
+{
+"i": 105,
+"uz": "Birliklar harakati qatlami"
+},
+{
+"i": 106,
+"uz": "Masofa qatlami"
+},
+{
+"i": 107,
+"uz": "Chegaralovchi quti qatlami"
+},
+{
+"i": 108,
+"uz": "Kamerani cheklash"
+},
+{
+"i": 109,
+"uz": "Xaritani ochish"
+},
+{
+"i": 110,
+"uz": "Vaqtni tezlatishni yoqish"
+},
+{
+"i": 111,
+"uz": "Qayta qo'shilish sinovini yoqish"
+},
+{
+"i": 112,
+"uz": "Tanlangan birliklar darajasini oshirish"
+},
+{
+"i": 113,
+"uz": "Ko'rinmas obyektlarni chizmaslikni yoqish"
+},
+{
+"i": 114,
+"uz": "Kesish kamerasini qotirish"
+},
+{
+"i": 115,
+"uz": "Kamera ko'rish piramidasini ko'rsatish"
+},
+{
+"i": 116,
+"uz": "Soyalar ko'rish piramidasini ko'rsatish"
+},
+{
+"i": 117,
+"uz": "Tasvirni tekshirish rejimi: o'chiq"
+},
+{
+"i": 118,
+"uz": "Tasvirni tekshirish rejimi: AO"
+},
+{
+"i": 119,
+"uz": "Tasvirni tekshirish rejimi: Alfa"
+},
+{
+"i": 120,
+"uz": "Tasvirni tekshirish rejimi: maxsus"
+},
+{
+"i": 121,
+"uz": "Vaqtni tezlatish rejimi"
+},
+{
+"i": 122,
+"uz": "Eslatma: vaqtni tezlatish rejimi dasturchilar uchun mo'ljallangan va uzoq vaqt ishlatishga yaramaydi. Noto'g'ri ishlatilsa, o'yin xotirasi tugab qolishi yoki o'yin ishdan chiqishi mumkin."
+},
+{
+"i": 123,
+"uz": "Savol"
+},
+{
+"i": 124,
+"uz": "Ha yoki yo'q?"
+},
+{
+"i": 125,
+"uz": "Ism"
+},
+{
+"i": 126,
+"uz": "Sivilizatsiya"
+},
+{
+"i": 127,
+"uz": "Jamoa"
+},
+{
+"i": 128,
+"uz": "Ularniki"
+},
+{
+"i": 129,
+"uz": "I"
+},
+{
+"i": 130,
+"uz": "B"
+},
+{
+"i": 131,
+"uz": "D"
+},
+{
+"i": 132,
+"uz": "O'lpon"
+},
+{
+"i": 133,
+"uz": "Yopish"
+},
+{
+"i": 134,
+"uz": "Sulh tugashiga qolgan vaqt: %(time)s."
+},
+{
+"i": 135,
+"uz": "Diplomatiya ranglarini yoqish/o'chirish"
+},
+{
+"i": 136,
+"uz": "Ittifoqchilaringizdan shu dushmanga hujum qilishni so'rash"
+},
+{
+"i": 137,
+"uz": "Yo'q"
+},
+{
+"i": 138,
+"uz": "Ittifoqchi"
+},
+{
+"i": 139,
+"uz": "Betaraf"
+},
+{
+"i": 140,
+"uz": "Dushman"
+},
+{
+"i": 141,
+"uz": "Shu o'yinchining tasodifiy bir birligini pora bilan sotib olib, cheklangan vaqt davomida u ko'rgan narsalarni ko'rib turish."
+},
+{
+"i": 142,
+"uz": "Pora o'tmasa, quyidagilarni yo'qotasiz:"
+},
+{
+"i": 143,
+"uz": "x"
+},
+{
+"i": 144,
+"uz": "%(playerName)s ga %(resourceAmount)s %(resourceType)s o'lpon berish. %(greaterAmount)s berish uchun Shift bilan bosing."
+},
+{
+"i": 145,
+"uz": "Asosiy masofa: %(range)s metr"
+},
+{
+"i": 146,
+"uz": "O'rtacha qo'shimcha masofa: %(range)s metr"
+},
+{
+"i": 147,
+"uz": "Bu yerga devor qurib bo'lmaydi!"
+},
+{
+"i": 148,
+"uz": "O'chirish"
+},
+{
+"i": 149,
+"uz": "Hozir tanlangan hamma narsa yo'q qilinsinmi?"
+},
+{
+"i": 150,
+"uz": "Yo'q"
+},
+{
+"i": 151,
+"uz": "Ha"
+},
+{
+"i": 152,
+"uz": "%(turn)s-yurishda sinxronlik buzildi."
+},
+{
+"i": 153,
+"uz": "O'yinchilar: %(players)s"
+},
+{
+"i": 154,
+"uz": "Sizdagi o'yin holati xostdagi o'yin holati bilan bir xil."
+},
+{
+"i": 155,
+"uz": "Sizdagi o'yin holati xostdagi o'yin holatidan farq qiladi."
+},
+{
+"i": 156,
+"uz": "Sun'iy intellekt qatnashgan ko'p kishilik o'yinlarga qayta qo'shilish hozircha ishlamaydi!"
+},
+{
+"i": 157,
+"uz": "Barcha o'yinchilar bir xil modlardan foydalanayotganiga ishonch hosil qiling."
+},
+{
+"i": 158,
+"uz": "Buni tuzatishga yordam berish uchun bosh menyuda \"Xato haqida xabar berish\" tugmasini bosing."
+},
+{
+"i": 159,
+"uz": "Takror ko'rish yozuvi %(filepath)s fayliga saqlandi"
+},
+{
+"i": 160,
+"uz": "Joriy holat %(filepath)s fayliga yozilmoqda"
+},
+{
+"i": 161,
+"uz": "Sinxronlik buzildi"
+},
+{
+"i": 162,
+"uz": "Sinxronlik buzilishi"
+},
+{
+"i": 163,
+"uz": "Tasdiqlash"
+},
+{
+"i": 164,
+"uz": "O'yin tugadi, nima qilmoqchisiz?"
+},
+{
+"i": 165,
+"uz": "Qolish"
+},
+{
+"i": 166,
+"uz": "Chiqish va yakuniy hisobotni ko'rish"
+},
+{
+"i": 167,
+"uz": "G'ALABA!"
+},
+{
+"i": 168,
+"uz": "MAG'LUBIYAT!"
+},
+{
+"i": 169,
+"uz": "Chiqishni xohlaysizmi?"
+},
+{
+"i": 170,
+"uz": "Taslim bo'lasizmi yoki tez orada qaytasizmi?"
+},
+{
+"i": 171,
+"uz": "Qaytaman"
+},
+{
+"i": 172,
+"uz": "Taslim bo'laman"
+},
+{
+"i": 173,
+"uz": "Chindan ham chiqmoqchimisiz? Siz chiqsangiz, boshqa barcha o'yinchilarning aloqasi uziladi."
+},
+{
+"i": 174,
+"uz": "Chindan ham chiqmoqchimisiz?"
+},
+{
+"i": 175,
+"uz": "Tasdiqlash"
+},
+{
+"i": 176,
+"uz": "Takror ko'rish tugadi. Nima qilmoqchisiz?"
+},
+{
+"i": 177,
+"uz": "Chindan ham taslim bo'lmoqchimisiz?"
+},
+{
+"i": 178,
+"uz": "Siz g'alaba qozondingiz!"
+},
+{
+"i": 179,
+"uz": "Siz mag'lub bo'ldingiz!"
+},
+{
+"i": 180,
+"uz": "Bu o'quv mashg'ulotidan chiqish uchun bosing."
+},
+{
+"i": 181,
+"uz": "Chiqish"
+},
+{
+"i": 182,
+"uz": "Tayyor bo'lgach bosing."
+},
+{
+"i": 183,
+"uz": "Ko'rsatmalarga amal qiling."
+},
+{
+"i": 184,
+"uz": "Noma'lum o'yinchi"
+},
+{
+"i": 185,
+"uz": "Ittifoqchilaringizga signal yuborish."
+},
+{
+"i": 186,
+"uz": "Boshqa kuzatuvchilarga signal yuborish."
+},
+{
+"i": 187,
+"uz": "Bo'sh turgan ishchini topish\nBo'sh turgan ishchilar soni."
+},
+{
+"i": 188,
+"uz": "%(secondaryName)s — yig'ishtirilgan"
+},
+{
+"i": 189,
+"uz": "Yig'ishtirilgan"
+},
+{
+"i": 190,
+"uz": "\\[OFLAYN] %(player)s"
+},
+{
+"i": 191,
+"uz": "Daraja: %(rank)s"
+},
+{
+"i": 192,
+"uz": "%(hitpoints)s / %(maxHitpoints)s"
+},
+{
+"i": 193,
+"uz": "%(capturePoints)s / %(maxCapturePoints)s"
+},
+{
+"i": 194,
+"uz": "Egallash ochkolari"
+},
+{
+"i": 195,
+"uz": "%(experience)s %(current)s / %(required)s"
+},
+{
+"i": 196,
+"uz": "Tajriba:"
+},
+{
+"i": 197,
+"uz": "%(experience)s %(current)s"
+},
+{
+"i": 198,
+"uz": "∞"
+},
+{
+"i": 199,
+"uz": "%(amount)s / %(max)s"
+},
+{
+"i": 200,
+"uz": "%(resource)s:"
+},
+{
+"i": 201,
+"uz": "Daromad: %(gain)s"
+},
+{
+"i": 202,
+"uz": "(%(number)s)\n%(time)s"
+},
+{
+"i": 203,
+"uz": "Yig'uvchilar: hozirgi/eng ko'pi"
+},
+{
+"i": 204,
+"uz": "(%(secondaryName)s)"
+},
+{
+"i": 205,
+"uz": "Egallash ochkolari:"
+},
+{
+"i": 206,
+"uz": "%(label)s: %(details)s\n"
+},
+{
+"i": 207,
+"uz": "Ichkaridagilar soni"
+},
+{
+"i": 208,
+"uz": "%(label)s %(details)s\n"
+},
+{
+"i": 209,
+"uz": "Ko'tarib yuribdi:"
+},
+{
+"i": 210,
+"uz": "%(type)s %(amount)s"
+},
+{
+"i": 211,
+"uz": "%(label)s %(details)s"
+},
+{
+"i": 212,
+"uz": "O'lja:"
+},
+{
+"i": 213,
+"uz": "%(gain)s (%(player)s)"
+},
+{
+"i": 214,
+"uz": "+"
+},
+{
+"i": 215,
+"uz": ", "
+},
+{
+"i": 216,
+"uz": "Bong urish!"
+},
+{
+"i": 217,
+"uz": "Yaqin atrofdagi tinch aholini panohga chaqirish."
+},
+{
+"i": 218,
+"uz": "Yaqin atrofdagi savdogarlarni panohga chaqirish."
+},
+{
+"i": 219,
+"uz": "Yaqin atrofdagi himoyasiz birliklarni panohga chaqirish."
+},
+{
+"i": 220,
+"uz": "Xavf tugaganini e'lon qilish."
+},
+{
+"i": 221,
+"uz": "Yaqin atrofdagi tinch aholini tashqariga chiqarish."
+},
+{
+"i": 222,
+"uz": "Yaqin atrofdagi savdogarlarni tashqariga chiqarish."
+},
+{
+"i": 223,
+"uz": "Yaqin atrofdagi himoyasiz birliklarni tashqariga chiqarish."
+},
+{
+"i": 224,
+"uz": "Standart saf o'chirilgan."
+},
+{
+"i": 225,
+"uz": "Standart saf imkoniyatini o'chirish uchun o'ng tugmani bosing."
+},
+{
+"i": 226,
+"uz": "Bu standart saf, u yurish buyruqlarida qo'llanadi."
+},
+{
+"i": 227,
+"uz": "Buni standart saf qilib belgilash uchun o'ng tugmani bosing."
+},
+{
+"i": 228,
+"uz": "Tashqariga chiqarish: %(name)s"
+},
+{
+"i": 229,
+"uz": "Bittasini chiqarish uchun bir marta bosing. Shu turdagi hammasini chiqarish uchun Shift bilan bosing."
+},
+{
+"i": 230,
+"uz": "O'yinchi: %(playername)s"
+},
+{
+"i": 231,
+"uz": "Darvozani qulflash"
+},
+{
+"i": 232,
+"uz": "Darvozani ochish"
+},
+{
+"i": 233,
+"uz": "Yig'ishtirish"
+},
+{
+"i": 234,
+"uz": "O'rnatish"
+},
+{
+"i": 235,
+"uz": "Yig'ishtirishni bekor qilish"
+},
+{
+"i": 236,
+"uz": "O'rnatishni bekor qilish"
+},
+{
+"i": 237,
+"uz": "Avtonavbat buni keyinroq tayyorlashga urinadi."
+},
+{
+"i": 238,
+"uz": "Aholi sig'imi yetarli emas:"
+},
+{
+"i": 239,
+"uz": "%(population)s %(neededSlots)s"
+},
+{
+"i": 240,
+"uz": "%(class)s toifasidagi %(number)s ta obyekt"
+},
+{
+"i": 241,
+"uz": "Qoldi: %(entityCounts)s"
+},
+{
+"i": 242,
+"uz": ", "
+},
+{
+"i": 243,
+"uz": "Takomillashtirish paytida tadqiq qilib bo'lmaydi."
+},
+{
+"i": 244,
+"uz": "Takomillashtirish paytida tayyorlab bo'lmaydi."
+},
+{
+"i": 245,
+"uz": "Quyidagiga takomillashtirish: %(primaryName)s (%(secondaryName)s). %(tooltip)s"
+},
+{
+"i": 246,
+"uz": "Quyidagiga takomillashtirish: %(primaryName)s (%(secondaryName)s)."
+},
+{
+"i": 247,
+"uz": "Quyidagiga takomillashtirish: %(primaryName)s. %(tooltip)s"
+},
+{
+"i": 248,
+"uz": "Quyidagiga takomillashtirish: %(primaryName)s."
+},
+{
+"i": 249,
+"uz": "Takomillashtirishni bekor qilish"
+},
+{
+"i": 250,
+"uz": "Obyekt tayyorlash, tadqiq qilish yoki takomillashtirish bilan band bo'lsa, uni takomillashtirib bo'lmaydi."
+},
+{
+"i": 251,
+"uz": "Yovuz"
+},
+{
+"i": 252,
+"uz": "Tajovuzkor"
+},
+{
+"i": 253,
+"uz": "Mudofaa"
+},
+{
+"i": 254,
+"uz": "Sust"
+},
+{
+"i": 255,
+"uz": "Joyida turish"
+},
+{
+"i": 256,
+"uz": "Yaqin atrofdagi raqiblarga hujum qilish, avvalo hujum qilganlarni nishonga olish va ko'rinib turguncha quvish"
+},
+{
+"i": 257,
+"uz": "Yaqin atrofdagi raqiblarga hujum qilish"
+},
+{
+"i": 258,
+"uz": "Yaqin atrofdagi raqiblarga hujum qilish, biroz quvib, avvalgi joyiga qaytish"
+},
+{
+"i": 259,
+"uz": "Hujumga uchrasa, qochish"
+},
+{
+"i": 260,
+"uz": "O'q yetadigan masofadagi raqiblarga hujum qilish, lekin joyidan qimirlamaslik"
+},
+{
+"i": 261,
+"uz": "Hozirgi soni: %(count)s, chegara: %(limit)s."
+},
+{
+"i": 262,
+"uz": "%(changer)s chegarani %(change)s ga oshiradi."
+},
+{
+"i": 263,
+"uz": "%(changer)s chegarani %(change)s ga kamaytiradi."
+},
+{
+"i": 264,
+"uz": "Faqat bir marta qurish mumkin."
+},
+{
+"i": 265,
+"uz": "Faqat %(limit)s marta qurish mumkin edi."
+},
+{
+"i": 266,
+"uz": "Yana %(count)s marta qurish mumkin."
+},
+{
+"i": 267,
+"uz": "Faqat %(limit)s marta tayyorlash mumkin edi."
+},
+{
+"i": 268,
+"uz": "Faqat bir marta tayyorlash mumkin."
+},
+{
+"i": 269,
+"uz": "Yana %(count)s marta tayyorlash mumkin."
+},
+{
+"i": 270,
+"uz": "Faqat %(limit)s marta yaratish mumkin edi."
+},
+{
+"i": 271,
+"uz": "Faqat bir marta yaratish mumkin."
+},
+{
+"i": 272,
+"uz": "Yana %(count)s marta yaratish mumkin."
+},
+{
+"i": 273,
+"uz": "%(buildings)s*%(batchSize)s"
+},
+{
+"i": 274,
+"uz": "%(number)s ta tayyorlash uchun: %(action)s (%(fullBatch)s + %(remainderBatch)s)."
+},
+{
+"i": 275,
+"uz": "%(number)s ta tayyorlash uchun: %(action)s (%(fullBatch)s)."
+},
+{
+"i": 276,
+"uz": "%(number)s ta tayyorlash uchun: %(action)s."
+},
+{
+"i": 277,
+"uz": "Shift bilan bosing"
+},
+{
+"i": 278,
+"uz": "Sog'liq"
+},
+{
+"i": 279,
+"uz": "Egallash ochkolari"
+},
+{
+"i": 280,
+"uz": "Hujum va chidamlilik"
+},
+{
+"i": 281,
+"uz": "Tajriba"
+},
+{
+"i": 282,
+"uz": "Daraja"
+},
+{
+"i": 283,
+"uz": "Ishlab chiqarish navbati"
+},
+{
+"i": 284,
+"uz": "Guruhdagi birliklarni tanlash uchun bir marta, ularni ekranda ko'rish uchun ikki marta bosing, guruhni tarqatib yuborish uchun esa o'ng tugmani bosing."
+},
+{
+"i": 285,
+"uz": "XXVIII nashr: Boiorix"
+},
+{
+"i": 286,
+"uz": "%(civ)s\n%(hotkey_civinfo)s: Sivilizatsiya haqida umumiy ma'lumot\n%(hotkey_structree)s: Binolar daraxti\nBosilganda oxirgi ochilgan ko'rinish qayta ochiladi."
+},
+{
+"i": 287,
+"uz": "%(order)s: tartibni o'zgartirish uchun %(hotkey)s."
+},
+{
+"i": 288,
+"uz": "Tartibsiz"
+},
+{
+"i": 289,
+"uz": "Kamayish bo'yicha"
+},
+{
+"i": 290,
+"uz": "O'sish bo'yicha"
+},
+{
+"i": 291,
+"uz": "%(playername)s: %(statValue)s"
+},
+{
+"i": 292,
+"uz": "%(popCount)s/%(popLimit)s (%(popMax)s)"
+},
+{
+"i": 293,
+"uz": "Aholi: hozirgi/chegara (eng ko'pi)"
+},
+{
+"i": 294,
+"uz": "O'yinchini kuzatib borish"
+},
+{
+"i": 295,
+"uz": "Diplomatiya"
+},
+{
+"i": 296,
+"uz": "O'yin tezligi"
+},
+{
+"i": 297,
+"uz": "O'yin sozlamalari"
+},
+{
+"i": 298,
+"uz": "Menyu"
+},
+{
+"i": 299,
+"uz": "Kuzatuvchi"
+},
+{
+"i": 300,
+"uz": "Kimni kuzatishni tanlang"
+},
+{
+"i": 301,
+"uz": "Kuzatuvchi rejimi"
+},
+{
+"i": 302,
+"uz": "Sotib olish: %(resource)s"
+},
+{
+"i": 303,
+"uz": "Sotish: %(resource)s"
+},
+{
+"i": 304,
+"uz": "+%(amount)s"
+},
+{
+"i": 305,
+"uz": "-%(amount)s"
+},
+{
+"i": 306,
+"uz": "Ayirboshlash"
+},
+{
+"i": 307,
+"uz": "Sotish:"
+},
+{
+"i": 308,
+"uz": "Sotib olish:"
+},
+{
+"i": 309,
+"uz": "Bozor yo'q"
+},
+{
+"i": 310,
+"uz": "%(amount)s%%"
+},
+{
+"i": 311,
+"uz": "O'zgartirmoqchi bo'lgan mol turini ustiga bosib tanlang, so'ng boshqa turlarning strelkalari yordamida ularning ulushini o'zgartiring. Biror mol turini tanlayotganda %(hotkey)s tugmasini bossangiz, uning ulushi birdaniga 100%% bo'ladi."
+},
+{
+"i": 312,
+"uz": "Avval yuqori qatordan sotmoqchi bo'lgan resursingizni tanlang. Pastki tugmalar har bosilganda yuqoridagi resursdan %(quantity)s sotilib, evaziga pastdagi resursdan ko'rsatilgan miqdorda olinadi. Savdo miqdorini vaqtincha %(multiplier)s baravar oshirish uchun %(hotkey)s tugmasini bosib turing."
+},
+{
+"i": 313,
+"uz": "Savdo"
+},
+{
+"i": 314,
+"uz": "Resurslar:"
+},
+{
+"i": 315,
+"uz": "%(numberTrading)s ta quruqlik savdogari savdo qilmoqda"
+},
+{
+"i": 316,
+"uz": "%(numberOfLandTraders)s tasi bo'sh turibdi"
+},
+{
+"i": 317,
+"uz": "%(numberOfLandTraders)s ta quruqlik savdogari bo'sh turibdi"
+},
+{
+"i": 318,
+"uz": "%(numberGarrisoned)s tasi savdo qilayotgan savdo kemasi ichida"
+},
+{
+"i": 319,
+"uz": "%(numberGarrisoned)s ta quruqlik savdogari savdo qilayotgan savdo kemasi ichida"
+},
+{
+"i": 320,
+"uz": "%(openingTradingString)s, %(garrisonedString)s."
+},
+{
+"i": 321,
+"uz": "%(openingTradingString)s, %(garrisonedString)s, %(inactiveString)s."
+},
+{
+"i": 322,
+"uz": "%(openingTradingString)s."
+},
+{
+"i": 323,
+"uz": "%(openingTradingString)s, %(inactiveString)s."
+},
+{
+"i": 324,
+"uz": "%(openingGarrisonedString)s."
+},
+{
+"i": 325,
+"uz": "%(openingGarrisonedString)s, %(inactiveString)s."
+},
+{
+"i": 326,
+"uz": "%(inactiveString)s."
+},
+{
+"i": 327,
+"uz": "Quruqlik savdogarlari yo'q."
+},
+{
+"i": 328,
+"uz": "%(numberTrading)s ta savdo kemasi savdo qilmoqda"
+},
+{
+"i": 329,
+"uz": "%(numberOfShipTraders)s tasi bo'sh turibdi"
+},
+{
+"i": 330,
+"uz": "%(numberOfShipTraders)s ta savdo kemasi bo'sh turibdi"
+},
+{
+"i": 331,
+"uz": "Savdo kemalari yo'q."
+},
+{
+"i": 332,
+"uz": "Tayyor"
+},
+{
+"i": 333,
+"uz": "Bu savdo yo'lining boshlang'ich bozori.\nSavdo yo'lini bekor qilish uchun o'ng tugmani bosing."
+},
+{
+"i": 334,
+"uz": "Boshlang'ich savdo bozori."
+},
+{
+"i": 335,
+"uz": "Manzil savdo bozori."
+},
+{
+"i": 336,
+"uz": "Boshlang'ich savdo bozori qilib belgilash uchun o'ng tugmani bosing"
+},
+{
+"i": 337,
+"uz": "Bu bozor boshlang'ich bozorga juda yaqin."
+},
+{
+"i": 338,
+"uz": "Manzil savdo bozori qilib belgilash uchun o'ng tugmani bosing."
+},
+{
+"i": 339,
+"uz": "Otish nuqtalari: %(occupied)s/%(capacity)s"
+},
+{
+"i": 340,
+"uz": "Ichkaridagilar: %(garrisoned)s/%(capacity)s"
+},
+{
+"i": 341,
+"uz": "Yangi savdogarlar uchun standart yo'l belgilash uchun o'ng tugmani bosing."
+},
+{
+"i": 342,
+"uz": "Kutilayotgan daromad: %(gain)s"
+},
+{
+"i": 343,
+"uz": "Bu obyektlarni boshqarib bo'lmaydi."
+},
+{
+"i": 344,
+"uz": "Hammasini chiqarish"
+},
+{
+"i": 345,
+"uz": "Barcha birliklarga tanlangan obyektlardan chiqishni buyurish."
+},
+{
+"i": 346,
+"uz": "Otish nuqtalarini bo'shatish"
+},
+{
+"i": 347,
+"uz": "Barcha birliklarga tanlangan otish nuqtalarini tark etishni buyurish."
+},
+{
+"i": 348,
+"uz": "O'zini yo'q qilish"
+},
+{
+"i": 349,
+"uz": "Tanlangan obyektlarni yo'q qilish."
+},
+{
+"i": 350,
+"uz": "Tasdiqlash oynasi chiqmasligi uchun %(hotkey)s tugmasidan foydalaning."
+},
+{
+"i": 351,
+"uz": "To'xtatish"
+},
+{
+"i": 352,
+"uz": "Tanlangan birliklarning joriy buyruqlarini bekor qilish."
+},
+{
+"i": 353,
+"uz": "Hujum"
+},
+{
+"i": 354,
+"uz": "Tanlangan birliklarni, resurslarini topshirgach, ko'rsatilgan joyga hujum qilib yurishga yuborish."
+},
+{
+"i": 355,
+"uz": "Ichkariga joylash"
+},
+{
+"i": 356,
+"uz": "Tanlangan birliklarga bino yoki boshqa birlik ichiga joylashishni buyurish."
+},
+{
+"i": 357,
+"uz": "Otish nuqtasini egallash"
+},
+{
+"i": 358,
+"uz": "Tanlangan birliklarga otish nuqtasini egallashni buyurish."
+},
+{
+"i": 359,
+"uz": "Chiqarish"
+},
+{
+"i": 360,
+"uz": "Tanlangan birliklarga otish nuqtalarini tark etishni buyurish."
+},
+{
+"i": 361,
+"uz": "Ta'mirlash"
+},
+{
+"i": 362,
+"uz": "Tanlangan birliklarga bino, kema yoki qamal qurolini ta'mirlashni buyurish."
+},
+{
+"i": 363,
+"uz": "Yig'ilish nuqtasini ko'rsatish"
+},
+{
+"i": 364,
+"uz": "Ko'rinishni tanlangan yig'ilish nuqtasiga markazlash."
+},
+{
+"i": 365,
+"uz": "Ishga qaytish"
+},
+{
+"i": 366,
+"uz": "Tanlangan birliklarga ishini davom ettirishni buyurish."
+},
+{
+"i": 367,
+"uz": "Qo'riqlash"
+},
+{
+"i": 368,
+"uz": "Tanlangan birliklarga bino yoki birlikni qo'riqlashni buyurish."
+},
+{
+"i": 369,
+"uz": "Qo'riqlashni to'xtatish"
+},
+{
+"i": 370,
+"uz": "Tanlangan birliklarga qo'riqlashni to'xtatishni buyurish."
+},
+{
+"i": 371,
+"uz": "Ayirboshlash va savdo"
+},
+{
+"i": 372,
+"uz": "Resurslar savdosi va ayirboshlashni boshqarish oynasini ochish."
+},
+{
+"i": 373,
+"uz": "Patrul"
+},
+{
+"i": 374,
+"uz": "Bir nuqtaga qayta-qayta borib kelishni va yo'lda uchragan barcha dushmanlarga hujum qilishni buyurish."
+},
+{
+"i": 375,
+"uz": "Topshirish joyini ochish"
+},
+{
+"i": 376,
+"uz": "Ittifoqchilarga bu topshirish joyidan foydalanishga ruxsat berish (hozir yopiq)."
+},
+{
+"i": 377,
+"uz": "Topshirish joyini yopish"
+},
+{
+"i": 378,
+"uz": "Ittifoqchilarga bu topshirish joyidan foydalanishni taqiqlash (hozir ochiq)."
+},
+{
+"i": 379,
+"uz": "Yopiq topshirish joyi"
+},
+{
+"i": 380,
+"uz": "Bu topshirish joyidan foydalanish taqiqlangan."
+},
+{
+"i": 381,
+"uz": "Umumiy topshirish joyi"
+},
+{
+"i": 382,
+"uz": "Ittifoqchilarga bu topshirish joyidan foydalanishga ruxsat berilgan."
+},
+{
+"i": 383,
+"uz": "Sizga bu topshirish joyidan foydalanishga ruxsat berilgan."
+},
+{
+"i": 384,
+"uz": "Avtonavbatni yoqish"
+},
+{
+"i": 385,
+"uz": "Tanlangan binolar uchun ishlab chiqarish avtonavbatini yoqish."
+},
+{
+"i": 386,
+"uz": "Avtonavbatni o'chirish"
+},
+{
+"i": 387,
+"uz": "Tanlangan binolar uchun ishlab chiqarish avtonavbatini o'chirish."
+},
+{
+"i": 388,
+"uz": "Bu jonzotdan resurs yig'ish uchun avval uni o'ldirish kerak"
+},
+{
+"i": 389,
+"uz": "Egallash ochkolarining yarmidan kami sizniki bo'lgani uchun bu obyektni yo'q qila olmaysiz"
+},
+{
+"i": 390,
+"uz": "Bu obyektni o'chirib bo'lmaydi"
+}
+]

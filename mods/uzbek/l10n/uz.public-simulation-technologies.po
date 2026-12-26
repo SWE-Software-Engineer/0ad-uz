@@ -1,0 +1,2277 @@
+# 0 A.D. — o'zbekcha tarjima (Uzbek translation). https://github.com/SWE-Software-Engineer/0ad-uz
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. 0.28.0\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: simulation/data/technologies/agoge.json
+msgid "The Agoge"
+msgstr "Agoge"
+
+#: simulation/data/technologies/agoge.json
+msgid "Agōga"
+msgstr "Agōga"
+
+#: simulation/data/technologies/agoge.json
+msgid "Spartans were housed and trained from a young age to be superlative warriors and to endure any hardship a military life can give them."
+msgstr "Spartaliklar yoshlikdan birga yashab, tengsiz jangchi bo'lish va harbiy hayotning har qanday mashaqqatiga chidash uchun chiniqtirilgan."
+
+#: simulation/data/technologies/agoge.json
+msgid "Champion Hoplites +25% health, but +5% training time."
+msgstr "Saralangan goplitlar: sog'liq +25%, lekin tayyorlash vaqti +5%."
+
+#: simulation/data/technologies/agoge.json simulation/data/technologies/art_of_war.json
+#: simulation/data/technologies/attack_soldiers_will.json
+#: simulation/data/technologies/barracks_batch_training.json
+#: simulation/data/technologies/celtic_auxiliaries.json
+#: simulation/data/technologies/civil_engineering_02.json
+#: simulation/data/technologies/civil_service_02.json
+#: simulation/data/technologies/gather_capacity_carts.json
+#: simulation/data/technologies/gather_farming_chain_pump.json
+#: simulation/data/technologies/gather_farming_fertilizer.json
+#: simulation/data/technologies/gather_lumbering_sharpaxes.json
+#: simulation/data/technologies/gather_mining_silvermining.json
+#: simulation/data/technologies/gather_mining_slaves.json
+#: simulation/data/technologies/grove_of_fetters.json
+#: simulation/data/technologies/heal_range_2.json
+#: simulation/data/technologies/heal_rate_2.json
+#: simulation/data/technologies/health_regen_units.json
+#: simulation/data/technologies/hellenistic_metropolis.json
+#: simulation/data/technologies/immortals.json simulation/data/technologies/long_walls.json
+#: simulation/data/technologies/nisean_horses.json
+#: simulation/data/technologies/ostracism.json
+#: simulation/data/technologies/parade_of_daphne.json
+#: simulation/data/technologies/pharaonic_cult.json
+#: simulation/data/technologies/poison_arrows.json
+#: simulation/data/technologies/poison_blades.json
+#: simulation/data/technologies/pop_house_02.json
+#: simulation/data/technologies/reformed_army_sele.json
+#: simulation/data/technologies/roman_reforms.json
+#: simulation/data/technologies/ship_capture_resistance.json
+#: simulation/data/technologies/siege_attack.json
+#: simulation/data/technologies/siege_bolt_accuracy.json
+#: simulation/data/technologies/siege_cost_time.json
+#: simulation/data/technologies/siege_health.json
+#: simulation/data/technologies/siege_pack_unpack.json
+#: simulation/data/technologies/silk_road.json
+#: simulation/data/technologies/silvershields.json
+#: simulation/data/technologies/soldier_attack_melee_03.json
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+#: simulation/data/technologies/soldier_attack_ranged_03.json
+#: simulation/data/technologies/soldier_resistance_hack_03.json
+#: simulation/data/technologies/soldier_resistance_pierce_03.json
+#: simulation/data/technologies/stable_batch_training.json
+#: simulation/data/technologies/subterranean_aqueducts.json
+#: simulation/data/technologies/tower_health.json
+#: simulation/data/technologies/tower_murderholes.json
+#: simulation/data/technologies/trade_gain_02.json
+#: simulation/data/technologies/traditional_army_sele.json
+#: simulation/data/technologies/unlock_champion_cavalry.json
+#: simulation/data/technologies/unlock_champion_chariots.json
+#: simulation/data/technologies/unlock_champion_infantry.json
+#: simulation/data/technologies/unlock_neodamodes.json
+#: simulation/data/technologies/unlock_spies.json
+#: simulation/data/technologies/warship_arrow_attack.json
+#: simulation/data/technologies/warship_fireship_attack.json
+#: simulation/data/technologies/warship_health.json
+#: simulation/data/technologies/warship_ramming_attack.json
+#: simulation/data/technologies/warship_ranged_attack.json
+#: simulation/data/technologies/warship_siege_attack.json
+#: simulation/data/technologies/wonder_population_cap.json
+msgid "Unlocked in City Phase."
+msgstr "Shahar bosqichida ochiladi."
+
+#: simulation/data/technologies/archer_attack_spread.json
+msgid "Archery Training"
+msgstr "Kamondan otish mashqi"
+
+#: simulation/data/technologies/archer_attack_spread.json
+msgid "Encouraging soldiers to practice archery improves their accuracy."
+msgstr "Askarlarni kamondan otishni mashq qilishga undash ularning nishonga aniq urishini yaxshilaydi."
+
+#: simulation/data/technologies/archer_attack_spread.json
+msgid "Archers −20% ranged attack spread."
+msgstr "Kamonchilar: o'qlarning sochilishi −20%."
+
+#: simulation/data/technologies/archer_attack_spread.json
+#: simulation/data/technologies/architecture_kush.json
+#: simulation/data/technologies/cavalry_health.json
+#: simulation/data/technologies/civil_engineering_01.json
+#: simulation/data/technologies/civil_service_01.json
+#: simulation/data/technologies/cost_healer.json
+#: simulation/data/technologies/crossbow_training.json
+#: simulation/data/technologies/dock_efficiency.json
+#: simulation/data/technologies/garrison_heal.json
+#: simulation/data/technologies/gather_capacity_wheelbarrow.json
+#: simulation/data/technologies/gather_farming_harvester.json
+#: simulation/data/technologies/gather_farming_training.json
+#: simulation/data/technologies/gather_farming_water_weeding.json
+#: simulation/data/technologies/gather_lumbering_strongeraxes.json
+#: simulation/data/technologies/gather_mining_serfs.json
+#: simulation/data/technologies/gather_mining_shaftmining.json
+#: simulation/data/technologies/heal_range.json simulation/data/technologies/heal_rate.json
+#: simulation/data/technologies/hoplite_tradition.json
+#: simulation/data/technologies/iphicratean_reforms.json
+#: simulation/data/technologies/krypteia.json
+#: simulation/data/technologies/pheidian_workshop.json
+#: simulation/data/technologies/pop_house_01.json
+#: simulation/data/technologies/resettlement.json
+#: simulation/data/technologies/roman_roads.json
+#: simulation/data/technologies/serapis_cult.json
+#: simulation/data/technologies/soldier_attack_melee_01.json
+#: simulation/data/technologies/soldier_attack_melee_02.json
+#: simulation/data/technologies/soldier_attack_ranged_01.json
+#: simulation/data/technologies/soldier_attack_ranged_02.json
+#: simulation/data/technologies/soldier_resistance_hack_01.json
+#: simulation/data/technologies/soldier_resistance_hack_02.json
+#: simulation/data/technologies/soldier_resistance_pierce_01.json
+#: simulation/data/technologies/soldier_resistance_pierce_02.json
+#: simulation/data/technologies/tower_crenellations.json
+#: simulation/data/technologies/tower_range.json
+#: simulation/data/technologies/trade_commercial_treaty.json
+#: simulation/data/technologies/trade_gain_01.json
+#: simulation/data/technologies/trader_health.json
+#: simulation/data/technologies/wagon_trains.json
+msgid "Unlocked in Town Phase."
+msgstr "Shaharcha bosqichida ochiladi."
+
+#: simulation/data/technologies/archery_tradition.json
+msgid "Archery Tradition"
+msgstr "Kamonchilik an'anasi"
+
+#: simulation/data/technologies/archery_tradition.json
+msgid "The Indian, Iranian, and Kushite peoples had a tradition of fine archery and a penchant for using massed archers in battle."
+msgstr "Hind, eron va kushit xalqlarida mohir kamonchilik an'anasi bo'lgan, ular jangda ko'p sonli kamonchilarni ishga solishni yaxshi ko'rgan."
+
+#: simulation/data/technologies/archery_tradition.json
+msgid "Archers +10 attack range."
+msgstr "Kamonchilar: otish masofasi +10."
+
+#: simulation/data/technologies/archery_tradition.json
+#: simulation/data/technologies/cavalry_movement_speed.json
+#: simulation/data/technologies/fishing_boat_gather_rate.json
+#: simulation/data/technologies/gather_capacity_basket.json
+#: simulation/data/technologies/gather_farming_fertilizer_ptol.json
+#: simulation/data/technologies/gather_farming_plows.json
+#: simulation/data/technologies/gather_farming_seed_drill.json
+#: simulation/data/technologies/gather_farming_training_ptol.json
+#: simulation/data/technologies/gather_lumbering_ironaxes.json
+#: simulation/data/technologies/health_civilians_01.json
+#: simulation/data/technologies/health_females_01.json
+#: simulation/data/technologies/ship_vision.json
+#: simulation/data/technologies/tower_watch.json
+#: simulation/data/technologies/tyrtean_paeans.json
+msgid "Unlocked in Village Phase."
+msgstr "Qishloq bosqichida ochiladi."
+
+#: simulation/data/technologies/architecture_kush.json
+msgid "Monumental Architecture"
+msgstr "Mahobatli me'morchilik"
+
+#: simulation/data/technologies/architecture_kush.json
+msgid "Civic Structures +20% build time, +20% health, and +20% capture points."
+msgstr "Fuqarolik inshootlari: qurilish vaqti +20%, sog'liq +20% va egallash ballari +20%."
+
+#: simulation/data/technologies/architecture_pers.json
+msgid "Achaemenid Architecture"
+msgstr "Ahamoniylar me'morchiligi"
+
+#: simulation/data/technologies/architecture_pers.json
+msgid "The Persians built the wonderful 1677 mile-long Royal Highway from Sardis to Susa; Darius the Great and Xerxes also built the magnificent Persepolis; Cyrus the Great greatly improved Ecbatana and virtually 'rebuilt' the old Elamite capital of Susa."
+msgstr "Forslar Sardisdan Suzagacha cho'zilgan 1677 mil uzunlikdagi ajoyib Shoh yo'lini qurgan; Buyuk Doro va Kserks muhtasham Persepolni ham bunyod etgan; Buyuk Kir Ekbatanani ancha obod qilgan va Elamning qadimiy poytaxti Suzani deyarli «qaytadan qurgan»."
+
+#: simulation/data/technologies/architecture_pers.json
+msgid "Structures +25% health and capture points, but also +20% build time."
+msgstr "Inshootlar: sog'liq va egallash ballari +25%, lekin qurilish vaqti ham +20%."
+
+#: simulation/data/technologies/arsenal_philon.json
+msgid "Arsenal of Philon"
+msgstr "Filon arsenali"
+
+#: simulation/data/technologies/arsenal_philon.json
+msgid "The arsenal was mainly used as a warehouse for materials and instruments for the equipment of warships."
+msgstr "Bu arsenal asosan harbiy kemalarni jihozlash uchun kerakli materiallar va asbob-uskunalar ombori sifatida ishlatilgan."
+
+#: simulation/data/technologies/arsenal_philon.json
+msgid "Warships +1 health/second self-repair rate."
+msgstr "Harbiy kemalar: o'zini o'zi ta'mirlash tezligi sekundiga +1 sog'liq."
+
+#: simulation/data/technologies/arsenal_philon.json
+#: simulation/data/technologies/equine_transports.json
+#: simulation/data/technologies/juggernauts.json
+msgid "Unlocked in City Phase. Requires “Shipwrights.”"
+msgstr "Shahar bosqichida ochiladi. «Kemasozlar» texnologiyasi kerak."
+
+#: simulation/data/technologies/art_of_war.json
+msgid "Sun Tzu's \"The Art of War\""
+msgstr "Sun Szining \"Urush san'ati\" asari"
+
+#: simulation/data/technologies/art_of_war.json
+msgid "Sūnzǐ Bīngfǎ"
+msgstr "Sūnzǐ Bīngfǎ"
+
+#: simulation/data/technologies/art_of_war.json
+msgid "This famous and most important work of the Seven Military Classics teaches Han commanders everything about planning battles, maintaining armies, and defeating one's enemies."
+msgstr "Yetti harbiy mumtoz asarning eng mashhuri va eng muhimi bo'lgan bu kitob Xan sarkardalariga jangni rejalashtirish, qo'shinni ta'minlash va dushmanni yengish haqida hamma narsani o'rgatadi."
+
+#: simulation/data/technologies/art_of_war.json
+msgid "All Citizen-Soldiers −20% required promotion experience."
+msgstr "Barcha fuqaro-askarlar: unvon oshishi uchun kerakli tajriba −20%."
+
+#: simulation/data/technologies/attack_soldiers_will.json
+msgid "Will to Fight"
+msgstr "Jangovar ruh"
+
+#: simulation/data/technologies/attack_soldiers_will.json
+msgid "The will to fight is crucial to victory. Inspire your troops with higher pay."
+msgstr "Jang qilish irodasi g'alaba uchun hal qiluvchi ahamiyatga ega. Qo'shiningizni yuqoriroq maosh bilan ruhlantiring."
+
+#: simulation/data/technologies/attack_soldiers_will.json
+msgid "Soldiers, Siege Engines, and Ships +25% attack damage."
+msgstr "Askarlar, qamal qurollari va kemalar: zarba kuchi +25%."
+
+#: simulation/data/technologies/attack_soldiers_will.json
+msgid "Dynamis"
+msgstr "Dynamis"
+
+#: simulation/data/technologies/barracks_batch_training.json
+msgid "Decreases training time of infantry if they are trained in batches or companies. Large batches will benefit more than small batches.\nIn mathematical terms: The training time of one batch gets divided by `batchSize^0.1`."
+msgstr "Piyodalar to'da-to'da yoki bo'linma bo'lib tayyorlansa, ularning tayyorlash vaqti qisqaradi. Katta to'dalar kichiklariga qaraganda ko'proq foyda oladi.\nMatematik tilda: bitta to'daning tayyorlash vaqti batchSize^0.1 ga bo'linadi."
+
+#: simulation/data/technologies/barracks_batch_training.json
+msgid "Decreases batch training time of units trained in Barracks."
+msgstr "Kazarmada tayyorlanadigan birliklarni to'da qilib tayyorlash vaqtini qisqartiradi."
+
+#: simulation/data/technologies/barracks_batch_training.json
+#: simulation/data/technologies/stable_batch_training.json
+msgid "Conscription"
+msgstr "Harbiy chaqiruv"
+
+#: simulation/data/technologies/cavalry_health.json
+msgid "Horse Breeding"
+msgstr "Ot zotini yaxshilash"
+
+#: simulation/data/technologies/cavalry_health.json
+msgid "Selectively breed better war horses."
+msgstr "Tanlab chatishtirish yo'li bilan yaxshiroq jangovar otlar yetishtiring."
+
+#: simulation/data/technologies/cavalry_health.json
+msgid "Cavalry +10% health."
+msgstr "Otliqlar: sog'liq +10%."
+
+#: simulation/data/technologies/cavalry_movement_speed.json
+msgid "Horse Racing"
+msgstr "Ot poygasi"
+
+#: simulation/data/technologies/cavalry_movement_speed.json
+msgid "Train your horses to move faster."
+msgstr "Otlaringizni tezroq chopishga o'rgating."
+
+#: simulation/data/technologies/cavalry_movement_speed.json
+msgid "Cavalry +10% walk speed."
+msgstr "Otliqlar: yurish tezligi +10%."
+
+#: simulation/data/technologies/celtic_auxiliaries.json
+msgid "Celtic Auxiliaries"
+msgstr "Kelt yordamchi qo'shinlari"
+
+#: simulation/data/technologies/celtic_auxiliaries.json
+msgid "The Second Punic War, Celtic troops were mainly auxiliaries."
+msgstr "Ikkinchi Puni urushida kelt qo'shinlari asosan yordamchi kuch bo'lgan."
+
+#: simulation/data/technologies/celtic_auxiliaries.json
+msgid "Mercenaries −50% metal cost but +50 food cost."
+msgstr "Yollanma askarlar: metall narxi −50%, lekin oziq-ovqat narxi +50."
+
+#: simulation/data/technologies/civbonuses/brit_woad_warriors.json
+msgid "Woad Warriors"
+msgstr "Vayda bo'yoqli jangchilar"
+
+#: simulation/data/technologies/civbonuses/brit_woad_warriors.json
+msgid "Britons paint their bodies with Woad, which produces a blue color and gives them a fiercesome appearance in battle."
+msgstr "Britlar tanalarini vayda o'simligi bo'yog'i bilan bo'yaydi; u ko'k rang beradi va jangda ularga vahimali ko'rinish bag'ishlaydi."
+
+#: simulation/data/technologies/civbonuses/brit_woad_warriors.json
+msgid "All Infantry Units +5% movement speed, and gain +1 loot taking."
+msgstr "Barcha piyoda birliklar: harakat tezligi +5% va o'lja olish +1."
+
+#: simulation/data/technologies/civbonuses/cart_walls.json
+msgid "Triple Walls"
+msgstr "Uch qavat devor"
+
+#: simulation/data/technologies/civbonuses/cart_walls.json
+msgid "Carthaginians built their city walls in three concentric circuits. These walls were never breached. Even when the city was taken by the Romans, it was via the city's harbor, not by storming its walls."
+msgstr "Karfagenliklar shahar devorlarini bir-birining ichida joylashgan uch halqa qilib qurgan. Bu devorlar hech qachon yorib o'tilmagan. Hatto shaharni rimliklar olganida ham, ular devorlarga hujum qilib emas, balki shahar bandargohi orqali kirgan."
+
+#: simulation/data/technologies/civbonuses/cart_walls.json
+msgid "City Walls +200% health, but +100% build time and stone cost."
+msgstr "Shahar devorlari: sog'liq +200%, lekin qurilish vaqti va tosh narxi +100%."
+
+#: simulation/data/technologies/civbonuses/celt_structures.json
+msgid "Wooden Construction"
+msgstr "Yog'och qurilish"
+
+#: simulation/data/technologies/civbonuses/celt_structures.json
+msgid "Celtic structures were mostly made of wood with rubble foundations."
+msgstr "Kelt inshootlari asosan yog'ochdan, poydevori esa mayda toshdan qurilgan."
+
+#: simulation/data/technologies/civbonuses/celt_structures.json
+msgid "Structures −20% build time, −20% health, and −20% capture points."
+msgstr "Inshootlar: qurilish vaqti −20%, sog'liq −20% va egallash ballari −20%."
+
+#: simulation/data/technologies/civbonuses/delian_league.json
+msgid "Delian League"
+msgstr "Delos ittifoqi"
+
+#: simulation/data/technologies/civbonuses/delian_league.json
+msgid "Shortly after the great naval victories at Salamis and Mykale, the Greek city-states instituted the so-called Delian League in 478 BC, whose purpose was to push the Persians out of the Aegean region. The allied states contributed ships and money, while the Athenians offered their entire navy."
+msgstr "Salamin va Mikale yonidagi buyuk dengiz g'alabalaridan ko'p o'tmay, miloddan avvalgi 478-yilda yunon shahar-davlatlari Delos ittifoqini tuzdi; uning maqsadi forslarni Egey dengizi hududidan siqib chiqarish edi. Ittifoqchi davlatlar kema va pul qo'shgan, afinaliklar esa butun flotini bergan."
+
+#: simulation/data/technologies/civbonuses/delian_league.json
+msgid "Ships −25% construction time."
+msgstr "Kemalar: qurish vaqti −25%."
+
+#: simulation/data/technologies/civbonuses/gaul_cavalry.json
+msgid "Superior Cavalry"
+msgstr "Ustun otliq qo'shin"
+
+#: simulation/data/technologies/civbonuses/gaul_cavalry.json
+msgid "The Gauls were well-known for their effective cavalry. Celtic mercenaries were in demand throughout the Mediterranean."
+msgstr "Gallar kuchli otliq qo'shini bilan dong taratgan. Kelt yollanma askarlariga butun O'rta yer dengizi bo'ylab talab katta bo'lgan."
+
+#: simulation/data/technologies/civbonuses/gaul_cavalry.json
+msgid "Cavalry +10% melee attack damage."
+msgstr "Otliqlar: yaqin jang zarba kuchi +10%."
+
+#: simulation/data/technologies/civbonuses/germ_meat.json
+msgid "Bovine Tradition"
+msgstr "Chorvadorlik an'anasi"
+
+#: simulation/data/technologies/civbonuses/germ_meat.json
+msgid "Germanic convoys brought livestock, in particular cattle, and placed great importance on these animals for religious sacrifices."
+msgstr "German karvonlari o'zi bilan chorva, ayniqsa qoramol olib yurgan va bu jonivorlarga diniy qurbonlik uchun katta ahamiyat bergan."
+
+#: simulation/data/technologies/civbonuses/germ_meat.json
+msgid "Civilians +100% meat gather rate."
+msgstr "Tinch aholi: go'sht yig'ish tezligi +100%."
+
+#: simulation/data/technologies/civbonuses/germ_women.json
+msgid "Cimbrian Caravans"
+msgstr "Kimvr karvonlari"
+
+#: simulation/data/technologies/civbonuses/germ_women.json
+msgid "Women and children accompanied the Germanic armies on long-range migrations."
+msgstr "Uzoq masofali ko'chishlarda german qo'shinlariga ayollar va bolalar hamrohlik qilgan."
+
+#: simulation/data/technologies/civbonuses/germ_women.json
+msgid "Civilians +0.5 movement speed."
+msgstr "Tinch aholi: harakat tezligi +0.5."
+
+#: simulation/data/technologies/civbonuses/greek_structures.json
+msgid "Hellenic Architecture"
+msgstr "Ellin me'morchiligi"
+
+#: simulation/data/technologies/civbonuses/greek_structures.json
+msgid "The Greeks used stone construction from early Mycenaean times."
+msgstr "Yunonlar ilk Miken davridan boshlab toshdan qurilish qilgan."
+
+#: simulation/data/technologies/civbonuses/greek_structures.json
+msgid "Structures +10% health and +10% capture points."
+msgstr "Inshootlar: sog'liq +10% va egallash ballari +10%."
+
+#: simulation/data/technologies/civbonuses/han_population.json
+msgid "Federated States"
+msgstr "Birlashgan davlatlar"
+
+#: simulation/data/technologies/civbonuses/han_population.json
+msgid "By uniting China under one emperor, the Han Dynasty ruled over 40 million people, one of the largest empires of antiquity by population."
+msgstr "Xitoyni bitta imperator qo'l ostida birlashtirgan Xan sulolasi 40 milliondan ortiq odam ustidan hukmronlik qilgan; bu aholi soni bo'yicha qadimgi dunyoning eng yirik imperiyalaridan biri edi."
+
+#: simulation/data/technologies/civbonuses/han_population.json
+#: simulation/data/technologies/civbonuses/maur_population.json
+#: simulation/data/technologies/civbonuses/pers_population.json
+msgid "+10% maximum population limit."
+msgstr "Eng yuqori aholi chegarasi +10%."
+
+#: simulation/data/technologies/civbonuses/han_walls.json
+msgid "Great Wall"
+msgstr "Buyuk devor"
+
+#: simulation/data/technologies/civbonuses/han_walls.json
+msgid "The Han built massive walls made from rammed earth. These were gigantic fortifications several meters thick and stretching for kilometers."
+msgstr "Xanlar shibbalangan tuproqdan ulkan devorlar qurgan. Bular qalinligi bir necha metr, uzunligi kilometrlarga cho'zilgan bahaybat istehkomlar edi."
+
+#: simulation/data/technologies/civbonuses/han_walls.json
+msgid "City Walls +50% health."
+msgstr "Shahar devorlari: sog'liq +50%."
+
+#: simulation/data/technologies/civbonuses/mace_storehouse.json
+msgid "Resource-Rich Economy"
+msgstr "Boyliklarga to'la iqtisodiyot"
+
+#: simulation/data/technologies/civbonuses/mace_storehouse.json
+msgid "The Macedonian economy relied greatly on their vast natural resources."
+msgstr "Makedoniya iqtisodiyoti ko'p jihatdan o'zining ulkan tabiiy boyliklariga tayangan."
+
+#: simulation/data/technologies/civbonuses/mace_storehouse.json
+msgid "Storehouse technologies −100% research time."
+msgstr "Ombor texnologiyalari: tadqiqot vaqti −100%."
+
+#: simulation/data/technologies/civbonuses/maur_elephants.json
+msgid "Elephant Tradition"
+msgstr "Fil an'anasi"
+
+#: simulation/data/technologies/civbonuses/maur_elephants.json
+msgid "India is the land of the elephants. Elephant warfare originated in India and continued for millennia. It was also the source of elephants for the eastern Mediterranean. Indian kings were able to field large numbers of war elephants."
+msgstr "Hindiston — fillar yurti. Fillardan urushda foydalanish Hindistonda boshlangan va ming yillar davom etgan. Sharqiy O'rta yer dengizi mamlakatlari ham fillarni aynan shu yerdan olgan. Hind shohlari jang maydoniga ko'p sonli jangovar fillarni chiqara olgan."
+
+#: simulation/data/technologies/civbonuses/maur_elephants.json
+msgid "Elephants −30% training time."
+msgstr "Fillar: tayyorlash vaqti −30%."
+
+#: simulation/data/technologies/civbonuses/maur_population.json
+msgid "Emperor of Emperors"
+msgstr "Imperatorlar imperatori"
+
+#: simulation/data/technologies/civbonuses/maur_population.json
+msgid "Chakravarti Samrāt"
+msgstr "Chakravarti Samrāt"
+
+#: simulation/data/technologies/civbonuses/maur_population.json
+msgid "The Mauryan Empire encompassed dozens of formerly independent kingdoms over an area of 5 million square kilometers, with a population of close to 60 million people. The Mauryan regents held the title Emperor of Emperors and commanded a standing army of 600,000 infantry, 9000 elephants, 8000 chariots, and 30,000 cavalry, making it arguably the largest army of its time."
+msgstr "Mauriya imperiyasi ilgari mustaqil bo'lgan o'nlab podshohliklarni o'z ichiga olgan; uning maydoni 5 million kvadrat kilometr, aholisi esa 60 millionga yaqin edi. Mauriya hukmdorlari «Imperatorlar imperatori» unvoniga ega bo'lib, 600 000 piyoda, 9000 fil, 8000 jang aravasi va 30 000 otliqdan iborat doimiy qo'shinga qo'mondonlik qilgan — bu, aftidan, o'z davrining eng katta qo'shini edi."
+
+#: simulation/data/technologies/civbonuses/maur_walls.json
+msgid "Wooden Walls"
+msgstr "Yog'och devorlar"
+
+#: simulation/data/technologies/civbonuses/maur_walls.json
+msgid "The Mauryas built their city walls out of wood, an abundant natural resource in India."
+msgstr "Mauriyalar shahar devorlarini Hindistonda mo'l bo'lgan tabiiy boylik — yog'ochdan qurgan."
+
+#: simulation/data/technologies/civbonuses/maur_walls.json
+msgid "City Walls −20% build time and −20% health."
+msgstr "Shahar devorlari: qurilish vaqti −20% va sog'liq −20%."
+
+#: simulation/data/technologies/civbonuses/pers_population.json
+msgid "Great King's Levy"
+msgstr "Buyuk shoh lashkari"
+
+#: simulation/data/technologies/civbonuses/pers_population.json
+msgid "The Persians could and did levy a large number of infantry during wartime due to the sheer size of the Achaemenid Empire and the way in which it was set-up. In general the Persian infantry was well trained and fought with great tenacity. However while this was true the infantry were poor hand-to-hand, close combat fighters. Also, with the exception of the elite regiments, the Persian infantry was not a standing professional force."
+msgstr "Ahamoniylar imperiyasining ulkanligi va tuzilishi tufayli forslar urush paytida juda ko'p piyoda askar to'play olgan va shunday qilgan ham. Umuman olganda, fors piyodalari yaxshi tayyorgarlikdan o'tgan va juda matonat bilan jang qilgan. Shunga qaramay, ular qo'l jangida, yaqin olishuvda kuchsiz edi. Bundan tashqari, saralangan polklarni hisobga olmaganda, fors piyodalari doimiy professional qo'shin emas edi."
+
+#: simulation/data/technologies/civbonuses/ptol_structures.json
+msgid "Sun-dried Mud Bricks"
+msgstr "Oftobda quritilgan xom g'isht"
+
+#: simulation/data/technologies/civbonuses/ptol_structures.json
+msgid "Sun-dried mud bricks were a common building material in hot and dry areas, especially where wood was scarce. Although not as strong and durable as fired bricks or natural stone and vulnerable to constant rains and heavy floods, mud bricks have the advantage they are cheap and easy to produce."
+msgstr "Oftobda quritilgan xom g'isht issiq va quruq o'lkalarda, ayniqsa yog'och tanqis joylarda keng tarqalgan qurilish materiali bo'lgan. U pishiq g'isht yoki tabiiy tosh kabi mustahkam va chidamli emas, tinimsiz yomg'ir va kuchli toshqinlarga dosh bermaydi, lekin arzon va tayyorlash oson."
+
+#: simulation/data/technologies/civbonuses/ptol_structures.json
+msgid "Houses and Economic Structures −40% wood cost, health, and capture points as well as +50% build time."
+msgstr "Uylar va xo'jalik inshootlari: yog'och narxi, sog'liq va egallash ballari −40%, shuningdek qurilish vaqti +50%."
+
+#: simulation/data/technologies/civbonuses/rome_siege.json
+msgid "Legionary Engineers"
+msgstr "Legion muhandislari"
+
+#: simulation/data/technologies/civbonuses/rome_siege.json
+msgid "Soldiers were well Trained to Operate Siege Engines."
+msgstr "Askarlar qamal qurollarini boshqarishga yaxshi o'rgatilgan."
+
+#: simulation/data/technologies/civbonuses/rome_siege.json
+msgid "Siege Catapults and Onagers 10% faster fire rate and +20% movement speed."
+msgstr "Qamal katapultalari va onagrlar: 10% tezroq otadi va harakat tezligi +20%."
+
+#: simulation/data/technologies/civbonuses/sele_farms.json
+msgid "Fertile Crescent"
+msgstr "Hosildor yarim oy"
+
+#: simulation/data/technologies/civbonuses/sele_farms.json
+msgid "The Seleucid empire was located in a highly fertile region with productive soils. Farms are cheaper and faster to build."
+msgstr "Salavkiylar imperiyasi tuprog'i unumdor, juda hosildor o'lkada joylashgan edi. Ekin dalalari arzonroq va tezroq quriladi."
+
+#: simulation/data/technologies/civbonuses/sele_farms.json
+msgid "Farms −25% wood cost and −75% build time."
+msgstr "Ekin dalalari: yog'och narxi −25% va qurilish vaqti −75%."
+
+#: simulation/data/technologies/civil_engineering_01.json
+msgid "Improved Construction"
+msgstr "Takomillashgan qurilish"
+
+#: simulation/data/technologies/civil_engineering_01.json
+msgid "All structures −10% build time and −10% cost."
+msgstr "Barcha inshootlar: qurilish vaqti −10% va narxi −10%."
+
+#: simulation/data/technologies/civil_engineering_01.json
+#: simulation/data/technologies/civil_engineering_02.json
+msgid "Gōngchéng"
+msgstr "Gōngchéng"
+
+#: simulation/data/technologies/civil_engineering_02.json
+msgid "Robust Architecture"
+msgstr "Mustahkam me'morchilik"
+
+#: simulation/data/technologies/civil_engineering_02.json
+msgid "All structures +20% health."
+msgstr "Barcha inshootlar: sog'liq +20%."
+
+#: simulation/data/technologies/civil_service_01.json
+msgid "Efficient Bureaucracy"
+msgstr "Samarali mahkama"
+
+#: simulation/data/technologies/civil_service_01.json
+msgid "Ministers −50% train time."
+msgstr "Vazirlar: tayyorlash vaqti −50%."
+
+#: simulation/data/technologies/civil_service_01.json
+#: simulation/data/technologies/civil_service_02.json
+msgid "Guānliáo"
+msgstr "Guānliáo"
+
+#: simulation/data/technologies/civil_service_02.json
+msgid "Intensive Training"
+msgstr "Jadal mashg'ulot"
+
+#: simulation/data/technologies/civil_service_02.json
+msgid "Ministers +50% health."
+msgstr "Vazirlar: sog'liq +50%."
+
+#: simulation/data/technologies/colonization.json
+msgid "Colonization"
+msgstr "Mustamlakalar barpo etish"
+
+#: simulation/data/technologies/colonization.json
+msgid "Carthaginians established many trading centers as colonies and ultimately held dominion over 300 cities and towns in North Africa alone."
+msgstr "Karfagenliklar mustamlaka sifatida ko'plab savdo markazlari barpo etgan va oxir-oqibat birgina Shimoliy Afrikaning o'zida 300 dan ortiq shahar va shaharcha ustidan hukmronlik qilgan."
+
+#: simulation/data/technologies/colonization.json
+msgid "Civic Structures (Civic Center, Temples, and Houses) −25% build time and resource costs."
+msgstr "Fuqarolik inshootlari (Fuqarolik markazi, ibodatxonalar va uylar): qurilish vaqti va resurs narxi −25%."
+
+#: simulation/data/technologies/cost_healer.json
+msgid "Sacrificial Ritual"
+msgstr "Qurbonlik marosimi"
+
+#: simulation/data/technologies/cost_healer.json
+msgid "Sacrificial rituals were quite common in ancient times, whether to satisfy the gods, calm natural disasters, or even improve harvests."
+msgstr "Qadimda qurbonlik marosimlari juda keng tarqalgan edi: xudolarni rozi qilish, tabiiy ofatlarni tinchitish yoki hatto hosilni ko'paytirish uchun ham o'tkazilgan."
+
+#: simulation/data/technologies/cost_healer.json
+msgid "Healers –40% training time, and the metal cost is removed."
+msgstr "Tabiblar: tayyorlash vaqti –40%, metall narxi esa bekor qilinadi."
+
+#: simulation/data/technologies/crossbow_training.json
+msgid "Crossbow Training"
+msgstr "Arbalet mashqi"
+
+#: simulation/data/technologies/crossbow_training.json
+msgid "The Han had a penchant for using massed crossbowmen in battle."
+msgstr "Xanlar jangda ko'p sonli arbaletchilarni ishga solishni yaxshi ko'rgan."
+
+#: simulation/data/technologies/crossbow_training.json
+msgid "Crossbow Infantry −20% train time."
+msgstr "Piyoda arbaletchilar: tayyorlash vaqti −20%."
+
+#: simulation/data/technologies/dock_efficiency.json
+msgid "Shipwrights"
+msgstr "Kemasozlar"
+
+#: simulation/data/technologies/dock_efficiency.json
+msgid "Faber Navalis"
+msgstr "Faber Navalis"
+
+#: simulation/data/technologies/dock_efficiency.json
+msgid "Employ skilled shipwrights with specialized tools to speed up ship construction."
+msgstr "Kema qurilishini tezlashtirish uchun maxsus asboblari bor mohir kemasozlarni yollang."
+
+#: simulation/data/technologies/dock_efficiency.json
+msgid "Docks work 20% faster (Ships −20% build time; Technologies −20% research time) and are built 20% faster. Unlocks special naval technologies for some civilizations."
+msgstr "Bandargohlar 20% tezroq ishlaydi (Kemalar: qurilish vaqti −20%; Texnologiyalar: tadqiqot vaqti −20%) va 20% tezroq quriladi. Ayrim sivilizatsiyalar uchun maxsus dengiz texnologiyalarini ochadi."
+
+#: simulation/data/technologies/dock_efficiency.json
+msgid "Naupēgoi"
+msgstr "Naupēgoi"
+
+#: simulation/data/technologies/equine_transports.json
+msgid "Equine Transports"
+msgstr "Ot tashuvchi kemalar"
+
+#: simulation/data/technologies/equine_transports.json
+msgid "Early Achaemenid rulers acted towards making Persia the first great Asian empire to rule the seas. The Great King behaved favourably towards the various sea peoples in order to secure their services, but also carried out various marine initiatives. During the reign of Darius the Great, for example, a canal was built in Egypt and a Persian navy was sent exploring the Indus river. According to Herodotus, some 300 ships in the Persian navy were retrofitted to carry horses and their riders."
+msgstr "Ilk Ahamoniy hukmdorlari Forsni dengizlarga hukmronlik qilgan birinchi buyuk Osiyo imperiyasiga aylantirishga intilgan. Buyuk shoh turli dengizchi xalqlarning xizmatidan foydalanish uchun ularga iltifot ko'rsatgan, shu bilan birga o'zi ham dengiz sohasida turli ishlarni amalga oshirgan. Masalan, Buyuk Doro davrida Misrda kanal qazilgan va Hind daryosini o'rganish uchun fors floti yuborilgan. Gerodotning yozishicha, fors flotidagi 300 ga yaqin kema otlar va ularning chavandozlarini tashishga moslab qayta jihozlangan."
+
+#: simulation/data/technologies/equine_transports.json
+msgid "Phoenician Triremes gain the ability to train Cavalry."
+msgstr "Finikiya triremalari otliqlarni tayyorlash imkoniyatiga ega bo'ladi."
+
+#: simulation/data/technologies/exploration.json
+msgid "Exploration"
+msgstr "Yangi yerlarni o'rganish"
+
+#: simulation/data/technologies/exploration.json
+msgid "Nobody knew better than the Carthaginians where in the ancient world they were going and going to go; their merchant traders had missions to everywhere. The Chinese were noted explorers, once sending a fleet of ships into the Indian Ocean to expand their knowledge and open up new trade routes."
+msgstr "Qadimgi dunyoda qayerga borayotganini va qayerga borishini karfagenliklardan yaxshiroq biladigan hech kim yo'q edi: ularning savdogarlari hamma yoqqa safar qilgan. Xitoyliklar ham mashhur sayyoh-kashfiyotchilar bo'lgan: bir safar ular bilimlarini kengaytirish va yangi savdo yo'llarini ochish uchun Hind okeaniga butun bir flot jo'natgan."
+
+#: simulation/data/technologies/exploration.json
+msgid "Unlocked in Village Phase. Requires “Lookouts.”"
+msgstr "Qishloq bosqichida ochiladi. «Kuzatuvchilar» texnologiyasi kerak."
+
+#: simulation/data/technologies/exploration.json
+msgid "Traders and Ships +20% vision range."
+msgstr "Savdogarlar va kemalar: ko'rish masofasi +20%."
+
+#: simulation/data/technologies/fishing_boat_gather_capacity.json
+msgid "Salt Curing"
+msgstr "Tuzlab saqlash"
+
+#: simulation/data/technologies/fishing_boat_gather_capacity.json
+msgid "Salting allows to preserve fish longer."
+msgstr "Tuzlash baliqni uzoqroq saqlash imkonini beradi."
+
+#: simulation/data/technologies/fishing_boat_gather_capacity.json
+msgid "Unlocked in Village Phase. Requires “Fishing Nets.”"
+msgstr "Qishloq bosqichida ochiladi. «Baliq ovlash to'rlari» texnologiyasi kerak."
+
+#: simulation/data/technologies/fishing_boat_gather_capacity.json
+msgid "Fishing Boats +20 food capacity."
+msgstr "Baliqchi qayiqlari: oziq-ovqat sig'imi +20."
+
+#: simulation/data/technologies/fishing_boat_gather_rate.json
+msgid "Fishing Nets"
+msgstr "Baliq ovlash to'rlari"
+
+#: simulation/data/technologies/fishing_boat_gather_rate.json
+msgid "Use nets to improve the productivity of fishing boats."
+msgstr "Baliqchi qayiqlarining unumini oshirish uchun to'rlardan foydalaning."
+
+#: simulation/data/technologies/fishing_boat_gather_rate.json
+msgid "Fishing Boats +30% fish gather rate. Unlocks “Salt Curing.”"
+msgstr "Baliqchi qayiqlari: baliq yig'ish tezligi +30%. «Tuzlab saqlash» texnologiyasini ochadi."
+
+#: simulation/data/technologies/garrison_heal.json
+msgid "Living Conditions"
+msgstr "Yashash sharoitlari"
+
+#: simulation/data/technologies/garrison_heal.json
+msgid "Units regain health over time while garrisoned."
+msgstr "Birliklar inshoot ichida turganida vaqt o'tishi bilan sog'lig'ini tiklaydi."
+
+#: simulation/data/technologies/garrison_heal.json
+msgid "Structures +1 garrison heal rate."
+msgstr "Inshootlar: ichkaridagi birliklarni davolash tezligi +1."
+
+#: simulation/data/technologies/gather_ahimsa.json
+msgid "Ahimsa"
+msgstr "Ahimsa"
+
+#: simulation/data/technologies/gather_ahimsa.json
+msgid "Ahimsa is the ancient Indian principle of nonviolence which applies to actions towards all living beings. It is a key virtue in Indian religions like Jainism, Buddhism, Hinduism, and Sikhism."
+msgstr "Ahimsa — barcha tirik mavjudotlarga nisbatan zo'ravonlik qilmaslik haqidagi qadimgi hind tamoyili. U jaynizm, buddizm, hinduizm va sikxizm kabi hind dinlarida asosiy fazilatlardan biri hisoblanadi."
+
+#: simulation/data/technologies/gather_ahimsa.json
+msgid "Units +100% fruit gather rate, but −80% meat and fish gather."
+msgstr "Birliklar: meva yig'ish tezligi +100%, lekin go'sht va baliq yig'ish −80%."
+
+#: simulation/data/technologies/gather_animals_stockbreeding.json
+msgid "Stockbreeding"
+msgstr "Chorvachilik"
+
+#: simulation/data/technologies/gather_animals_stockbreeding.json
+msgid "Breed livestock to slaughter for meat."
+msgstr "Go'sht uchun so'yiladigan chorva ko'paytiring."
+
+#: simulation/data/technologies/gather_animals_stockbreeding.json
+msgid "Domestic Animals −25% breeding time."
+msgstr "Uy hayvonlari: ko'paytirish vaqti −25%."
+
+#: simulation/data/technologies/gather_capacity_basket.json
+msgid "Baskets"
+msgstr "Savatlar"
+
+#: simulation/data/technologies/gather_capacity_basket.json
+msgid "Workers use baskets. Increases shuttling capacity for all resources."
+msgstr "Ishchilar savatlardan foydalanadi. Barcha resurslar uchun tashish sig'imini oshiradi."
+
+#: simulation/data/technologies/gather_capacity_basket.json
+#: simulation/data/technologies/gather_capacity_carts.json
+#: simulation/data/technologies/gather_capacity_wheelbarrow.json
+msgid "Workers +5 resource capacity."
+msgstr "Ishchilar: resurs sig'imi +5."
+
+#: simulation/data/technologies/gather_capacity_carts.json
+msgid "Horse-drawn Carts"
+msgstr "Ot aravalar"
+
+#: simulation/data/technologies/gather_capacity_carts.json
+msgid "Workers use horse-drawn carts. Increases shuttling capacity for all resources."
+msgstr "Ishchilar ot aravalardan foydalanadi. Barcha resurslar uchun tashish sig'imini oshiradi."
+
+#: simulation/data/technologies/gather_capacity_wheelbarrow.json
+msgid "Wheelbarrow"
+msgstr "G'altak arava"
+
+#: simulation/data/technologies/gather_capacity_wheelbarrow.json
+msgid "Workers use wheelbarrows. Increases shuttling capacity for all resources."
+msgstr "Ishchilar g'altak aravalardan foydalanadi. Barcha resurslar uchun tashish sig'imini oshiradi."
+
+#: simulation/data/technologies/gather_farming_chain_pump.json
+msgid "Chain Pump"
+msgstr "Zanjirli nasos"
+
+#: simulation/data/technologies/gather_farming_chain_pump.json
+msgid "Install a chain pump for improved irrigation."
+msgstr "Sug'orishni yaxshilash uchun zanjirli nasos o'rnating."
+
+#: simulation/data/technologies/gather_farming_chain_pump.json
+#: simulation/data/technologies/gather_farming_fertilizer.json
+#: simulation/data/technologies/gather_farming_fertilizer_ptol.json
+#: simulation/data/technologies/gather_farming_plows.json
+#: simulation/data/technologies/gather_farming_seed_drill.json
+#: simulation/data/technologies/gather_farming_training.json
+#: simulation/data/technologies/gather_farming_training_ptol.json
+#: simulation/data/technologies/gather_farming_water_weeding.json
+msgid "Workers +20% grain gather rate."
+msgstr "Ishchilar: don yig'ish tezligi +20% ga oshadi."
+
+#: simulation/data/technologies/gather_farming_fertilizer.json
+#: simulation/data/technologies/gather_farming_fertilizer_ptol.json
+msgid "Fertilizer"
+msgstr "O'g'it"
+
+#: simulation/data/technologies/gather_farming_fertilizer.json
+#: simulation/data/technologies/gather_farming_fertilizer_ptol.json
+msgid "Extra nutrients for farms."
+msgstr "Ekin dalalari uchun qo'shimcha ozuqa moddalar."
+
+#: simulation/data/technologies/gather_farming_harvester.json
+msgid "Harvesting Machine"
+msgstr "O'rim mashinasi"
+
+#: simulation/data/technologies/gather_farming_harvester.json
+msgid "The Gauls invented an harvesting machine, making it much easier to harvest grain."
+msgstr "Gallar o'rim mashinasini ixtiro qilgan, bu don o'rishni ancha osonlashtirgan."
+
+#: simulation/data/technologies/gather_farming_harvester.json
+msgid "Workers +10% grain gather rate."
+msgstr "Ishchilar: don yig'ish tezligi +10% ga oshadi."
+
+#: simulation/data/technologies/gather_farming_plows.json
+msgid "Iron Plow"
+msgstr "Temir omoch"
+
+#: simulation/data/technologies/gather_farming_plows.json
+msgid "Equip your workers with iron plows, animal-drawn instruments to turn the sod."
+msgstr "Ishchilaringizni temir omoch — yerni ag'darish uchun hayvon qo'shib tortiladigan asbob bilan ta'minlang."
+
+#: simulation/data/technologies/gather_farming_seed_drill.json
+msgid "Seed Drill"
+msgstr "Urug' sepgich"
+
+#: simulation/data/technologies/gather_farming_seed_drill.json
+msgid "Equip your workers with seed drills."
+msgstr "Ishchilaringizni urug' sepgichlar bilan ta'minlang."
+
+#: simulation/data/technologies/gather_farming_training.json
+#: simulation/data/technologies/gather_farming_training_ptol.json
+msgid "Gather Training"
+msgstr "Hosil yig'ish mashqi"
+
+#: simulation/data/technologies/gather_farming_training.json
+#: simulation/data/technologies/gather_farming_training_ptol.json
+msgid "Training for workers to increase farm gathering speed."
+msgstr "Ishchilarning daladan hosil yig'ish tezligini oshirish uchun mashg'ulot."
+
+#: simulation/data/technologies/gather_farming_water_weeding.json
+msgid "Water Weeding"
+msgstr "Suv o'tlarini o'toq qilish"
+
+#: simulation/data/technologies/gather_farming_water_weeding.json
+msgid "Remove water weeds to preserve nutrients for the rice plants."
+msgstr "Sholi uchun ozuqa moddalarni saqlab qolish maqsadida suv begona o'tlarini yulib tashlang."
+
+#: simulation/data/technologies/gather_lumbering_ironaxes.json
+msgid "Iron Axe Heads"
+msgstr "Temir bolta"
+
+#: simulation/data/technologies/gather_lumbering_ironaxes.json
+#: simulation/data/technologies/gather_lumbering_sharpaxes.json
+#: simulation/data/technologies/gather_lumbering_strongeraxes.json
+msgid "Increases wood gathering rates for trees."
+msgstr "Daraxtlardan yog'och yig'ish tezligini oshiradi."
+
+#: simulation/data/technologies/gather_lumbering_ironaxes.json
+#: simulation/data/technologies/gather_lumbering_sharpaxes.json
+#: simulation/data/technologies/gather_lumbering_strongeraxes.json
+msgid "Workers +25% wood gather rate."
+msgstr "Ishchilar: yog'och yig'ish tezligi +25%."
+
+#: simulation/data/technologies/gather_lumbering_sharpaxes.json
+msgid "Sharp Axe Heads"
+msgstr "O'tkir bolta"
+
+#: simulation/data/technologies/gather_lumbering_strongeraxes.json
+msgid "Stronger Axe"
+msgstr "Mustahkamroq bolta"
+
+#: simulation/data/technologies/gather_mining_serfs.json
+msgid "Serfs"
+msgstr "Krepostnoylar"
+
+#: simulation/data/technologies/gather_mining_serfs.json
+msgid "Heilōtes"
+msgstr "Heilōtes"
+
+#: simulation/data/technologies/gather_mining_serfs.json
+msgid "Compel serfs to help your workers quarry stone. Increases stone gathering rates."
+msgstr "Qaram dehqonlarni ishchilaringizga tosh qazishda yordam berishga majburlang. Tosh yig'ish tezligini oshiradi."
+
+#: simulation/data/technologies/civbonuses/cart_stone_01.json
+#: simulation/data/technologies/civbonuses/cart_stone_02.json
+#: simulation/data/technologies/civbonuses/cart_stone_03.json
+#: simulation/data/technologies/gather_mining_serfs.json
+#: simulation/data/technologies/gather_mining_servants.json
+#: simulation/data/technologies/gather_mining_slaves.json
+msgid "Workers +25% stone gather rate."
+msgstr "Ishchilar: tosh yig'ish tezligi +25%."
+
+#: simulation/data/technologies/civbonuses/cart_stone_01.json
+#: simulation/data/technologies/civbonuses/cart_stone_02.json
+#: simulation/data/technologies/civbonuses/cart_stone_03.json
+#: simulation/data/technologies/gather_mining_servants.json
+msgid "Servants"
+msgstr "Xizmatkorlar"
+
+#: simulation/data/technologies/civbonuses/cart_stone_01.json
+#: simulation/data/technologies/civbonuses/cart_stone_02.json
+#: simulation/data/technologies/civbonuses/cart_stone_03.json
+#: simulation/data/technologies/gather_mining_servants.json
+msgid "Hire servants to help quarry stone. Increases stone gathering rates."
+msgstr "Tosh qazishda yordam berishi uchun xizmatkorlar yollang. Tosh yig'ish tezligini oshiradi."
+
+#: simulation/data/technologies/gather_mining_servants.json
+msgid "Douloi"
+msgstr "Douloi"
+
+#: simulation/data/technologies/gather_mining_shaftmining.json
+msgid "Shaft Mining"
+msgstr "Shaxta usulida qazish"
+
+#: simulation/data/technologies/gather_mining_shaftmining.json
+msgid "Develop shaft mining. Increases metal gathering rates."
+msgstr "Shaxta usulida kon qazishni rivojlantiring. Metall yig'ish tezligini oshiradi."
+
+#: simulation/data/technologies/gather_mining_shaftmining.json
+#: simulation/data/technologies/gather_mining_silvermining.json
+#: simulation/data/technologies/gather_mining_wedgemallet.json
+msgid "Workers +25% metal gather rate."
+msgstr "Ishchilar: metall yig'ish tezligi +25%."
+
+#: simulation/data/technologies/gather_mining_silvermining.json
+msgid "Silver Mining"
+msgstr "Kumush qazib olish"
+
+#: simulation/data/technologies/gather_mining_silvermining.json
+msgid "Mines of Laureion"
+msgstr "Lavrion konlari"
+
+#: simulation/data/technologies/gather_mining_silvermining.json
+msgid "Mines of Krenides"
+msgstr "Krenides konlari"
+
+#: simulation/data/technologies/gather_mining_silvermining.json
+msgid "Strike a vein of precious silver. Increases metal gathering rates."
+msgstr "Qimmatbaho kumush tomirini toping. Metall yig'ish tezligini oshiradi."
+
+#: simulation/data/technologies/gather_mining_slaves.json
+msgid "Slaves"
+msgstr "Qullar"
+
+#: simulation/data/technologies/gather_mining_slaves.json
+msgid "Servi"
+msgstr "Servi"
+
+#: simulation/data/technologies/gather_mining_slaves.json
+msgid "Buy slaves to help your workers quarry stone. Increases stone gathering rates."
+msgstr "Ishchilaringizga tosh qazishda yordam berishi uchun qullar sotib oling. Tosh yig'ish tezligini oshiradi."
+
+#: simulation/data/technologies/gather_mining_slaves.json
+msgid "Andrapoda"
+msgstr "Andrapoda"
+
+#: simulation/data/technologies/gather_mining_wedgemallet.json
+msgid "Wedge and Mallet"
+msgstr "Pona va to'qmoq"
+
+#: simulation/data/technologies/gather_mining_wedgemallet.json
+msgid "Equip your workers with helpful tools. Increases metal gathering rates."
+msgstr "Ishchilaringizni foydali asboblar bilan ta'minlang. Metall yig'ish tezligini oshiradi."
+
+#: simulation/data/technologies/gather_wicker_baskets.json
+#: simulation/data/technologies/gather_wicker_baskets_maur.json
+msgid "Wicker Baskets"
+msgstr "To'qima savatlar"
+
+#: simulation/data/technologies/gather_wicker_baskets.json
+#: simulation/data/technologies/gather_wicker_baskets_maur.json
+msgid "Equip your foragers with wicker baskets for foraging."
+msgstr "Meva teruvchilaringizni terim uchun to'qima savatlar bilan ta'minlang."
+
+#: simulation/data/technologies/gather_wicker_baskets.json
+#: simulation/data/technologies/gather_wicker_baskets_maur.json
+msgid "Workers +50% fruit gather rate."
+msgstr "Ishchilar: meva yig'ish tezligi +50%."
+
+#: simulation/data/technologies/grove_of_fetters.json
+msgid "Grove of Fetters"
+msgstr "Kishanlar chakalakzori"
+
+#: simulation/data/technologies/grove_of_fetters.json
+msgid "Congregations held at specially adorned groves performed rites of sacrifice."
+msgstr "Maxsus bezatilgan muqaddas chakalakzorlarda o'tkaziladigan yig'inlarda qurbonlik marosimlari ado etilgan."
+
+#: simulation/data/technologies/grove_of_fetters.json
+msgid "Unlock the “Human Sacrifice” aura for the Seeress, doubling aura damage. Priests and Seeresses +50% Health."
+msgstr "Folbin ayol uchun «Odam qurbonligi» aurasini ochadi va aura zararini ikki barobar oshiradi. Kohinlar va folbin ayollar: sog'liq +50%."
+
+#: simulation/data/technologies/heal_range.json
+msgid "Healing Range"
+msgstr "Davolash masofasi"
+
+#: simulation/data/technologies/heal_range.json
+msgid "Olympic Pantheon"
+msgstr "Olimp xudolari"
+
+#: simulation/data/technologies/heal_range.json
+#: simulation/data/technologies/heal_range_2.json
+msgid "Increases the healing and vision range of all healers."
+msgstr "Barcha tabiblarning davolash va ko'rish masofasini oshiradi."
+
+#: simulation/data/technologies/heal_range.json
+#: simulation/data/technologies/heal_range_2.json
+msgid "Healers +5 healing range."
+msgstr "Tabiblar: davolash masofasi +5."
+
+#: simulation/data/technologies/heal_range_2.json
+msgid "Healing Range 2"
+msgstr "Davolash masofasi 2"
+
+#: simulation/data/technologies/heal_range_2.json
+msgid "Akadēmeia"
+msgstr "Akadēmeia"
+
+#: simulation/data/technologies/heal_rate.json
+msgid "Healing Rate"
+msgstr "Davolash tezligi"
+
+#: simulation/data/technologies/heal_rate.json
+msgid "Sphagia"
+msgstr "Sphagia"
+
+#: simulation/data/technologies/heal_rate.json simulation/data/technologies/heal_rate_2.json
+msgid "Increases the healing rate of all healers."
+msgstr "Barcha tabiblarning davolash tezligini oshiradi."
+
+#: simulation/data/technologies/heal_rate.json simulation/data/technologies/heal_rate_2.json
+msgid "Healers −20% healing time."
+msgstr "Tabiblar: davolash vaqti −20%."
+
+#: simulation/data/technologies/heal_rate_2.json
+msgid "Healing Rate 2"
+msgstr "Davolash tezligi 2"
+
+#: simulation/data/technologies/heal_rate_2.json
+msgid "Hippocratic Oath"
+msgstr "Gippokrat qasami"
+
+#: simulation/data/technologies/health_civilians_01.json
+msgid "Civilians +100% health."
+msgstr "Tinch aholi: sog'liq +100%."
+
+#: simulation/data/technologies/health_civilians_01.json
+#: simulation/data/technologies/health_females_01.json
+msgid "The Loom"
+msgstr "To'quv dastgohi"
+
+#: simulation/data/technologies/health_civilians_01.json
+#: simulation/data/technologies/health_females_01.json
+msgid "The loom allowed the creation of finer clothing for settlers. Women of the household were taught from a young age how to weave on the loom, and subsequently spent a large share of their lives working with it."
+msgstr "To'quv dastgohi ko'chmanchilar uchun nafisroq kiyim tayyorlash imkonini bergan. Xonadon ayollari yoshlikdan dastgohda to'qishga o'rgatilgan va keyinchalik umrining katta qismini shu ish bilan o'tkazgan."
+
+#: simulation/data/technologies/health_females_01.json
+msgid "Female Citizens +100% health."
+msgstr "Ayol fuqarolar: sog'liq +100%."
+
+#: simulation/data/technologies/health_regen_units.json
+msgid "Battlefield Medicine"
+msgstr "Jang maydoni tabobati"
+
+#: simulation/data/technologies/health_regen_units.json
+msgid "Organic units will slowly regenerate health over time when idle."
+msgstr "Tirik birliklar bo'sh turganida vaqt o'tishi bilan sog'lig'ini asta-sekin tiklaydi."
+
+#: simulation/data/technologies/health_regen_units.json
+msgid "Idle Organic units +0.5 health regeneration rate."
+msgstr "Bo'sh turgan tirik birliklar: sog'liq tiklanish tezligi +0.5."
+
+#: simulation/data/technologies/hellenistic_metropolis.json
+msgid "Hellenistic Metropolis"
+msgstr "Ellinistik metropol"
+
+#: simulation/data/technologies/hellenistic_metropolis.json
+msgid "Beginning with Alexander, the Hellenistic monarchs founded many cities throughout their empires, where Greek culture and art blended with local customs to create the motley Hellenistic civilization."
+msgstr "Iskandardan boshlab ellinistik podshohlar o'z imperiyalari bo'ylab ko'plab shaharlar barpo etgan; ularda yunon madaniyati va san'ati mahalliy urf-odatlar bilan qorishib, rang-barang ellinistik sivilizatsiyani vujudga keltirgan."
+
+#: simulation/data/technologies/hellenistic_metropolis.json
+msgid "Civic Centers +100% health and capture points, double default arrows."
+msgstr "Fuqarolik markazlari: sog'liq va egallash ballari +100%, boshlang'ich o'qlar soni ikki barobar."
+
+#: simulation/data/technologies/helot_economy.json
+msgid "Helot Economy"
+msgstr "Ilotlar iqtisodiyoti"
+
+#: simulation/data/technologies/helot_economy.json
+msgid "Helots were the servants of Greece. Unlike slaves, helots were owned by the state, which managed economic production. Helots must give a reasonable portion of their harvest to support a warrior and his family or widow."
+msgstr "Ilotlar Yunonistonning xizmatkorlari edi. Qullardan farqli o'laroq, ilotlar davlat mulki bo'lgan va xo'jalik ishlab chiqarishini davlat boshqargan. Ilotlar bir jangchini hamda uning oilasi yoki bevasini boqish uchun hosilining munosib qismini berishi shart edi."
+
+#: simulation/data/technologies/helot_economy.json
+msgid "Infantry Javelineers +100% grain gather rate, but −10% ranged attack pierce damage."
+msgstr "Piyoda nayza otuvchilar: don yig'ish tezligi +100% ga oshadi, lekin uzoqdan sanchish zarbasi −10%."
+
+#: simulation/data/technologies/hoplite_tradition.json
+msgid "Hoplite Tradition"
+msgstr "Goplitlar an'anasi"
+
+#: simulation/data/technologies/hoplite_tradition.json
+msgid "Hoplite soldiers constituted most of the armies of Greece."
+msgstr "Yunon qo'shinlarining asosiy qismini goplit askarlar tashkil etgan."
+
+#: simulation/data/technologies/hoplite_tradition.json
+msgid "Hoplites −25% training time, −50% promotion experience, and +10% health."
+msgstr "Goplitlar: tayyorlash vaqti −25%, unvon oshishi uchun tajriba −50% va sog'liq +10%."
+
+#: simulation/data/technologies/immortals.json
+msgid "Immortals"
+msgstr "O'lmaslar"
+
+#: simulation/data/technologies/immortals.json
+msgid "The Achaemenids maintained a 10,000-strong elite corps, referred to as Athanatoi (“Immortals”) by Greek authors."
+msgstr "Ahamoniylar 10 000 kishilik saralangan qo'shinni saqlab turgan; yunon mualliflari uni Athanatoi («O'lmaslar») deb atagan."
+
+#: simulation/data/technologies/immortals.json
+msgid "Immortals −50% training time."
+msgstr "O'lmaslar: tayyorlash vaqti −50%."
+
+#: simulation/data/technologies/iphicratean_reforms.json
+msgid "Iphicratean Reforms"
+msgstr "Ifikrat islohotlari"
+
+#: simulation/data/technologies/iphicratean_reforms.json
+msgid "Athenian gymnasium, docks and triremes can train Marines (Epibates Athenaikos)."
+msgstr "Afina gimnasiysi, bandargohlari va triremalari dengiz piyodalarini (Epibates Athenaikos) tayyorlay oladi."
+
+#: simulation/data/technologies/iphicratean_reforms.json
+msgid "Athenian Docks and Triremes can train Marines and Cretan Mercenary Archers."
+msgstr "Afina bandargohlari va triremalari dengiz piyodalari va kritlik yollanma kamonchilarni tayyorlay oladi."
+
+#: simulation/data/technologies/juggernauts.json
+msgid "Juggernauts"
+msgstr "Bahaybat kemalar"
+
+#: simulation/data/technologies/juggernauts.json
+msgid "Tessarakonterēs"
+msgstr "Tessarakonterēs"
+
+#: simulation/data/technologies/juggernauts.json
+msgid "Warships +25% health, but −10% speed."
+msgstr "Harbiy kemalar: sog'liq +25%, lekin 10% sekinroq suzadi."
+
+#: simulation/data/technologies/krypteia.json
+msgid "Krypteia"
+msgstr "Krypteia"
+
+#: simulation/data/technologies/krypteia.json
+msgid "Krypteia was an Agoge rite of passage, during which soldiers learned how to camouflage themselves and gained combat experience. The Spartans declared war on the Helots annually, with no problem or guilt in murdering them. During this initiation, the youths slept during the day and roamed at night, murdering any Helot they encountered along the way."
+msgstr "Kripteya — Agogedagi balog'at sinovi bo'lib, unda askarlar niqoblanishni o'rgangan va jangovar tajriba orttirgan. Spartaliklar har yili ilotlarga urush e'lon qilar va ularni hech ikkilanmay, vijdon azobisiz o'ldirar edi. Bu sinov davomida yigitlar kunduzi uxlab, kechasi izg'ib yurgan va yo'lida uchragan har bir ilotni o'ldirgan."
+
+#: simulation/data/technologies/krypteia.json
+msgid "Champion Hoplites +10% melee attack damage, but Citizen Infantry Javelineers +30% training time."
+msgstr "Saralangan goplitlar: yaqin jang zarba kuchi +10%, lekin fuqaro piyoda nayza otuvchilar: tayyorlash vaqti +30%."
+
+#: simulation/data/technologies/long_walls.json
+msgid "Athenian Long Walls"
+msgstr "Afinaning Uzun devorlari"
+
+#: simulation/data/technologies/long_walls.json
+msgid "The Long Walls of Athens were constructed under the auspices of the wily Themistocles and extended 6 km from the city to the port of Piraeus. This secured the city's sea supply routes and prevented an enemy from starving out the city during a siege."
+msgstr "Afinaning Uzun devorlari ayyor Femistokl rahnamoligida qurilgan va shahardan Pirey portigacha 6 km ga cho'zilgan. Ular shaharning dengiz orqali ta'minot yo'llarini himoyalagan va qamal paytida dushmanning shaharni ochlik bilan taslim qilishiga yo'l qo'ymagan."
+
+#: simulation/data/technologies/long_walls.json
+msgid "Build Walls in own or neutral territory."
+msgstr "Devorlarni o'z hududingizda yoki betaraf hududda quring."
+
+#: simulation/data/technologies/nisean_horses.json
+msgid "Nisean War Horses"
+msgstr "Nisa jangovar otlari"
+
+#: simulation/data/technologies/nisean_horses.json
+msgid "Nisioi"
+msgstr "Nisioi"
+
+#: simulation/data/technologies/nisean_horses.json
+msgid "The now-extinct Nisian breed of horse was one of the largest and robust horses of ancient times. They were highly sought after by the Seleucids and Persians as both rider and mount gained heavier armor as time progressed."
+msgstr "Hozir yo'qolib ketgan Nisa ot zoti qadimgi davrning eng yirik va baquvvat otlaridan biri edi. Vaqt o'tishi bilan chavandoz ham, ot ham og'irroq sovut kiya boshlagani sababli, Salavkiylar va forslar bu otlarni juda qadrlagan."
+
+#: simulation/data/technologies/nisean_horses.json
+msgid "Champion Cavalry Spearmen +10% health, but +10% training time."
+msgstr "Saralangan otliq nayzachilar: sog'liq +10%, lekin tayyorlash vaqti +10%."
+
+#: simulation/data/technologies/ostracism.json
+msgid "Ostracism"
+msgstr "Ostrakizm"
+
+#: simulation/data/technologies/ostracism.json
+msgid "In ancient Athens, ostracism was the process by which any citizen, including political leaders, could be expelled from the city-state for 10 years."
+msgstr "Qadimgi Afinada ostrakizm — har qanday fuqaroni, hatto siyosiy yetakchilarni ham shahar-davlatdan 10 yilga quvg'in qilish tartibi bo'lgan."
+
+#: simulation/data/technologies/ostracism.json
+msgid "Citizen soldiers +5% health, but Heroes −40% health."
+msgstr "Fuqaro-askarlar: sog'liq +5%, lekin qahramonlar: sog'liq −40%."
+
+#: simulation/data/technologies/outpost_vision.json
+msgid "Carrier Pigeons"
+msgstr "Xabarchi kaptarlar"
+
+#: simulation/data/technologies/outpost_vision.json
+msgid "Increases outpost vision."
+msgstr "Kuzatuv punktlarining ko'rish doirasini kengaytiradi."
+
+#: simulation/data/technologies/outpost_vision.json
+msgid "Outposts +33% vision range."
+msgstr "Kuzatuv punktlari: ko'rish masofasi +33%."
+
+#: simulation/data/technologies/pair_gather_food_maur.json
+msgid "Wicker Basket vs Ahimsa"
+msgstr "To'qima savat yoki Ahimsa"
+
+#: simulation/data/technologies/pair_unlock_champions_sele.json
+msgid "Traditional Army vs Reform Army"
+msgstr "An'anaviy qo'shin yoki isloh qilingan qo'shin"
+
+#: simulation/data/technologies/pair_unlock_civil_engineering_han.json
+msgid "Civil Engineering"
+msgstr "Fuqarolik muhandisligi"
+
+#: simulation/data/technologies/pair_unlock_civil_service_han.json
+msgid "Civil Service"
+msgstr "Davlat xizmati"
+
+#: simulation/data/technologies/pair_unlock_cult_ptol.json
+msgid "Cult"
+msgstr "Sig'inish"
+
+#: simulation/data/technologies/parade_of_daphne.json
+msgid "Parade of Daphne"
+msgstr "Dafna paradi"
+
+#: simulation/data/technologies/parade_of_daphne.json
+msgid "The festival at Daphne was a major event of the Seleucid Empire: tens of thousands of well-equipped troops participated in the opening procession."
+msgstr "Dafnadagi bayram Salavkiylar imperiyasining yirik tadbiri bo'lgan: ochilish yurishida o'n minglab yaxshi qurollangan askarlar qatnashgan."
+
+#: simulation/data/technologies/parade_of_daphne.json
+msgid "Champions −20% training time."
+msgstr "Saralangan jangchilar: tayyorlash vaqti −20%."
+
+#: simulation/data/technologies/pharaonic_cult.json
+msgid "Pharaonic Cult"
+msgstr "Fir'avnlarga sig'inish"
+
+#: simulation/data/technologies/pharaonic_cult.json
+msgid "The Pharaohs were worshipped as living gods. Their word was sacrosanct and beyond reproach, at least among the common people. The Ptolemaic dynasts certainly took advantage of this ancient custom to the fullest, to varying degrees of success."
+msgstr "Fir'avnlar tirik xudo sifatida ulug'langan. Hech bo'lmaganda oddiy xalq orasida ularning so'zi muqaddas va shak-shubhasiz hisoblangan. Ptolemeylar sulolasi vakillari bu qadimiy odatdan imkon qadar to'liq foydalangan, biroq har doim ham birdek muvaffaqiyat qozonmagan."
+
+#: simulation/data/technologies/pharaonic_cult.json
+msgid "Heroes +2 health/second self-regen rate."
+msgstr "Qahramonlar: o'zini o'zi tiklash tezligi sekundiga +2 sog'liq."
+
+#: simulation/data/technologies/phase_city.json
+msgid "Dummy technology for use in templates requirements, replaced by phase_city_generic or phase_city_{civ}."
+msgstr "Shablon talablarida ishlatiladigan soxta texnologiya, phase_city_generic yoki phase_city_{civ} bilan almashtiriladi."
+
+#: simulation/data/technologies/phase_city.json
+#: simulation/data/technologies/phase_city_athen.json
+#: simulation/data/technologies/phase_city_generic.json
+#: simulation/data/technologies/phase_city_pers.json
+msgid "City Phase"
+msgstr "Shahar bosqichi"
+
+#: simulation/data/technologies/phase_city_athen.json
+msgid "Advances from a bustling town to a veritable metropolis, full of the wonders of modern technology. This is the Athenian city phase, where metal gathering rates are boosted because of the 'Silver Owls' bonus."
+msgstr "Gavjum shaharchadan zamonaviy texnologiya mo'jizalariga to'la haqiqiy yirik shaharga aylanadi. Bu Afinaliklarning shahar bosqichi bo'lib, unda «Kumush boyqushlar» bonusi tufayli metall yig'ish tezligi oshadi."
+
+#: simulation/data/technologies/phase_city_athen.json
+msgid "Advance to City Phase, which unlocks more entities and technologies. Civic Centers +25% territory influence radius. Structures +20% damage and +1 capture points regeneration rate for garrisoned units. Workers +10% metal gather rate."
+msgstr "Shahar bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +1. Ishchilar: metall yig'ish tezligi +10%."
+
+#: simulation/data/technologies/phase_city_athen.json
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Megalopolis"
+msgstr "Megalopolis"
+
+#: simulation/data/technologies/phase_city_athen.json
+#: simulation/data/technologies/phase_city_generic.json
+#: simulation/data/technologies/phase_city_pers.json
+msgid "Requires three Town Structures."
+msgstr "Shaharcha bosqichining uchta inshooti kerak."
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Qart"
+msgstr "Qart"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Jùn"
+msgstr "Jùn"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Iltir"
+msgstr "Iltir"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Ri"
+msgstr "Ri"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Pura"
+msgstr "Pura"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Urbs"
+msgstr "Urbs"
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Advances from a bustling town to a veritable metropolis, full of the wonders of modern technology."
+msgstr "Gavjum shaharchadan zamonaviy texnologiya mo'jizalariga to'la haqiqiy yirik shaharga aylanadi."
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Advance to City Phase, which unlocks more entities and technologies. Civic Centers +25% territory influence radius. Structures +20% damage and +1 capture points regeneration rate for garrisoned units."
+msgstr "Shahar bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +1."
+
+#: simulation/data/technologies/phase_city_generic.json
+msgid "Dūnon"
+msgstr "Dūnon"
+
+#: simulation/data/technologies/phase_city_pers.json
+msgid "Vazaraka Vardana"
+msgstr "Vazaraka Vardana"
+
+#: simulation/data/technologies/phase_city_pers.json
+msgid "Advances from a bustling town to a veritable metropolis, full of the wonders of modern technology. This is the Persian city phase.\nThe 'Times of War' bonus decreases the batch training time in Stables. Large batches will benefit more than small batches.\nIn mathematical terms: The training time of one batch gets divided by `batchSize^0.1`."
+msgstr "Gavjum shaharchadan zamonaviy texnologiya mo'jizalariga to'la haqiqiy yirik shaharga aylanadi. Bu Forslarning shahar bosqichi.\n«Urush davri» bonusi otxonalarda to'da qilib tayyorlash vaqtini qisqartiradi. Katta to'dalar kichiklariga qaraganda ko'proq foyda oladi.\nMatematik tilda: bitta to'daning tayyorlash vaqti batchSize^0.1 ga bo'linadi."
+
+#: simulation/data/technologies/phase_city_pers.json
+msgid "Advance to City Phase, which unlocks more entities and technologies. Civic Centers +25% territory influence radius. Structures +20% damage and +1 capture points regeneration rate for garrisoned units. Decrease batch training time of units trained in Stables."
+msgstr "Shahar bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +1. Otxonada tayyorlanadigan birliklarni to'da qilib tayyorlash vaqti qisqaradi."
+
+#: simulation/data/technologies/phase_town.json
+msgid "Dummy technology for use in templates requirements, replaced by phase_town_generic or phase_town_{civ}."
+msgstr "Shablon talablarida ishlatiladigan soxta texnologiya, phase_town_generic yoki phase_town_{civ} bilan almashtiriladi."
+
+#: simulation/data/technologies/phase_town.json
+#: simulation/data/technologies/phase_town_athen.json
+#: simulation/data/technologies/phase_town_generic.json
+#: simulation/data/technologies/phase_town_pers.json
+msgid "Town Phase"
+msgstr "Shaharcha bosqichi"
+
+#: simulation/data/technologies/phase_town_athen.json
+msgid "Advances from a small village to a bustling town, ready to expand rapidly. This is the Athenian town phase, where metal gathering rates are boosted because of the 'Silver Owls' bonus."
+msgstr "Kichik qishloqdan tez kengayishga tayyor gavjum shaharchaga aylanadi. Bu Afinaliklarning shaharcha bosqichi bo'lib, unda «Kumush boyqushlar» bonusi tufayli metall yig'ish tezligi oshadi."
+
+#: simulation/data/technologies/phase_town_athen.json
+msgid "Advance to Town Phase, which unlocks more entities and technologies. Civic Centers +25% territory influence radius. Structures +20% damage and +0.5 capture points regeneration rate for garrisoned units. Workers +10% metal gather rate."
+msgstr "Shaharcha bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +0.5. Ishchilar: metall yig'ish tezligi +10%."
+
+#: simulation/data/technologies/phase_town_athen.json
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Kōmopolis"
+msgstr "Kōmopolis"
+
+#: simulation/data/technologies/phase_town_athen.json
+#: simulation/data/technologies/phase_town_generic.json
+#: simulation/data/technologies/phase_town_pers.json
+msgid "Requires five Village Structures."
+msgstr "Qishloq bosqichining beshta inshooti kerak."
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Ir"
+msgstr "Ir"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Xìan"
+msgstr "Xìan"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Contrebia"
+msgstr "Contrebia"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Dmj"
+msgstr "Dmj"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Nayara"
+msgstr "Nayara"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Oppidum"
+msgstr "Oppidum"
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Advances from a small village to a bustling town, ready to expand rapidly."
+msgstr "Kichik qishloqdan tez kengayishga tayyor gavjum shaharchaga aylanadi."
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Advance to Town Phase, which unlocks more entities and technologies. Civic Centers +25% territory influence radius. Structures +20% damage and +0.5 capture points regeneration rate for garrisoned units."
+msgstr "Shaharcha bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +0.5."
+
+#: simulation/data/technologies/phase_town_generic.json
+msgid "Bona"
+msgstr "Bona"
+
+#: simulation/data/technologies/phase_town_pers.json
+msgid "Vardana"
+msgstr "Vardana"
+
+#: simulation/data/technologies/phase_town_pers.json
+msgid "Advances from a small village to a bustling town, ready to expand rapidly. This is the Persian town phase.\nThe 'Times of War' bonus dercreases the batch training time in Stables. Large batches will benefit more than small batches.\nIn mathematical terms: The training time of one batch gets divided by `batchSize^0.1`."
+msgstr "Kichik qishloqdan tez kengayishga tayyor gavjum shaharchaga aylanadi. Bu Forslarning shaharcha bosqichi.\n«Urush davri» bonusi otxonalarda to'da qilib tayyorlash vaqtini qisqartiradi. Katta to'dalar kichiklariga qaraganda ko'proq foyda oladi.\nMatematik tilda: bitta to'daning tayyorlash vaqti batchSize^0.1 ga bo'linadi."
+
+#: simulation/data/technologies/phase_town_pers.json
+msgid "Advance to Town Phase, which unlocks more entities and technologies. Civic Centers +25% territory influence radius. Structures +20% damage and +0.5 capture points regeneration rate for garrisoned units. Decrease batch training time of units trained in Stables."
+msgstr "Shaharcha bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +0.5. Otxonada tayyorlanadigan birliklarni to'da qilib tayyorlash vaqti qisqaradi."
+
+#: simulation/data/technologies/phase_village.json
+msgid "Village Phase"
+msgstr "Qishloq bosqichi"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Kapr"
+msgstr "Kapr"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Xiāng"
+msgstr "Xiāng"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Treba"
+msgstr "Treba"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Wḥyt"
+msgstr "Wḥyt"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Gāma"
+msgstr "Gāma"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Āvahana"
+msgstr "Āvahana"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Vicus"
+msgstr "Vicus"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Kōmā"
+msgstr "Kōmā"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Ialon"
+msgstr "Ialon"
+
+#: simulation/data/technologies/phase_village.json
+msgid "Kōmē"
+msgstr "Kōmē"
+
+#: simulation/data/technologies/pheidian_workshop.json
+msgid "Pheidian Workshop"
+msgstr "Fidiy ustaxonasi"
+
+#: simulation/data/technologies/pheidian_workshop.json
+msgid "Pheidias was a Greek sculptor, painter and architect, who lived in the 5th century BC, and is commonly regarded as one of the greatest of all sculptors of Classical Greece: Phidias' Statue of Zeus at Olympia was one of the Seven Wonders of the Ancient World. Phidias designed the statues of the goddess Athena on the Athenian Acropolis, namely the Athena Parthenos inside the Parthenon and the Athena Promachos, a colossal bronze statue of Athena which stood between it and the Propylaea, a monumental gateway that served as the entrance to the Acropolis in Athens."
+msgstr "Fidiy miloddan avvalgi V asrda yashagan yunon haykaltaroshi, rassomi va me'mori bo'lib, odatda mumtoz Yunonistonning eng buyuk haykaltaroshlaridan biri sanaladi: uning Olimpiyadagi Zevs haykali Qadimgi dunyoning yetti mo'jizasidan biri edi. Fidiy Afina Akropolidagi ma'buda Afina haykallarini yaratgan: Parfenon ichidagi Afina Parfenos hamda Afina Promaxos — Parfenon bilan Propileylar orasida turgan ulkan bronza haykal. Propileylar esa Afina Akropoliga kirish vazifasini o'tagan mahobatli darvozadir."
+
+#: simulation/data/technologies/pheidian_workshop.json
+msgid "Temples and Wonder −50% stone cost and build time."
+msgstr "Ibodatxonalar va Mo'jiza: tosh narxi va qurilish vaqti −50%."
+
+#: simulation/data/technologies/poison_arrows.json
+msgid "Poison Arrows"
+msgstr "Zaharli o'qlar"
+
+#: simulation/data/technologies/poison_arrows.json
+msgid "Ranged Soldiers +20% attack damage."
+msgstr "Uzoqdan otuvchi askarlar: zarba kuchi +20%."
+
+#: simulation/data/technologies/poison_blades.json
+msgid "Poison Blades"
+msgstr "Zaharli tig'lar"
+
+#: simulation/data/technologies/poison_blades.json
+msgid "Melee Soldiers +20% attack damage."
+msgstr "Yaqin jang askarlari: zarba kuchi +20%."
+
+#: simulation/data/technologies/pop_house_01.json
+msgid "Home Garden"
+msgstr "Hovli bog'i"
+
+#: simulation/data/technologies/pop_house_01.json
+msgid "Paradaidām"
+msgstr "Paradaidām"
+
+#: simulation/data/technologies/pop_house_01.json
+msgid "Peristylium"
+msgstr "Peristylium"
+
+#: simulation/data/technologies/pop_house_01.json
+msgid "Home gardens ranged from simple fenced-in areas to large manicured and colonnaded enclosures."
+msgstr "Hovli bog'lari oddiy o'ralgan maydonchalardan tortib, ustunlar bilan o'ralgan, yaxshi parvarishlangan katta bog'largacha bo'lgan."
+
+#: simulation/data/technologies/pop_house_01.json
+msgid "Peristylon"
+msgstr "Peristylon"
+
+#: simulation/data/technologies/pop_house_01.json
+#: simulation/data/technologies/pop_house_02.json
+msgid "Houses +20% population bonus."
+msgstr "Uylar: aholi bonusi +20%."
+
+#: simulation/data/technologies/pop_house_02.json
+msgid "Manors"
+msgstr "Qo'rg'on uylar"
+
+#: simulation/data/technologies/pop_house_02.json
+msgid "Insulae"
+msgstr "Insulae"
+
+#: simulation/data/technologies/pop_house_02.json
+msgid "Homes tended to expand as the wealth and population of a settlement grew."
+msgstr "Manzilgohning boyligi va aholisi o'sgani sari uylar ham kengayib borgan."
+
+#: simulation/data/technologies/reformed_army_sele.json
+msgid "Reform Army"
+msgstr "Isloh qilingan qo'shin"
+
+#: simulation/data/technologies/reformed_army_sele.json
+msgid "The Roman-style core of the Seleucid army."
+msgstr "Salavkiylar qo'shinining rimcha uslubdagi o'zagi."
+
+#: simulation/data/technologies/reformed_army_sele.json
+msgid "Unlock the Champion Infantry Swordsman."
+msgstr "Saralangan piyoda qilichbozni ochadi."
+
+#: simulation/data/technologies/resettlement.json
+msgid "Migratory Resettlement"
+msgstr "Ko'chib o'rnashish"
+
+#: simulation/data/technologies/resettlement.json
+msgid "The migration of the Cimbrian Confederation into Gaul gave rise to independent communities and settlements."
+msgstr "Kimvrlar ittifoqining Galliyaga ko'chishi mustaqil jamoalar va manzilgohlarning paydo bo'lishiga olib kelgan."
+
+#: simulation/data/technologies/resettlement.json
+msgid "All Structures except for walls do not decay to neutral or enemy territory."
+msgstr "Devorlardan tashqari barcha inshootlar betaraf yoki dushman hududida qo'ldan chiqib ketmaydi."
+
+#: simulation/data/technologies/roman_reforms.json
+msgid "Marian Reforms"
+msgstr "Mariy islohotlari"
+
+#: simulation/data/technologies/roman_reforms.json
+msgid "Regularize the army into a professional, organized force. The Marian reforms were a series of military reforms in the last century BC attributed to Gaius Marius involving the abolition of citzen cavalry, equipment changes, and standardization of the heavy infantry unit: the Legionary."
+msgstr "Qo'shinni tartibga solib, professional, uyushgan kuchga aylantiring. Mariy islohotlari — miloddan avvalgi so'nggi asrda o'tkazilgan va Gay Mariy nomi bilan bog'lanadigan bir qator harbiy islohotlar; ular fuqaro otliq qo'shinini bekor qilish, qurol-aslahani o'zgartirish va og'ir piyoda askar — legionerni yagona andozaga keltirishni o'z ichiga olgan."
+
+#: simulation/data/technologies/roman_reforms.json
+msgid "Convert Infantry to Marian Legionaries, and cavalry to Auxiliaries, and citizen spearmen to conscript infantry. Unlock Onagers and Centurions."
+msgstr "Piyodalarni Mariy legionerlariga, otliqlarni yordamchi qo'shinga, fuqaro nayzachilarni esa chaqiruv piyodalariga aylantiradi. Onagrlar va senturionlarni ochadi."
+
+#: simulation/data/technologies/roman_roads.json
+msgid "Roman Roads"
+msgstr "Rim yo'llari"
+
+#: simulation/data/technologies/roman_roads.json
+msgid "Viae Romanum"
+msgstr "Viae Romanum"
+
+#: simulation/data/technologies/roman_roads.json
+msgid "All roads lead to Rome."
+msgstr "Barcha yo'llar Rimga olib boradi."
+
+#: simulation/data/technologies/roman_roads.json
+msgid "All Land Units +5% movement speed."
+msgstr "Barcha quruqlik birliklari: harakat tezligi +5%."
+
+#: simulation/data/technologies/serapis_cult.json
+msgid "Serapis Cult"
+msgstr "Serapisga sig'inish"
+
+#: simulation/data/technologies/serapis_cult.json
+msgid "The cult of Serapis was introduced during the 3rd century BC on the orders of Ptolemy I of Egypt as a means to unify the Greeks and Egyptians in his realm. The god was depicted as Greek in appearance, but with Egyptian trappings, and combined iconography from a great many cults, signifying both abundance and resurrection. A serapeion was any temple or religious precinct devoted to Serapis. The cult of Serapis was spread as a matter of deliberate policy by the Ptolemaic kings, who also built an immense serapeum in Alexandria."
+msgstr "Serapisga sig'inish miloddan avvalgi III asrda Misr hukmdori Ptolemey I buyrug'i bilan, uning saltanatidagi yunonlar va misrliklarni birlashtirish vositasi sifatida joriy etilgan. Bu xudo qiyofasi yunoncha, ammo bezaklari misrcha qilib tasvirlangan va juda ko'p e'tiqodlarning timsollarini o'zida jamlab, ham mo'l-ko'llikni, ham qayta tirilishni anglatgan. Serapisga bag'ishlangan har qanday ibodatxona yoki muqaddas maskan serapeyon deb atalgan. Ptolemey shohlari Serapisga sig'inishni ataylab, siyosat darajasida yoygan, Iskandariyada esa ulkan serapeum ham qurdirgan."
+
+#: simulation/data/technologies/serapis_cult.json
+msgid "+2.0 metal trickle per second."
+msgstr "Sekundiga +2.0 metall o'z-o'zidan kelib turadi."
+
+#: simulation/data/technologies/ship_capture_resistance.json
+msgid "Marines"
+msgstr "Dengiz piyodalari"
+
+#: simulation/data/technologies/ship_capture_resistance.json
+msgid "Marines were a vital part of ship defense and offense."
+msgstr "Dengiz piyodalari kemani himoya qilishda ham, hujumda ham juda muhim o'rin tutgan."
+
+#: simulation/data/technologies/ship_capture_resistance.json
+msgid "All Warships +40% capture resistance."
+msgstr "Barcha harbiy kemalar: egallab olishga qarshi himoya +40%."
+
+#: simulation/data/technologies/ship_capture_resistance.json
+msgid "Epibatai"
+msgstr "Epibatai"
+
+#: simulation/data/technologies/ship_health.json
+msgid "Reinforced Hull"
+msgstr "Mustahkamlangan korpus"
+
+#: simulation/data/technologies/ship_health.json
+msgid "Wooden reinforcement beams for ship hulls."
+msgstr "Kema korpusini mustahkamlovchi yog'och to'sinlar."
+
+#: simulation/data/technologies/ship_health.json
+msgid "Ships +25% health, but −10% speed."
+msgstr "Kemalar: sog'liq +25%, lekin 10% sekinroq suzadi."
+
+#: simulation/data/technologies/ship_health.json
+#: simulation/data/technologies/ship_movement_speed.json
+msgid "Unlocked in Town Phase. Requires “Shipwrights.”"
+msgstr "Shaharcha bosqichida ochiladi. «Kemasozlar» texnologiyasi kerak."
+
+#: simulation/data/technologies/ship_movement_speed.json
+msgid "Phoenician Naval Tradition"
+msgstr "Finikiya dengizchilik an'anasi"
+
+#: simulation/data/technologies/ship_movement_speed.json
+msgid "The Phoenician cities had a tradition of seafaring which spanned a thousand years."
+msgstr "Finikiya shaharlarida ming yillik dengizchilik an'anasi bo'lgan."
+
+#: simulation/data/technologies/ship_movement_speed.json
+msgid "Ships +10% movement speed."
+msgstr "Kemalar: harakat tezligi +10%."
+
+#: simulation/data/technologies/ship_vision.json
+msgid "Lookouts"
+msgstr "Kuzatuvchilar"
+
+#: simulation/data/technologies/ship_vision.json
+msgid "Lookouts aboard ship were important for sighting land, spotting navigational hazards, and directing fire in battle."
+msgstr "Kemadagi kuzatuvchilar quruqlikni ko'rish, suzishdagi xavf-xatarlarni payqash va jangda o'q otishni yo'naltirish uchun muhim bo'lgan."
+
+#: simulation/data/technologies/ship_vision.json
+msgid "Ships and Boats +10% vision range; Scout Ships an additional +25% vision range. Unlocks “Exploration” for the Carthaginians and Han Chinese."
+msgstr "Kemalar va qayiqlar: ko'rish masofasi +10%; razvedka kemalari: ko'rish masofasi qo'shimcha +25%. Karfagenliklar va Xan xitoyliklari uchun «Yangi yerlarni o'rganish» texnologiyasini ochadi."
+
+#: simulation/data/technologies/ship_vision.json
+msgid "Prōratēs"
+msgstr "Prōratēs"
+
+#: simulation/data/technologies/siege_attack.json
+msgid "Advanced Siege"
+msgstr "Ilg'or qamal"
+
+#: simulation/data/technologies/siege_attack.json
+msgid "Advanced technologies improve siege efficiency."
+msgstr "Ilg'or texnologiyalar qamal samaradorligini oshiradi."
+
+#: simulation/data/technologies/siege_attack.json
+msgid "Siege Engines +25% attack crush damage."
+msgstr "Qamal qurollari: ezish zarbasi +25%."
+
+#: simulation/data/technologies/siege_bolt_accuracy.json
+msgid "Bolt Accuracy"
+msgstr "O'q-nayza aniqligi"
+
+#: simulation/data/technologies/siege_bolt_accuracy.json
+msgid "Improvement to projectile accuracy."
+msgstr "Otilgan o'qlarning aniqligini yaxshilaydi."
+
+#: simulation/data/technologies/siege_bolt_accuracy.json
+msgid "Bolt Shooters −20% ranged attack spread."
+msgstr "O'q-nayza otgichlar: o'qlarning sochilishi −20%."
+
+#: simulation/data/technologies/siege_cost_time.json
+msgid "Siegecraft"
+msgstr "Qamal san'ati"
+
+#: simulation/data/technologies/siege_cost_time.json
+msgid "The science or craft of laying or carrying out sieges."
+msgstr "Qamal qilish va uni olib borish ilmi yoki hunari."
+
+#: simulation/data/technologies/siege_cost_time.json
+msgid "Siege Engines −20% construction time."
+msgstr "Qamal qurollari: yasash vaqti −20%."
+
+#: simulation/data/technologies/siege_health.json
+msgid "Armor Plating"
+msgstr "Zirh qoplama"
+
+#: simulation/data/technologies/siege_health.json
+msgid "Cover the exterior with iron plates to protect against fire and projectiles."
+msgstr "Olov va o'qlardan himoyalanish uchun sirtini temir tunukalar bilan qoplang."
+
+#: simulation/data/technologies/siege_health.json
+msgid "Battering Rams and Siege Towers +25% health."
+msgstr "Devorbuzarlar va qamal minoralari: sog'liq +25%."
+
+#: simulation/data/technologies/siege_pack_unpack.json
+msgid "Military Engineers"
+msgstr "Harbiy muhandislar"
+
+#: simulation/data/technologies/siege_pack_unpack.json
+msgid "Military engineers are responsible for improvements in siege engines."
+msgstr "Harbiy muhandislar qamal qurollarini takomillashtirish bilan shug'ullanadi."
+
+#: simulation/data/technologies/siege_pack_unpack.json
+msgid "Siege Engines –40% pack and unpack time."
+msgstr "Qamal qurollari: yig'ishtirish va o'rnatish vaqti –40%."
+
+#: simulation/data/technologies/silk_road.json
+msgid "Silk Road"
+msgstr "Buyuk ipak yo'li"
+
+#: simulation/data/technologies/silk_road.json
+msgid "Traders +20% international trade bonus."
+msgstr "Savdogarlar: xalqaro savdo bonusi +20%."
+
+#: simulation/data/technologies/silvershields.json
+msgid "Silver Shields Regiment"
+msgstr "Kumush qalqonlilar polki"
+
+#: simulation/data/technologies/silvershields.json
+msgid "The Silver Shields, or Argyraspidai, were the elite heavy infantry arm of the Macedonian army."
+msgstr "Kumush qalqonlilar, ya'ni Argyraspidai — Makedoniya qo'shinining saralangan og'ir piyoda qismi bo'lgan."
+
+#: simulation/data/technologies/silvershields.json
+msgid "Upgrade Shield Bearer Champion Infantry to Silver Shields, with more health and attack damage."
+msgstr "Saralangan piyoda qalqondorlarni sog'lig'i va zarba kuchi yuqoriroq Kumush qalqonlilarga aylantiradi."
+
+#: simulation/data/technologies/soldier_attack_melee_01.json
+msgid "Side Arms"
+msgstr "Yordamchi qurol"
+
+#: simulation/data/technologies/soldier_attack_melee_01.json
+msgid "Pugio"
+msgstr "Pugio"
+
+#: simulation/data/technologies/soldier_attack_melee_01.json
+msgid "Often, a soldier would carry a secondary weapon in addition to his primary weapon of choice, to be drawn when the primary weapon has failed or been broken."
+msgstr "Ko'pincha askar asosiy qurolidan tashqari ikkinchi qurolni ham olib yurgan; asosiy qurol ishdan chiqsa yoki sinsa, o'shani qo'lga olgan."
+
+#: simulation/data/technologies/soldier_attack_melee_01.json
+msgid "Xiphos"
+msgstr "Xiphos"
+
+#: simulation/data/technologies/soldier_attack_melee_01.json
+#: simulation/data/technologies/soldier_attack_melee_02.json
+msgid "Soldiers +15% melee attack damage."
+msgstr "Askarlar: yaqin jang zarba kuchi +15%."
+
+#: simulation/data/technologies/soldier_attack_melee_02.json
+msgid "Iron Weapons"
+msgstr "Temir qurollar"
+
+#: simulation/data/technologies/soldier_attack_melee_02.json
+msgid "Using iron instead of bronze gave weapons additional power."
+msgstr "Bronza o'rniga temir ishlatish qurollarga qo'shimcha kuch bergan."
+
+#: simulation/data/technologies/soldier_attack_melee_03.json
+msgid "Carburization"
+msgstr "Uglerodlash"
+
+#: simulation/data/technologies/soldier_attack_melee_03.json
+msgid "By adding a small amount of carbon during the iron smelting process, a stronger material, steel, can be forged."
+msgstr "Temir eritish jarayonida ozgina uglerod qo'shilsa, undan mustahkamroq material — po'lat yasash mumkin."
+
+#: simulation/data/technologies/soldier_attack_melee_03.json
+msgid "Soldiers +20% melee attack damage."
+msgstr "Askarlar: yaqin jang zarba kuchi +20%."
+
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+msgid "Steel Working"
+msgstr "Po'latga ishlov berish"
+
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+msgid "Wootz Steel"
+msgstr "Vuts po'lati"
+
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+msgid "Toledo Steel"
+msgstr "Toledo po'lati"
+
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+msgid "Secret steel working techniques give sword blades distinctive and beautiful markings. Not only that, but the steel's hardness is unparalleled."
+msgstr "Po'latga ishlov berishning sirli usullari qilich tig'iga o'ziga xos chiroyli naqsh beradi. Buning ustiga, bunday po'latning qattiqligi tengsiz."
+
+#: simulation/data/technologies/soldier_attack_melee_03_variant.json
+msgid "Soldiers +20% melee attack damage. Swordsmen get an additional +20% bonus."
+msgstr "Askarlar: yaqin jang zarba kuchi +20%. Qilichbozlar qo'shimcha +20% bonus oladi."
+
+#: simulation/data/technologies/soldier_attack_ranged_01.json
+msgid "Improved Fletching"
+msgstr "Yaxshilangan o'q pati"
+
+#: simulation/data/technologies/soldier_attack_ranged_01.json
+msgid "Improving the fletching of arrows increases their stability and speed, and thus their penetration."
+msgstr "O'qlarning patini yaxshilash ularning barqarorligi va tezligini, demak, teshib o'tish kuchini ham oshiradi."
+
+#: simulation/data/technologies/soldier_attack_ranged_01.json
+#: simulation/data/technologies/soldier_attack_ranged_02.json
+msgid "Soldiers +15% ranged attack damage."
+msgstr "Askarlar: uzoqdan zarba kuchi +15%."
+
+#: simulation/data/technologies/soldier_attack_ranged_02.json
+msgid "Iron Arrowheads"
+msgstr "Temir o'q uchlari"
+
+#: simulation/data/technologies/soldier_attack_ranged_02.json
+msgid "Projectile points made of iron enable missiles to penetrate deeper."
+msgstr "Temirdan yasalgan o'q uchlari otilgan o'qlarning chuqurroq botishini ta'minlaydi."
+
+#: simulation/data/technologies/soldier_attack_ranged_03.json
+msgid "Trilobate Arrowheads"
+msgstr "Uch qirrali o'q uchlari"
+
+#: simulation/data/technologies/soldier_attack_ranged_03.json
+msgid "Arrowheads with three lobes instead of two inflict larger wounds."
+msgstr "Ikki emas, uch qirrali o'q uchlari kattaroq jarohat yetkazadi."
+
+#: simulation/data/technologies/soldier_attack_ranged_03.json
+msgid "Soldiers +20% ranged attack damage."
+msgstr "Askarlar: uzoqdan zarba kuchi +20%."
+
+#: simulation/data/technologies/soldier_ranged_experience.json
+msgid "Ranged Soldiers +25% promotion experience."
+msgstr "Uzoqdan otuvchi askarlar: unvon oshishi uchun tajriba +25%."
+
+#: simulation/data/technologies/soldier_resistance_hack_01.json
+msgid "Quilted Body Armor"
+msgstr "Qavima sovut"
+
+#: simulation/data/technologies/soldier_resistance_hack_01.json
+msgid "Body armor made from quilted wool, linen, cotton, or leather."
+msgstr "Qavilgan jun, zig'ir mato, paxta yoki charmdan tikilgan sovut."
+
+#: simulation/data/technologies/soldier_resistance_hack_01.json
+msgid "Spolas"
+msgstr "Spolas"
+
+#: simulation/data/technologies/soldier_resistance_hack_01.json
+#: simulation/data/technologies/soldier_resistance_hack_02.json
+msgid "Soldiers +1 hack resistance."
+msgstr "Askarlar: chopishdan himoya +1."
+
+#: simulation/data/technologies/soldier_resistance_hack_02.json
+msgid "Laminated Linen Body Armor"
+msgstr "Qatlamli zig'ir sovut"
+
+#: simulation/data/technologies/soldier_resistance_hack_02.json
+msgid "Body armor made from laminated linen."
+msgstr "Qatlam-qatlam yelimlangan zig'ir matodan yasalgan sovut."
+
+#: simulation/data/technologies/soldier_resistance_hack_02.json
+msgid "Linothōrax"
+msgstr "Linothōrax"
+
+#: simulation/data/technologies/soldier_resistance_hack_03.json
+msgid "Mail Body Armor"
+msgstr "Halqali sovut"
+
+#: simulation/data/technologies/soldier_resistance_hack_03.json
+msgid "Body armor made of small metal rings linked together."
+msgstr "Bir-biriga ulangan mayda metall halqalardan yasalgan sovut."
+
+#: simulation/data/technologies/soldier_resistance_hack_03.json
+msgid "Soldiers +2 hack resistance."
+msgstr "Askarlar: chopishdan himoya +2."
+
+#: simulation/data/technologies/soldier_resistance_pierce_01.json
+msgid "Wooden Shield"
+msgstr "Yog'och qalqon"
+
+#: simulation/data/technologies/soldier_resistance_pierce_01.json
+msgid "Wooden shields are heavier but much better able to resist projectiles and blows than wicker-frame shields."
+msgstr "Yog'och qalqonlar og'irroq, lekin chiviqdan to'qilgan qalqonlarga qaraganda o'q va zarbalarga ancha yaxshi bardosh beradi."
+
+#: simulation/data/technologies/soldier_resistance_pierce_01.json
+#: simulation/data/technologies/soldier_resistance_pierce_02.json
+msgid "Soldiers +1 pierce resistance."
+msgstr "Askarlar: sanchishdan himoya +1."
+
+#: simulation/data/technologies/soldier_resistance_pierce_02.json
+msgid "Metal Rim"
+msgstr "Metall gardish"
+
+#: simulation/data/technologies/soldier_resistance_pierce_02.json
+msgid "Strengthen shields with a metal rim or spine."
+msgstr "Qalqonlarni metall gardish yoki qovurg'a bilan mustahkamlang."
+
+#: simulation/data/technologies/soldier_resistance_pierce_03.json
+msgid "Improved Shield Alloys"
+msgstr "Yaxshilangan qalqon qotishmalari"
+
+#: simulation/data/technologies/soldier_resistance_pierce_03.json
+msgid "Strengthen shields further with stronger metal alloys."
+msgstr "Qalqonlarni mustahkamroq metall qotishmalari bilan yanada kuchaytiring."
+
+#: simulation/data/technologies/soldier_resistance_pierce_03.json
+msgid "Soldiers +2 pierce resistance."
+msgstr "Askarlar: sanchishdan himoya +2."
+
+#: simulation/data/technologies/spy_counter.json
+msgid "Counterintelligence"
+msgstr "Qarshi razvedka"
+
+#: simulation/data/technologies/spy_counter.json
+msgid "Recruit a network of informants to watch over your people."
+msgstr "Xalqingizni kuzatib turish uchun xabarchilar tarmog'ini yollang."
+
+#: simulation/data/technologies/spy_counter.json
+msgid "Make your units 50% more expensive to bribe."
+msgstr "Birliklaringizni sotib olish (pora berish) 50% qimmatroq bo'ladi."
+
+#: simulation/data/technologies/stable_batch_training.json
+msgid "Decreases training time of cavalry if they are trained in batches or squadrons. Large batches will benefit more than small batches.\nIn mathematical terms: The training time of one batch gets divided by `batchSize^0.1`."
+msgstr "Otliqlar to'da-to'da yoki eskadron bo'lib tayyorlansa, ularning tayyorlash vaqti qisqaradi. Katta to'dalar kichiklariga qaraganda ko'proq foyda oladi.\nMatematik tilda: bitta to'daning tayyorlash vaqti batchSize^0.1 ga bo'linadi."
+
+#: simulation/data/technologies/stable_batch_training.json
+msgid "Decrease batch training time of units trained in Stables."
+msgstr "Otxonada tayyorlanadigan birliklarni to'da qilib tayyorlash vaqtini qisqartiradi."
+
+#: simulation/data/technologies/subterranean_aqueducts.json
+msgid "Subterranean Aqueducts"
+msgstr "Yer osti suv yo'llari"
+
+#: simulation/data/technologies/subterranean_aqueducts.json
+msgid "Kārēz"
+msgstr "Kārēz"
+
+#: simulation/data/technologies/subterranean_aqueducts.json
+msgid "Qanāt or Kārēz, a network of underground aqueducts connected to the yakhchal ice house."
+msgstr "Qanāt yoki Kārēz (koriz) — yaxchol muzxonasiga ulangan yer osti suv yo'llari tarmog'i."
+
+#: simulation/data/technologies/subterranean_aqueducts.json
+msgid "Ice House +1 trickle food rate per second."
+msgstr "Muzxona: sekundiga +1 oziq-ovqat o'z-o'zidan kelib turadi."
+
+#: simulation/data/technologies/tower_crenellations.json
+msgid "Crenellations"
+msgstr "Kungurali devorlar"
+
+#: simulation/data/technologies/tower_crenellations.json
+msgid "Crenellations on the battlements allow soldiers wider range of fire in defending a keep."
+msgstr "Devor tepasidagi kunguralar askarlarga qo'rg'onni himoya qilishda kengroq doirada o'q otish imkonini beradi."
+
+#: simulation/data/technologies/tower_crenellations.json
+msgid "Sentry and Stone Towers +40% more arrows per garrisoned Soldier."
+msgstr "Qorovul va tosh minoralar: ichkaridagi har bir askar uchun +40% ko'proq o'q."
+
+#: simulation/data/technologies/tower_garrison.json
+msgid "Professional Garrisons"
+msgstr "Professional garnizonlar"
+
+#: simulation/data/technologies/tower_garrison.json
+msgid "Hire soldiers to hold defenses against enemies."
+msgstr "Mudofaa inshootlarini dushmandan himoya qilish uchun askarlar yollang."
+
+#: simulation/data/technologies/tower_garrison.json
+msgid "Fortresses +6 default arrows."
+msgstr "Qal'alar: boshlang'ich o'qlar soni +6."
+
+#: simulation/data/technologies/tower_health.json
+msgid "Sturdy Foundations"
+msgstr "Mustahkam poydevor"
+
+#: simulation/data/technologies/tower_health.json
+msgid "Reinforce the foundations in preparation of an attack."
+msgstr "Hujumga tayyorgarlik ko'rib, poydevorlarni mustahkamlang."
+
+#: simulation/data/technologies/tower_health.json
+msgid "Towers +25% health."
+msgstr "Minoralar: sog'liq +25%."
+
+#: simulation/data/technologies/tower_murderholes.json
+msgid "Murder Holes"
+msgstr "Qotil tuynuklar"
+
+#: simulation/data/technologies/tower_murderholes.json
+msgid "Murder holes allow hitting enemies at the foot of the tower."
+msgstr "Qotil tuynuklar minora tagiga kelib qolgan dushmanlarni urish imkonini beradi."
+
+#: simulation/data/technologies/tower_murderholes.json
+msgid "Fortresses, Sentry Towers, and Stone Towers have 0 minimum attack range."
+msgstr "Qal'alar, qorovul minoralari va tosh minoralarning eng kichik otish masofasi 0 bo'ladi."
+
+#: simulation/data/technologies/tower_range.json
+msgid "Arrow Shooters"
+msgstr "O'q otgichlar"
+
+#: simulation/data/technologies/tower_range.json
+msgid "Arrow shooters increase the maximum range of the fire arrows."
+msgstr "O'q otgichlar olovli o'qlarning eng uzoq otish masofasini oshiradi."
+
+#: simulation/data/technologies/tower_range.json
+msgid "Sentry and Stone Towers +8 attack range."
+msgstr "Qorovul va tosh minoralar: otish masofasi +8."
+
+#: simulation/data/technologies/tower_watch.json
+msgid "Sentries"
+msgstr "Soqchilar"
+
+#: simulation/data/technologies/tower_watch.json
+msgid "Shàobīng"
+msgstr "Shàobīng"
+
+#: simulation/data/technologies/tower_watch.json
+msgid "Vigiles"
+msgstr "Vigiles"
+
+#: simulation/data/technologies/tower_watch.json
+msgid "A night's watch increases vigilance."
+msgstr "Tungi qorovullik hushyorlikni oshiradi."
+
+#: simulation/data/technologies/tower_watch.json
+msgid "Sentry and Stone Towers +50% default arrow count."
+msgstr "Qorovul va tosh minoralar: +50% dastlabki o'qlar soni."
+
+#: simulation/data/technologies/tower_watch.json
+msgid "Nyktophylakes"
+msgstr "Nyktophylakes"
+
+#: simulation/data/technologies/trade_commercial_treaty.json
+msgid "Commercial Treaty"
+msgstr "Savdo shartnomasi"
+
+#: simulation/data/technologies/trade_commercial_treaty.json
+msgid "Improve the international trading profit."
+msgstr "Xalqaro savdo foydasini oshiradi."
+
+#: simulation/data/technologies/trade_commercial_treaty.json
+msgid "Traders +10% trade profit between allies."
+msgstr "Savdogarlar: ittifoqchilar o'rtasidagi savdo foydasi +10%."
+
+#: simulation/data/technologies/trade_gain_01.json
+msgid "Handicraft"
+msgstr "Hunarmandchilik"
+
+#: simulation/data/technologies/trade_gain_01.json
+#: simulation/data/technologies/trade_gain_02.json
+msgid "The progress in handicraft improves the trading profit."
+msgstr "Hunarmandchilikning rivoji savdo foydasini oshiradi."
+
+#: simulation/data/technologies/trade_gain_01.json
+#: simulation/data/technologies/trade_gain_02.json
+msgid "Traders +15% trade gain."
+msgstr "Savdogarlar: savdo daromadi +15%."
+
+#: simulation/data/technologies/trade_gain_02.json
+msgid "Advanced Handicraft"
+msgstr "Ilg'or hunarmandchilik"
+
+#: simulation/data/technologies/trader_health.json
+msgid "Trade Caravan"
+msgstr "Savdo karvoni"
+
+#: simulation/data/technologies/trader_health.json
+msgid "Traders traveling together in caravans are less vulnerable."
+msgstr "Karvon bo'lib birga yuradigan savdogarlarga hujum qilish qiyinroq."
+
+#: simulation/data/technologies/trader_health.json
+msgid "Land Traders +50% health."
+msgstr "Quruqlik savdogarlari: sog'liq +50%."
+
+#: simulation/data/technologies/traditional_army_sele.json
+msgid "Traditional Army"
+msgstr "An'anaviy qo'shin"
+
+#: simulation/data/technologies/traditional_army_sele.json
+msgid "The Macedonian-style core of the Seleucid army."
+msgstr "Salavkiylar qo'shinining makedoncha uslubdagi o'zagi."
+
+#: simulation/data/technologies/traditional_army_sele.json
+msgid "Unlock the Champion Infantry Pikeman."
+msgstr "Saralangan piyoda uzun nayzachini ochadi."
+
+#: simulation/data/technologies/tyrtean_paeans.json
+msgid "Tyrtean Paeans"
+msgstr "Tirtey peanlari"
+
+#: simulation/data/technologies/tyrtean_paeans.json
+msgid "Paeans were battle hymns that were sung by the Hoplites when they charged the enemy lines. One of the first known Paeans was composed by Tirteus, a warrior poet of Sparta, during the First Messenian War."
+msgstr "Peanlar — goplitlar dushman saflariga hujumga o'tayotganda kuylagan jangovar madhiyalar. Ma'lum bo'lgan ilk peanlardan birini Spartaning jangchi shoiri Tirtey Birinchi Messeniya urushi davrida bitgan."
+
+#: simulation/data/technologies/tyrtean_paeans.json
+msgid "Champion Hoplites +10% movement speed."
+msgstr "Saralangan goplitlar: harakat tezligi +10%."
+
+#: simulation/data/technologies/unit_advanced.json
+msgid "Advanced and Elite units +20% training time, +25% health, +0.7 capture attack strength, +20% loot, and −30% gather speed; Healers +5 healing strength and +3 healing range; Melee units +10% attack damage; Ranged units −20% spread."
+msgstr "Tajribali va saralangan darajali birliklar: tayyorlash vaqti +20%, sog'liq +25%, egallash kuchi +0.7, o'lja +20%, yig'ish tezligi esa 30% ga past; Tabiblar: davolash kuchi +5 va davolash masofasi +3; Yaqin jang birliklari: zarba kuchi +10%; Uzoqdan otuvchi birliklar: −20% sochilish."
+
+#: simulation/data/technologies/unit_elite.json
+msgid "Elite units +20% training time, +25% health, +0.8 capture attack strength, +20% loot, and −30% gather speed; Healers +5 healing strength and +3 healing range; Melee units +10% attack damage; Ranged units −20% spread."
+msgstr "Saralangan darajali birliklar: tayyorlash vaqti +20%, sog'liq +25%, egallash kuchi +0.8, o'lja +20%, yig'ish tezligi esa 30% ga past; Tabiblar: davolash kuchi +5 va davolash masofasi +3; Yaqin jang birliklari: zarba kuchi +10%; Uzoqdan otuvchi birliklar: −20% sochilish."
+
+#: simulation/data/technologies/unlock_champion_cavalry.json
+msgid "Unlock Champion Cavalry"
+msgstr "Saralangan otliqlarni ochish"
+
+#: simulation/data/technologies/unlock_champion_cavalry.json
+msgid "Unlock Champion Cavalry at the Stable."
+msgstr "Otxonada saralangan otliqlarni ochadi."
+
+#: simulation/data/technologies/unlock_champion_cavalry.json
+#: simulation/data/technologies/unlock_champion_chariots.json
+#: simulation/data/technologies/unlock_champion_infantry.json
+msgid "Guard units (Champions) are professionals who wield the best weapons and have the best training."
+msgstr "Gvardiya birliklari (saralangan jangchilar) — eng yaxshi qurollar bilan qurollangan va eng yaxshi tayyorgarlikdan o'tgan professional askarlar."
+
+#: simulation/data/technologies/unlock_champion_chariots.json
+msgid "Unlock Champion Chariots"
+msgstr "Saralangan jang aravalarini ochish"
+
+#: simulation/data/technologies/unlock_champion_chariots.json
+msgid "Unlock Champion Chariots at the Stable."
+msgstr "Otxonada saralangan jang aravalarini ochadi."
+
+#: simulation/data/technologies/unlock_champion_infantry.json
+msgid "Unlock Champion Infantry"
+msgstr "Saralangan piyodalarni ochish"
+
+#: simulation/data/technologies/unlock_champion_infantry.json
+msgid "Regio Cohors"
+msgstr "Regio Cohors"
+
+#: simulation/data/technologies/unlock_champion_infantry.json
+msgid "Unlock Champions Infantry at the Barracks."
+msgstr "Kazarmada saralangan piyodalarni ochadi."
+
+#: simulation/data/technologies/unlock_champion_infantry.json
+msgid "Agēma"
+msgstr "Agēma"
+
+#: simulation/data/technologies/unlock_civilians_house_generic.json
+#: simulation/data/technologies/unlock_females_house.json
+msgid "Thesmophoria"
+msgstr "Thesmophoria"
+
+#: simulation/data/technologies/unlock_civilians_house_generic.json
+#: simulation/data/technologies/unlock_civilians_house_kush.json
+msgid "A festival to celebrate fertility."
+msgstr "Hosildorlik va serfarzandlik sharafiga o'tkaziladigan bayram."
+
+#: simulation/data/technologies/unlock_civilians_house_generic.json
+#: simulation/data/technologies/unlock_civilians_house_kush.json
+msgid "Unlock the ability to train Civilians from houses."
+msgstr "Uylarda tinch aholini tayyorlash imkoniyatini ochadi."
+
+#: simulation/data/technologies/unlock_civilians_house_generic.json
+#: simulation/data/technologies/unlock_civilians_house_kush.json
+#: simulation/data/technologies/unlock_females_house.json
+msgid "Fertility Festival"
+msgstr "Serfarzandlik bayrami"
+
+#: simulation/data/technologies/unlock_civilians_house_generic.json
+#: simulation/data/technologies/unlock_females_house.json
+msgid "Bona Dea"
+msgstr "Bona Dea"
+
+#: simulation/data/technologies/unlock_females_house.json
+msgid "A festival attended by women-only, to celebrate female fertility."
+msgstr "Faqat ayollar qatnashadigan, ayollarning serfarzandligi sharafiga o'tkaziladigan bayram."
+
+#: simulation/data/technologies/unlock_females_house.json
+msgid "Unlock the ability to train women from houses."
+msgstr "Uylarda ayollarni tayyorlash imkoniyatini ochadi."
+
+#: simulation/data/technologies/unlock_neodamodes.json
+msgid "Unlock Neodamodes"
+msgstr "Neodamodlarni ochish"
+
+#: simulation/data/technologies/unlock_neodamodes.json
+msgid "In ancient Sparta, the Helots who were freed by the state in reward for military service were known as Neodamodes."
+msgstr "Qadimgi Spartada harbiy xizmati evaziga davlat tomonidan ozod qilingan ilotlar neodamodlar deb atalgan."
+
+#: simulation/data/technologies/unlock_neodamodes.json
+msgid "Unlock the ability to train Spearman Neodamodes at the Barracks."
+msgstr "Kazarmada neodamod nayzachilarni tayyorlash imkoniyatini ochadi."
+
+#: simulation/data/technologies/unlock_shared_dropsites.json
+msgid "Diaspora"
+msgstr "Diaspora"
+
+#: simulation/data/technologies/unlock_shared_dropsites.json
+msgid "The extension of trade leads to the permanent establishment of storekeepers and their families in foreign countries, allowing them to exploit the wealth of these countries."
+msgstr "Savdoning kengayishi do'kondorlar va ularning oilalari begona yurtlarda doimiy o'rnashib qolishiga olib keladi, bu esa ularga o'sha yurtlarning boyligidan foydalanish imkonini beradi."
+
+#: simulation/data/technologies/unlock_shared_dropsites.json
+msgid "Allows using allied dropsites."
+msgstr "Ittifoqchilarning resurs topshirish joylaridan foydalanishga ruxsat beradi."
+
+#: simulation/data/technologies/unlock_shared_los.json
+msgid "Cartography"
+msgstr "Xaritashunoslik"
+
+#: simulation/data/technologies/unlock_shared_los.json
+msgid "By means of trading and travelling people explored beyond the boundaries of their lands and drew maps of it in order to share and memorize their discoveries."
+msgstr "Savdo-sotiq va sayohatlar tufayli odamlar o'z yerlari chegarasidan tashqarini o'rgangan va kashfiyotlarini boshqalar bilan bo'lishish hamda eslab qolish uchun ularning xaritalarini chizgan."
+
+#: simulation/data/technologies/unlock_shared_los.json
+msgid "See what your allies see, browse their summary and check their resources and population count in the top panel."
+msgstr "Ittifoqchilaringiz ko'rgan narsani siz ham ko'rasiz, ularning umumiy ma'lumotlarini ko'rib chiqa olasiz hamda yuqori panelda ularning resurslari va aholi sonini tekshira olasiz."
+
+#: simulation/data/technologies/unlock_spies.json
+msgid "Espionage"
+msgstr "Josuslik"
+
+#: simulation/data/technologies/unlock_spies.json
+msgid "Merchants' first goal was trading, but they also gathered information about the countries they crossed."
+msgstr "Savdogarlarning asosiy maqsadi savdo bo'lgan, lekin ular o'zlari kesib o'tgan mamlakatlar haqida ma'lumot ham to'plagan."
+
+#: simulation/data/technologies/unlock_spies.json
+msgid "Allows bribing the units of other players in order to share their vision."
+msgstr "Boshqa o'yinchilarning birliklarini sotib olib (pora berib), ular ko'rgan narsani ko'rish imkonini beradi."
+
+#: simulation/data/technologies/upgrade_rank_advanced_mercenary.json
+msgid "Expertise In War"
+msgstr "Urush tajribasi"
+
+#: simulation/data/technologies/upgrade_rank_advanced_mercenary.json
+msgid "Hire professional mercenaries to fight in your army."
+msgstr "Qo'shiningizda jang qilishi uchun professional yollanma askarlarni yollang."
+
+#: simulation/data/technologies/upgrade_rank_advanced_mercenary.json
+msgid "Mercenaries start at Advanced rank."
+msgstr "Yollanma askarlar «Tajribali» darajasidan boshlaydi."
+
+#: simulation/data/technologies/wagon_trains.json
+msgid "Wagon Trains"
+msgstr "Arava karvonlari"
+
+#: simulation/data/technologies/wagon_trains.json
+msgid "Long trains of wagons accompanied the Cimbri and Germanic peoples to provide shelter and transport goods"
+msgstr "Kimvrlar va german xalqlariga uzun arava karvonlari hamrohlik qilgan; ular boshpana vazifasini o'tagan va yuk tashigan"
+
+#: simulation/data/technologies/wagon_trains.json
+msgid "Supply Wagons +5 population space and Wagon Encampments +10 population space. Training Germanic Workers unlocked from the Supply Wagon as well."
+msgstr "Ta'minot aravalari: aholi sig'imi +5, aravalar qarorgohi: aholi sig'imi +10. Shuningdek, ta'minot aravasida german ishchilarini tayyorlash ochiladi."
+
+#: simulation/data/technologies/warship_arrow_attack.json
+msgid "Naval Oxybeles"
+msgstr "Kema oksibeli"
+
+#: simulation/data/technologies/warship_arrow_attack.json
+msgid "Mounting bolt shooters onto ships helped give added firepower."
+msgstr "Kemalarga o'q-nayza otgichlar o'rnatish ularning zarba qudratini oshirgan."
+
+#: simulation/data/technologies/warship_arrow_attack.json
+msgid "Arrow Ships +10 crush attack damage and +10% attack range."
+msgstr "O'q otuvchi kemalar: ezish zarbasi +10 va otish masofasi +10%."
+
+#: simulation/data/technologies/warship_fireship_attack.json
+msgid "Burning Pitch"
+msgstr "Yonuvchi qatron"
+
+#: simulation/data/technologies/warship_fireship_attack.json
+msgid "Pitch can be made from petroleum, coal tar, or pine tar. It can be used to help seal the hulls of boats as well as assist in igniting enemy ships."
+msgstr "Qatronni neft, toshko'mir smolasi yoki qarag'ay smolasidan tayyorlash mumkin. Undan qayiq korpusidagi tirqishlarni berkitishda ham, dushman kemalariga o't qo'yishda ham foydalaniladi."
+
+#: simulation/data/technologies/warship_fireship_attack.json
+msgid "Fire Ships +25% health and +25% attack damage."
+msgstr "O't qo'yuvchi kemalar: sog'liq +25% va zarba kuchi +25%."
+
+#: simulation/data/technologies/warship_health.json
+msgid "Undergirding Cables"
+msgstr "Belbog' arqonlar"
+
+#: simulation/data/technologies/warship_health.json
+msgid "The hypozomata brace the structure of a ship."
+msgstr "Hypozomata kema korpusini tortib, mustahkam ushlab turadi."
+
+#: simulation/data/technologies/warship_health.json
+msgid "Arrow Ships and Ramming Ships +20% health."
+msgstr "O'q otuvchi kemalar va taran kemalari: sog'liq +20%."
+
+#: simulation/data/technologies/warship_health.json
+msgid "Hypozomata"
+msgstr "Hypozomata"
+
+#: simulation/data/technologies/warship_ramming_attack.json
+msgid "Bronze Ram"
+msgstr "Bronza taran"
+
+#: simulation/data/technologies/warship_ramming_attack.json
+msgid "A bronze beak at the prow of the ship, used for ramming enemy ships."
+msgstr "Kema tumshug'idagi bronza tumshuq, dushman kemalarini taran qilish uchun ishlatiladi."
+
+#: simulation/data/technologies/warship_ramming_attack.json
+msgid "Ramming Ships +30% attack damage."
+msgstr "Taran kemalari: zarba kuchi +30%."
+
+#: simulation/data/technologies/warship_ramming_attack.json
+msgid "Embolon"
+msgstr "Embolon"
+
+#: simulation/data/technologies/warship_ranged_attack.json
+msgid "Flaming Projectiles"
+msgstr "Olovli o'qlar"
+
+#: simulation/data/technologies/warship_ranged_attack.json
+msgid "Flaming munitions were very useful against wooden targets such as ships."
+msgstr "Olovli snaryadlar kema kabi yog'och nishonlarga qarshi juda qo'l kelgan."
+
+#: simulation/data/technologies/warship_ranged_attack.json
+msgid "Ranged Warships +10% attack damage."
+msgstr "Uzoqdan otuvchi harbiy kemalar: zarba kuchi +10%."
+
+#: simulation/data/technologies/warship_siege_attack.json
+msgid "Naval Ballistae"
+msgstr "Kema ballistalari"
+
+#: simulation/data/technologies/warship_siege_attack.json
+msgid "Mounting stronger catapults onto ships helped give added firepower."
+msgstr "Kemalarga kuchliroq katapultalar o'rnatish ularning zarba qudratini oshirgan."
+
+#: simulation/data/technologies/warship_siege_attack.json
+msgid "Siege Ships +20% attack range and vision range."
+msgstr "Qamal kemalari: otish masofasi va ko'rish masofasi +20%."
+
+#: simulation/data/technologies/wonder_population_cap.json
+msgid "Glorious Expansion"
+msgstr "Shonli kengayish"
+
+#: simulation/data/technologies/wonder_population_cap.json
+msgid "The wonder attracts many more people to your civilization."
+msgstr "Mo'jiza sivilizatsiyangizga yana ko'plab odamlarni jalb qiladi."
+
+#: simulation/data/technologies/wonder_population_cap.json
+msgid "Enable the “Glorious Expansion” aura: +20% maximum population limit per Wonder owned."
+msgstr "«Shonli kengayish» aurasini yoqadi: har bir egalik qilingan Mo'jiza uchun eng yuqori aholi chegarasi +20%."
+
+#: simulation/data/technologies/wonder_population_cap.json
+msgid "Peristasis"
+msgstr "Peristasis"

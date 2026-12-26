@@ -1,0 +1,2074 @@
+[
+{
+"i": 0,
+"uz": "Agoge"
+},
+{
+"i": 1,
+"uz": "Agōga"
+},
+{
+"i": 2,
+"uz": "Spartaliklar yoshlikdan birga yashab, tengsiz jangchi bo'lish va harbiy hayotning har qanday mashaqqatiga chidash uchun chiniqtirilgan."
+},
+{
+"i": 3,
+"uz": "Saralangan goplitlar: sog'liq +25%, lekin tayyorlash vaqti +5%."
+},
+{
+"i": 4,
+"uz": "Shahar bosqichida ochiladi."
+},
+{
+"i": 5,
+"uz": "Kamondan otish mashqi"
+},
+{
+"i": 6,
+"uz": "Askarlarni kamondan otishni mashq qilishga undash ularning nishonga aniq urishini yaxshilaydi."
+},
+{
+"i": 7,
+"uz": "Kamonchilar: o'qlarning sochilishi −20%."
+},
+{
+"i": 8,
+"uz": "Shaharcha bosqichida ochiladi."
+},
+{
+"i": 9,
+"uz": "Kamonchilik an'anasi"
+},
+{
+"i": 10,
+"uz": "Hind, eron va kushit xalqlarida mohir kamonchilik an'anasi bo'lgan, ular jangda ko'p sonli kamonchilarni ishga solishni yaxshi ko'rgan."
+},
+{
+"i": 11,
+"uz": "Kamonchilar: otish masofasi +10."
+},
+{
+"i": 12,
+"uz": "Qishloq bosqichida ochiladi."
+},
+{
+"i": 13,
+"uz": "Mahobatli me'morchilik"
+},
+{
+"i": 14,
+"uz": "Fuqarolik inshootlari: qurilish vaqti +20%, sog'liq +20% va egallash ballari +20%."
+},
+{
+"i": 15,
+"uz": "Ahamoniylar me'morchiligi"
+},
+{
+"i": 16,
+"uz": "Forslar Sardisdan Suzagacha cho'zilgan 1677 mil uzunlikdagi ajoyib Shoh yo'lini qurgan; Buyuk Doro va Kserks muhtasham Persepolni ham bunyod etgan; Buyuk Kir Ekbatanani ancha obod qilgan va Elamning qadimiy poytaxti Suzani deyarli «qaytadan qurgan»."
+},
+{
+"i": 17,
+"uz": "Inshootlar: sog'liq va egallash ballari +25%, lekin qurilish vaqti ham +20%."
+},
+{
+"i": 18,
+"uz": "Filon arsenali"
+},
+{
+"i": 19,
+"uz": "Bu arsenal asosan harbiy kemalarni jihozlash uchun kerakli materiallar va asbob-uskunalar ombori sifatida ishlatilgan."
+},
+{
+"i": 20,
+"uz": "Harbiy kemalar: o'zini o'zi ta'mirlash tezligi sekundiga +1 sog'liq."
+},
+{
+"i": 21,
+"uz": "Shahar bosqichida ochiladi. «Kemasozlar» texnologiyasi kerak."
+},
+{
+"i": 22,
+"uz": "Sun Szining \"Urush san'ati\" asari"
+},
+{
+"i": 23,
+"uz": "Sūnzǐ Bīngfǎ"
+},
+{
+"i": 24,
+"uz": "Yetti harbiy mumtoz asarning eng mashhuri va eng muhimi bo'lgan bu kitob Xan sarkardalariga jangni rejalashtirish, qo'shinni ta'minlash va dushmanni yengish haqida hamma narsani o'rgatadi."
+},
+{
+"i": 25,
+"uz": "Barcha fuqaro-askarlar: unvon oshishi uchun kerakli tajriba −20%."
+},
+{
+"i": 26,
+"uz": "Jangovar ruh"
+},
+{
+"i": 27,
+"uz": "Jang qilish irodasi g'alaba uchun hal qiluvchi ahamiyatga ega. Qo'shiningizni yuqoriroq maosh bilan ruhlantiring."
+},
+{
+"i": 28,
+"uz": "Askarlar, qamal qurollari va kemalar: zarba kuchi +25%."
+},
+{
+"i": 29,
+"uz": "Dynamis"
+},
+{
+"i": 30,
+"uz": "Piyodalar to'da-to'da yoki bo'linma bo'lib tayyorlansa, ularning tayyorlash vaqti qisqaradi. Katta to'dalar kichiklariga qaraganda ko'proq foyda oladi.\nMatematik tilda: bitta to'daning tayyorlash vaqti batchSize^0.1 ga bo'linadi."
+},
+{
+"i": 31,
+"uz": "Kazarmada tayyorlanadigan birliklarni to'da qilib tayyorlash vaqtini qisqartiradi."
+},
+{
+"i": 32,
+"uz": "Harbiy chaqiruv"
+},
+{
+"i": 33,
+"uz": "Ot zotini yaxshilash"
+},
+{
+"i": 34,
+"uz": "Tanlab chatishtirish yo'li bilan yaxshiroq jangovar otlar yetishtiring."
+},
+{
+"i": 35,
+"uz": "Otliqlar: sog'liq +10%."
+},
+{
+"i": 36,
+"uz": "Ot poygasi"
+},
+{
+"i": 37,
+"uz": "Otlaringizni tezroq chopishga o'rgating."
+},
+{
+"i": 38,
+"uz": "Otliqlar: yurish tezligi +10%."
+},
+{
+"i": 39,
+"uz": "Kelt yordamchi qo'shinlari"
+},
+{
+"i": 40,
+"uz": "Ikkinchi Puni urushida kelt qo'shinlari asosan yordamchi kuch bo'lgan."
+},
+{
+"i": 41,
+"uz": "Yollanma askarlar: metall narxi −50%, lekin oziq-ovqat narxi +50."
+},
+{
+"i": 42,
+"uz": "Vayda bo'yoqli jangchilar"
+},
+{
+"i": 43,
+"uz": "Britlar tanalarini vayda o'simligi bo'yog'i bilan bo'yaydi; u ko'k rang beradi va jangda ularga vahimali ko'rinish bag'ishlaydi."
+},
+{
+"i": 44,
+"uz": "Barcha piyoda birliklar: harakat tezligi +5% va o'lja olish +1."
+},
+{
+"i": 45,
+"uz": "Uch qavat devor"
+},
+{
+"i": 46,
+"uz": "Karfagenliklar shahar devorlarini bir-birining ichida joylashgan uch halqa qilib qurgan. Bu devorlar hech qachon yorib o'tilmagan. Hatto shaharni rimliklar olganida ham, ular devorlarga hujum qilib emas, balki shahar bandargohi orqali kirgan."
+},
+{
+"i": 47,
+"uz": "Shahar devorlari: sog'liq +200%, lekin qurilish vaqti va tosh narxi +100%."
+},
+{
+"i": 48,
+"uz": "Yog'och qurilish"
+},
+{
+"i": 49,
+"uz": "Kelt inshootlari asosan yog'ochdan, poydevori esa mayda toshdan qurilgan."
+},
+{
+"i": 50,
+"uz": "Inshootlar: qurilish vaqti −20%, sog'liq −20% va egallash ballari −20%."
+},
+{
+"i": 51,
+"uz": "Delos ittifoqi"
+},
+{
+"i": 52,
+"uz": "Salamin va Mikale yonidagi buyuk dengiz g'alabalaridan ko'p o'tmay, miloddan avvalgi 478-yilda yunon shahar-davlatlari Delos ittifoqini tuzdi; uning maqsadi forslarni Egey dengizi hududidan siqib chiqarish edi. Ittifoqchi davlatlar kema va pul qo'shgan, afinaliklar esa butun flotini bergan."
+},
+{
+"i": 53,
+"uz": "Kemalar: qurish vaqti −25%."
+},
+{
+"i": 54,
+"uz": "Ustun otliq qo'shin"
+},
+{
+"i": 55,
+"uz": "Gallar kuchli otliq qo'shini bilan dong taratgan. Kelt yollanma askarlariga butun O'rta yer dengizi bo'ylab talab katta bo'lgan."
+},
+{
+"i": 56,
+"uz": "Otliqlar: yaqin jang zarba kuchi +10%."
+},
+{
+"i": 57,
+"uz": "Chorvadorlik an'anasi"
+},
+{
+"i": 58,
+"uz": "German karvonlari o'zi bilan chorva, ayniqsa qoramol olib yurgan va bu jonivorlarga diniy qurbonlik uchun katta ahamiyat bergan."
+},
+{
+"i": 59,
+"uz": "Tinch aholi: go'sht yig'ish tezligi +100%."
+},
+{
+"i": 60,
+"uz": "Kimvr karvonlari"
+},
+{
+"i": 61,
+"uz": "Uzoq masofali ko'chishlarda german qo'shinlariga ayollar va bolalar hamrohlik qilgan."
+},
+{
+"i": 62,
+"uz": "Tinch aholi: harakat tezligi +0.5."
+},
+{
+"i": 63,
+"uz": "Ellin me'morchiligi"
+},
+{
+"i": 64,
+"uz": "Yunonlar ilk Miken davridan boshlab toshdan qurilish qilgan."
+},
+{
+"i": 65,
+"uz": "Inshootlar: sog'liq +10% va egallash ballari +10%."
+},
+{
+"i": 66,
+"uz": "Birlashgan davlatlar"
+},
+{
+"i": 67,
+"uz": "Xitoyni bitta imperator qo'l ostida birlashtirgan Xan sulolasi 40 milliondan ortiq odam ustidan hukmronlik qilgan; bu aholi soni bo'yicha qadimgi dunyoning eng yirik imperiyalaridan biri edi."
+},
+{
+"i": 68,
+"uz": "Eng yuqori aholi chegarasi +10%."
+},
+{
+"i": 69,
+"uz": "Buyuk devor"
+},
+{
+"i": 70,
+"uz": "Xanlar shibbalangan tuproqdan ulkan devorlar qurgan. Bular qalinligi bir necha metr, uzunligi kilometrlarga cho'zilgan bahaybat istehkomlar edi."
+},
+{
+"i": 71,
+"uz": "Shahar devorlari: sog'liq +50%."
+},
+{
+"i": 72,
+"uz": "Boyliklarga to'la iqtisodiyot"
+},
+{
+"i": 73,
+"uz": "Makedoniya iqtisodiyoti ko'p jihatdan o'zining ulkan tabiiy boyliklariga tayangan."
+},
+{
+"i": 74,
+"uz": "Ombor texnologiyalari: tadqiqot vaqti −100%."
+},
+{
+"i": 75,
+"uz": "Fil an'anasi"
+},
+{
+"i": 76,
+"uz": "Hindiston — fillar yurti. Fillardan urushda foydalanish Hindistonda boshlangan va ming yillar davom etgan. Sharqiy O'rta yer dengizi mamlakatlari ham fillarni aynan shu yerdan olgan. Hind shohlari jang maydoniga ko'p sonli jangovar fillarni chiqara olgan."
+},
+{
+"i": 77,
+"uz": "Fillar: tayyorlash vaqti −30%."
+},
+{
+"i": 78,
+"uz": "Imperatorlar imperatori"
+},
+{
+"i": 79,
+"uz": "Chakravarti Samrāt"
+},
+{
+"i": 80,
+"uz": "Mauriya imperiyasi ilgari mustaqil bo'lgan o'nlab podshohliklarni o'z ichiga olgan; uning maydoni 5 million kvadrat kilometr, aholisi esa 60 millionga yaqin edi. Mauriya hukmdorlari «Imperatorlar imperatori» unvoniga ega bo'lib, 600 000 piyoda, 9000 fil, 8000 jang aravasi va 30 000 otliqdan iborat doimiy qo'shinga qo'mondonlik qilgan — bu, aftidan, o'z davrining eng katta qo'shini edi."
+},
+{
+"i": 81,
+"uz": "Yog'och devorlar"
+},
+{
+"i": 82,
+"uz": "Mauriyalar shahar devorlarini Hindistonda mo'l bo'lgan tabiiy boylik — yog'ochdan qurgan."
+},
+{
+"i": 83,
+"uz": "Shahar devorlari: qurilish vaqti −20% va sog'liq −20%."
+},
+{
+"i": 84,
+"uz": "Buyuk shoh lashkari"
+},
+{
+"i": 85,
+"uz": "Ahamoniylar imperiyasining ulkanligi va tuzilishi tufayli forslar urush paytida juda ko'p piyoda askar to'play olgan va shunday qilgan ham. Umuman olganda, fors piyodalari yaxshi tayyorgarlikdan o'tgan va juda matonat bilan jang qilgan. Shunga qaramay, ular qo'l jangida, yaqin olishuvda kuchsiz edi. Bundan tashqari, saralangan polklarni hisobga olmaganda, fors piyodalari doimiy professional qo'shin emas edi."
+},
+{
+"i": 86,
+"uz": "Oftobda quritilgan xom g'isht"
+},
+{
+"i": 87,
+"uz": "Oftobda quritilgan xom g'isht issiq va quruq o'lkalarda, ayniqsa yog'och tanqis joylarda keng tarqalgan qurilish materiali bo'lgan. U pishiq g'isht yoki tabiiy tosh kabi mustahkam va chidamli emas, tinimsiz yomg'ir va kuchli toshqinlarga dosh bermaydi, lekin arzon va tayyorlash oson."
+},
+{
+"i": 88,
+"uz": "Uylar va xo'jalik inshootlari: yog'och narxi, sog'liq va egallash ballari −40%, shuningdek qurilish vaqti +50%."
+},
+{
+"i": 89,
+"uz": "Legion muhandislari"
+},
+{
+"i": 90,
+"uz": "Askarlar qamal qurollarini boshqarishga yaxshi o'rgatilgan."
+},
+{
+"i": 91,
+"uz": "Qamal katapultalari va onagrlar: 10% tezroq otadi va harakat tezligi +20%."
+},
+{
+"i": 92,
+"uz": "Hosildor yarim oy"
+},
+{
+"i": 93,
+"uz": "Salavkiylar imperiyasi tuprog'i unumdor, juda hosildor o'lkada joylashgan edi. Ekin dalalari arzonroq va tezroq quriladi."
+},
+{
+"i": 94,
+"uz": "Ekin dalalari: yog'och narxi −25% va qurilish vaqti −75%."
+},
+{
+"i": 95,
+"uz": "Takomillashgan qurilish"
+},
+{
+"i": 96,
+"uz": "Barcha inshootlar: qurilish vaqti −10% va narxi −10%."
+},
+{
+"i": 97,
+"uz": "Gōngchéng"
+},
+{
+"i": 98,
+"uz": "Mustahkam me'morchilik"
+},
+{
+"i": 99,
+"uz": "Barcha inshootlar: sog'liq +20%."
+},
+{
+"i": 100,
+"uz": "Samarali mahkama"
+},
+{
+"i": 101,
+"uz": "Vazirlar: tayyorlash vaqti −50%."
+},
+{
+"i": 102,
+"uz": "Guānliáo"
+},
+{
+"i": 103,
+"uz": "Jadal mashg'ulot"
+},
+{
+"i": 104,
+"uz": "Vazirlar: sog'liq +50%."
+},
+{
+"i": 105,
+"uz": "Mustamlakalar barpo etish"
+},
+{
+"i": 106,
+"uz": "Karfagenliklar mustamlaka sifatida ko'plab savdo markazlari barpo etgan va oxir-oqibat birgina Shimoliy Afrikaning o'zida 300 dan ortiq shahar va shaharcha ustidan hukmronlik qilgan."
+},
+{
+"i": 107,
+"uz": "Fuqarolik inshootlari (Fuqarolik markazi, ibodatxonalar va uylar): qurilish vaqti va resurs narxi −25%."
+},
+{
+"i": 108,
+"uz": "Qurbonlik marosimi"
+},
+{
+"i": 109,
+"uz": "Qadimda qurbonlik marosimlari juda keng tarqalgan edi: xudolarni rozi qilish, tabiiy ofatlarni tinchitish yoki hatto hosilni ko'paytirish uchun ham o'tkazilgan."
+},
+{
+"i": 110,
+"uz": "Tabiblar: tayyorlash vaqti –40%, metall narxi esa bekor qilinadi."
+},
+{
+"i": 111,
+"uz": "Arbalet mashqi"
+},
+{
+"i": 112,
+"uz": "Xanlar jangda ko'p sonli arbaletchilarni ishga solishni yaxshi ko'rgan."
+},
+{
+"i": 113,
+"uz": "Piyoda arbaletchilar: tayyorlash vaqti −20%."
+},
+{
+"i": 114,
+"uz": "Kemasozlar"
+},
+{
+"i": 115,
+"uz": "Faber Navalis"
+},
+{
+"i": 116,
+"uz": "Kema qurilishini tezlashtirish uchun maxsus asboblari bor mohir kemasozlarni yollang."
+},
+{
+"i": 117,
+"uz": "Bandargohlar 20% tezroq ishlaydi (Kemalar: qurilish vaqti −20%; Texnologiyalar: tadqiqot vaqti −20%) va 20% tezroq quriladi. Ayrim sivilizatsiyalar uchun maxsus dengiz texnologiyalarini ochadi."
+},
+{
+"i": 118,
+"uz": "Naupēgoi"
+},
+{
+"i": 119,
+"uz": "Ot tashuvchi kemalar"
+},
+{
+"i": 120,
+"uz": "Ilk Ahamoniy hukmdorlari Forsni dengizlarga hukmronlik qilgan birinchi buyuk Osiyo imperiyasiga aylantirishga intilgan. Buyuk shoh turli dengizchi xalqlarning xizmatidan foydalanish uchun ularga iltifot ko'rsatgan, shu bilan birga o'zi ham dengiz sohasida turli ishlarni amalga oshirgan. Masalan, Buyuk Doro davrida Misrda kanal qazilgan va Hind daryosini o'rganish uchun fors floti yuborilgan. Gerodotning yozishicha, fors flotidagi 300 ga yaqin kema otlar va ularning chavandozlarini tashishga moslab qayta jihozlangan."
+},
+{
+"i": 121,
+"uz": "Finikiya triremalari otliqlarni tayyorlash imkoniyatiga ega bo'ladi."
+},
+{
+"i": 122,
+"uz": "Yangi yerlarni o'rganish"
+},
+{
+"i": 123,
+"uz": "Qadimgi dunyoda qayerga borayotganini va qayerga borishini karfagenliklardan yaxshiroq biladigan hech kim yo'q edi: ularning savdogarlari hamma yoqqa safar qilgan. Xitoyliklar ham mashhur sayyoh-kashfiyotchilar bo'lgan: bir safar ular bilimlarini kengaytirish va yangi savdo yo'llarini ochish uchun Hind okeaniga butun bir flot jo'natgan."
+},
+{
+"i": 124,
+"uz": "Qishloq bosqichida ochiladi. «Kuzatuvchilar» texnologiyasi kerak."
+},
+{
+"i": 125,
+"uz": "Savdogarlar va kemalar: ko'rish masofasi +20%."
+},
+{
+"i": 126,
+"uz": "Tuzlab saqlash"
+},
+{
+"i": 127,
+"uz": "Tuzlash baliqni uzoqroq saqlash imkonini beradi."
+},
+{
+"i": 128,
+"uz": "Qishloq bosqichida ochiladi. «Baliq ovlash to'rlari» texnologiyasi kerak."
+},
+{
+"i": 129,
+"uz": "Baliqchi qayiqlari: oziq-ovqat sig'imi +20."
+},
+{
+"i": 130,
+"uz": "Baliq ovlash to'rlari"
+},
+{
+"i": 131,
+"uz": "Baliqchi qayiqlarining unumini oshirish uchun to'rlardan foydalaning."
+},
+{
+"i": 132,
+"uz": "Baliqchi qayiqlari: baliq yig'ish tezligi +30%. «Tuzlab saqlash» texnologiyasini ochadi."
+},
+{
+"i": 133,
+"uz": "Yashash sharoitlari"
+},
+{
+"i": 134,
+"uz": "Birliklar inshoot ichida turganida vaqt o'tishi bilan sog'lig'ini tiklaydi."
+},
+{
+"i": 135,
+"uz": "Inshootlar: ichkaridagi birliklarni davolash tezligi +1."
+},
+{
+"i": 136,
+"uz": "Ahimsa"
+},
+{
+"i": 137,
+"uz": "Ahimsa — barcha tirik mavjudotlarga nisbatan zo'ravonlik qilmaslik haqidagi qadimgi hind tamoyili. U jaynizm, buddizm, hinduizm va sikxizm kabi hind dinlarida asosiy fazilatlardan biri hisoblanadi."
+},
+{
+"i": 138,
+"uz": "Birliklar: meva yig'ish tezligi +100%, lekin go'sht va baliq yig'ish −80%."
+},
+{
+"i": 139,
+"uz": "Chorvachilik"
+},
+{
+"i": 140,
+"uz": "Go'sht uchun so'yiladigan chorva ko'paytiring."
+},
+{
+"i": 141,
+"uz": "Uy hayvonlari: ko'paytirish vaqti −25%."
+},
+{
+"i": 142,
+"uz": "Savatlar"
+},
+{
+"i": 143,
+"uz": "Ishchilar savatlardan foydalanadi. Barcha resurslar uchun tashish sig'imini oshiradi."
+},
+{
+"i": 144,
+"uz": "Ishchilar: resurs sig'imi +5."
+},
+{
+"i": 145,
+"uz": "Ot aravalar"
+},
+{
+"i": 146,
+"uz": "Ishchilar ot aravalardan foydalanadi. Barcha resurslar uchun tashish sig'imini oshiradi."
+},
+{
+"i": 147,
+"uz": "G'altak arava"
+},
+{
+"i": 148,
+"uz": "Ishchilar g'altak aravalardan foydalanadi. Barcha resurslar uchun tashish sig'imini oshiradi."
+},
+{
+"i": 149,
+"uz": "Zanjirli nasos"
+},
+{
+"i": 150,
+"uz": "Sug'orishni yaxshilash uchun zanjirli nasos o'rnating."
+},
+{
+"i": 151,
+"uz": "Ishchilar: don yig'ish tezligi +20% ga oshadi."
+},
+{
+"i": 152,
+"uz": "O'g'it"
+},
+{
+"i": 153,
+"uz": "Ekin dalalari uchun qo'shimcha ozuqa moddalar."
+},
+{
+"i": 154,
+"uz": "O'rim mashinasi"
+},
+{
+"i": 155,
+"uz": "Gallar o'rim mashinasini ixtiro qilgan, bu don o'rishni ancha osonlashtirgan."
+},
+{
+"i": 156,
+"uz": "Ishchilar: don yig'ish tezligi +10% ga oshadi."
+},
+{
+"i": 157,
+"uz": "Temir omoch"
+},
+{
+"i": 158,
+"uz": "Ishchilaringizni temir omoch — yerni ag'darish uchun hayvon qo'shib tortiladigan asbob bilan ta'minlang."
+},
+{
+"i": 159,
+"uz": "Urug' sepgich"
+},
+{
+"i": 160,
+"uz": "Ishchilaringizni urug' sepgichlar bilan ta'minlang."
+},
+{
+"i": 161,
+"uz": "Hosil yig'ish mashqi"
+},
+{
+"i": 162,
+"uz": "Ishchilarning daladan hosil yig'ish tezligini oshirish uchun mashg'ulot."
+},
+{
+"i": 163,
+"uz": "Suv o'tlarini o'toq qilish"
+},
+{
+"i": 164,
+"uz": "Sholi uchun ozuqa moddalarni saqlab qolish maqsadida suv begona o'tlarini yulib tashlang."
+},
+{
+"i": 165,
+"uz": "Temir bolta"
+},
+{
+"i": 166,
+"uz": "Daraxtlardan yog'och yig'ish tezligini oshiradi."
+},
+{
+"i": 167,
+"uz": "Ishchilar: yog'och yig'ish tezligi +25%."
+},
+{
+"i": 168,
+"uz": "O'tkir bolta"
+},
+{
+"i": 169,
+"uz": "Mustahkamroq bolta"
+},
+{
+"i": 170,
+"uz": "Krepostnoylar"
+},
+{
+"i": 171,
+"uz": "Heilōtes"
+},
+{
+"i": 172,
+"uz": "Qaram dehqonlarni ishchilaringizga tosh qazishda yordam berishga majburlang. Tosh yig'ish tezligini oshiradi."
+},
+{
+"i": 173,
+"uz": "Ishchilar: tosh yig'ish tezligi +25%."
+},
+{
+"i": 174,
+"uz": "Xizmatkorlar"
+},
+{
+"i": 175,
+"uz": "Tosh qazishda yordam berishi uchun xizmatkorlar yollang. Tosh yig'ish tezligini oshiradi."
+},
+{
+"i": 176,
+"uz": "Douloi"
+},
+{
+"i": 177,
+"uz": "Shaxta usulida qazish"
+},
+{
+"i": 178,
+"uz": "Shaxta usulida kon qazishni rivojlantiring. Metall yig'ish tezligini oshiradi."
+},
+{
+"i": 179,
+"uz": "Ishchilar: metall yig'ish tezligi +25%."
+},
+{
+"i": 180,
+"uz": "Kumush qazib olish"
+},
+{
+"i": 181,
+"uz": "Lavrion konlari"
+},
+{
+"i": 182,
+"uz": "Krenides konlari"
+},
+{
+"i": 183,
+"uz": "Qimmatbaho kumush tomirini toping. Metall yig'ish tezligini oshiradi."
+},
+{
+"i": 184,
+"uz": "Qullar"
+},
+{
+"i": 185,
+"uz": "Servi"
+},
+{
+"i": 186,
+"uz": "Ishchilaringizga tosh qazishda yordam berishi uchun qullar sotib oling. Tosh yig'ish tezligini oshiradi."
+},
+{
+"i": 187,
+"uz": "Andrapoda"
+},
+{
+"i": 188,
+"uz": "Pona va to'qmoq"
+},
+{
+"i": 189,
+"uz": "Ishchilaringizni foydali asboblar bilan ta'minlang. Metall yig'ish tezligini oshiradi."
+},
+{
+"i": 190,
+"uz": "To'qima savatlar"
+},
+{
+"i": 191,
+"uz": "Meva teruvchilaringizni terim uchun to'qima savatlar bilan ta'minlang."
+},
+{
+"i": 192,
+"uz": "Ishchilar: meva yig'ish tezligi +50%."
+},
+{
+"i": 193,
+"uz": "Kishanlar chakalakzori"
+},
+{
+"i": 194,
+"uz": "Maxsus bezatilgan muqaddas chakalakzorlarda o'tkaziladigan yig'inlarda qurbonlik marosimlari ado etilgan."
+},
+{
+"i": 195,
+"uz": "Folbin ayol uchun «Odam qurbonligi» aurasini ochadi va aura zararini ikki barobar oshiradi. Kohinlar va folbin ayollar: sog'liq +50%."
+},
+{
+"i": 196,
+"uz": "Davolash masofasi"
+},
+{
+"i": 197,
+"uz": "Olimp xudolari"
+},
+{
+"i": 198,
+"uz": "Barcha tabiblarning davolash va ko'rish masofasini oshiradi."
+},
+{
+"i": 199,
+"uz": "Tabiblar: davolash masofasi +5."
+},
+{
+"i": 200,
+"uz": "Davolash masofasi 2"
+},
+{
+"i": 201,
+"uz": "Akadēmeia"
+},
+{
+"i": 202,
+"uz": "Davolash tezligi"
+},
+{
+"i": 203,
+"uz": "Sphagia"
+},
+{
+"i": 204,
+"uz": "Barcha tabiblarning davolash tezligini oshiradi."
+},
+{
+"i": 205,
+"uz": "Tabiblar: davolash vaqti −20%."
+},
+{
+"i": 206,
+"uz": "Davolash tezligi 2"
+},
+{
+"i": 207,
+"uz": "Gippokrat qasami"
+},
+{
+"i": 208,
+"uz": "Tinch aholi: sog'liq +100%."
+},
+{
+"i": 209,
+"uz": "To'quv dastgohi"
+},
+{
+"i": 210,
+"uz": "To'quv dastgohi ko'chmanchilar uchun nafisroq kiyim tayyorlash imkonini bergan. Xonadon ayollari yoshlikdan dastgohda to'qishga o'rgatilgan va keyinchalik umrining katta qismini shu ish bilan o'tkazgan."
+},
+{
+"i": 211,
+"uz": "Ayol fuqarolar: sog'liq +100%."
+},
+{
+"i": 212,
+"uz": "Jang maydoni tabobati"
+},
+{
+"i": 213,
+"uz": "Tirik birliklar bo'sh turganida vaqt o'tishi bilan sog'lig'ini asta-sekin tiklaydi."
+},
+{
+"i": 214,
+"uz": "Bo'sh turgan tirik birliklar: sog'liq tiklanish tezligi +0.5."
+},
+{
+"i": 215,
+"uz": "Ellinistik metropol"
+},
+{
+"i": 216,
+"uz": "Iskandardan boshlab ellinistik podshohlar o'z imperiyalari bo'ylab ko'plab shaharlar barpo etgan; ularda yunon madaniyati va san'ati mahalliy urf-odatlar bilan qorishib, rang-barang ellinistik sivilizatsiyani vujudga keltirgan."
+},
+{
+"i": 217,
+"uz": "Fuqarolik markazlari: sog'liq va egallash ballari +100%, boshlang'ich o'qlar soni ikki barobar."
+},
+{
+"i": 218,
+"uz": "Ilotlar iqtisodiyoti"
+},
+{
+"i": 219,
+"uz": "Ilotlar Yunonistonning xizmatkorlari edi. Qullardan farqli o'laroq, ilotlar davlat mulki bo'lgan va xo'jalik ishlab chiqarishini davlat boshqargan. Ilotlar bir jangchini hamda uning oilasi yoki bevasini boqish uchun hosilining munosib qismini berishi shart edi."
+},
+{
+"i": 220,
+"uz": "Piyoda nayza otuvchilar: don yig'ish tezligi +100% ga oshadi, lekin uzoqdan sanchish zarbasi −10%."
+},
+{
+"i": 221,
+"uz": "Goplitlar an'anasi"
+},
+{
+"i": 222,
+"uz": "Yunon qo'shinlarining asosiy qismini goplit askarlar tashkil etgan."
+},
+{
+"i": 223,
+"uz": "Goplitlar: tayyorlash vaqti −25%, unvon oshishi uchun tajriba −50% va sog'liq +10%."
+},
+{
+"i": 224,
+"uz": "O'lmaslar"
+},
+{
+"i": 225,
+"uz": "Ahamoniylar 10 000 kishilik saralangan qo'shinni saqlab turgan; yunon mualliflari uni Athanatoi («O'lmaslar») deb atagan."
+},
+{
+"i": 226,
+"uz": "O'lmaslar: tayyorlash vaqti −50%."
+},
+{
+"i": 227,
+"uz": "Ifikrat islohotlari"
+},
+{
+"i": 228,
+"uz": "Afina gimnasiysi, bandargohlari va triremalari dengiz piyodalarini (Epibates Athenaikos) tayyorlay oladi."
+},
+{
+"i": 229,
+"uz": "Afina bandargohlari va triremalari dengiz piyodalari va kritlik yollanma kamonchilarni tayyorlay oladi."
+},
+{
+"i": 230,
+"uz": "Bahaybat kemalar"
+},
+{
+"i": 231,
+"uz": "Tessarakonterēs"
+},
+{
+"i": 232,
+"uz": "Harbiy kemalar: sog'liq +25%, lekin 10% sekinroq suzadi."
+},
+{
+"i": 233,
+"uz": "Krypteia"
+},
+{
+"i": 234,
+"uz": "Kripteya — Agogedagi balog'at sinovi bo'lib, unda askarlar niqoblanishni o'rgangan va jangovar tajriba orttirgan. Spartaliklar har yili ilotlarga urush e'lon qilar va ularni hech ikkilanmay, vijdon azobisiz o'ldirar edi. Bu sinov davomida yigitlar kunduzi uxlab, kechasi izg'ib yurgan va yo'lida uchragan har bir ilotni o'ldirgan."
+},
+{
+"i": 235,
+"uz": "Saralangan goplitlar: yaqin jang zarba kuchi +10%, lekin fuqaro piyoda nayza otuvchilar: tayyorlash vaqti +30%."
+},
+{
+"i": 236,
+"uz": "Afinaning Uzun devorlari"
+},
+{
+"i": 237,
+"uz": "Afinaning Uzun devorlari ayyor Femistokl rahnamoligida qurilgan va shahardan Pirey portigacha 6 km ga cho'zilgan. Ular shaharning dengiz orqali ta'minot yo'llarini himoyalagan va qamal paytida dushmanning shaharni ochlik bilan taslim qilishiga yo'l qo'ymagan."
+},
+{
+"i": 238,
+"uz": "Devorlarni o'z hududingizda yoki betaraf hududda quring."
+},
+{
+"i": 239,
+"uz": "Nisa jangovar otlari"
+},
+{
+"i": 240,
+"uz": "Nisioi"
+},
+{
+"i": 241,
+"uz": "Hozir yo'qolib ketgan Nisa ot zoti qadimgi davrning eng yirik va baquvvat otlaridan biri edi. Vaqt o'tishi bilan chavandoz ham, ot ham og'irroq sovut kiya boshlagani sababli, Salavkiylar va forslar bu otlarni juda qadrlagan."
+},
+{
+"i": 242,
+"uz": "Saralangan otliq nayzachilar: sog'liq +10%, lekin tayyorlash vaqti +10%."
+},
+{
+"i": 243,
+"uz": "Ostrakizm"
+},
+{
+"i": 244,
+"uz": "Qadimgi Afinada ostrakizm — har qanday fuqaroni, hatto siyosiy yetakchilarni ham shahar-davlatdan 10 yilga quvg'in qilish tartibi bo'lgan."
+},
+{
+"i": 245,
+"uz": "Fuqaro-askarlar: sog'liq +5%, lekin qahramonlar: sog'liq −40%."
+},
+{
+"i": 246,
+"uz": "Xabarchi kaptarlar"
+},
+{
+"i": 247,
+"uz": "Kuzatuv punktlarining ko'rish doirasini kengaytiradi."
+},
+{
+"i": 248,
+"uz": "Kuzatuv punktlari: ko'rish masofasi +33%."
+},
+{
+"i": 249,
+"uz": "To'qima savat yoki Ahimsa"
+},
+{
+"i": 250,
+"uz": "An'anaviy qo'shin yoki isloh qilingan qo'shin"
+},
+{
+"i": 251,
+"uz": "Fuqarolik muhandisligi"
+},
+{
+"i": 252,
+"uz": "Davlat xizmati"
+},
+{
+"i": 253,
+"uz": "Sig'inish"
+},
+{
+"i": 254,
+"uz": "Dafna paradi"
+},
+{
+"i": 255,
+"uz": "Dafnadagi bayram Salavkiylar imperiyasining yirik tadbiri bo'lgan: ochilish yurishida o'n minglab yaxshi qurollangan askarlar qatnashgan."
+},
+{
+"i": 256,
+"uz": "Saralangan jangchilar: tayyorlash vaqti −20%."
+},
+{
+"i": 257,
+"uz": "Fir'avnlarga sig'inish"
+},
+{
+"i": 258,
+"uz": "Fir'avnlar tirik xudo sifatida ulug'langan. Hech bo'lmaganda oddiy xalq orasida ularning so'zi muqaddas va shak-shubhasiz hisoblangan. Ptolemeylar sulolasi vakillari bu qadimiy odatdan imkon qadar to'liq foydalangan, biroq har doim ham birdek muvaffaqiyat qozonmagan."
+},
+{
+"i": 259,
+"uz": "Qahramonlar: o'zini o'zi tiklash tezligi sekundiga +2 sog'liq."
+},
+{
+"i": 260,
+"uz": "Shablon talablarida ishlatiladigan soxta texnologiya, phase_city_generic yoki phase_city_{civ} bilan almashtiriladi."
+},
+{
+"i": 261,
+"uz": "Shahar bosqichi"
+},
+{
+"i": 262,
+"uz": "Gavjum shaharchadan zamonaviy texnologiya mo'jizalariga to'la haqiqiy yirik shaharga aylanadi. Bu Afinaliklarning shahar bosqichi bo'lib, unda «Kumush boyqushlar» bonusi tufayli metall yig'ish tezligi oshadi."
+},
+{
+"i": 263,
+"uz": "Shahar bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +1. Ishchilar: metall yig'ish tezligi +10%."
+},
+{
+"i": 264,
+"uz": "Megalopolis"
+},
+{
+"i": 265,
+"uz": "Shaharcha bosqichining uchta inshooti kerak."
+},
+{
+"i": 266,
+"uz": "Qart"
+},
+{
+"i": 267,
+"uz": "Jùn"
+},
+{
+"i": 268,
+"uz": "Iltir"
+},
+{
+"i": 269,
+"uz": "Ri"
+},
+{
+"i": 270,
+"uz": "Pura"
+},
+{
+"i": 271,
+"uz": "Urbs"
+},
+{
+"i": 272,
+"uz": "Gavjum shaharchadan zamonaviy texnologiya mo'jizalariga to'la haqiqiy yirik shaharga aylanadi."
+},
+{
+"i": 273,
+"uz": "Shahar bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +1."
+},
+{
+"i": 274,
+"uz": "Dūnon"
+},
+{
+"i": 275,
+"uz": "Vazaraka Vardana"
+},
+{
+"i": 276,
+"uz": "Gavjum shaharchadan zamonaviy texnologiya mo'jizalariga to'la haqiqiy yirik shaharga aylanadi. Bu Forslarning shahar bosqichi.\n«Urush davri» bonusi otxonalarda to'da qilib tayyorlash vaqtini qisqartiradi. Katta to'dalar kichiklariga qaraganda ko'proq foyda oladi.\nMatematik tilda: bitta to'daning tayyorlash vaqti batchSize^0.1 ga bo'linadi."
+},
+{
+"i": 277,
+"uz": "Shahar bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +1. Otxonada tayyorlanadigan birliklarni to'da qilib tayyorlash vaqti qisqaradi."
+},
+{
+"i": 278,
+"uz": "Shablon talablarida ishlatiladigan soxta texnologiya, phase_town_generic yoki phase_town_{civ} bilan almashtiriladi."
+},
+{
+"i": 279,
+"uz": "Shaharcha bosqichi"
+},
+{
+"i": 280,
+"uz": "Kichik qishloqdan tez kengayishga tayyor gavjum shaharchaga aylanadi. Bu Afinaliklarning shaharcha bosqichi bo'lib, unda «Kumush boyqushlar» bonusi tufayli metall yig'ish tezligi oshadi."
+},
+{
+"i": 281,
+"uz": "Shaharcha bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +0.5. Ishchilar: metall yig'ish tezligi +10%."
+},
+{
+"i": 282,
+"uz": "Kōmopolis"
+},
+{
+"i": 283,
+"uz": "Qishloq bosqichining beshta inshooti kerak."
+},
+{
+"i": 284,
+"uz": "Ir"
+},
+{
+"i": 285,
+"uz": "Xìan"
+},
+{
+"i": 286,
+"uz": "Contrebia"
+},
+{
+"i": 287,
+"uz": "Dmj"
+},
+{
+"i": 288,
+"uz": "Nayara"
+},
+{
+"i": 289,
+"uz": "Oppidum"
+},
+{
+"i": 290,
+"uz": "Kichik qishloqdan tez kengayishga tayyor gavjum shaharchaga aylanadi."
+},
+{
+"i": 291,
+"uz": "Shaharcha bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +0.5."
+},
+{
+"i": 292,
+"uz": "Bona"
+},
+{
+"i": 293,
+"uz": "Vardana"
+},
+{
+"i": 294,
+"uz": "Kichik qishloqdan tez kengayishga tayyor gavjum shaharchaga aylanadi. Bu Forslarning shaharcha bosqichi.\n«Urush davri» bonusi otxonalarda to'da qilib tayyorlash vaqtini qisqartiradi. Katta to'dalar kichiklariga qaraganda ko'proq foyda oladi.\nMatematik tilda: bitta to'daning tayyorlash vaqti batchSize^0.1 ga bo'linadi."
+},
+{
+"i": 295,
+"uz": "Shaharcha bosqichiga o'ting, bu yangi birliklar, inshootlar va texnologiyalarni ochadi. Fuqarolik markazlari: hudud ta'sir radiusi +25%. Inshootlar: zarba +20% va ichkaridagi birliklar uchun egallash ballarining tiklanish tezligi +0.5. Otxonada tayyorlanadigan birliklarni to'da qilib tayyorlash vaqti qisqaradi."
+},
+{
+"i": 296,
+"uz": "Qishloq bosqichi"
+},
+{
+"i": 297,
+"uz": "Kapr"
+},
+{
+"i": 298,
+"uz": "Xiāng"
+},
+{
+"i": 299,
+"uz": "Treba"
+},
+{
+"i": 300,
+"uz": "Wḥyt"
+},
+{
+"i": 301,
+"uz": "Gāma"
+},
+{
+"i": 302,
+"uz": "Āvahana"
+},
+{
+"i": 303,
+"uz": "Vicus"
+},
+{
+"i": 304,
+"uz": "Kōmā"
+},
+{
+"i": 305,
+"uz": "Ialon"
+},
+{
+"i": 306,
+"uz": "Kōmē"
+},
+{
+"i": 307,
+"uz": "Fidiy ustaxonasi"
+},
+{
+"i": 308,
+"uz": "Fidiy miloddan avvalgi V asrda yashagan yunon haykaltaroshi, rassomi va me'mori bo'lib, odatda mumtoz Yunonistonning eng buyuk haykaltaroshlaridan biri sanaladi: uning Olimpiyadagi Zevs haykali Qadimgi dunyoning yetti mo'jizasidan biri edi. Fidiy Afina Akropolidagi ma'buda Afina haykallarini yaratgan: Parfenon ichidagi Afina Parfenos hamda Afina Promaxos — Parfenon bilan Propileylar orasida turgan ulkan bronza haykal. Propileylar esa Afina Akropoliga kirish vazifasini o'tagan mahobatli darvozadir."
+},
+{
+"i": 309,
+"uz": "Ibodatxonalar va Mo'jiza: tosh narxi va qurilish vaqti −50%."
+},
+{
+"i": 310,
+"uz": "Zaharli o'qlar"
+},
+{
+"i": 311,
+"uz": "Uzoqdan otuvchi askarlar: zarba kuchi +20%."
+},
+{
+"i": 312,
+"uz": "Zaharli tig'lar"
+},
+{
+"i": 313,
+"uz": "Yaqin jang askarlari: zarba kuchi +20%."
+},
+{
+"i": 314,
+"uz": "Hovli bog'i"
+},
+{
+"i": 315,
+"uz": "Paradaidām"
+},
+{
+"i": 316,
+"uz": "Peristylium"
+},
+{
+"i": 317,
+"uz": "Hovli bog'lari oddiy o'ralgan maydonchalardan tortib, ustunlar bilan o'ralgan, yaxshi parvarishlangan katta bog'largacha bo'lgan."
+},
+{
+"i": 318,
+"uz": "Peristylon"
+},
+{
+"i": 319,
+"uz": "Uylar: aholi bonusi +20%."
+},
+{
+"i": 320,
+"uz": "Qo'rg'on uylar"
+},
+{
+"i": 321,
+"uz": "Insulae"
+},
+{
+"i": 322,
+"uz": "Manzilgohning boyligi va aholisi o'sgani sari uylar ham kengayib borgan."
+},
+{
+"i": 323,
+"uz": "Isloh qilingan qo'shin"
+},
+{
+"i": 324,
+"uz": "Salavkiylar qo'shinining rimcha uslubdagi o'zagi."
+},
+{
+"i": 325,
+"uz": "Saralangan piyoda qilichbozni ochadi."
+},
+{
+"i": 326,
+"uz": "Ko'chib o'rnashish"
+},
+{
+"i": 327,
+"uz": "Kimvrlar ittifoqining Galliyaga ko'chishi mustaqil jamoalar va manzilgohlarning paydo bo'lishiga olib kelgan."
+},
+{
+"i": 328,
+"uz": "Devorlardan tashqari barcha inshootlar betaraf yoki dushman hududida qo'ldan chiqib ketmaydi."
+},
+{
+"i": 329,
+"uz": "Mariy islohotlari"
+},
+{
+"i": 330,
+"uz": "Qo'shinni tartibga solib, professional, uyushgan kuchga aylantiring. Mariy islohotlari — miloddan avvalgi so'nggi asrda o'tkazilgan va Gay Mariy nomi bilan bog'lanadigan bir qator harbiy islohotlar; ular fuqaro otliq qo'shinini bekor qilish, qurol-aslahani o'zgartirish va og'ir piyoda askar — legionerni yagona andozaga keltirishni o'z ichiga olgan."
+},
+{
+"i": 331,
+"uz": "Piyodalarni Mariy legionerlariga, otliqlarni yordamchi qo'shinga, fuqaro nayzachilarni esa chaqiruv piyodalariga aylantiradi. Onagrlar va senturionlarni ochadi."
+},
+{
+"i": 332,
+"uz": "Rim yo'llari"
+},
+{
+"i": 333,
+"uz": "Viae Romanum"
+},
+{
+"i": 334,
+"uz": "Barcha yo'llar Rimga olib boradi."
+},
+{
+"i": 335,
+"uz": "Barcha quruqlik birliklari: harakat tezligi +5%."
+},
+{
+"i": 336,
+"uz": "Serapisga sig'inish"
+},
+{
+"i": 337,
+"uz": "Serapisga sig'inish miloddan avvalgi III asrda Misr hukmdori Ptolemey I buyrug'i bilan, uning saltanatidagi yunonlar va misrliklarni birlashtirish vositasi sifatida joriy etilgan. Bu xudo qiyofasi yunoncha, ammo bezaklari misrcha qilib tasvirlangan va juda ko'p e'tiqodlarning timsollarini o'zida jamlab, ham mo'l-ko'llikni, ham qayta tirilishni anglatgan. Serapisga bag'ishlangan har qanday ibodatxona yoki muqaddas maskan serapeyon deb atalgan. Ptolemey shohlari Serapisga sig'inishni ataylab, siyosat darajasida yoygan, Iskandariyada esa ulkan serapeum ham qurdirgan."
+},
+{
+"i": 338,
+"uz": "Sekundiga +2.0 metall o'z-o'zidan kelib turadi."
+},
+{
+"i": 339,
+"uz": "Dengiz piyodalari"
+},
+{
+"i": 340,
+"uz": "Dengiz piyodalari kemani himoya qilishda ham, hujumda ham juda muhim o'rin tutgan."
+},
+{
+"i": 341,
+"uz": "Barcha harbiy kemalar: egallab olishga qarshi himoya +40%."
+},
+{
+"i": 342,
+"uz": "Epibatai"
+},
+{
+"i": 343,
+"uz": "Mustahkamlangan korpus"
+},
+{
+"i": 344,
+"uz": "Kema korpusini mustahkamlovchi yog'och to'sinlar."
+},
+{
+"i": 345,
+"uz": "Kemalar: sog'liq +25%, lekin 10% sekinroq suzadi."
+},
+{
+"i": 346,
+"uz": "Shaharcha bosqichida ochiladi. «Kemasozlar» texnologiyasi kerak."
+},
+{
+"i": 347,
+"uz": "Finikiya dengizchilik an'anasi"
+},
+{
+"i": 348,
+"uz": "Finikiya shaharlarida ming yillik dengizchilik an'anasi bo'lgan."
+},
+{
+"i": 349,
+"uz": "Kemalar: harakat tezligi +10%."
+},
+{
+"i": 350,
+"uz": "Kuzatuvchilar"
+},
+{
+"i": 351,
+"uz": "Kemadagi kuzatuvchilar quruqlikni ko'rish, suzishdagi xavf-xatarlarni payqash va jangda o'q otishni yo'naltirish uchun muhim bo'lgan."
+},
+{
+"i": 352,
+"uz": "Kemalar va qayiqlar: ko'rish masofasi +10%; razvedka kemalari: ko'rish masofasi qo'shimcha +25%. Karfagenliklar va Xan xitoyliklari uchun «Yangi yerlarni o'rganish» texnologiyasini ochadi."
+},
+{
+"i": 353,
+"uz": "Prōratēs"
+},
+{
+"i": 354,
+"uz": "Ilg'or qamal"
+},
+{
+"i": 355,
+"uz": "Ilg'or texnologiyalar qamal samaradorligini oshiradi."
+},
+{
+"i": 356,
+"uz": "Qamal qurollari: ezish zarbasi +25%."
+},
+{
+"i": 357,
+"uz": "O'q-nayza aniqligi"
+},
+{
+"i": 358,
+"uz": "Otilgan o'qlarning aniqligini yaxshilaydi."
+},
+{
+"i": 359,
+"uz": "O'q-nayza otgichlar: o'qlarning sochilishi −20%."
+},
+{
+"i": 360,
+"uz": "Qamal san'ati"
+},
+{
+"i": 361,
+"uz": "Qamal qilish va uni olib borish ilmi yoki hunari."
+},
+{
+"i": 362,
+"uz": "Qamal qurollari: yasash vaqti −20%."
+},
+{
+"i": 363,
+"uz": "Zirh qoplama"
+},
+{
+"i": 364,
+"uz": "Olov va o'qlardan himoyalanish uchun sirtini temir tunukalar bilan qoplang."
+},
+{
+"i": 365,
+"uz": "Devorbuzarlar va qamal minoralari: sog'liq +25%."
+},
+{
+"i": 366,
+"uz": "Harbiy muhandislar"
+},
+{
+"i": 367,
+"uz": "Harbiy muhandislar qamal qurollarini takomillashtirish bilan shug'ullanadi."
+},
+{
+"i": 368,
+"uz": "Qamal qurollari: yig'ishtirish va o'rnatish vaqti –40%."
+},
+{
+"i": 369,
+"uz": "Buyuk ipak yo'li"
+},
+{
+"i": 370,
+"uz": "Savdogarlar: xalqaro savdo bonusi +20%."
+},
+{
+"i": 371,
+"uz": "Kumush qalqonlilar polki"
+},
+{
+"i": 372,
+"uz": "Kumush qalqonlilar, ya'ni Argyraspidai — Makedoniya qo'shinining saralangan og'ir piyoda qismi bo'lgan."
+},
+{
+"i": 373,
+"uz": "Saralangan piyoda qalqondorlarni sog'lig'i va zarba kuchi yuqoriroq Kumush qalqonlilarga aylantiradi."
+},
+{
+"i": 374,
+"uz": "Yordamchi qurol"
+},
+{
+"i": 375,
+"uz": "Pugio"
+},
+{
+"i": 376,
+"uz": "Ko'pincha askar asosiy qurolidan tashqari ikkinchi qurolni ham olib yurgan; asosiy qurol ishdan chiqsa yoki sinsa, o'shani qo'lga olgan."
+},
+{
+"i": 377,
+"uz": "Xiphos"
+},
+{
+"i": 378,
+"uz": "Askarlar: yaqin jang zarba kuchi +15%."
+},
+{
+"i": 379,
+"uz": "Temir qurollar"
+},
+{
+"i": 380,
+"uz": "Bronza o'rniga temir ishlatish qurollarga qo'shimcha kuch bergan."
+},
+{
+"i": 381,
+"uz": "Uglerodlash"
+},
+{
+"i": 382,
+"uz": "Temir eritish jarayonida ozgina uglerod qo'shilsa, undan mustahkamroq material — po'lat yasash mumkin."
+},
+{
+"i": 383,
+"uz": "Askarlar: yaqin jang zarba kuchi +20%."
+},
+{
+"i": 384,
+"uz": "Po'latga ishlov berish"
+},
+{
+"i": 385,
+"uz": "Vuts po'lati"
+},
+{
+"i": 386,
+"uz": "Toledo po'lati"
+},
+{
+"i": 387,
+"uz": "Po'latga ishlov berishning sirli usullari qilich tig'iga o'ziga xos chiroyli naqsh beradi. Buning ustiga, bunday po'latning qattiqligi tengsiz."
+},
+{
+"i": 388,
+"uz": "Askarlar: yaqin jang zarba kuchi +20%. Qilichbozlar qo'shimcha +20% bonus oladi."
+},
+{
+"i": 389,
+"uz": "Yaxshilangan o'q pati"
+},
+{
+"i": 390,
+"uz": "O'qlarning patini yaxshilash ularning barqarorligi va tezligini, demak, teshib o'tish kuchini ham oshiradi."
+},
+{
+"i": 391,
+"uz": "Askarlar: uzoqdan zarba kuchi +15%."
+},
+{
+"i": 392,
+"uz": "Temir o'q uchlari"
+},
+{
+"i": 393,
+"uz": "Temirdan yasalgan o'q uchlari otilgan o'qlarning chuqurroq botishini ta'minlaydi."
+},
+{
+"i": 394,
+"uz": "Uch qirrali o'q uchlari"
+},
+{
+"i": 395,
+"uz": "Ikki emas, uch qirrali o'q uchlari kattaroq jarohat yetkazadi."
+},
+{
+"i": 396,
+"uz": "Askarlar: uzoqdan zarba kuchi +20%."
+},
+{
+"i": 397,
+"uz": "Uzoqdan otuvchi askarlar: unvon oshishi uchun tajriba +25%."
+},
+{
+"i": 398,
+"uz": "Qavima sovut"
+},
+{
+"i": 399,
+"uz": "Qavilgan jun, zig'ir mato, paxta yoki charmdan tikilgan sovut."
+},
+{
+"i": 400,
+"uz": "Spolas"
+},
+{
+"i": 401,
+"uz": "Askarlar: chopishdan himoya +1."
+},
+{
+"i": 402,
+"uz": "Qatlamli zig'ir sovut"
+},
+{
+"i": 403,
+"uz": "Qatlam-qatlam yelimlangan zig'ir matodan yasalgan sovut."
+},
+{
+"i": 404,
+"uz": "Linothōrax"
+},
+{
+"i": 405,
+"uz": "Halqali sovut"
+},
+{
+"i": 406,
+"uz": "Bir-biriga ulangan mayda metall halqalardan yasalgan sovut."
+},
+{
+"i": 407,
+"uz": "Askarlar: chopishdan himoya +2."
+},
+{
+"i": 408,
+"uz": "Yog'och qalqon"
+},
+{
+"i": 409,
+"uz": "Yog'och qalqonlar og'irroq, lekin chiviqdan to'qilgan qalqonlarga qaraganda o'q va zarbalarga ancha yaxshi bardosh beradi."
+},
+{
+"i": 410,
+"uz": "Askarlar: sanchishdan himoya +1."
+},
+{
+"i": 411,
+"uz": "Metall gardish"
+},
+{
+"i": 412,
+"uz": "Qalqonlarni metall gardish yoki qovurg'a bilan mustahkamlang."
+},
+{
+"i": 413,
+"uz": "Yaxshilangan qalqon qotishmalari"
+},
+{
+"i": 414,
+"uz": "Qalqonlarni mustahkamroq metall qotishmalari bilan yanada kuchaytiring."
+},
+{
+"i": 415,
+"uz": "Askarlar: sanchishdan himoya +2."
+},
+{
+"i": 416,
+"uz": "Qarshi razvedka"
+},
+{
+"i": 417,
+"uz": "Xalqingizni kuzatib turish uchun xabarchilar tarmog'ini yollang."
+},
+{
+"i": 418,
+"uz": "Birliklaringizni sotib olish (pora berish) 50% qimmatroq bo'ladi."
+},
+{
+"i": 419,
+"uz": "Otliqlar to'da-to'da yoki eskadron bo'lib tayyorlansa, ularning tayyorlash vaqti qisqaradi. Katta to'dalar kichiklariga qaraganda ko'proq foyda oladi.\nMatematik tilda: bitta to'daning tayyorlash vaqti batchSize^0.1 ga bo'linadi."
+},
+{
+"i": 420,
+"uz": "Otxonada tayyorlanadigan birliklarni to'da qilib tayyorlash vaqtini qisqartiradi."
+},
+{
+"i": 421,
+"uz": "Yer osti suv yo'llari"
+},
+{
+"i": 422,
+"uz": "Kārēz"
+},
+{
+"i": 423,
+"uz": "Qanāt yoki Kārēz (koriz) — yaxchol muzxonasiga ulangan yer osti suv yo'llari tarmog'i."
+},
+{
+"i": 424,
+"uz": "Muzxona: sekundiga +1 oziq-ovqat o'z-o'zidan kelib turadi."
+},
+{
+"i": 425,
+"uz": "Kungurali devorlar"
+},
+{
+"i": 426,
+"uz": "Devor tepasidagi kunguralar askarlarga qo'rg'onni himoya qilishda kengroq doirada o'q otish imkonini beradi."
+},
+{
+"i": 427,
+"uz": "Qorovul va tosh minoralar: ichkaridagi har bir askar uchun +40% ko'proq o'q."
+},
+{
+"i": 428,
+"uz": "Professional garnizonlar"
+},
+{
+"i": 429,
+"uz": "Mudofaa inshootlarini dushmandan himoya qilish uchun askarlar yollang."
+},
+{
+"i": 430,
+"uz": "Qal'alar: boshlang'ich o'qlar soni +6."
+},
+{
+"i": 431,
+"uz": "Mustahkam poydevor"
+},
+{
+"i": 432,
+"uz": "Hujumga tayyorgarlik ko'rib, poydevorlarni mustahkamlang."
+},
+{
+"i": 433,
+"uz": "Minoralar: sog'liq +25%."
+},
+{
+"i": 434,
+"uz": "Qotil tuynuklar"
+},
+{
+"i": 435,
+"uz": "Qotil tuynuklar minora tagiga kelib qolgan dushmanlarni urish imkonini beradi."
+},
+{
+"i": 436,
+"uz": "Qal'alar, qorovul minoralari va tosh minoralarning eng kichik otish masofasi 0 bo'ladi."
+},
+{
+"i": 437,
+"uz": "O'q otgichlar"
+},
+{
+"i": 438,
+"uz": "O'q otgichlar olovli o'qlarning eng uzoq otish masofasini oshiradi."
+},
+{
+"i": 439,
+"uz": "Qorovul va tosh minoralar: otish masofasi +8."
+},
+{
+"i": 440,
+"uz": "Soqchilar"
+},
+{
+"i": 441,
+"uz": "Shàobīng"
+},
+{
+"i": 442,
+"uz": "Vigiles"
+},
+{
+"i": 443,
+"uz": "Tungi qorovullik hushyorlikni oshiradi."
+},
+{
+"i": 444,
+"uz": "Qorovul va tosh minoralar: +50% dastlabki o'qlar soni."
+},
+{
+"i": 445,
+"uz": "Nyktophylakes"
+},
+{
+"i": 446,
+"uz": "Savdo shartnomasi"
+},
+{
+"i": 447,
+"uz": "Xalqaro savdo foydasini oshiradi."
+},
+{
+"i": 448,
+"uz": "Savdogarlar: ittifoqchilar o'rtasidagi savdo foydasi +10%."
+},
+{
+"i": 449,
+"uz": "Hunarmandchilik"
+},
+{
+"i": 450,
+"uz": "Hunarmandchilikning rivoji savdo foydasini oshiradi."
+},
+{
+"i": 451,
+"uz": "Savdogarlar: savdo daromadi +15%."
+},
+{
+"i": 452,
+"uz": "Ilg'or hunarmandchilik"
+},
+{
+"i": 453,
+"uz": "Savdo karvoni"
+},
+{
+"i": 454,
+"uz": "Karvon bo'lib birga yuradigan savdogarlarga hujum qilish qiyinroq."
+},
+{
+"i": 455,
+"uz": "Quruqlik savdogarlari: sog'liq +50%."
+},
+{
+"i": 456,
+"uz": "An'anaviy qo'shin"
+},
+{
+"i": 457,
+"uz": "Salavkiylar qo'shinining makedoncha uslubdagi o'zagi."
+},
+{
+"i": 458,
+"uz": "Saralangan piyoda uzun nayzachini ochadi."
+},
+{
+"i": 459,
+"uz": "Tirtey peanlari"
+},
+{
+"i": 460,
+"uz": "Peanlar — goplitlar dushman saflariga hujumga o'tayotganda kuylagan jangovar madhiyalar. Ma'lum bo'lgan ilk peanlardan birini Spartaning jangchi shoiri Tirtey Birinchi Messeniya urushi davrida bitgan."
+},
+{
+"i": 461,
+"uz": "Saralangan goplitlar: harakat tezligi +10%."
+},
+{
+"i": 462,
+"uz": "Tajribali va saralangan darajali birliklar: tayyorlash vaqti +20%, sog'liq +25%, egallash kuchi +0.7, o'lja +20%, yig'ish tezligi esa 30% ga past; Tabiblar: davolash kuchi +5 va davolash masofasi +3; Yaqin jang birliklari: zarba kuchi +10%; Uzoqdan otuvchi birliklar: −20% sochilish."
+},
+{
+"i": 463,
+"uz": "Saralangan darajali birliklar: tayyorlash vaqti +20%, sog'liq +25%, egallash kuchi +0.8, o'lja +20%, yig'ish tezligi esa 30% ga past; Tabiblar: davolash kuchi +5 va davolash masofasi +3; Yaqin jang birliklari: zarba kuchi +10%; Uzoqdan otuvchi birliklar: −20% sochilish."
+},
+{
+"i": 464,
+"uz": "Saralangan otliqlarni ochish"
+},
+{
+"i": 465,
+"uz": "Otxonada saralangan otliqlarni ochadi."
+},
+{
+"i": 466,
+"uz": "Gvardiya birliklari (saralangan jangchilar) — eng yaxshi qurollar bilan qurollangan va eng yaxshi tayyorgarlikdan o'tgan professional askarlar."
+},
+{
+"i": 467,
+"uz": "Saralangan jang aravalarini ochish"
+},
+{
+"i": 468,
+"uz": "Otxonada saralangan jang aravalarini ochadi."
+},
+{
+"i": 469,
+"uz": "Saralangan piyodalarni ochish"
+},
+{
+"i": 470,
+"uz": "Regio Cohors"
+},
+{
+"i": 471,
+"uz": "Kazarmada saralangan piyodalarni ochadi."
+},
+{
+"i": 472,
+"uz": "Agēma"
+},
+{
+"i": 473,
+"uz": "Thesmophoria"
+},
+{
+"i": 474,
+"uz": "Hosildorlik va serfarzandlik sharafiga o'tkaziladigan bayram."
+},
+{
+"i": 475,
+"uz": "Uylarda tinch aholini tayyorlash imkoniyatini ochadi."
+},
+{
+"i": 476,
+"uz": "Serfarzandlik bayrami"
+},
+{
+"i": 477,
+"uz": "Bona Dea"
+},
+{
+"i": 478,
+"uz": "Faqat ayollar qatnashadigan, ayollarning serfarzandligi sharafiga o'tkaziladigan bayram."
+},
+{
+"i": 479,
+"uz": "Uylarda ayollarni tayyorlash imkoniyatini ochadi."
+},
+{
+"i": 480,
+"uz": "Neodamodlarni ochish"
+},
+{
+"i": 481,
+"uz": "Qadimgi Spartada harbiy xizmati evaziga davlat tomonidan ozod qilingan ilotlar neodamodlar deb atalgan."
+},
+{
+"i": 482,
+"uz": "Kazarmada neodamod nayzachilarni tayyorlash imkoniyatini ochadi."
+},
+{
+"i": 483,
+"uz": "Diaspora"
+},
+{
+"i": 484,
+"uz": "Savdoning kengayishi do'kondorlar va ularning oilalari begona yurtlarda doimiy o'rnashib qolishiga olib keladi, bu esa ularga o'sha yurtlarning boyligidan foydalanish imkonini beradi."
+},
+{
+"i": 485,
+"uz": "Ittifoqchilarning resurs topshirish joylaridan foydalanishga ruxsat beradi."
+},
+{
+"i": 486,
+"uz": "Xaritashunoslik"
+},
+{
+"i": 487,
+"uz": "Savdo-sotiq va sayohatlar tufayli odamlar o'z yerlari chegarasidan tashqarini o'rgangan va kashfiyotlarini boshqalar bilan bo'lishish hamda eslab qolish uchun ularning xaritalarini chizgan."
+},
+{
+"i": 488,
+"uz": "Ittifoqchilaringiz ko'rgan narsani siz ham ko'rasiz, ularning umumiy ma'lumotlarini ko'rib chiqa olasiz hamda yuqori panelda ularning resurslari va aholi sonini tekshira olasiz."
+},
+{
+"i": 489,
+"uz": "Josuslik"
+},
+{
+"i": 490,
+"uz": "Savdogarlarning asosiy maqsadi savdo bo'lgan, lekin ular o'zlari kesib o'tgan mamlakatlar haqida ma'lumot ham to'plagan."
+},
+{
+"i": 491,
+"uz": "Boshqa o'yinchilarning birliklarini sotib olib (pora berib), ular ko'rgan narsani ko'rish imkonini beradi."
+},
+{
+"i": 492,
+"uz": "Urush tajribasi"
+},
+{
+"i": 493,
+"uz": "Qo'shiningizda jang qilishi uchun professional yollanma askarlarni yollang."
+},
+{
+"i": 494,
+"uz": "Yollanma askarlar «Tajribali» darajasidan boshlaydi."
+},
+{
+"i": 495,
+"uz": "Arava karvonlari"
+},
+{
+"i": 496,
+"uz": "Kimvrlar va german xalqlariga uzun arava karvonlari hamrohlik qilgan; ular boshpana vazifasini o'tagan va yuk tashigan"
+},
+{
+"i": 497,
+"uz": "Ta'minot aravalari: aholi sig'imi +5, aravalar qarorgohi: aholi sig'imi +10. Shuningdek, ta'minot aravasida german ishchilarini tayyorlash ochiladi."
+},
+{
+"i": 498,
+"uz": "Kema oksibeli"
+},
+{
+"i": 499,
+"uz": "Kemalarga o'q-nayza otgichlar o'rnatish ularning zarba qudratini oshirgan."
+},
+{
+"i": 500,
+"uz": "O'q otuvchi kemalar: ezish zarbasi +10 va otish masofasi +10%."
+},
+{
+"i": 501,
+"uz": "Yonuvchi qatron"
+},
+{
+"i": 502,
+"uz": "Qatronni neft, toshko'mir smolasi yoki qarag'ay smolasidan tayyorlash mumkin. Undan qayiq korpusidagi tirqishlarni berkitishda ham, dushman kemalariga o't qo'yishda ham foydalaniladi."
+},
+{
+"i": 503,
+"uz": "O't qo'yuvchi kemalar: sog'liq +25% va zarba kuchi +25%."
+},
+{
+"i": 504,
+"uz": "Belbog' arqonlar"
+},
+{
+"i": 505,
+"uz": "Hypozomata kema korpusini tortib, mustahkam ushlab turadi."
+},
+{
+"i": 506,
+"uz": "O'q otuvchi kemalar va taran kemalari: sog'liq +20%."
+},
+{
+"i": 507,
+"uz": "Hypozomata"
+},
+{
+"i": 508,
+"uz": "Bronza taran"
+},
+{
+"i": 509,
+"uz": "Kema tumshug'idagi bronza tumshuq, dushman kemalarini taran qilish uchun ishlatiladi."
+},
+{
+"i": 510,
+"uz": "Taran kemalari: zarba kuchi +30%."
+},
+{
+"i": 511,
+"uz": "Embolon"
+},
+{
+"i": 512,
+"uz": "Olovli o'qlar"
+},
+{
+"i": 513,
+"uz": "Olovli snaryadlar kema kabi yog'och nishonlarga qarshi juda qo'l kelgan."
+},
+{
+"i": 514,
+"uz": "Uzoqdan otuvchi harbiy kemalar: zarba kuchi +10%."
+},
+{
+"i": 515,
+"uz": "Kema ballistalari"
+},
+{
+"i": 516,
+"uz": "Kemalarga kuchliroq katapultalar o'rnatish ularning zarba qudratini oshirgan."
+},
+{
+"i": 517,
+"uz": "Qamal kemalari: otish masofasi va ko'rish masofasi +20%."
+}
+]

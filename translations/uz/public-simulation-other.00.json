@@ -1,0 +1,794 @@
+[
+{
+"i": 0,
+"uz": "Men %(_player_)s ga qarshi katta harbiy yurish boshlayapman, kel, menga qo'shil."
+},
+{
+"i": 1,
+"uz": "%(_player_)s ni yanchib tashlash uchun ulkan qo'shin to'pladim. Menga qo'shil — o'ljadan o'z ulushingni olasan."
+},
+{
+"i": 2,
+"uz": "Men %(_player_)s ga qarshi misli ko'rilmagan hujum boshlayapman. Qo'shinlaringni olib kel, bu urushda tez orada g'alaba qozonishimiz mumkin."
+},
+{
+"i": 3,
+"uz": "Men %(_player_)s ga hujum boshlayapman."
+},
+{
+"i": 4,
+"uz": "Hozirgina %(_player_)s ga qarshi qo'shin yubordim."
+},
+{
+"i": 5,
+"uz": "Men %(_player_)s ga qarshi qo'shin yuboryapman."
+},
+{
+"i": 6,
+"uz": "Qo'shinimni qayta to'plab olay, keyin %(_player_)s ga qarshi senga qo'shilaman."
+},
+{
+"i": 7,
+"uz": "%(_player_)s ga hujum qilish uchun tayyorgarlikni yakunlayapman."
+},
+{
+"i": 8,
+"uz": "Kechirasan, hozir askarlarim yetarli emas; lekin keyingi hujumim %(_player_)s ga qaratiladi."
+},
+{
+"i": 9,
+"uz": "Kechirasan, hali qo'shinimni kuchaytirishim kerak. Ammo keyingi navbatda %(_player_)s ga hujum qilaman."
+},
+{
+"i": 10,
+"uz": "Hozircha %(_player_)s ga qarshi senga yordam bera olmayman, avval %(_player_2)s ga hujum qilmoqchiman."
+},
+{
+"i": 11,
+"uz": "Mana senga sovg'a, %(_player_)s. Undan unumli foydalan."
+},
+{
+"i": 12,
+"uz": "Ahvoling og'irligini ko'rib turibman, %(_player_)s. Umid qilamanki, bu yordam beradi."
+},
+{
+"i": 13,
+"uz": "Bu safar senga yordam bera olaman, %(_player_)s, lekin bundan buyon resurslaringni ehtiyotkorlik bilan boshqar."
+},
+{
+"i": 14,
+"uz": "Menga %(resource)s kerak, yordam bera olasanmi? Yaxshiligingni qaytaraman."
+},
+{
+"i": 15,
+"uz": "Agar menga biroz %(resource)s bersang, umumiy urushimizga samaraliroq hissa qo'shgan bo'lardim."
+},
+{
+"i": 16,
+"uz": "Agar menga biroz %(resource)s ajrata olsang, qo'shinimni kuchaytira olaman."
+},
+{
+"i": 17,
+"uz": "%(_player_)s bilan yangi savdo yo'li ochdim. Savdo hammamizga foyda keltiradi."
+},
+{
+"i": 18,
+"uz": "%(_player_)s bilan yangi savdo yo'li ochildi. Foydadan o'z ulushingni ol."
+},
+{
+"i": 19,
+"uz": "%(_player_)s bilan endi ittifoqchimiz."
+},
+{
+"i": 20,
+"uz": "%(_player_)s bilan endi betarafmiz."
+},
+{
+"i": 21,
+"uz": "%(_player_)s bilan endi dushmanmiz."
+},
+{
+"i": 22,
+"uz": "Ittifoqchi bo'lish haqidagi taklifingni qabul qila olmayman, %(_player_)s."
+},
+{
+"i": 23,
+"uz": "Ittifoq taklifingni rad etishga majburman, %(_player_)s."
+},
+{
+"i": 24,
+"uz": "Sen bilan ittifoq tuzish menga foyda keltirmaydi, %(_player_)s."
+},
+{
+"i": 25,
+"uz": "Men sening ittifoqching bo'lmayman, %(_player_)s. Ammo betaraflik bitimini o'ylab ko'raman."
+},
+{
+"i": 26,
+"uz": "Ittifoq haqidagi so'rovingni rad etaman, %(_player_)s, lekin betaraf bo'lishimiz mumkin."
+},
+{
+"i": 27,
+"uz": "%(_player_)s, men faqat betaraflik kelishuviga rozi bo'lishim mumkin."
+},
+{
+"i": 28,
+"uz": "Avvalgi ittifoqimizdan hech narsa chiqmadi, %(_player_)s. Taklifingni rad etishga majburman."
+},
+{
+"i": 29,
+"uz": "Sen bilan boshqa ittifoq tuzmayman, %(_player_)s!"
+},
+{
+"i": 30,
+"uz": "Oramizda boshqa hech qanday ittifoq bo'lmaydi, %(_player_)s!"
+},
+{
+"i": 31,
+"uz": "Tinchlik haqidagi iltimosing endi men uchun hech narsa emas, %(_player_)s!"
+},
+{
+"i": 32,
+"uz": "Qayta-qayta tinchlik taklif qilishingga javobim baribir urush bo'lib qoladi, %(_player_)s!"
+},
+{
+"i": 33,
+"uz": "Ittifoqchi bo'lish haqidagi taklifingni qabul qilaman, %(_player_)s. Bu hamkorlikdan ikkalamiz ham foyda ko'ramiz."
+},
+{
+"i": 34,
+"uz": "Oramizdagi ittifoq — yaxshi fikr, %(_player_)s."
+},
+{
+"i": 35,
+"uz": "Tinch hamkorlik tufayli ikkala xalqimiz ham gullab-yashnasin, %(_player_)s."
+},
+{
+"i": 36,
+"uz": "Biz umumiy til topdik, %(_player_)s. Ittifoqni qabul qilaman."
+},
+{
+"i": 37,
+"uz": "%(_player_)s, bundan buyon bizni ittifoqchi deb hisobla."
+},
+{
+"i": 38,
+"uz": "Sen bilan ittifoq tuzaman, %(_player_)s, lekin faqat menga o'lpon sifatida %(_amount_)s %(_resource_)s yuborsang."
+},
+{
+"i": 39,
+"uz": "%(_player_)s, sen bilan ittifoqni qabul qilishimdan oldin menga o'lpon sifatida %(_amount_)s %(_resource_)s yuborishing kerak."
+},
+{
+"i": 40,
+"uz": "Menga %(_amount_)s %(_resource_)s yubormaguningcha ittifoq tuzilmaydi, %(_player_)s."
+},
+{
+"i": 41,
+"uz": "%(_player_)s, taklifim hali ham kuchda. Menga o'lpon sifatida %(_amount_)s %(_resource_)s yuborsanggina sen bilan ittifoq tuzaman."
+},
+{
+"i": 42,
+"uz": "Ittifoqingni qabul qilishdan oldin hali ham %(_amount_)s %(_resource_)s kutyapman, %(_player_)s."
+},
+{
+"i": 43,
+"uz": "%(_player_)s, agar %(_amount_)s %(_resource_)s o'lponning bir qismini tez orada yubormasang, muzokaralarimizni to'xtataman."
+},
+{
+"i": 44,
+"uz": "Men sen bilan betaraf bo'lmayman, %(_player_)s."
+},
+{
+"i": 45,
+"uz": "%(_player_)s, betaraflik bitimi haqidagi so'rovingni rad etishga majburman."
+},
+{
+"i": 46,
+"uz": "Avvalgi betaraflik kelishuvimiz barbod bo'ldi, %(_player_)s; yana birini ko'rib chiqmayman."
+},
+{
+"i": 47,
+"uz": "Sivilizatsiyalarimiz o'rtasida tinchlik o'rnatish haqidagi so'rovingni xush ko'raman, %(_player_)s. Qabul qilaman."
+},
+{
+"i": 48,
+"uz": "%(_player_)s, betaraflik so'rovingni qabul qilaman. Ikkala sivilizatsiyamizga ham foyda keltirsin."
+},
+{
+"i": 49,
+"uz": "Agar menga o'lpon sifatida %(_amount_)s %(_resource_)s yuborsang, betaraflik so'rovingni qabul qilaman, %(_player_)s."
+},
+{
+"i": 50,
+"uz": "%(_player_)s, agar menga %(_amount_)s %(_resource_)s yuborsang, betaraflik bitimini qabul qilaman."
+},
+{
+"i": 51,
+"uz": "%(_player_)s, tez orada menga %(_amount_)s %(_resource_)s o'lpon to'lamasang, betaraflik so'rovingni qabul qilmayman."
+},
+{
+"i": 52,
+"uz": "%(_player_)s, ittifoq tuzsak, ikkala sivilizatsiyamizga ham foydali bo'lardi. Agar men bilan ittifoqchi bo'lsang, men ham xuddi shunday javob beraman."
+},
+{
+"i": 53,
+"uz": "%(_player_)s, ittifoq haqidagi taklifimning muddati tugadi."
+},
+{
+"i": 54,
+"uz": "%(_player_)s, oramizda ittifoq tuzish haqidagi avvalgi taklifimni qaytarib oldim."
+},
+{
+"i": 55,
+"uz": "%(_player_)s, sivilizatsiyalarimiz o'rtasida betaraflik bitimi tuzishni so'rayman. Agar men bilan betaraf bo'lsang, men ham xuddi shunday javob beraman."
+},
+{
+"i": 56,
+"uz": "%(_player_)s, betaraflik bitimi haqida kelishib olsak, ikkalamizga ham foydali bo'lardi. Sen ham shunday qilsang, men sen bilan betaraf bo'laman."
+},
+{
+"i": 57,
+"uz": "%(_player_)s, betaraflik bitimi haqidagi taklifimni bekor qilishga qaror qildim."
+},
+{
+"i": 58,
+"uz": "%(_player_)s, oramizda tinchlik o'rnatish haqidagi so'rovimga javob bermaganing uchun taklifimni bekor qildim."
+},
+{
+"i": 59,
+"uz": "Qo'shinlarim imperiyamni himoya qilishda yengildi. Iltimos, ittifoqimizga sodiq qol va yordam yubor!"
+},
+{
+"i": 60,
+"uz": "Kamtarona qo'shinlarim holdan toygan va charchagan. Sivilizatsiyam ittifoqimizga bog'liq, iltimos, yordam yubor!"
+},
+{
+"i": 61,
+"uz": "Menga yordaming kerak. Iltimos, qo'shinlarimning mag'lub bo'lishiga yo'l qo'yma!"
+},
+{
+"i": 62,
+"uz": "Imperiyam avvalgi qudratini tikladi, endi birgalikda qasos olish vaqti keldi!"
+},
+{
+"i": 63,
+"uz": "Sivilizatsiyam kuldan qayta tirildi. Endi qo'shinlarim kuchga to'lgan va ittifoqimiz uchun jang qilishga shay."
+},
+{
+"i": 64,
+"uz": "Petra boti"
+},
+{
+"i": 65,
+"uz": "Petra — 0 A.D. ning standart sun'iy intellekt boti. Muammolar haqida Wildfire Games ga xabar bering (asosiy menyudagi havolaga qarang).\n\nSun'iy intellektning resurs yig'ish tezligi va savdo daromadi qiyinlik darajasiga bog'liq (Erkin maydon −58%, Juda oson −44%, Oson −25%, O'rtacha ±0%, Qiyin +25%, Juda qiyin +56%). Eng oson darajalarda tadqiqot, tayyorlash va qurilish tezligi ham sekinroq. Bundan tashqari, Erkin maydon darajasida u kengaymaydi ham, hujum ham qilmaydi."
+},
+{
+"i": 66,
+"uz": "%(name)s noma'lum xato tufayli qurilmaydi"
+},
+{
+"i": 67,
+"uz": "%(name)s ni o'rganilmagan hududda qurib bo'lmaydi"
+},
+{
+"i": 68,
+"uz": "%(name)s ni boshqa bino yoki resurs ustiga qurib bo'lmaydi"
+},
+{
+"i": 69,
+"uz": "%(name)s ni yaroqsiz yerga qurib bo'lmaydi"
+},
+{
+"i": 70,
+"uz": "o'z"
+},
+{
+"i": 71,
+"uz": "bog'lanmagan o'z"
+},
+{
+"i": 72,
+"uz": "ittifoqchi"
+},
+{
+"i": 73,
+"uz": "bog'lanmagan ittifoqchi"
+},
+{
+"i": 74,
+"uz": "betaraf"
+},
+{
+"i": 75,
+"uz": "dushman"
+},
+{
+"i": 76,
+"uz": "%(name)s ni bu yerda qurib bo'lmaydi (hudud turi: %(territoryType)s). Ruxsat etilgan hududlar: %(validTerritories)s"
+},
+{
+"i": 77,
+"uz": "%(name)s yaroqli qirg'oq chizig'ida qurilishi kerak"
+},
+{
+"i": 78,
+"uz": "%(name)s boshqa inshootga juda yaqin (%(category)s), kamida %(distance)s metr uzoqlikda bo'lishi kerak"
+},
+{
+"i": 79,
+"uz": "%(name)s kerakli inshootdan juda uzoq (%(category)s), ko'pi bilan %(distance)s metr masofada bo'lishi kerak"
+},
+{
+"i": 80,
+"uz": "o'z"
+},
+{
+"i": 81,
+"uz": "ittifoqchi"
+},
+{
+"i": 82,
+"uz": "betaraf"
+},
+{
+"i": 83,
+"uz": "dushman"
+},
+{
+"i": 84,
+"uz": "%(time)s dan keyin hujum qila olasiz"
+},
+{
+"i": 85,
+"uz": "Endi hujum qilishingiz mumkin!"
+},
+{
+"i": 86,
+"uz": "G'oliblar: %(players)s va %(lastPlayer)s (oxirgi tirik qolgan o'yinchilar)."
+},
+{
+"i": 87,
+"uz": "Oxirgi qolgan o'yinchi g'olib bo'ladi."
+},
+{
+"i": 88,
+"uz": "Qurish chegarasiga yetildi — %(category)s: %(limit)s"
+},
+{
+"i": 89,
+"uz": "Tayyorlash chegarasiga yetildi — %(category)s: %(limit)s"
+},
+{
+"i": 90,
+"uz": "Chegaraga yetildi — %(category)s: %(limit)s"
+},
+{
+"i": 91,
+"uz": "Resurslar yetarli emas - %(resourceAmount1)s %(resourceType1)s"
+},
+{
+"i": 92,
+"uz": "Resurslar yetarli emas - %(resourceAmount1)s %(resourceType1)s, %(resourceAmount2)s %(resourceType2)s"
+},
+{
+"i": 93,
+"uz": "Resurslar yetarli emas - %(resourceAmount1)s %(resourceType1)s, %(resourceAmount2)s %(resourceType2)s, %(resourceAmount3)s %(resourceType3)s"
+},
+{
+"i": 94,
+"uz": "Resurslar yetarli emas - %(resourceAmount1)s %(resourceType1)s, %(resourceAmount2)s %(resourceType2)s, %(resourceAmount3)s %(resourceType3)s, %(resourceAmount4)s %(resourceType4)s"
+},
+{
+"i": 95,
+"uz": "Obyekt yaxshilanmoqda. Ishlab chiqarishni boshlab bo'lmaydi."
+},
+{
+"i": 96,
+"uz": "Ishlab chiqarish navbati to'la."
+},
+{
+"i": 97,
+"uz": "Birlikni avtomatik navbatga qo'yib bo'lmadi, avtomatik navbat o'chirilmoqda."
+},
+{
+"i": 98,
+"uz": "Tayyorlangan birliklarni chiqarish uchun bo'sh joy topilmadi."
+},
+{
+"i": 99,
+"uz": "Obyekt ishlab chiqarish bilan band. Yaxshilashni boshlab bo'lmaydi."
+},
+{
+"i": 100,
+"uz": "Toshbaqa (0.1×)"
+},
+{
+"i": 101,
+"uz": "Sekin (0.25×)"
+},
+{
+"i": 102,
+"uz": "Shoshilmasdan (0.5×)"
+},
+{
+"i": 103,
+"uz": "Bamaylixotir (0.75×)"
+},
+{
+"i": 104,
+"uz": "Oddiy (1×)"
+},
+{
+"i": 105,
+"uz": "Tez (1.25×)"
+},
+{
+"i": 106,
+"uz": "Juda tez (1.5×)"
+},
+{
+"i": 107,
+"uz": "Aqldan ozdiradigan (2×)"
+},
+{
+"i": 108,
+"uz": "Tezlashtirilgan (5×)"
+},
+{
+"i": 109,
+"uz": "Tezlashtirilgan (10×)"
+},
+{
+"i": 110,
+"uz": "Tezlashtirilgan (20×)"
+},
+{
+"i": 111,
+"uz": "Mitti"
+},
+{
+"i": 112,
+"uz": "Bunday o'lchamdagi xaritada hatto eng zarur resurslar uchun ham joy deyarli yo'q."
+},
+{
+"i": 113,
+"uz": "Kichik"
+},
+{
+"i": 114,
+"uz": "Kichik xaritalar 1 ga 1 o'yinlar uchun mos: o'yinchilar dushmanga tez yeta oladi, shu bilan birga kengayish uchun ham biroz joy qoladi."
+},
+{
+"i": 115,
+"uz": "O'rtacha"
+},
+{
+"i": 116,
+"uz": "Bunday o'lchamdagi xarita ikki o'yinchi uchun bemalol yetadi, lekin sakkiz o'yinchi ham sig'adi."
+},
+{
+"i": 117,
+"uz": "Bu 4 dan 8 gacha o'yinchi uchun eng mos xarita o'lchami: kengayish uchun joy ko'p, qo'shnilarga esa tez yetib borish mumkin."
+},
+{
+"i": 118,
+"uz": "Katta"
+},
+{
+"i": 119,
+"uz": "Katta xarita o'lchami xaritaning katta qismi suv yoki o'tib bo'lmas tog'lar bilan qoplangan hollarda tavsiya etiladi."
+},
+{
+"i": 120,
+"uz": "Juda katta"
+},
+{
+"i": 121,
+"uz": "Juda katta xaritalar tavsiya etilmaydi, chunki dushmanga yetib borish juda uzoq vaqt oladi va o'yin sekinlashishi mumkin."
+},
+{
+"i": 122,
+"uz": "Ulkan"
+},
+{
+"i": 123,
+"uz": "Ulkan xaritalar tavsiya etilmaydi, chunki dushmanga yetib borish juda uzoq vaqt oladi va o'yin sekinlashishi mumkin."
+},
+{
+"i": 124,
+"uz": "Tabiat"
+},
+{
+"i": 125,
+"uz": "1-o'yinchi"
+},
+{
+"i": 126,
+"uz": "2-o'yinchi"
+},
+{
+"i": 127,
+"uz": "3-o'yinchi"
+},
+{
+"i": 128,
+"uz": "4-o'yinchi"
+},
+{
+"i": 129,
+"uz": "5-o'yinchi"
+},
+{
+"i": 130,
+"uz": "6-o'yinchi"
+},
+{
+"i": 131,
+"uz": "7-o'yinchi"
+},
+{
+"i": 132,
+"uz": "8-o'yinchi"
+},
+{
+"i": 133,
+"uz": "Aylana"
+},
+{
+"i": 134,
+"uz": "O'yinchilar butun xaritani qamragan aylana bo'ylab joylashtiriladi."
+},
+{
+"i": 135,
+"uz": "Daryo"
+},
+{
+"i": 136,
+"uz": "Ittifoqchi o'yinchilar ikkita parallel chiziq bo'ylab joylashtiriladi."
+},
+{
+"i": 137,
+"uz": "Guruhlangan chiziqlar"
+},
+{
+"i": 138,
+"uz": "Ittifoqchi o'yinchilar markazdan tarqaluvchi qarama-qarshi chiziqlar bo'ylab joylashtiriladi."
+},
+{
+"i": 139,
+"uz": "Tasodifiy guruh"
+},
+{
+"i": 140,
+"uz": "Ittifoqchi o'yinchilar bir guruhda bo'ladi, lekin xaritada tasodifiy joylashtiriladi."
+},
+{
+"i": 141,
+"uz": "Qo'rg'on"
+},
+{
+"i": 142,
+"uz": "Ittifoqchi o'yinchilar bir-biriga zich joylashtiriladi."
+},
+{
+"i": 143,
+"uz": "O'yinchi aholisi"
+},
+{
+"i": 144,
+"uz": "O'yinchi aholisi chegarasi"
+},
+{
+"i": 145,
+"uz": "Barcha o'yinchilar uchun qat'iy belgilangan aholi chegarasi."
+},
+{
+"i": 146,
+"uz": "O'yinchi aholisi chegarasini tanlang."
+},
+{
+"i": 147,
+"uz": "Jamoa aholisi"
+},
+{
+"i": 148,
+"uz": "Jamoa aholisi chegarasi"
+},
+{
+"i": 149,
+"uz": "Jamoaning umumiy aholi chegarasini uning barcha tirik a'zolari o'rtasida teng taqsimlaydi. «Qulflangan jamoalar» sozlamasini yoqadi."
+},
+{
+"i": 150,
+"uz": "Jamoa aholisi chegarasini tanlang."
+},
+{
+"i": 151,
+"uz": "Dunyo aholisi"
+},
+{
+"i": 152,
+"uz": "Dunyo aholisi chegarasi"
+},
+{
+"i": 153,
+"uz": "Umumiy aholi chegarasini barcha tirik o'yinchilar o'rtasida teng taqsimlaydi."
+},
+{
+"i": 154,
+"uz": "Dunyo aholisi chegarasini tanlang."
+},
+{
+"i": 155,
+"uz": "Juda kam"
+},
+{
+"i": 156,
+"uz": "Kam"
+},
+{
+"i": 157,
+"uz": "O'rtacha"
+},
+{
+"i": 158,
+"uz": "Ko'p"
+},
+{
+"i": 159,
+"uz": "Juda ko'p"
+},
+{
+"i": 160,
+"uz": "O'lim jangi"
+},
+{
+"i": 161,
+"uz": "Juda oson"
+},
+{
+"i": 162,
+"uz": "0 A.D. bilan endi tanishayotgan bo'lsangiz, shu qiyinlikni tanlang."
+},
+{
+"i": 163,
+"uz": "Oson"
+},
+{
+"i": 164,
+"uz": "Yengilishni yoqtirmasangiz, shu qiyinlikni tanlang."
+},
+{
+"i": 165,
+"uz": "0 A.D. da allaqachon yaxshi tajribangiz bo'lsa, shu qiyinlikni tanlang."
+},
+{
+"i": 166,
+"uz": "Qiyin"
+},
+{
+"i": 167,
+"uz": "Chinakam sinovni xohlasangiz, shu qiyinlikni tanlang."
+},
+{
+"i": 168,
+"uz": "Juda qiyin"
+},
+{
+"i": 169,
+"uz": "Tor-mor bo'lishdan qo'rqmasangiz, shu qiyinlikni tanlang."
+},
+{
+"i": 170,
+"uz": "O'rtacha"
+},
+{
+"i": 171,
+"uz": "Yodgorlikni egallash"
+},
+{
+"i": 172,
+"uz": "G'alaba qozonish uchun xarita bo'ylab sochilgan barcha yodgorliklarni egallang va ularni ma'lum vaqt qo'lda saqlab turing."
+},
+{
+"i": 173,
+"uz": "Zabt etish"
+},
+{
+"i": 174,
+"uz": "Raqiblarning barcha birliklarini o'ldirib, barcha inshootlarini vayron qilib, ularni yenging."
+},
+{
+"i": 175,
+"uz": "Zabt etish: Fuqarolik markazlari"
+},
+{
+"i": 176,
+"uz": "Raqiblarning to'liq qurib bitkazilgan barcha Fuqarolik markazlarini vayron qilib, ularni yenging."
+},
+{
+"i": 177,
+"uz": "Zabt etish: inshootlar"
+},
+{
+"i": 178,
+"uz": "Raqiblarning barcha inshootlarini vayron qilib, ularni yenging."
+},
+{
+"i": 179,
+"uz": "Zabt etish: birliklar"
+},
+{
+"i": 180,
+"uz": "Raqiblarning barcha birliklarini o'ldirib, ularni yenging."
+},
+{
+"i": 181,
+"uz": "Shohni o'ldirish"
+},
+{
+"i": 182,
+"uz": "Raqiblarning qahramonini o'ldirib, ularni yenging."
+},
+{
+"i": 183,
+"uz": "Mo'jiza"
+},
+{
+"i": 184,
+"uz": "G'alaba qozonish uchun birinchi bo'lib Mo'jiza quring yoki egallang va uni ma'lum vaqt qo'lda saqlab turing. Mo'jiza vayron qilinsa yoki egallab olinsa, vaqt hisobi qaytadan boshlanadi. Agar ittifoqchilar g'alabasi rejimi yoqilgan bo'lsa, Mo'jiza egasining ittifoqlari o'zgarganida ham vaqt hisobi qaytadan boshlanadi."
+},
+{
+"i": 185,
+"uz": "%(player)s mag'lub bo'ldi (chit)."
+},
+{
+"i": 186,
+"uz": "Birliklar tayyorlaydigan binoni tanlashingiz kerak."
+},
+{
+"i": 187,
+"uz": "(Chit - barcha birliklarni boshqarish)"
+},
+{
+"i": 188,
+"uz": "(Chit - xaritani ochish)"
+},
+{
+"i": 189,
+"uz": "%(player)s taslim bo'ldi."
+},
+{
+"i": 190,
+"uz": "(Chit - birliklarning unvoni oshirildi)"
+},
+{
+"i": 191,
+"uz": "Yaxshilab bo'lmaydi: masofa talablari bajarilmagan yoki yer to'silgan."
+},
+{
+"i": 192,
+"uz": "%(_player_)s ga hujum qilish so'raldi."
+},
+{
+"i": 193,
+"uz": "Sotib olish (pora berish) mumkin bo'lgan birliklar yo'q"
+},
+{
+"i": 194,
+"uz": "Birlik(lar)ni tushirib bo'lmadi."
+},
+{
+"i": 195,
+"uz": "Ba'zi birlik(lar) ishiga qayta olmaydi"
+},
+{
+"i": 196,
+"uz": "%(unit)s ni boshqarib bo'lmaydi."
+},
+{
+"i": 197,
+"uz": "Binoning texnologiya talablari bajarilmagan."
+}
+]

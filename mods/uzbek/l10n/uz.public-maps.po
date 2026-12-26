@@ -1,0 +1,2762 @@
+# 0 A.D. — o'zbekcha tarjima (Uzbek translation). https://github.com/SWE-Software-Engineer/0ad-uz
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. 0.28.0\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: maps/random/aegean_sea.json
+msgid "Aegean Sea"
+msgstr "Egey dengizi"
+
+#: maps/random/aegean_sea.json
+msgid "Players start on two sides of a sea with scattered islands."
+msgstr "O'yinchilar orollar sochilib yotgan dengizning ikki tomonidan boshlaydi."
+
+#: maps/random/african_plains.json
+msgid "African Plains"
+msgstr "Afrika tekisliklari"
+
+#: maps/random/african_plains.json
+msgid "The central region of the vast continent of Africa, birthplace of humanity. Players start in a lush area teeming with vegetation and wildlife."
+msgstr "Insoniyat beshigi bo'lmish ulkan Afrika qit'asining markaziy qismi. O'yinchilar o'simlik va yovvoyi hayvonlarga boy, yam-yashil hududda boshlaydi."
+
+#: maps/random/alpine_lakes.json
+msgid "Alpine Lakes"
+msgstr "Alp ko'llari"
+
+#: maps/random/alpine_lakes.json
+msgid "High Alpine mountains surrounding deep valleys strung with mountain streams and finger-like lakes."
+msgstr "Baland Alp tog'lari tog' soylari va uzun, ingichka ko'llar tizilgan chuqur vodiylarni o'rab turadi."
+
+#: maps/random/alpine_valley.json
+msgid "Alpine Valley"
+msgstr "Alp vodiysi"
+
+#: maps/random/alpine_valley.json
+msgid "High Alpine mountains bordering deep valleys."
+msgstr "Chuqur vodiylarni o'rab turgan baland Alp tog'lari."
+
+#: maps/random/ambush.json
+msgid "Ambush"
+msgstr "Pistirma"
+
+#: maps/random/ambush.json
+msgid "High bluffs overlook the terrain below. Bountiful resources await on the cliffs, but beware of enemies planning an ambush."
+msgstr "Baland qoyalar pastdagi yerlarga qarab turadi. Qoyalar ustida mo'l resurslar kutmoqda, lekin pistirma qo'yishni rejalayotgan dushmanlardan ehtiyot bo'ling."
+
+#: maps/random/anatolian_plateau.json
+msgid "Anatolian Plateau"
+msgstr "Anadolu yassitog'ligi"
+
+#: maps/random/anatolian_plateau.json
+msgid "An indefensible open land with little wood and stone, representing the central basin of Asia Minor."
+msgstr "Yog'och va tosh kam bo'lgan, himoyalanish qiyin ochiq yer. Kichik Osiyoning markaziy havzasini ifodalaydi."
+
+#: maps/random/archipelago.json
+msgid "Archipelago"
+msgstr "Arxipelag"
+
+#: maps/random/archipelago.json
+msgid "A maze of islands of different sizes and shapes. Players start with more wood than normal."
+msgstr "Turli kattalik va shakldagi orollar chalkashligi. O'yinchilar odatdagidan ko'proq yog'och bilan boshlaydi."
+
+#: maps/random/arctic_summer.json
+msgid "Arctic Summer"
+msgstr "Arktika yozi"
+
+#: maps/random/arctic_summer.json
+msgid "Summer has arrived to the cold regions of the north and with it have many animals, profiting from its milder climate. Wolves, ever present, have shed their winter clothes; deer, hares and muskox populate the plains. The last traces of winter are rapidly disappearing, only to reappear very soon."
+msgstr "Shimolning sovuq o'lkalariga yoz keldi, u bilan birga yumshoqroq iqlimdan bahra olgan ko'plab hayvonlar ham keldi. Doim shu yerda bo'lgan bo'rilar qishki junini tashladi; tekisliklarni bug'u, quyon va qo'yho'kizlar egalladi. Qishning so'nggi izlari tez yo'qolmoqda, ammo ular juda tez orada yana qaytadi."
+
+#: maps/random/ardennes_forest.json
+msgid "Ardennes Forest"
+msgstr "Ardenn o'rmoni"
+
+#: maps/random/ardennes_forest.json
+msgid "Each player starts deep in the forest.\n\nThe Ardennes is a region of extensive forests, rolling hills and ridges formed within the Givetian Ardennes mountain range, primarily in modern day Belgium and Luxembourg. The region took its name from the ancient Silva, a vast forest in Roman times called Arduenna Silva."
+msgstr "Har bir o'yinchi o'rmonning ichkarisida boshlaydi.\n\nArdenn — keng o'rmonlar, past-baland tepaliklar va qirlardan iborat o'lka; u Ardenn tog' tizmasida, asosan hozirgi Belgiya va Lyuksemburg hududida joylashgan. O'lka nomini Rim davrida Arduenna Silva deb atalgan ulkan qadimiy o'rmondan olgan."
+
+#: maps/random/atlas_mountains.json
+msgid "Atlas Mountains"
+msgstr "Atlas tog'lari"
+
+#: maps/random/atlas_mountains.json
+msgid "A rugged land with small room for buildings with scarce wood. Represents the mountain range in the Northwest Africa."
+msgstr "Bino qurishga joy kam, yog'och tanqis bo'lgan notekis yer. Shimoli-g'arbiy Afrikadagi tog' tizmasini ifodalaydi."
+
+#: maps/random/bahrain.json
+msgid "Bahrain"
+msgstr "Bahrayn"
+
+#: maps/random/bahrain.json
+msgid "Bahrain, center of the Dilmun civilization which fell in 800 BC, was in turn controlled by Sumerians, Assyrians, Babylonians, Persians and other later peoples. An island strategically placed in the Sinus Persicus (Persian Gulf) and also center of pearl trading due to its magnificent pearl fisheries, Bahrain is never left unoccupied for long. But now, with the previous occupants gone, the land prepares for war. Will you be the next Ruler of Bahrain?"
+msgstr "Bahrayn — miloddan avvalgi 800-yilda qulagan Dilmun sivilizatsiyasining markazi; uni navbatma-navbat shumerlar, ossuriyaliklar, bobilliklar, forslar va keyingi boshqa xalqlar boshqargan. Sinus Persicus (Fors ko'rfazi)da strategik joylashgan va ajoyib marvarid konlari tufayli marvarid savdosining markazi bo'lgan bu orol hech qachon uzoq vaqt egasiz qolmaydi. Ammo endi oldingi egalari ketgan, yer urushga hozirlanmoqda. Bahraynning keyingi hukmdori siz bo'lasizmi?"
+
+#: maps/random/belgian_uplands.json
+msgid "Belgian Uplands"
+msgstr "Belgiya qirlari"
+
+#: maps/random/belgian_uplands.json
+msgid "An experimental map with its heightmap generated by erosion to look more natural. Not all seeds will be fair though! Tiny maps with 8 players may take a while to generate."
+msgstr "Tabiiyroq ko'rinishi uchun balandlik xaritasi eroziya yordamida yaratilgan tajriba xaritasi. Biroq har doim ham adolatli chiqavermaydi! 8 o'yinchili juda kichik xaritalarni yaratish biroz vaqt olishi mumkin."
+
+#: maps/random/botswanan_haven.json
+msgid "Botswanan Haven"
+msgstr "Botsvana jannati"
+
+#: maps/random/botswanan_haven.json
+msgid "Botswanan Africa during the wet season, a land which was arid and inhospitable just weeks before has come to life totally transformed. Herds of zebras graze amid the tall, lush grasses in which lions lie waiting, while in the shallow pools lurk fearsome crocodiles."
+msgstr "Yomg'ir mavsumidagi Botsvana: bir necha hafta oldin qaqragan va yashab bo'lmaydigan yer butunlay o'zgarib, jonlanib ketdi. Zebra podalari baland, yam-yashil o'tlar orasida o'tlaydi, o'sha o'tlarda sherlar poylab yotadi, sayoz ko'lmaklarda esa dahshatli timsohlar pisib turadi."
+
+#: maps/random/caledonian_meadows.json
+msgid "Caledonian Meadows"
+msgstr "Kaledoniya yaylovlari"
+
+#: maps/random/caledonian_meadows.json
+msgid "Fertile lands surrounded by harsh terrain.\nRemains of recent snowfalls still haunt the forests, and torrential rivers from the snowmelt have barely died away.\nAiming at a realistic terrain, this map might not always be balanced."
+msgstr "Og'ir relyef bilan o'ralgan unumdor yerlar.\nYaqinda yoqqan qor qoldiqlari hali o'rmonlarda yotibdi, erigan qordan to'lgan jo'shqin daryolar endigina tinchigan.\nBu xarita haqiqatga yaqin relyefni maqsad qilgani uchun har doim ham muvozanatli bo'lmasligi mumkin."
+
+#: maps/random/cantabrian_highlands.json
+msgid "Cantabrian Highlands"
+msgstr "Kantabriya tog'liklari"
+
+#: maps/random/cantabrian_highlands.json
+msgid "Each player starts on a hill surrounded by steep cliffs. Inspired by Cantabria, a mountainous region in the north of the Iberian peninsula."
+msgstr "Har bir o'yinchi tik qoyalar bilan o'ralgan tepalikda boshlaydi. Pireney yarim orolining shimolidagi tog'li o'lka — Kantabriyadan ilhomlangan."
+
+#: maps/random/canyon.json
+msgid "Canyon"
+msgstr "Kanyon"
+
+#: maps/random/canyon.json
+msgid "Players start around the map in deep canyons."
+msgstr "O'yinchilar xarita bo'ylab chuqur kanyonlarda boshlaydi."
+
+#: maps/random/coast_range.json
+msgid "Coast Range"
+msgstr "Sohil tizmasi"
+
+#: maps/random/coast_range.json
+msgid "All players starts on a continent surrounded by water.\n\n[color=\"red\"]IMPORTANT NOTE: This map is designed and balanced for 2 teams only.[/color]\n"
+msgstr "Barcha o'yinchilar suv bilan o'ralgan qit'ada boshlaydi.\n\n[color=\"red\"]MUHIM ESLATMA: Bu xarita faqat 2 ta jamoa uchun mo'ljallangan va muvozanatlangan.[/color]\n"
+
+#: maps/random/continent.json maps/random/unknown.json
+msgid "Continent"
+msgstr "Qit'a"
+
+#: maps/random/continent.json maps/random/unknown.json
+msgid "All players starts on a continent surrounded by water."
+msgstr "Barcha o'yinchilar suv bilan o'ralgan qit'ada boshlaydi."
+
+#: maps/random/corinthian_isthmus.json
+msgid "Corinthian Isthmus"
+msgstr "Korinf bo'yni"
+
+#: maps/random/corinthian_isthmus.json
+msgid "Two land masses connected by a narrow spit of land, called an 'Isthmus', inspired by the eponymous area in Greece. Most of the stone on the map is in the isthmus itself, making it vital to fight for its control."
+msgstr "«Bo'yin» (Isthmus) deb ataladigan tor quruqlik bilan tutashgan ikkita quruqlik; Gretsiyadagi shu nomli joydan ilhomlangan. Xaritadagi toshning ko'p qismi aynan shu bo'yinda joylashgan, shuning uchun uni nazorat qilish uchun kurashish hayotiy muhim."
+
+#: maps/random/corsica.json
+msgid "Corsica vs Sardinia"
+msgstr "Korsika Sardiniyaga qarshi"
+
+#: maps/random/corsica.json
+msgid "The players start on two opposing islands, both with a very jagged relief that will make landing difficult."
+msgstr "O'yinchilar bir-biriga qarama-qarshi ikkita orolda boshlaydi; ikkalasining ham relyefi juda notekis bo'lib, qirg'oqqa tushishni qiyinlashtiradi."
+
+#: maps/random/cycladic_archipelago.json
+msgid "Cycladic Archipelago"
+msgstr "Kiklad arxipelagi"
+
+#: maps/random/cycladic_archipelago.json
+msgid "Each player starts on an island surrounded by water.\n\nThe Cyclades is an island group in the Aegean Sea, south-east of the mainland of Greece. They are one of the island groups which constitute the Aegean archipelago. The name refers to the islands around  the sacred island of Delos. The Cyclades comprise about 220 islands. The islands are peaks of a submerged mountainous terrain, with the exception of two volcanic islands, Milos and Santorini. The climate is generally dry and mild, but with the exception of Naxos the soil is not very fertile."
+msgstr "Har bir o'yinchi suv bilan o'ralgan orolda boshlaydi.\n\nKiklad — Egey dengizida, materik Gretsiyadan janubi-sharqda joylashgan orollar guruhi. U Egey arxipelagini tashkil etuvchi orollar guruhlaridan biri. Nomi muqaddas Delos oroli atrofidagi orollarni anglatadi. Kiklad taxminan 220 ta oroldan iborat. Ikkita vulqon oroli — Milos va Santorinidan tashqari, bu orollar suv ostida qolgan tog'li yerning cho'qqilaridir. Iqlimi odatda quruq va mo''tadil, lekin Naksosdan boshqa joylarda tuproq unchalik unumdor emas."
+
+#: maps/random/danubius.json
+msgid "Danubius"
+msgstr "Danubius"
+
+#: maps/random/danubius.json
+msgid "Players start along the banks of the river Danube in the period following the expansion into Pannonia by the Celtic Boii tribe. Seeking to consolidate their hold on this land, celtic reinforcements have been sent to root out the remaining foreign cultures. Players not only have to vie for power amongst themselves, but also beat back these ruthless invaders. Ultimately, the Boii were defeated by the rising power of the Dacians, hence leading to the reemergence of the Geto-Dacian Confederation under King Burebista."
+msgstr "O'yinchilar kelt qabilasi — boyilar Pannoniyaga kirib kelganidan keyingi davrda Dunay daryosi sohillarida boshlaydi. Bu yerni mahkam egallash maqsadida qolgan begona madaniyatlarni yo'q qilish uchun keltlarning qo'shimcha kuchlari yuborilgan. O'yinchilar nafaqat o'zaro hokimiyat uchun kurashishi, balki bu shafqatsiz bosqinchilarni ham qaytarishi kerak. Oxir-oqibat boyilar kuchayib borayotgan dakiyaliklardan yengildi va bu podshoh Burebista boshchiligidagi Get-Dak ittifoqining qayta tiklanishiga olib keldi."
+
+#: maps/random/danubius.json
+msgid "Day"
+msgstr "Kunduz"
+
+#: maps/random/danubius.json
+msgid "Bright daylight illuminates the scene."
+msgstr "Manzarani yorqin kunduzgi yorug'lik yoritadi."
+
+#: maps/random/danubius.json
+msgid "Night"
+msgstr "Tun"
+
+#: maps/random/danubius.json
+msgid "Attackers are covered by the darkness of the night."
+msgstr "Hujumchilarni tun zulmati yashiradi."
+
+#: maps/random/deep_forest.json
+msgid "Deep Forest"
+msgstr "Qalin o'rmon"
+
+#: maps/random/deep_forest.json
+msgid "A deep dark forest in Germania."
+msgstr "Germaniyadagi qalin, qorong'i o'rmon."
+
+#: maps/random/dodecanese.json
+msgid "Dodecanese"
+msgstr "Dodekanes"
+
+#: maps/random/dodecanese.json
+msgid "Controlling access to the Aegean Sea from the east, the Dodecanese have been subject to numerous yet short-lived invasions. Ultimately consolidating power with Rhodes at their lead, these islands developed into great maritime, commercial and cultural centers. Will you achieve the same?"
+msgstr "Egey dengiziga sharqdan kirish yo'lini nazorat qilgan Dodekanes orollari ko'p marta, ammo qisqa muddatli bosqinlarga uchragan. Oxir-oqibat Rodos boshchiligida birlashgan bu orollar buyuk dengiz, savdo va madaniyat markazlariga aylandi. Siz ham shunga erisha olasizmi?"
+
+#: maps/random/elephantine.json
+msgid "Elephantine"
+msgstr "Elefantina"
+
+#: maps/random/elephantine.json
+msgid "Forming the traditional frontier between ancient Kush and Egypt, the fortified Island of Elephantine was situated on the Nile River at the first cataract. As the border between Upper Egypt and Lower Nubia, Elephantine became an important way-station for the trade in ivory and other goods. It was considered to be the home of the god Khnum, guardian of the source of the Nile, and boasted an impressive temple complex."
+msgstr "Qadimgi Kush va Misr o'rtasidagi an'anaviy chegara bo'lgan mustahkam Elefantina oroli Nil daryosidagi birinchi ostonada joylashgan edi. Yuqori Misr va Quyi Nubiya chegarasi sifatida Elefantina fil suyagi va boshqa mollar savdosining muhim bekatiga aylandi. U Nil manbasining qo'riqchisi — xudo Xnumning uyi hisoblangan va ulug'vor ibodatxonalar majmuasi bilan dong taratgan."
+
+#: maps/random/empire.json
+msgid "Empire"
+msgstr "Imperiya"
+
+#: maps/random/empire.json
+msgid "A neighboring province has pledged allegiance to your rule. It's up to you to command them to victory.\n[color=\"yellow\"]Caution! If nomad mode is disabled, each player will start with two civic centers.[/color]"
+msgstr "Qo'shni viloyat sizning hukmronligingizga sodiqlik qasamyodini berdi. Endi ularni g'alabaga boshlash sizning qo'lingizda.\n[color=\"yellow\"]Diqqat! Ko'chmanchi rejimi o'chirilgan bo'lsa, har bir o'yinchi ikkita fuqarolik markazi bilan boshlaydi.[/color]"
+
+#: maps/random/english_channel.json
+msgid "English Channel"
+msgstr "La-Mansh bo'g'ozi"
+
+#: maps/random/english_channel.json
+msgid "Players start in either northern France or southern Britain while the English channel separates them."
+msgstr "O'yinchilar Fransiyaning shimolida yoki Britaniyaning janubida boshlaydi, ularni La-Mansh bo'g'ozi ajratib turadi."
+
+#: maps/random/extinct_volcano.json
+msgid "Extinct Volcano"
+msgstr "So'ngan vulqon"
+
+#: maps/random/extinct_volcano.json
+msgid "[color=\"red\"]IMPORTANT NOTE: AI PLAYERS DO NOT WORK WITH THIS MAP[/color]\n\nA once fertile valley, desolated by the eruption of the long-dormant volcano in the heart of the region. Following years of empty, scorched deadness, signs of life started reappearing and spreading. Now the land is half-way to the full lushness of its former era. Alas, it is not to be: following a long stretch of drought, interminable rains have set in in the higher regions to the north. Water levels are rising at drastic levels, slowly forcing players to seek the high ground of the lesser, extinct volcanoes or the now again dormant great cone."
+msgstr "[color=\"red\"]MUHIM ESLATMA: SUN'IY INTELLEKT O'YINCHILARI BU XARITADA ISHLAMAYDI[/color]\n\nBir paytlar unumdor bo'lgan bu vodiyni o'lka markazidagi uzoq vaqt uxlab yotgan vulqonning otilishi xarob qildi. Yillar davomida bo'm-bo'sh, kuyib yotgan yerda hayot nishonalari yana paydo bo'lib, yoyila boshladi. Hozir yer avvalgi yam-yashilligining yarmiga qaytgan. Afsuski, bu oxiriga yetmaydi: uzoq qurg'oqchilikdan so'ng shimoldagi balandliklarda tinimsiz yomg'ir boshlandi. Suv sathi shiddat bilan ko'tarilib, o'yinchilarni asta-sekin kichikroq so'ngan vulqonlarning yoki yana uyquga ketgan ulkan konusning balandliklaridan panoh izlashga majbur qilmoqda."
+
+#: maps/random/extinct_volcano_triggers.js:59
+msgid "It keeps on raining, we will have to evacuate soon!"
+msgstr "Yomg'ir tinmayapti, tez orada ko'chishimizga to'g'ri keladi!"
+
+#: maps/random/extinct_volcano_triggers.js:60
+msgid "The rivers are standing high, we need to find a safe place!"
+msgstr "Daryolar toshib ketdi, xavfsiz joy topishimiz kerak!"
+
+#: maps/random/extinct_volcano_triggers.js:61
+msgid "We have to find dry ground, our lands will drown soon!"
+msgstr "Quruq yer topishimiz kerak, yerlarimiz tez orada suv ostida qoladi!"
+
+#: maps/random/extinct_volcano_triggers.js:62
+msgid "The lakes start swallowing the land, we have to find shelter!"
+msgstr "Ko'llar yerni yuta boshladi, panoh topishimiz kerak!"
+
+#: maps/random/fields_of_meroe.json
+msgid "Fields of Meroë"
+msgstr "Meroe dalalari"
+
+#: maps/random/fields_of_meroe.json
+msgid "The “Island of Meroë”, a vast peninsula flanked by the Nile and Atbarah rivers, formed the heartland of ancient Kush. Where the harsh deserts start making way for the semi-arid savannahs and small acacia forests dot the landscape. The area is rich in resources and the ever-present Nile brings life, but grave threats loom on the opposite riverbank."
+msgstr "Nil va Atbara daryolari oralig'idagi ulkan yarim orol — «Meroe oroli» qadimgi Kushning yuragi edi. Bu yerda shafqatsiz sahrolar o'rnini yarim qurg'oqchil savannalar egallaydi, manzarani esa kichik akatsiya o'rmonlari bezaydi. O'lka resurslarga boy, doim yonida oqib turgan Nil hayot baxsh etadi, ammo narigi qirg'oqda jiddiy xavf-xatarlar poylab turibdi."
+
+#: maps/random/flood.json
+msgid "Flood"
+msgstr "Toshqin"
+
+#: maps/random/flood.json
+msgid "[color=\"red\"]IMPORTANT NOTE: AI PLAYERS DON'T WORK WITH RISING WATER[/color]\n\nA great flood moves across the valley. At some point you have to evacuate your units and use ships to reach the mainland and the other players."
+msgstr "[color=\"red\"]MUHIM ESLATMA: SUN'IY INTELLEKT O'YINCHILARI KO'TARILAYOTGAN SUVDA ISHLAMAYDI[/color]\n\nVodiy bo'ylab katta toshqin kelmoqda. Bir payt kelib birliklaringizni olib chiqishingiz hamda materikka va boshqa o'yinchilarga yetish uchun kemalardan foydalanishingiz kerak bo'ladi."
+
+#: maps/random/flood.json
+msgid "Rising"
+msgstr "Ko'tariluvchi"
+
+#: maps/random/flood.json
+msgid "The water rises. The homeislands will become uninhabitable."
+msgstr "Suv ko'tariladi. Boshlang'ich orollarda yashab bo'lmay qoladi."
+
+#: maps/random/flood.json
+msgid "Shallow"
+msgstr "Sayoz"
+
+#: maps/random/flood.json
+msgid "The water doesn't rise. Ships and troops can battle in chest deep waters."
+msgstr "Suv ko'tarilmaydi. Kemalar va qo'shinlar ko'krakkacha keladigan suvda jang qila oladi."
+
+#: maps/random/flood.json
+msgid "Deep"
+msgstr "Chuqur"
+
+#: maps/random/flood.json
+msgid "The water doesn't rise. You have to use ships to travel to the mainland."
+msgstr "Suv ko'tarilmaydi. Materikka borish uchun kemalardan foydalanishingiz kerak."
+
+#: maps/random/flood_triggers.js:10
+msgid "The flood continues. Soon the waters will swallow the land. You should evacuate the units."
+msgstr "Toshqin davom etmoqda. Tez orada suv yerni yutib yuboradi. Birliklaringizni olib chiqishingiz kerak."
+
+#: maps/random/foothills.json
+msgid "Foothills"
+msgstr "Tog' etaklari"
+
+#: maps/random/foothills.json
+msgid "A land map with rolling hills and no obstructions."
+msgstr "Past-baland tepalikli, hech qanday to'siqsiz quruqlik xaritasi."
+
+#: maps/random/fortress.json
+msgid "Fortress"
+msgstr "Qal'a"
+
+#: maps/random/fortress.json
+msgid "Players start in a ready-made fortress with piles of resources."
+msgstr "O'yinchilar tayyor qal'ada, uyum-uyum resurslar bilan boshlaydi."
+
+#: maps/random/frontier.json
+msgid "Frontier"
+msgstr "Chegara o'lkasi"
+
+#: maps/random/frontier.json
+msgid "A wild, unknown landscape awaits rival explorers."
+msgstr "Raqib kashfiyotchilarni yovvoyi, notanish o'lka kutmoqda."
+
+#: maps/random/gear.json
+msgid "Gear"
+msgstr "Tishli g'ildirak"
+
+#: maps/random/gear.json
+msgid "A land with waterways decorated in a manner similar to spider web."
+msgstr "O'rgimchak to'riga o'xshab suv yo'llari bilan bezalgan yer."
+
+#: maps/random/guadalquivir_river.json
+msgid "Guadalquivir River"
+msgstr "Gvadalkivir daryosi"
+
+#: maps/random/guadalquivir_river.json
+msgid "Players start in the shores of the Mediterranean Sea with a river flowing between them.\n\nThe Guadalquivir is the fifth longest river in the Iberian peninsula and the second longest river with its entire length in Spain. The Guadalquivir river is the only great navigable river in Spain. Currently it is navigable to Seville, but in Roman times it was navigable to Cordoba. The ancient city of Tartessos was said to have been located at the mouth of the Guadalquivir, although its site has not yet been found."
+msgstr "O'yinchilar O'rta yer dengizi sohillarida boshlaydi, ularning orasidan daryo oqib o'tadi.\n\nGvadalkivir — Pireney yarim orolidagi uzunligi bo'yicha beshinchi daryo va to'liq Ispaniya hududidan oqadigan ikkinchi eng uzun daryo. Gvadalkivir Ispaniyadagi kemalar qatnay oladigan yagona yirik daryodir. Hozir unda Sevilyagacha suzish mumkin, Rim davrida esa Kordovagacha suzilgan. Aytishlaricha, qadimgi Tartess shahri Gvadalkivirning quyilish joyida bo'lgan, biroq uning o'rni hali topilmagan."
+
+#: maps/random/gulf_of_bothnia.json
+msgid "Gulf of Bothnia"
+msgstr "Botniya ko'rfazi"
+
+#: maps/random/gulf_of_bothnia.json
+msgid "Players start around a gulf dotted with small islands.\n\nThe Gulf of Bothnia is the northernmost arm of the Baltic Sea."
+msgstr "O'yinchilar kichik orollar sochilgan ko'rfaz atrofida boshlaydi.\n\nBotniya ko'rfazi — Boltiq dengizining eng shimoliy tarmog'i."
+
+#: maps/random/harbor.json
+msgid "Harbor"
+msgstr "Ko'rfaz bandari"
+
+#: maps/random/harbor.json
+msgid "Players start with some light fishing opportunities in the calm waters of a sheltered harbor. A large bounty of seafood lays beyond the protective cliffs in the deep ocean. Small passages at the base of the cliffs make for tight fighting and easy fortification. Will you fight your way through the narrow passageways or take to the sea?"
+msgstr "O'yinchilar pana ko'rfazning sokin suvlarida ozgina baliq ovlash imkoniyati bilan boshlaydi. Himoya qoyalari ortidagi chuqur okeanda esa dengiz ne'matlari mo'l. Qoyalar etagidagi tor o'tish yo'llarida tiqilinch janglar bo'ladi, ularni mustahkamlash ham oson. Tor yo'laklardan jang qilib o'tasizmi yoki dengizga chiqasizmi?"
+
+#: maps/random/hellas.json
+msgid "Hellas"
+msgstr "Ellada"
+
+#: maps/random/hellas.json
+msgid "Hellas, home to the Greeks and through them birthplace to the foundation of western civilization. Yet the land lacks unity, countless city-states vie for dominance. Will you lead your polis to glory and greatness or see it fall into oblivion, erased from the histories?"
+msgstr "Ellada — yunonlar vatani va ular orqali g'arb sivilizatsiyasi poydevorining beshigi. Biroq bu yurtda birlik yo'q, son-sanoqsiz shahar-davlatlar ustunlik uchun kurashmoqda. Polisingizni shon-shuhrat va buyuklikka yetaklaysizmi yoki uning unutilib, tarix sahifalaridan o'chib ketishini ko'rasizmi?"
+
+#: maps/random/hells_pass.json
+msgid "Hell's Pass"
+msgstr "Do'zax dovoni"
+
+#: maps/random/hells_pass.json
+msgid "A narrow pass between steep mountains promotes tight, defensive combat. With bountiful resources far from the front lines, teams may choose to support their exposed teammates financially, or retreat to more fertile, but less defensible ground."
+msgstr "Tik tog'lar orasidagi tor dovon tig'iz, mudofaaviy jangga undaydi. Mo'l resurslar front chizig'idan uzoqda bo'lgani uchun jamoalar oldingi safdagi himoyasiz sheriklarini resurs bilan qo'llashi yoki unumdorroq, ammo himoyalanish qiyinroq yerga chekinishi mumkin."
+
+#: maps/random/hyrcanian_shores.json
+msgid "Hyrcanian Shores"
+msgstr "Girkaniya sohillari"
+
+#: maps/random/hyrcanian_shores.json
+msgid "Each player starts in a coastal area between forested hills and the Sea. Inspired by the southern regions of the Caspian Sea known in Antiquity as Hyrcania."
+msgstr "Har bir o'yinchi o'rmonli tepaliklar bilan dengiz oralig'idagi sohilbo'yi hududda boshlaydi. Kaspiy dengizining qadimda Girkaniya deb atalgan janubiy o'lkalaridan ilhomlangan."
+
+#: maps/random/india.json
+msgid "India"
+msgstr "Hindiston"
+
+#: maps/random/india.json
+msgid "Central India just before the monsoon season - a parched land awaits the life-bringing rain which is already two months late. Due to the extended dryness and scorching heat, only the largest lake remains. The hardy trees which have survived the climate are spread out, yet not too scarce."
+msgstr "Musson mavsumi arafasidagi Markaziy Hindiston — qaqragan yer ikki oyga kechikkan hayotbaxsh yomg'irni kutmoqda. Uzoq qurg'oqchilik va jazirama issiq tufayli faqat eng katta ko'l qolgan. Bu iqlimga bardosh bergan chidamli daraxtlar siyrak o'sadi, lekin juda kam ham emas."
+
+#: maps/random/island_stronghold.json
+msgid "Island Stronghold"
+msgstr "Orol istehkomi"
+
+#: maps/random/island_stronghold.json
+msgid "Teams start off with nearly adjacent civic centers on a small island, offering a fortified base from which to expand."
+msgstr "Jamoalar kichik orolda deyarli yonma-yon joylashgan fuqarolik markazlari bilan boshlaydi; bu kengayish uchun mustahkam tayanch bo'ladi."
+
+#: maps/random/islands.json
+msgid "Islands"
+msgstr "Orollar"
+
+#: maps/random/islands.json
+msgid "Players start in small islands while there are many others around."
+msgstr "O'yinchilar kichik orollarda boshlaydi, atrofda esa yana ko'plab orollar bor."
+
+#: maps/random/jebel_barkal.json
+msgid "Jebel Barkal"
+msgstr "Jabal Barkal"
+
+#: maps/random/jebel_barkal.json
+msgid "Starting near the fertile banks of the Nile, the players besiege the heavily defended city Napata, which lies at the foot of the hill Jebel Barkal, the “Pure Mountain”. It is the southern home of Amun and, according to Kushites and Egyptians alike, the birthplace of man. Known as the “Throne of the Two Lands”, the ancient religious capital of Napata lay in its shadow. This is where kings were made – and unmade! Abutting a rich floodplain downstream from the Fourth Cataract, this area became the breadbasket of ancient Kush."
+msgstr "Nilning unumdor sohillari yaqinida boshlagan o'yinchilar Jabal Barkal tepaligi — «Pok tog'» etagida joylashgan, kuchli himoyalangan Napata shahrini qamal qiladi. Bu tog' Amunning janubiy maskani va kushitlar ham, misrliklar ham ishonganidek, insonning tug'ilgan joyidir. «Ikki o'lka taxti» nomi bilan mashhur qadimiy diniy poytaxt Napata uning soyasida joylashgan edi. Aynan shu yerda podshohlar taxtga chiqarilgan — va taxtdan tushirilgan! To'rtinchi ostonadan quyida, serhosil qayir yoniga tutashgan bu hudud qadimgi Kushning g'alla omboriga aylangan."
+
+#: maps/random/jebel_barkal_triggers.js:605
+msgid "Napata is attacking!"
+msgstr "Napata hujum qilmoqda!"
+
+#: maps/random/jebel_barkal_triggers.js:615
+#, javascript-format
+msgid "Napata will attack in %(time)s!"
+msgstr "Napata %(time)s dan keyin hujum qiladi!"
+
+#: maps/random/kerala.json
+msgid "Kerala"
+msgstr "Kerala"
+
+#: maps/random/kerala.json
+msgid "Players start in the southwestern shores of India between a sea and mountains."
+msgstr "O'yinchilar Hindistonning janubi-g'arbiy sohillarida, dengiz bilan tog'lar oralig'ida boshlaydi."
+
+#: maps/random/lake.json
+msgid "Lake"
+msgstr "Ko'l"
+
+#: maps/random/lake.json
+msgid "Players start around a lake in the center of the map."
+msgstr "O'yinchilar xarita markazidagi ko'l atrofida boshlaydi."
+
+#: maps/random/land_grab.json
+msgid "Land Grab"
+msgstr "Yer talashuvi"
+
+#: maps/random/land_grab.json
+msgid "Players start in small islands in the eastern part of the map. There is a big continent in the west ready for expansion."
+msgstr "O'yinchilar xaritaning sharqiy qismidagi kichik orollarda boshlaydi. G'arbda kengayish uchun tayyor katta qit'a bor."
+
+#: maps/random/latium.json
+msgid "Latium"
+msgstr "Latsiy"
+
+#: maps/random/latium.json
+msgid "The Italian peninsula \n\n Latium is the region of central western Italy in which the city of Rome was founded and grew to be the capital city of the Roman Empire. Latium was originally a small triangle of fertile, volcanic soil on which resided the tribe of the Latins. It was located on the left bank (east and south) of the Tiber river, extending northward to the Anio river (a left-bank tributary of the Tiber) and southeastward to the Pomptina Palus (Pontine Marshes, now the Pontine Fields) as far south as the Circeian promontory. The right bank of the Tiber was occupied by the Etruscan city of Veii, and the other borders were occupied by Italic tribes. Subsequently Rome defeated Veii and then its Italic neighbors, expanding Latium to the Apennine Mountains in the northeast and to the opposite end of the marsh in the southeast. The modern descendant, the Italian Regione of Lazio, also called Latium in Latin, and occasionally in modern English, is somewhat larger still, but not as much as double the original Latium."
+msgstr "Apennin yarim oroli \n\n Latsiy — Italiyaning markaziy-g'arbiy qismidagi o'lka; aynan shu yerda Rim shahri barpo etilgan va Rim imperiyasining poytaxtiga aylangan. Dastlab Latsiy lotinlar qabilasi yashagan unumdor vulqon tuprog'li kichik uchburchak yer edi. U Tibr daryosining chap (sharqiy va janubiy) qirg'og'ida joylashib, shimolda Anio daryosigacha (Tibrning chap irmog'i), janubi-sharqda esa Pomptina Palus (Pontin botqoqliklari, hozirgi Pontin dalalari)gacha, janubda Sirsey burnigacha cho'zilgan. Tibrning o'ng qirg'og'ini etrusklarning Veyi shahri, qolgan chegaralarni esa italik qabilalar egallagan edi. Keyinchalik Rim Veyini, so'ng italik qo'shnilarini yengib, Latsiyni shimoli-sharqda Apennin tog'larigacha, janubi-sharqda esa botqoqlikning narigi chetigacha kengaytirdi. Uning hozirgi vorisi — Italiyaning Latsio viloyati (lotincha Latium) bundan ham kattaroq, lekin dastlabki Latsiydan ikki baravar katta emas."
+
+#: maps/random/lions_den.json
+msgid "Lion's Den"
+msgstr "Sher uyasi"
+
+#: maps/random/lions_den.json
+msgid "High cliffs protect each player's main base. Venturing into the unknown can be risky, but necessary."
+msgstr "Baland qoyalar har bir o'yinchining asosiy bazasini himoya qiladi. Notanish yerlarga chiqish xavfli bo'lishi mumkin, lekin bu zarur."
+
+#: maps/random/lorraine_plain.json
+msgid "Lorraine Plain"
+msgstr "Lotaringiya tekisligi"
+
+#: maps/random/lorraine_plain.json
+msgid "Players start in a nearly flat Gallic plain divided by a river and its tributaries."
+msgstr "O'yinchilar daryo va uning irmoqlari bo'lib turgan deyarli tep-tekis Galliya tekisligida boshlaydi."
+
+#: maps/random/lower_nubia.json
+msgid "Lower Nubia"
+msgstr "Quyi Nubiya"
+
+#: maps/random/lower_nubia.json
+msgid "Known in the Greco-Roman world as the Triakontaschoinos, Lower Nubia was the area between the first and second cataracts of the Nile and formed the traditional border region between Kush and Egypt. The scorching desert, steep valleys and towering cliffs of the area make this an inhospitable place to live, but the control of this ancient corridor was vital for any power seeking to control the lucrative trade routes on the Nile and affords access to the rich goldfields of the Nubian desert."
+msgstr "Yunon-rim dunyosida Triakontaschoinos nomi bilan tanilgan Quyi Nubiya Nilning birinchi va ikkinchi ostonalari oralig'idagi hudud bo'lib, Kush va Misr o'rtasidagi an'anaviy chegara o'lkasi edi. Jazirama sahro, tik vodiylar va osmono'par qoyalar bu yerni yashash uchun noqulay qiladi, ammo bu qadimiy yo'lakni nazorat qilish Nildagi serdaromad savdo yo'llarini egallamoqchi bo'lgan har qanday kuch uchun hayotiy muhim edi; u Nubiya sahrosining boy oltin konlariga ham yo'l ochadi."
+
+#: maps/random/mainland.json maps/random/unknown.json
+msgid "Mainland"
+msgstr "Materik"
+
+#: maps/random/mainland.json maps/random/unknown.json
+msgid "A typical map without any water."
+msgstr "Umuman suvsiz oddiy xarita."
+
+#: maps/random/marmara.json
+msgid "Marmara"
+msgstr "Marmara"
+
+#: maps/random/marmara.json
+msgid "The Propontis (Sea of Marmara) connects the Pontus Euxinus (Black Sea) to the Aegean Sea, and separates Asia Minor from Thrace. To the south-west lies the Hellespont (Dardanelles), at the entrance of which the ancient city of Ilium (Troy) once stood. To the north-east lies the Bosporus Thraciae (Bosporus strait) where in time the Greek city of Byzantium would be founded, later to become the capital of the great Byzantine Empire under the new name of Constantinople. Players start on fertile land with adequate resources."
+msgstr "Propontis (Marmara dengizi) Pontus Euxinus (Qora dengiz)ni Egey dengizi bilan bog'laydi va Kichik Osiyoni Frakiyadan ajratadi. Janubi-g'arbda Hellespont (Dardanell) joylashgan, uning og'zida bir paytlar qadimiy Ilium (Troya) shahri bo'lgan. Shimoli-sharqda Bosporus Thraciae (Bosfor bo'g'ozi) joylashgan; vaqt o'tib u yerda yunonlarning Vizantiy shahri barpo etiladi va keyinchalik Konstantinopol degan yangi nom bilan buyuk Vizantiya imperiyasining poytaxtiga aylanadi. O'yinchilar resurslari yetarli unumdor yerda boshlaydi."
+
+#: maps/random/mediterranean.json
+msgid "Mediterranean"
+msgstr "O'rta yer dengizi"
+
+#: maps/random/mediterranean.json
+msgid "The Mediterranean, home to the Phoenicians, Greeks, Egyptians and later on Romans. They took the rudimentary knowledge and principles of organization from Mesopotamia and forged it into something more, thereby shifting the center of learning and knowledge to the Mediterranean Coast, thus laying the foundations of civilization as we know it today. The Mediterranean Sea is almost completely enclosed by land: on the north by Gallia Transalpina (Transalpine Gaul), Italia, Greece (Graecia) and Anatolia, on the east by Syria, on the south by Libya and Mauritania, and on the west by Iberia. The name Mediterranean is derived from Latin, but the Romans themselves preferred the term 'Mare Internum' or even 'Mare Nostrum'."
+msgstr "O'rta yer dengizi — finikiyaliklar, yunonlar, misrliklar va keyinroq rimliklarning vatani. Ular Mesopotamiyadan boshlang'ich bilim va tashkiliy tamoyillarni olib, undan ham kattaroq narsa yaratdilar; shu tariqa ilm va bilim markazi O'rta yer dengizi sohillariga ko'chdi va bugun biz biladigan sivilizatsiyaga poydevor qo'yildi. O'rta yer dengizi deyarli to'liq quruqlik bilan o'ralgan: shimolda Gallia Transalpina (Alp orti Galliyasi), Italiya, Gretsiya (Graecia) va Anadolu, sharqda Suriya, janubda Liviya va Mavritaniya, g'arbda Iberiya. «Mediterranean» nomi lotin tilidan olingan, lekin rimliklarning o'zlari «Mare Internum» yoki hatto «Mare Nostrum» atamasini afzal ko'rishgan."
+
+#: maps/random/migration.json
+msgid "Players start on islands towards the outside of the map and must move to take advantage of the middle island before their resources run out."
+msgstr "O'yinchilar xarita chekkasidagi orollarda boshlaydi va resurslari tugamasdan oldin o'rtadagi oroldan foydalanish uchun ko'chib o'tishi kerak."
+
+#: maps/random/migration.json maps/scenarios/migration.xml:26
+msgid "Migration"
+msgstr "Ko'chish"
+
+#: maps/random/neareastern_badlands.json
+msgid "Neareastern Badlands"
+msgstr "Yaqin Sharq qaqir yerlari"
+
+#: maps/random/neareastern_badlands.json
+msgid "A jumbled maze of cliffs, canyons, and rugged terrain with an oasis in the center\n\nCappadocia is a historical region in Central Anatolia. In the time of Herodotus, the Cappadocians were reported as occupying the whole region from Mount Taurus to the vicinity of the the Black Sea. Cappadocia, in this sense, was bounded in the south by the chain of the Taurus Mountains that separate it from Cilicia, to the east by the upper Euphrates and the Armenian Highland, to the north by Pontus, and to the west by Lycaonia and eastern Galatia. Cappadocia lies in eastern Anatolia. The relief consists of a high plateau over 1000 m in altitude that is pierced by volcanic peaks. Due to its inland location and high altitude, Cappadocia has a markedly continental climate, with hot dry summers and cold snowy winters. Rainfall is sparse and the region is largely semi-arid."
+msgstr "Qoyalar, kanyonlar va notekis yerlarning chalkash labirinti, markazida voha bor\n\nKappadokiya — Markaziy Anadoludagi tarixiy o'lka. Gerodot davrida kappadokiyaliklar Tavr tog'laridan Qora dengiz yaqinigacha bo'lgan butun hududni egallagani aytilgan. Shu ma'noda Kappadokiya janubda uni Kilikiyadan ajratib turuvchi Tavr tog' tizmasi, sharqda Furotning yuqori oqimi va Arman tog'ligi, shimolda Pont, g'arbda esa Likaoniya va sharqiy Galatiya bilan chegaralangan. Kappadokiya Anadoluning sharqida joylashgan. Relyefi vulqon cho'qqilari ko'tarilib turgan, balandligi 1000 m dan ortiq yassitog'likdan iborat. Dengizdan uzoqligi va balandligi sababli Kappadokiya iqlimi keskin kontinental: yozi issiq va quruq, qishi sovuq va qorli. Yog'ingarchilik kam, o'lkaning katta qismi yarim qurg'oqchil."
+
+#: maps/random/new_rms_test.json
+msgid "New RMS Test"
+msgstr "Yangi RMS sinovi"
+
+#: maps/random/new_rms_test.json
+msgid "A basic test of the random map generator - not playable."
+msgstr "Tasodifiy xarita generatorining oddiy sinovi — o'ynab bo'lmaydi."
+
+#: maps/random/ngorongoro.json
+msgid "Ngorongoro"
+msgstr "Ngorongoro"
+
+#: maps/random/ngorongoro.json
+msgid "Ngorongoro Crater is the world's largest intact volcanic caldera and is one of the Seven Natural Wonders of Africa. Due to it's climate, biodiversity and history, Ngorongoro is believed by some to be Africa's Garden of Eden and the birthplace of mankind."
+msgstr "Ngorongoro krateri — dunyodagi eng katta butun saqlangan vulqon kalderasi va Afrikaning yetti tabiiy mo'jizasidan biri. Iqlimi, tabiat xilma-xilligi va tarixi tufayli ba'zilar Ngorongoroni Afrikaning Adan bog'i va insoniyat beshigi deb hisoblaydi."
+
+#: maps/random/northern_lights.json
+msgid "Northern Lights"
+msgstr "Shimol yog'dusi"
+
+#: maps/random/northern_lights.json
+msgid "Players start in a tough map to play with scarce wood and dangerous polar animals."
+msgstr "O'yinchilar yog'och tanqis va xavfli qutb hayvonlari yashaydigan, o'ynash qiyin xaritada boshlaydi."
+
+#: maps/random/oasis.json
+msgid "Oasis"
+msgstr "Voha"
+
+#: maps/random/oasis.json
+msgid "Players start around a small oasis in the center of the map which holds much of the available wood on the map."
+msgstr "O'yinchilar xarita markazidagi kichik voha atrofida boshlaydi; xaritadagi yog'ochning katta qismi shu vohada."
+
+#: maps/random/persian_highlands.json
+msgid "Persian Highlands"
+msgstr "Fors tog'liklari"
+
+#: maps/random/persian_highlands.json
+msgid "A dry central plateau rich in minerals surrounded by rocky hills\n\nThe southern parts of Zagros Mountains were the heart of the Persian empires and population. Although the altitude is high, the southern parts are drier that the northern Zagros, leading to a semi-arid climate. Still there are some sparse oak forests in the higher grounds."
+msgstr "Toshloq tepaliklar bilan o'ralgan, ma'danlarga boy quruq markaziy yassitog'lik\n\nZagros tog'larining janubiy qismi Fors imperiyalari va aholisining yuragi edi. Balandlik katta bo'lsa-da, janubiy qismlar shimoliy Zagrosga qaraganda quruqroq, shu sababli iqlimi yarim qurg'oqchil. Shunga qaramay, balandroq joylarda siyrak eman o'rmonlari uchraydi."
+
+#: maps/random/phoenician_levant.json
+msgid "Phoenician Levant"
+msgstr "Finikiya Levanti"
+
+#: maps/random/phoenician_levant.json
+msgid "Players start in the eastern part of the map while a great sea is located to the west."
+msgstr "O'yinchilar xaritaning sharqiy qismida boshlaydi, g'arbda esa katta dengiz joylashgan."
+
+#: maps/random/polar_sea.json
+msgid "Polar Sea"
+msgstr "Qutb dengizi"
+
+#: maps/random/polar_sea.json
+msgid "Players start in a cold polar region barren of vegetation. In the sea fish and whales abound, while the fragile icy land teems with huntable walruses and deadly wolves. These wolves, made ravenous by the harsh and forbidding climate, drawn by the scent of prey, have started appearing in terrifying numbers. A wise and strong ruler will not only achieve victory over his enemies, but also keep the number of these beasts at bay, lest they undermine his economy and cause his downfall. [color=\"red\"]Warning: It is inadvisable to disable treasures, since there is no gatherable wood. Not recommended for inexperienced players.[/color]"
+msgstr "O'yinchilar o'simlik o'smaydigan sovuq qutb o'lkasida boshlaydi. Dengizda baliq va kitlar mo'l, mo'rt muzli quruqlikda esa ovlash mumkin bo'lgan morjlar va o'ldiruvchi bo'rilar ko'p. Qattiq va shafqatsiz iqlimdan och qolgan, o'lja hidiga kelgan bu bo'rilar dahshatli darajada ko'payib bormoqda. Dono va kuchli hukmdor nafaqat dushmanlari ustidan g'alaba qozonadi, balki bu yirtqichlar sonini ham jilovlab turadi, aks holda ular iqtisodiyotini izdan chiqarib, halokatiga sabab bo'ladi. [color=\"red\"]Ogohlantirish: xazinalarni o'chirish tavsiya etilmaydi, chunki yig'ib bo'ladigan yog'och yo'q. Tajribasiz o'yinchilarga tavsiya etilmaydi.[/color]"
+
+#: maps/random/polar_sea.json
+msgid "Dawn"
+msgstr "Tong"
+
+#: maps/random/polar_sea.json
+msgid "Scattered sunlight illuminates the scenery in a vivid red tone."
+msgstr "Tarqoq quyosh nuri manzarani yorqin qizil tusda yoritadi."
+
+#: maps/random/polar_sea.json
+msgid "Daylight"
+msgstr "Kunduzgi yorug'lik"
+
+#: maps/random/polar_sea.json
+msgid "The scenery is illuminated by direct or indirect sunlight."
+msgstr "Manzarani to'g'ridan-to'g'ri yoki qaytgan quyosh nuri yoritadi."
+
+#: maps/random/pompeii.json
+msgid "Pompeii"
+msgstr "Pompey"
+
+#: maps/random/pompeii.json
+msgid "Pompeii was an ancient Roman coastal city, in the Campania region of Italy. Pompeii, along with much of the surrounding area, was mostly destroyed and buried under 4 to 6 meters of volcanic ash and pumice in the eruption of Mount Vesuvius in AD 79."
+msgstr "Pompey — Italiyaning Kampaniya o'lkasidagi qadimiy Rim sohil shahri. Milodiy 79-yilda Vezuviy vulqoni otilganda Pompey atrofidagi hududning katta qismi bilan birga deyarli vayron bo'lib, 4–6 metr qalinlikdagi vulqon kuli va pemza ostida qolgan."
+
+#: maps/random/pyrenean_sierra.json
+msgid "Pyrenean Sierra"
+msgstr "Pireney tog'lari"
+
+#: maps/random/pyrenean_sierra.json
+msgid "High mountains separating the enemies.\n\nThe Pyrenees is a great mountain range located between modern France and Spain."
+msgstr "Dushmanlarni ajratib turgan baland tog'lar.\n\nPireney — hozirgi Fransiya va Ispaniya oralig'ida joylashgan ulkan tog' tizmasi."
+
+#: maps/random/ratumacos.json
+msgid "Ratumacos"
+msgstr "Ratumacos"
+
+#: maps/random/ratumacos.json
+msgid "Players start on the banks of the River Sequana (Seine) in Northern Gaul near the settlement of Ratumacos. Destined to become one of the largest and most prosperous cities of Medieval Europe and one of the Anglo-Norman dynasty capitals under the new name of Rouen, Ratumacos is still a peaceful land - but not for long."
+msgstr "O'yinchilar Shimoliy Galliyada, Ratumacos manzilgohi yaqinida, Sequana (Sena) daryosi sohillarida boshlaydi. Keyinchalik Ruan degan yangi nom bilan o'rta asrlar Yevropasining eng katta va eng gullab-yashnagan shaharlaridan biri hamda Angliya-Normandiya sulolasi poytaxtlaridan biri bo'lishi taqdir qilingan Ratumacos hozircha tinch yer — lekin bu uzoqqa bormaydi."
+
+#: maps/random/red_sea.json
+msgid "Red Sea"
+msgstr "Qizil dengiz"
+
+#: maps/random/red_sea.json
+msgid "Historically, the Red Sea was a sea of many nations. Ideally situated for trade with the Far East, it was coveted by all. Although dry, this land is by no means inhospitable, and is amply provided with all resources."
+msgstr "Tarixan Qizil dengiz ko'p xalqlarning dengizi bo'lgan. Uzoq Sharq bilan savdo uchun juda qulay joylashgani sababli unga hamma ko'z tikkan. Bu yer quruq bo'lsa-da, yashash uchun aslo noqulay emas va barcha resurslar bilan mo'l ta'minlangan."
+
+#: maps/random/rhine_marshlands.json
+msgid "Rhine Marshlands"
+msgstr "Reyn botqoqliklari"
+
+#: maps/random/rhine_marshlands.json
+msgid "Shallow, passable wetlands with little room for building. Represents the lowlands of the Rhine basin in Europe."
+msgstr "Bino qurishga joy kam bo'lgan sayoz, kechib o'tsa bo'ladigan botqoq yerlar. Yevropadagi Reyn havzasi pasttekisliklarini ifodalaydi."
+
+#: maps/random/river_archipelago.json
+msgid "River Archipelago"
+msgstr "Daryo arxipelagi"
+
+#: maps/random/river_archipelago.json
+msgid "Narrow strips of lands are separated by waterways, leaving few and shallow landbridges between them. Tropical wetlands provide plenty of game, but beware of Mauryan tribesmen when exploring the outermost islands."
+msgstr "Tor yer bo'laklarini suv yo'llari ajratib turadi, ular orasida oz sonli sayoz kechuvlargina bor. Tropik botqoqliklar ov hayvonlariga boy, lekin eng chetdagi orollarni o'rganayotganda Mauriya qabilalaridan ehtiyot bo'ling."
+
+#: maps/random/rivers.json
+msgid "Rivers"
+msgstr "Daryolar"
+
+#: maps/random/rivers.json
+msgid "Rivers flow between players and join each other in the center of the map."
+msgstr "Daryolar o'yinchilar orasidan oqib o'tib, xarita markazida bir-biriga qo'shiladi."
+
+#: maps/random/rmbiome/alpine/late_spring.json
+msgctxt "biome definition"
+msgid "Late Spring"
+msgstr "Kech bahor"
+
+#: maps/random/rmbiome/alpine/late_spring.json
+msgctxt "biome definition"
+msgid "A blend of lingering snow and emerging grass, marking a quiet transition from winter to summer."
+msgstr "Erimay qolgan qor va endi unib chiqayotgan o't-o'lan uyg'unligi — qishdan yozga sokin o'tish davri."
+
+#: maps/random/rmbiome/alpine/winter.json
+msgctxt "biome definition"
+msgid "Snow-capped trees loom through the mist. The ground is blanketed in a layer of snow."
+msgstr "Tuman orasidan qor bosgan daraxtlar ko'rinadi. Yer qor qatlami bilan qoplangan."
+
+#: maps/random/rmbiome/alpine/winter.json maps/random/rmbiome/gulf_of_bothnia/winter.json
+msgctxt "biome definition"
+msgid "Winter"
+msgstr "Qish"
+
+#: maps/random/rmbiome/fields_of_meroe/dry.json
+msgctxt "biome definition"
+msgid "Dry Season"
+msgstr "Quruq mavsum"
+
+#: maps/random/rmbiome/fields_of_meroe/dry.json
+msgctxt "biome definition"
+msgid "The vitalizing waters of the Nile sustain life along its banks, while the long dry season scorches the land."
+msgstr "Nilning hayotbaxsh suvlari sohillaridagi tiriklikni ta'minlaydi, uzoq quruq mavsum esa yerni kuydiradi."
+
+#: maps/random/rmbiome/fields_of_meroe/rainy.json
+msgctxt "biome definition"
+msgid "Rainy Season"
+msgstr "Yomg'ir mavsumi"
+
+#: maps/random/rmbiome/fields_of_meroe/rainy.json
+msgctxt "biome definition"
+msgid "Revelling in the much awaited rain, the baked land transforms into a lush haven for both man and beast."
+msgstr "Uzoq kutilgan yomg'irdan yayragan qaqroq yer odamlar va hayvonlar uchun yam-yashil maskanga aylanadi."
+
+#: maps/random/rmbiome/generic/aegean.json
+msgctxt "biome definition"
+msgid "Aegean-Anatolian"
+msgstr "Egey-Anadolu"
+
+#: maps/random/rmbiome/generic/aegean.json
+msgctxt "biome definition"
+msgid "Start in a region blessed with the Mediterranean climate, a warm and inviting land. The cypresses are in a perpetual struggle with the dominant fan palms while deer graze in their shadows, blissfully unaware."
+msgstr "O'rta yer dengizi iqlimi ato etilgan iliq va dilkash o'lkada boshlang. Sarvlar bu yerda hukmron yelpig'ichsimon palmalar bilan tinimsiz kurashadi, bug'ular esa hech narsadan bexabar ularning soyasida o'tlab yuradi."
+
+#: maps/random/rmbiome/generic/alpine.json
+msgctxt "biome definition"
+msgid "Subalpine"
+msgstr "Subalp"
+
+#: maps/random/rmbiome/generic/alpine.json
+msgctxt "biome definition"
+msgid "Between the high summits of the Alps, the valleys are filled with fog in the early morning. The ground is full of gravel and rocks, but silver fir and spruce trees grow between them and provide shelter for deer and mountain goats."
+msgstr "Alp tog'larining baland cho'qqilari orasidagi vodiylar erta tongda tumanga to'ladi. Yer shag'al va toshga to'la, lekin ular orasida oq qarag'ay va archalar o'sib, bug'u va tog' echkilariga pana bo'ladi."
+
+#: maps/random/rmbiome/generic/arctic.json
+msgctxt "biome definition"
+msgid "Arctic"
+msgstr "Arktika"
+
+#: maps/random/rmbiome/generic/arctic.json
+msgctxt "biome definition"
+msgid "A region in the high snowy mountains. Biting winds sweep through the abundant conifer forests, making even the more resilient deer and mountain goats shiver."
+msgstr "Baland qorli tog'lardagi o'lka. Qalin ignabargli o'rmonlarni izg'irin shamollar kezib, hatto eng chidamli bug'u va tog' echkilarini ham titratadi."
+
+#: maps/random/rmbiome/generic/autumn.json
+msgctxt "biome definition"
+msgid "Rhine Valley (Fall)"
+msgstr "Reyn vodiysi (kuz)"
+
+#: maps/random/rmbiome/generic/autumn.json
+msgctxt "biome definition"
+msgid "The first leaves have fallen. The landscape is a dazzling dash of colors irrevocably intertwined. The native beech and oak trees of this temperate zone display a multi-colored foliage while animals try to prepare for the approaching winter."
+msgstr "Ilk barglar to'kildi. Manzara bir-biriga chambarchas qorishib ketgan ko'zni qamashtiruvchi ranglarga burkangan. Bu mo''tadil mintaqaning tub daraxtlari — qoraqayin va emanlar rang-barang barglarini ko'z-ko'z qiladi, hayvonlar esa yaqinlashayotgan qishga hozirlik ko'rmoqda."
+
+#: maps/random/rmbiome/generic/india.json
+msgctxt "biome definition"
+msgid "India"
+msgstr "Hindiston"
+
+#: maps/random/rmbiome/generic/india.json
+msgctxt "biome definition"
+msgid "Explore the mysterious tropics. An extremely green, but also extremely humid environment awaits. The tall Toona trees look on disapprovingly at this invasion of their privacy and ferocious tigers are determined to defend their territory at all costs."
+msgstr "Sirli tropiklarni o'rganing. Sizni nihoyatda yashil, ammo nihoyatda nam muhit kutmoqda. Baland Toona daraxtlari o'z tinchligining buzilishiga norozi boqadi, yirtqich yo'lbarslar esa o'z hududini nima bo'lsa ham himoya qilishga ahd qilgan."
+
+#: maps/random/rmbiome/generic/nubia.json
+msgctxt "biome definition"
+msgid "Nubia"
+msgstr "Nubiya"
+
+#: maps/random/rmbiome/generic/nubia.json
+msgctxt "biome definition"
+msgid "Nubia, a dry climate in which only the hardy Baobab trees thrive. Solitary gazelles graze the sparse grass, while herds of zebras, wildebeest, giraffes or elephants roam the wild in search of food."
+msgstr "Nubiya — faqat chidamli baobab daraxtlarigina yaxshi o'sadigan quruq iqlimli o'lka. Yakka-yakka g'izollar siyrak o'tni chimdiydi, zebra, gnu, jirafa yoki fil podalari esa yemish izlab yovvoyi tabiatda kezadi."
+
+#: maps/random/rmbiome/generic/sahara.json
+msgctxt "biome definition"
+msgid "Sahara"
+msgstr "Sahroi Kabir"
+
+#: maps/random/rmbiome/generic/sahara.json
+msgctxt "biome definition"
+msgid "A semi-desert area that boasts numerous clumps of date palms and acacia trees. Herds of camels roam the wild and the occasional gazelle jumps up in fright at being disturbed."
+msgstr "Ko'plab xurmo palmalari va akatsiya daraxtlari to'plari o'sadigan chala cho'l hudud. Yovvoyi tabiatda tuya podalari kezadi, ora-sira bezovta qilingan g'izol cho'chib sakrab qoladi."
+
+#: maps/random/rmbiome/generic/savanna.json
+msgctxt "biome definition"
+msgid "Sudanian Savanna"
+msgstr "Sudan savannasi"
+
+#: maps/random/rmbiome/generic/savanna.json
+msgctxt "biome definition"
+msgid "The transition between the dry Sahara to the north and the tropical forests to the south. The sunlight floods through the open canopy and lights the grassland between the trees, where herds of zebras, wildebeest, giraffes and elephants roam."
+msgstr "Shimoldagi quruq Sahroi Kabir bilan janubdagi tropik o'rmonlar oralig'idagi o'tish mintaqasi. Quyosh nuri siyrak daraxt shoxlari orasidan to'kilib, daraxtlar orasidagi o'tloqlarni yoritadi; u yerda zebra, gnu, jirafa va fil podalari kezadi."
+
+#: maps/random/rmbiome/generic/steppe.json
+msgctxt "biome definition"
+msgid "Eurasian Steppe"
+msgstr "Yevroosiyo dashti"
+
+#: maps/random/rmbiome/generic/steppe.json
+msgctxt "biome definition"
+msgid "Wide grasslands stretching to the horizon, without any trees blocking the view. The Steppe is home to large herds of wild horses, which graze peacefully on the empty land, but flee quickly if you try to catch them."
+msgstr "Ufqqacha cho'zilgan, ko'zni to'sadigan birorta daraxtsiz keng o'tloqlar. Dasht katta yovvoyi ot uyurlarining maskani; ular bo'm-bo'sh yerda tinchgina o'tlaydi, lekin tutmoqchi bo'lsangiz, darrov qochib ketadi."
+
+#: maps/random/rmbiome/generic/temperate.json
+msgctxt "biome definition"
+msgid "Temperate"
+msgstr "Mo''tadil"
+
+#: maps/random/rmbiome/generic/temperate.json
+msgctxt "biome definition"
+msgid "Lush grasslands carpet the land, in places giving way to magnificent and diverse broadleaf forests. Poplars, pines, beeches and oaks all vie for supremacy but this root-war is a never-ending struggle. Numerous apple trees dot the land, deer and sheep gorge themselves on this years fallen fruit."
+msgstr "Yerni yam-yashil o'tloqlar gilamdek qoplagan, ba'zi joylarda ular o'rnini ulug'vor va rang-barang keng bargli o'rmonlar egallaydi. Terak, qarag'ay, qoraqayin va emanlar ustunlik uchun kurashadi, ammo bu ildizlar urushi hech qachon tugamaydi. Hamma yoqda olma daraxtlari o'sadi, bug'u va qo'ylar bu yilgi to'kilgan mevalarga to'yib oladi."
+
+#: maps/random/rmbiome/gulf_of_bothnia/frozen_lake.json
+msgctxt "biome definition"
+msgid "Frozen Lake"
+msgstr "Muzlagan ko'l"
+
+#: maps/random/rmbiome/gulf_of_bothnia/frozen_lake.json
+msgctxt "biome definition"
+msgid "Thick ice has formed on the gulf which is capable of withstanding any weight. All plants are covered in snow, but there are large herds of migrating deer who try to find some food under the snow."
+msgstr "Ko'rfazda har qanday og'irlikni ko'taradigan qalin muz hosil bo'ldi. Barcha o'simliklar qor ostida, lekin qor ostidan yemish izlayotgan katta ko'chmanchi bug'u podalari bor."
+
+#: maps/random/rmbiome/gulf_of_bothnia/late_spring.json
+msgctxt "biome definition"
+msgid "A late spring breeze ripples through the conifer forests of the Gulf of Bothnia. At this time of the year the gulf offers great fishing opportunities."
+msgstr "Kech bahor shabadasi Botniya ko'rfazining ignabargli o'rmonlarini tebratadi. Yilning shu faslida ko'rfazda baliq ovi juda barakali bo'ladi."
+
+#: maps/random/rmbiome/gulf_of_bothnia/late_spring.json
+#: maps/random/rmbiome/persian_highlands/spring.json
+msgctxt "biome definition"
+msgid "Spring"
+msgstr "Bahor"
+
+#: maps/random/rmbiome/gulf_of_bothnia/winter.json
+msgctxt "biome definition"
+msgid "Winter has set in, carpeting the land with its first snow, but the landscape is still dotted with colorful berry bushes."
+msgstr "Qish kirib, yerni ilk qori bilan qopladi, lekin manzarani hali ham rang-barang rezavor butalari bezab turibdi."
+
+#: maps/random/rmbiome/persian_highlands/spring.json
+msgctxt "biome definition"
+msgid "Spring in the highlands, yet the heat has already begun making itself felt. The short-lived green grasses are on the retreat, paving the way for scorching summer."
+msgstr "Tog'liklarda bahor, ammo issiq allaqachon o'zini sezdira boshladi. Qisqa umrli yashil o'tlar chekinib, jazirama yozga yo'l bermoqda."
+
+#: maps/random/rmbiome/persian_highlands/summer.json
+msgctxt "biome definition"
+msgid "Summer"
+msgstr "Yoz"
+
+#: maps/random/rmbiome/persian_highlands/summer.json
+msgctxt "biome definition"
+msgid "An arid, hostile land. The blistering heat has baked the ground to a sickly brown and the remaining trees struggle for survival."
+msgstr "Qurg'oq, shafqatsiz yer. Jazirama issiq yerni kuydirib, xira qo'ng'ir tusga kiritgan, qolgan daraxtlar esa omon qolish uchun kurashmoqda."
+
+#: maps/random/saharan_oases.json
+msgid "Each players starts near a lush oasis in a large, desolate desert."
+msgstr "Har bir o'yinchi ulkan, kimsasiz sahrodagi yam-yashil voha yonida boshlaydi."
+
+#: maps/random/saharan_oases.json maps/scenarios/saharan_oases.xml:39
+msgid "Saharan Oases"
+msgstr "Sahroi Kabir vohalari"
+
+#: maps/random/sahel.json
+msgid "A somewhat open map with an abundance of food and mineral resources, while wood is somewhat scarce."
+msgstr "Oziq-ovqat va ma'dan resurslari mo'l, yog'och esa biroz tanqis bo'lgan ancha ochiq xarita."
+
+#: maps/random/sahel.json maps/scenarios/sahel.xml:38
+msgid "Sahel"
+msgstr "Sahel"
+
+#: maps/random/sahel_watering_holes.json
+msgid "Sahel Watering Holes"
+msgstr "Sahel suvloqlari"
+
+#: maps/random/sahel_watering_holes.json
+msgid "Players start around the map with lines of water between them\n\nThe African savanna is chocked full of animal life for hunting, while the nearby mineral deposits are plentiful. The dry season is approaching and the watering holes are drying up."
+msgstr "O'yinchilar xarita bo'ylab joylashadi, ularning orasida suv chiziqlari bor\n\nAfrika savannasi ovlash mumkin bo'lgan hayvonlarga to'la, yaqin atrofdagi ma'dan konlari ham mo'l. Quruq mavsum yaqinlashmoqda, suvloqlar qurib bormoqda."
+
+#: maps/random/schwarzwald.json
+msgid "Schwarzwald"
+msgstr "Shvarsvald"
+
+#: maps/random/schwarzwald.json
+msgid "A forest heavy map with a lake in the middle and plenty of resources."
+msgstr "O'rtasida ko'l bo'lgan, resurslari mo'l, o'rmon ko'p xarita."
+
+#: maps/random/scythian_rivulet.json
+msgid "Scythian Rivulet"
+msgstr "Skif irmog'i"
+
+#: maps/random/scythian_rivulet.json
+msgid "Carpeted in snow, the land slumbers in repose, but this fragile peace is destined to be shattered - and not by spring. Large packs of wolves lurk in the wild searching for prey, a lone arctic fox scurries away to hide. Starting in this seemingly hostile terrain, players must conquer - or be conquered."
+msgstr "Qor bilan qoplangan yer osoyishta mudramoqda, ammo bu mo'rt tinchlik buzilishi muqarrar — buni bahor qilmaydi. Katta bo'ri galalari o'lja izlab yovvoyi tabiatda izg'iydi, yolg'iz qutb tulkisi yashirinish uchun pildirab qochadi. Dushmanona ko'ringan bu yerda boshlagan o'yinchilar yo zabt etadi — yo zabt etiladi."
+
+#: maps/random/snowflake_searocks.json
+msgid "Snowflake Searocks"
+msgstr "Qor uchquni qoyalari"
+
+#: maps/random/snowflake_searocks.json
+msgid "Many small islands connected to each other by narrow passages."
+msgstr "Bir-biri bilan tor yo'laklar orqali tutashgan ko'plab kichik orollar."
+
+#: maps/random/stronghold.json
+msgid "Stronghold"
+msgstr "Istehkom"
+
+#: maps/random/stronghold.json
+msgid "Teams start off with nearly adjacent civic centers, offering easy military and construction cooperation. With slivers of personal territory, teammates must rely on each other to defend their rear."
+msgstr "Jamoalar deyarli yonma-yon joylashgan fuqarolik markazlari bilan boshlaydi, bu harbiy va qurilish ishlarida hamkorlikni osonlashtiradi. Har birining shaxsiy hududi juda tor bo'lgani uchun jamoadoshlar orqa tomonini himoya qilishda bir-biriga tayanishi kerak."
+
+#: maps/random/survivalofthefittest.json
+msgid "Survival of the Fittest"
+msgstr "Eng kuchlisi omon qoladi"
+
+#: maps/random/survivalofthefittest.json
+msgid "[color=\"red\"]IMPORTANT NOTE: AI PLAYERS DO NOT WORK WITH THIS MAP[/color]\n\nProtect your base against endless waves of enemies. Use your civilian to collect the treasures at the center of the map before others do, and try to build your base up. The last player remaining will be the winner!"
+msgstr "[color=\"red\"]MUHIM ESLATMA: SUN'IY INTELLEKT O'YINCHILARI BU XARITADA ISHLAMAYDI[/color]\n\nBazangizni dushmanlarning cheksiz to'lqinlaridan himoya qiling. Tinch fuqarongiz yordamida xarita markazidagi xazinalarni boshqalardan oldin yig'ib oling va bazangizni mustahkamlashga harakat qiling. Oxirgi qolgan o'yinchi g'olib bo'ladi!"
+
+#: maps/random/survivalofthefittest_triggers.js:164
+#, javascript-format
+msgid "The first wave will start in %(time)s!"
+msgstr "Birinchi to'lqin %(time)s dan keyin boshlanadi!"
+
+#: maps/random/survivalofthefittest_triggers.js:269
+msgid "An enemy wave is attacking!"
+msgstr "Dushman to'lqini hujum qilmoqda!"
+
+#: maps/random/survivalofthefittest_triggers.js:293
+#, javascript-format
+msgid "%(player)s has been defeated (lost civic center)."
+msgstr "%(player)s mag'lub bo'ldi (fuqarolik markazidan ayrildi)."
+
+#: maps/random/syria.json
+msgid "Syria"
+msgstr "Suriya"
+
+#: maps/random/syria.json
+msgid "Players start in a plains with slightly rolling highlands."
+msgstr "O'yinchilar biroz past-baland qirlari bor tekislikda boshlaydi."
+
+#: maps/random/the_nile.json
+msgid "The Nile"
+msgstr "Nil"
+
+#: maps/random/the_nile.json
+msgid "A calm wide river, representing the Nile River in Egypt, divides the map into western and eastern parts."
+msgstr "Misrdagi Nil daryosini ifodalovchi sokin, keng daryo xaritani g'arbiy va sharqiy qismlarga bo'ladi."
+
+#: maps/random/unknown.json
+msgid "Unknown"
+msgstr "Noma'lum"
+
+#: maps/random/unknown.json
+msgid "The unknown."
+msgstr "Noma'lum yerlar."
+
+#: maps/random/unknown.json
+msgid "Random Land"
+msgstr "Tasodifiy quruqlik"
+
+#: maps/random/unknown.json
+msgid "Choose a random land landscape"
+msgstr "Tasodifiy quruqlik manzarasini tanlash"
+
+#: maps/random/unknown.json
+msgid "Isthmus"
+msgstr "Bo'yin"
+
+#: maps/random/unknown.json
+msgid "Central River"
+msgstr "Markaziy daryo"
+
+#: maps/random/unknown.json
+msgid "A small central river."
+msgstr "Markazdagi kichik daryo."
+
+#: maps/random/unknown.json
+msgid "Edge Seas"
+msgstr "Chekka dengizlar"
+
+#: maps/random/unknown.json
+msgid "Players are aligned on a strip of land with seas bordering on one or both sides that may hold islands."
+msgstr "O'yinchilar bir yoki ikki tomondan dengiz bilan chegaralangan quruqlik bo'lagida saf tortadi; dengizlarda orollar bo'lishi mumkin."
+
+#: maps/random/unknown.json
+msgid "Gulf"
+msgstr "Ko'rfaz"
+
+#: maps/random/unknown.json
+msgid "Land shaped like a concrescent moon around a central lake."
+msgstr "Markaziy ko'l atrofida yarim oy shaklida joylashgan quruqlik."
+
+#: maps/random/unknown.json
+msgid "Lakes"
+msgstr "Ko'llar"
+
+#: maps/random/unknown.json
+msgid "Mainland style with some small random lakes."
+msgstr "Bir nechta tasodifiy kichik ko'lli Materik uslubi."
+
+#: maps/random/unknown.json
+msgid "Passes"
+msgstr "Dovonlar"
+
+#: maps/random/unknown.json
+msgid "A large hill encompasses the map and leaves players only a small passage to the two neighboring players."
+msgstr "Katta tepalik xaritani qamrab olib, o'yinchilarga faqat ikki qo'shni o'yinchiga olib boradigan tor o'tish yo'lini qoldiradi."
+
+#: maps/random/unknown.json
+msgid "Lowlands"
+msgstr "Pasttekisliklar"
+
+#: maps/random/unknown.json
+msgid "The land is enclosed by a hill that leaves a small area per player connected to the large central place."
+msgstr "Yer tepalik bilan o'ralgan bo'lib, har bir o'yinchiga katta markaziy maydon bilan tutashgan kichik hudud qoladi."
+
+#: maps/random/unknown.json
+msgid "Random Naval"
+msgstr "Tasodifiy dengiz"
+
+#: maps/random/unknown.json
+msgid "Choose a random naval landscape"
+msgstr "Tasodifiy dengiz manzarasini tanlash"
+
+#: maps/random/unknown.json
+msgid "Naval: Central Sea"
+msgstr "Dengiz: Markaziy dengiz"
+
+#: maps/random/unknown.json
+msgid "A huge sea is dividing the map into two halves."
+msgstr "Ulkan dengiz xaritani ikki yarimga bo'ladi."
+
+#: maps/random/unknown.json
+msgid "Naval: Archipelago"
+msgstr "Dengiz: Arxipelag"
+
+#: maps/random/unknown.json
+msgid "Players are scattered across island chains and disconnected islands."
+msgstr "O'yinchilar orollar zanjirlari va alohida orollar bo'ylab tarqalgan."
+
+#: maps/random/unknown.json
+msgid "Naval: Lake and rivers"
+msgstr "Dengiz: Ko'l va daryolar"
+
+#: maps/random/unknown.json
+msgid "A central lake with rivers possibly separating neighboring players."
+msgstr "Markaziy ko'l; daryolar qo'shni o'yinchilarni ajratib turishi mumkin."
+
+#: maps/random/unknown.json maps/skirmishes/corinthian_isthmus_4p.xml:39
+msgid "Two Mediterranean land masses connected by a narrow spit of land, called an 'Isthmus'."
+msgstr "«Bo'yin» (Isthmus) deb ataladigan tor quruqlik bilan tutashgan ikkita O'rta yer dengizi quruqligi."
+
+#: maps/random/volcanic_lands.json
+msgid "Volcanic Lands"
+msgstr "Vulqon yerlari"
+
+#: maps/random/volcanic_lands.json
+msgid "A charred dead land where players start around a smoking volcano."
+msgstr "O'yinchilar tutab turgan vulqon atrofida boshlaydigan kuygan, o'lik yer."
+
+#: maps/random/wall_demo.json
+msgid "Wall Demo"
+msgstr "Devor namoyishi"
+
+#: maps/random/wall_demo.json
+msgid "A demonstration of wall placement methods/code in random maps. Giant map size is recommended!"
+msgstr "Tasodifiy xaritalarda devor joylashtirish usullari/kodining namoyishi. Ulkan xarita o'lchami tavsiya etiladi!"
+
+#: maps/random/wild_lake.json
+msgid "Wild Lake"
+msgstr "Yovvoyi ko'l"
+
+#: maps/random/wild_lake.json
+msgid "A lake surrounded by hills."
+msgstr "Tepaliklar bilan o'ralgan ko'l."
+
+#: maps/scenarios/_default.xml:27
+msgid "Unnamed map"
+msgstr "Nomsiz xarita"
+
+#: maps/scenarios/_default.xml:27 maps/scenarios/temperate_map.xml:26
+#: maps/scenarios/walltest.xml:26
+msgid "Give an interesting description of your map."
+msgstr "Xaritangizga qiziqarli tavsif yozing."
+
+#: maps/scenarios/arcadia.xml:38
+msgid "Springtime in Arcadia, Greece. Spring rains have gorged what would otherwise be dry creek beds throughout the rest of the year, dividing the lands between two warring tribes. \n\nPlayers start on either side of a mountainous region rich in resources. Extra starting buildings help players jumpstart building their new colonies."
+msgstr "Gretsiyaning Arkadiya o'lkasida bahor. Bahor yomg'irlari yilning qolgan qismida qurib yotadigan soylarni to'ldirib, urushayotgan ikki qabila yerlarini ajratib qo'ydi. \n\nO'yinchilar resurslarga boy tog'li hududning ikki tomonida boshlaydi. Qo'shimcha boshlang'ich binolar yangi koloniyalarni tezroq oyoqqa turg'izishga yordam beradi."
+
+#: maps/scenarios/arcadia.xml:38
+msgid "Arcadia"
+msgstr "Arkadiya"
+
+#: maps/scenarios/arcadia.xml:38 maps/scenarios/belgian_bog_night.xml:38
+#: maps/scenarios/death_canyon_invasion_force.xml:38 maps/scenarios/demo_trading.xml:26
+#: maps/scenarios/eire_and_albion.xml:26 maps/scenarios/fast_oasis.xml:26
+#: maps/scenarios/flight_demo.xml:39 maps/scenarios/gold_rush.xml:26
+#: maps/scenarios/laconia.xml:26 maps/scenarios/migration.xml:26
+#: maps/scenarios/necropolis.xml:38 maps/scenarios/reservoir.xml:26
+#: maps/scenarios/saharan_oases.xml:39 maps/scenarios/sandbox_britons.xml:39
+#: maps/scenarios/sandbox_gauls.xml:39 maps/scenarios/sandbox_iberians.xml:38
+#: maps/scenarios/siwa_oasis.xml:26 maps/scenarios/the_massacre_of_delphi.xml:38
+#: maps/scenarios/treasure_islands.xml:38 maps/scenarios/tropical_island.xml:38
+#: maps/scenarios/walls.xml:26 maps/scenarios/walltest.xml:26
+#: maps/skirmishes/acropolis_bay_2p.xml:39 maps/skirmishes/cycladic_archipelago_2p.xml:39
+#: maps/skirmishes/cycladic_archipelago_3p.xml:39 maps/skirmishes/deccan_plateau_2p.xml:39
+msgid "Player 1"
+msgstr "1-o'yinchi"
+
+#: maps/scenarios/arcadia.xml:38 maps/scenarios/belgian_bog_night.xml:38
+#: maps/scenarios/demo_trading.xml:26 maps/scenarios/eire_and_albion.xml:26
+#: maps/scenarios/fast_oasis.xml:26 maps/scenarios/flight_demo.xml:39
+#: maps/scenarios/gold_rush.xml:26 maps/scenarios/laconia.xml:26
+#: maps/scenarios/migration.xml:26 maps/scenarios/necropolis.xml:38
+#: maps/scenarios/saharan_oases.xml:39 maps/scenarios/sandbox_britons.xml:39
+#: maps/scenarios/sandbox_gauls.xml:39 maps/scenarios/sandbox_iberians.xml:38
+#: maps/scenarios/siwa_oasis.xml:26 maps/scenarios/the_massacre_of_delphi.xml:38
+#: maps/scenarios/treasure_islands.xml:38 maps/scenarios/tropical_island.xml:38
+#: maps/scenarios/walls.xml:26 maps/scenarios/walltest.xml:26
+#: maps/skirmishes/acropolis_bay_2p.xml:39 maps/skirmishes/cycladic_archipelago_2p.xml:39
+#: maps/skirmishes/cycladic_archipelago_3p.xml:39 maps/skirmishes/deccan_plateau_2p.xml:39
+msgid "Player 2"
+msgstr "2-o'yinchi"
+
+#: maps/scenarios/azure_coast_2p.xml:26
+msgid "Azure Coast 2"
+msgstr "Lojuvard sohil 2"
+
+#: maps/scenarios/azure_coast_2p.xml:26
+msgid "Greeks"
+msgstr "Yunonlar"
+
+#: maps/scenarios/azure_coast_2p.xml:26
+msgid "Celts"
+msgstr "Keltlar"
+
+#: maps/scenarios/azure_coast_2p.xml:26 maps/scenarios/azure_coast_4p.xml:26
+#: maps/scenarios/azure_coast_8p.xml:38
+msgid "Help the young Massilia to settle or expel the Greeks from Gaul."
+msgstr "Yosh Massiliyaning o'rnashib olishiga yordam bering yoki yunonlarni Galliyadan quvib chiqaring."
+
+#: maps/scenarios/azure_coast_4p.xml:26
+msgid "Azure Coast 3"
+msgstr "Lojuvard sohil 3"
+
+#: maps/scenarios/azure_coast_4p.xml:26
+msgid "East"
+msgstr "Sharq"
+
+#: maps/scenarios/azure_coast_4p.xml:26
+msgid "West"
+msgstr "G'arb"
+
+#: maps/scenarios/azure_coast_4p.xml:26
+msgid "South"
+msgstr "Janub"
+
+#: maps/scenarios/azure_coast_4p.xml:26
+msgid "North"
+msgstr "Shimol"
+
+#: maps/scenarios/azure_coast_8p.xml:38
+msgid "Azure Coast 1"
+msgstr "Lojuvard sohil 1"
+
+#: maps/scenarios/azure_coast_8p.xml:38
+msgid "Antipolis"
+msgstr "Antipolis"
+
+#: maps/scenarios/azure_coast_8p.xml:38
+msgid "Nikaia"
+msgstr "Nikaia"
+
+#: maps/scenarios/azure_coast_8p.xml:38
+msgid "Massalia"
+msgstr "Massalia"
+
+#: maps/scenarios/azure_coast_8p.xml:38
+msgid "Olbia"
+msgstr "Olbia"
+
+#: maps/scenarios/azure_coast_8p.xml:38
+msgid "Deciates"
+msgstr "Deciates"
+
+#: maps/scenarios/azure_coast_8p.xml:38
+msgid "Salluvii"
+msgstr "Salluvii"
+
+#: maps/scenarios/azure_coast_8p.xml:38
+msgid "Cavares"
+msgstr "Cavares"
+
+#: maps/scenarios/azure_coast_8p.xml:38
+msgid "Verguni"
+msgstr "Verguni"
+
+#: maps/scenarios/battle_for_the_tiber.xml:26
+msgid "Rome battles against the Etruscan city of Veii for control of the Tiber River basin."
+msgstr "Rim Tibr daryosi havzasini nazorat qilish uchun etrusklarning Veyi shahri bilan jang qiladi."
+
+#: maps/scenarios/battle_for_the_tiber.xml:26
+msgid "Battle for the Tiber"
+msgstr "Tibr uchun jang"
+
+#: maps/scenarios/battle_for_the_tiber.xml:26
+msgid "Rome"
+msgstr "Rim"
+
+#: maps/scenarios/battle_for_the_tiber.xml:26
+msgid "Veii"
+msgstr "Veyi"
+
+#: maps/scenarios/battle_for_the_tiber.xml:26
+msgid "Gallic Invaders"
+msgstr "Gall bosqinchilari"
+
+#: maps/scenarios/belgian_bog_night.xml:38
+msgid "Two Celtic tribes face off across a large bog at night."
+msgstr "Ikki kelt qabilasi tunda katta botqoqning ikki tomonida yuzma-yuz turibdi."
+
+#: maps/scenarios/belgian_bog_night.xml:38
+msgid "Belgian Bog Night"
+msgstr "Belgiya botqog'i, tun"
+
+#: maps/scenarios/bridge_demo.xml:26
+msgid "Demo map showing how to simulate bridges in the Atlas map editor."
+msgstr "Atlas xarita muharririda ko'priklarni qanday taqlid qilishni ko'rsatuvchi namoyish xaritasi."
+
+#: maps/scenarios/bridge_demo.xml:26
+msgid "Bridge demo"
+msgstr "Ko'prik namoyishi"
+
+#: maps/scenarios/bridge_demo.xml:26
+msgid "Bridge Demo"
+msgstr "Ko'prik namoyishi"
+
+#: maps/scenarios/bridge_demo.xml:26
+msgid "Other"
+msgstr "Boshqa"
+
+#: maps/scenarios/campaign_test_map.xml:38
+msgid "A test map for potential Strategic Campaigns."
+msgstr "Bo'lajak Strategik kampaniyalar uchun sinov xaritasi."
+
+#: maps/scenarios/campaign_test_map.xml:38
+msgid "Strategic Campaign Proof of Concept"
+msgstr "Strategik kampaniya g'oyasining sinovi"
+
+#: maps/scenarios/campaign_test_map.xml:38
+msgid "Delian League"
+msgstr "Delos ittifoqi"
+
+#: maps/scenarios/campaign_test_map.xml:38
+msgid "Megara"
+msgstr "Megara"
+
+#: maps/scenarios/campaign_test_map.xml:38
+msgid "Eretria"
+msgstr "Eretriya"
+
+#: maps/scenarios/campaign_test_map.xml:38
+msgid "Chalcis"
+msgstr "Xalkida"
+
+#: maps/scenarios/campaign_test_map.xml:38
+msgid "Peloponnesian League"
+msgstr "Peloponnes ittifoqi"
+
+#: maps/scenarios/campaign_test_map.xml:38
+msgid "Religious Institutions"
+msgstr "Diniy muassasalar"
+
+#: maps/scenarios/campaign_test_map.xml:38 maps/scenarios/peloponnese.xml:39
+msgid "Thessaly"
+msgstr "Fessaliya"
+
+#: maps/scenarios/campaign_test_map.xml:38 maps/scenarios/peloponnese.xml:39
+#: maps/skirmishes/egypt_3pv3p.xml:39
+msgid "Thebes"
+msgstr "Fiva"
+
+#: maps/scenarios/campaign_test_map_2_heightmap.xml:38
+msgid "Campaign Map - Test"
+msgstr "Kampaniya xaritasi - sinov"
+
+#: maps/scenarios/cinema_demo.js:6
+msgid "Cutscene starts after 5 seconds"
+msgstr "Kino-sahna 5 soniyadan keyin boshlanadi"
+
+#: maps/scenarios/cinema_demo.xml:39
+msgid "Demo map for cinematic camera movements."
+msgstr "Kinematografik kamera harakatlari uchun namoyish xaritasi."
+
+#: maps/scenarios/cinema_demo.xml:39
+msgid "Cinema Demo"
+msgstr "Kino namoyishi"
+
+#: maps/scenarios/cinema_demo.xml:39
+msgid "Xerxes I"
+msgstr "Xerxes I"
+
+#: maps/scenarios/cinema_demo.xml:39
+msgid "You"
+msgstr "Siz"
+
+#: maps/scenarios/combat_demo.xml:26
+msgid "Combat Demo"
+msgstr "Jang namoyishi"
+
+#: maps/scenarios/combat_demo.xml:26
+msgid "A combat demonstration between a small number of ranged and melee infantry units."
+msgstr "Oz sonli uzoqdan otuvchi va yaqin jang piyoda birliklari o'rtasidagi jang namoyishi."
+
+#: maps/scenarios/combat_demo_huge.xml:73
+msgid "Combat Demo (Huge)"
+msgstr "Jang namoyishi (ulkan)"
+
+#: maps/scenarios/combat_demo_huge.xml:73
+msgid "1296 units. Extremely slow (we need more optimization)."
+msgstr "1296 ta birlik. Nihoyatda sekin (yana optimallashtirish kerak)."
+
+#: maps/scenarios/death_canyon_invasion_force.xml:38
+msgid "A deep rocky canyon slicing through the desert. Good for multiplayer.\n\n2 teams of 2 players. 1 player on each team starts with a base and resources. The other player starts with only a large army to assist their teammate."
+msgstr "Sahroni kesib o'tgan chuqur toshloq kanyon. Ko'p kishilik o'yin uchun yaxshi.\n\n2 o'yinchidan iborat 2 ta jamoa. Har bir jamoada 1 o'yinchi baza va resurslar bilan boshlaydi. Ikkinchi o'yinchi esa jamoadoshiga yordam berish uchun faqat katta qo'shin bilan boshlaydi."
+
+#: maps/scenarios/death_canyon_invasion_force.xml:38
+msgid "Death Canyon - Invasion Force"
+msgstr "O'lim kanyoni - Bosqinchi qo'shin"
+
+#: maps/scenarios/death_canyon_invasion_force.xml:38
+msgid "Invasion Force"
+msgstr "Bosqinchi qo'shin"
+
+#: maps/scenarios/death_canyon_invasion_force.xml:38 maps/scenarios/demo_trading.xml:26
+#: maps/scenarios/fast_oasis.xml:26 maps/scenarios/gold_rush.xml:26
+#: maps/scenarios/migration.xml:26 maps/scenarios/necropolis.xml:38
+#: maps/scenarios/saharan_oases.xml:39 maps/scenarios/sandbox_britons.xml:39
+#: maps/scenarios/sandbox_gauls.xml:39 maps/scenarios/siwa_oasis.xml:26
+#: maps/skirmishes/cycladic_archipelago_3p.xml:39
+msgid "Player 3"
+msgstr "3-o'yinchi"
+
+#: maps/scenarios/demo_trading.xml:26
+msgid "A demonstration of the new trading feature."
+msgstr "Yangi savdo imkoniyatining namoyishi."
+
+#: maps/scenarios/demo_trading.xml:26
+msgid "Trading Demo"
+msgstr "Savdo namoyishi"
+
+#: maps/scenarios/eire_and_albion.xml:26
+msgid "A demo map of the British Isles, created with the assistance of a height map."
+msgstr "Balandlik xaritasi yordamida yaratilgan Britaniya orollarining namoyish xaritasi."
+
+#: maps/scenarios/eire_and_albion.xml:26
+msgid "Eire and Albion (British Isles)"
+msgstr "Eyre va Albion (Britaniya orollari)"
+
+#: maps/scenarios/fast_oasis.xml:26
+msgid "A small desert map. Each player starts near an oasis spotted about an otherwise bleak and sandy desert that is wide open to assault and depredation.\n\nGameplay is tight and fast, with no time to stop and smell the roses."
+msgstr "Kichik sahro xaritasi. Har bir o'yinchi voha yonida boshlaydi; vohalar hujum va talon-tarojga ochiq, g'amgin qumli sahroda uchrab turadi.\n\nO'yin tig'iz va tez kechadi, to'xtab nafas rostlashga vaqt yo'q."
+
+#: maps/scenarios/fast_oasis.xml:26
+msgid "Fast Oasis"
+msgstr "Tezkor voha"
+
+#: maps/scenarios/fast_oasis.xml:26 maps/scenarios/gold_rush.xml:26
+#: maps/scenarios/necropolis.xml:38 maps/scenarios/saharan_oases.xml:39
+#: maps/scenarios/siwa_oasis.xml:26
+msgid "Player 4"
+msgstr "4-o'yinchi"
+
+#: maps/scenarios/fishing_demo.xml:26
+msgid "Fishing Demo"
+msgstr "Baliq ovi namoyishi"
+
+#: maps/scenarios/fishing_demo.xml:26
+msgid "Test out fishing with a fishing boat. Still in development."
+msgstr "Baliqchi qayig'i bilan baliq ovlashni sinab ko'ring. Hali ishlab chiqilmoqda."
+
+#: maps/scenarios/flight_demo.xml:39
+msgid "Fly some Mustangs."
+msgstr "Mustanglarda uchib ko'ring."
+
+#: maps/scenarios/flight_demo.xml:39
+msgid "Flight Demo"
+msgstr "Parvoz namoyishi"
+
+#: maps/scenarios/gold_rush.xml:26
+msgid "A wide-open map with a central rocky region rich in Minerals (Metal Resource). This map may be played if the other more detailed maps cause uncomfortable lag."
+msgstr "Markazida ma'danlarga (metall resursi) boy toshloq hudud bo'lgan keng ochiq xarita. Boshqa, batafsilroq xaritalar o'yinni noqulay darajada sekinlashtirsa, shu xaritani o'ynash mumkin."
+
+#: maps/scenarios/gold_rush.xml:26
+msgid "Gold Rush"
+msgstr "Oltin vasvasasi"
+
+#: maps/scenarios/gorge.xml:26
+msgid "A riparian gorge meanders its way through the South lands of Gaul."
+msgstr "Daryo darasi Galliyaning janubiy yerlari bo'ylab ilon izi bo'lib o'tadi."
+
+#: maps/scenarios/gorge.xml:26
+msgid "Gorge"
+msgstr "Dara"
+
+#: maps/scenarios/laconia.xml:26
+msgid "The Peloponnesian valley of Laconia, homeland of the Spartans.\n\nThe Macedonians are encroaching into Spartan lands. After losing a pitched battle against the invaders, the Spartans must rebuild their army quickly before the Macedonians overrun the entire valley."
+msgstr "Peloponnesdagi Lakoniya vodiysi — spartaliklar vatani.\n\nMakedonlar Sparta yerlariga bostirib kirmoqda. Bosqinchilarga qarshi ochiq jangda yengilgan spartaliklar makedonlar butun vodiyni bosib olmasidan oldin qo'shinini tezda qayta tiklashi kerak."
+
+#: maps/scenarios/laconia.xml:26
+msgid "Laconia"
+msgstr "Lakoniya"
+
+#: maps/scenarios/migration.xml:26
+msgid "Multiplayer map. Each player starts out on a small island with minimal resources situated off the coast of a large land mass.\n\nThis is a WFG community-designed map by: SMST, NOXAS1, and Yodaspirine."
+msgstr "Ko'p kishilik o'yin xaritasi. Har bir o'yinchi katta quruqlik sohili yaqinidagi, resurslari juda kam kichik orolda boshlaydi.\n\nBu WFG hamjamiyati yaratgan xarita, mualliflari: SMST, NOXAS1 va Yodaspirine."
+
+#: maps/scenarios/miletus.xml:39
+msgid "A sandbox scenario for one player."
+msgstr "Bir o'yinchi uchun erkin o'yin ssenariysi."
+
+#: maps/scenarios/miletus.xml:39
+msgid "Miletus"
+msgstr "Milet"
+
+#: maps/scenarios/miletus.xml:39 maps/scenarios/sandbox_ptolemies_02.xml:38
+msgid "Romans"
+msgstr "Rimliklar"
+
+#: maps/scenarios/multiplayer_demo.xml:26
+msgid "Multiplayer Demo"
+msgstr "Ko'p kishilik o'yin namoyishi"
+
+#: maps/scenarios/multiplayer_demo.xml:26
+msgid "Small map with lots of resources and some water, for testing gameplay in non-competitive multiplayer matches."
+msgstr "Resurslari mo'l, biroz suvi bor kichik xarita; raqobatsiz ko'p kishilik o'yinlarda o'yin jarayonini sinash uchun."
+
+#: maps/scenarios/napata_reconstruction.xml:39
+msgid "Napata Reconstruction"
+msgstr "Napata rekonstruksiyasi"
+
+#: maps/scenarios/napata_reconstruction.xml:39
+msgid "This map displays a reconstruction of the ancient city Napata. [color=\"red\"]Note:[/color] The map is not intended to be playable."
+msgstr "Bu xaritada qadimiy Napata shahrining rekonstruksiyasi ko'rsatilgan. [color=\"red\"]Eslatma:[/color] Xarita o'ynash uchun mo'ljallanmagan."
+
+#: maps/scenarios/necropolis.xml:38
+msgid "Four players duke it out over the vast Nile Delta. Each city starts out nestled atop a large plateau, but resources are scarce, forcing each player to expand their resource operations into the surrounding lands.\n\nScouts say the nearby branches of the Nile River are shallow and fordable in multiple locations, so should only serve as a minor barrier between enemy factions."
+msgstr "To'rt o'yinchi ulkan Nil deltasi uchun olishadi. Har bir shahar katta yassi tepalik ustida joylashgan, lekin resurslar tanqis, shu sababli har bir o'yinchi resurs yig'ish ishlarini atrofdagi yerlarga kengaytirishga majbur.\n\nAyg'oqchilarning aytishicha, Nil daryosining yaqin atrofdagi tarmoqlari sayoz va ko'p joyidan kechib o'tsa bo'ladi, shuning uchun ular dushman tomonlar o'rtasida kichik to'siq bo'ladi, xolos."
+
+#: maps/scenarios/necropolis.xml:38
+msgid "Necropolis"
+msgstr "Nekropol"
+
+#: maps/scenarios/pathfinding_demo.xml:38
+msgid "A map for testing unit movement algorithms."
+msgstr "Birliklarning harakatlanish algoritmlarini sinash uchun xarita."
+
+#: maps/scenarios/pathfinding_demo.xml:38
+msgid "Pathfinding Demo"
+msgstr "Yo'l topish namoyishi"
+
+#: maps/scenarios/pathfinding_terrain_demo.xml:26
+msgid "Pathfinding Terrain Demo"
+msgstr "Relyefda yo'l topish namoyishi"
+
+#: maps/scenarios/pathfinding_terrain_demo.xml:26
+msgid "A map for testing movement costs and terrain properties in the A* pathfinder."
+msgstr "A* yo'l topish algoritmida harakat narxlari va relyef xususiyatlarini sinash uchun xarita."
+
+#: maps/scenarios/peloponnese.xml:39
+msgid "A real-world map of the Greek homeland."
+msgstr "Yunonlar vatanining haqiqiy xaritasi."
+
+#: maps/scenarios/peloponnese.xml:39
+msgid "Peloponnesian Wars"
+msgstr "Peloponnes urushlari"
+
+#: maps/scenarios/peloponnese.xml:39
+msgid "Athens"
+msgstr "Afina"
+
+#: maps/scenarios/peloponnese.xml:39
+msgid "Sparta"
+msgstr "Sparta"
+
+#: maps/scenarios/peloponnese.xml:39
+msgid "Elis"
+msgstr "Elida"
+
+#: maps/scenarios/peloponnese.xml:39
+msgid "Corinth"
+msgstr "Korinf"
+
+#: maps/scenarios/pickup_test_map.xml:39
+msgid "Test map for picking units up, with sea and two islands. Trigger points are placed."
+msgstr "Birliklarni kemaga olishni sinash uchun dengiz va ikkita oroldan iborat xarita. Trigger nuqtalari joylashtirilgan."
+
+#: maps/scenarios/pickup_test_map.xml:39
+msgid "Pickup test map"
+msgstr "Kemaga olish sinov xaritasi"
+
+#: maps/scenarios/polynesia.xml:39
+msgid "Demo map for new fancy water effects."
+msgstr "Yangi chiroyli suv effektlari uchun namoyish xaritasi."
+
+#: maps/scenarios/polynesia.xml:39
+msgid "Polynesia"
+msgstr "Polineziya"
+
+#: maps/scenarios/polynesia.xml:39
+msgid "Samoa"
+msgstr "Samoa"
+
+#: maps/scenarios/polynesia.xml:39
+msgid "Vanuatu"
+msgstr "Vanuatu"
+
+#: maps/scenarios/reservoir.xml:26
+msgid "A demo showing water planes."
+msgstr "Suv tekisliklarini ko'rsatuvchi namoyish."
+
+#: maps/scenarios/reservoir.xml:26
+msgid "Reservoir"
+msgstr "Suv ombori"
+
+#: maps/scenarios/resource_demo.xml:26
+msgid "Resource demo"
+msgstr "Resurs namoyishi"
+
+#: maps/scenarios/resource_demo.xml:26
+msgid "Demo map for resource gathering."
+msgstr "Resurs yig'ish uchun namoyish xaritasi."
+
+#: maps/scenarios/road_demo.xml:26
+msgid "Demo map showcasing Temperate Road decals."
+msgstr "Mo''tadil mintaqa yo'l bezaklarini ko'rsatuvchi namoyish xaritasi."
+
+#: maps/scenarios/road_demo.xml:26
+msgid "Road Decals Demo"
+msgstr "Yo'l bezaklari namoyishi"
+
+#: maps/scenarios/saharan_oases.xml:39
+msgid "A desert biome map where each player has founded their colony at their own lush oasis. The rest of the map is generally wide-open and barren."
+msgstr "Sahro xaritasi: har bir o'yinchi o'z koloniyasini o'zining yam-yashil vohasida barpo etgan. Xaritaning qolgan qismi asosan ochiq va taqir."
+
+#: maps/scenarios/sahel.xml:38
+msgid "Situated Southside of the Atlas mountain range in North Africa.\n\nA somewhat open map with an abundance of food and mineral resources, while wood is somewhat scarce."
+msgstr "Shimoliy Afrikadagi Atlas tog' tizmasining janubida joylashgan.\n\nOziq-ovqat va ma'dan resurslari mo'l, yog'och esa biroz tanqis bo'lgan ancha ochiq xarita."
+
+#: maps/scenarios/sahel.xml:38
+msgid "Aulus Manlius Capitolinus"
+msgstr "Aulus Manlius Capitolinus"
+
+#: maps/scenarios/sahel.xml:38
+msgid "Hasdrubal the Fair"
+msgstr "Go'zal Hasdrubal"
+
+#: maps/scenarios/sahel.xml:38
+msgid "Artaxshacha II"
+msgstr "Artaxshacha II"
+
+#: maps/scenarios/sahel.xml:38
+msgid "Tautalus"
+msgstr "Tautalus"
+
+#: maps/scenarios/sandbox_athenians.xml:38
+msgid "Play with the Athenians faction in a non-threatening sandbox environment."
+msgstr "Afinaliklar bilan xavf-xatarsiz sinov maydonida o'ynang."
+
+#: maps/scenarios/sandbox_athenians.xml:38
+msgid "Sandbox - The Athenians"
+msgstr "Sinov maydoni - Afinaliklar"
+
+#: maps/scenarios/sandbox_athenians.xml:38
+msgid "The Athenians"
+msgstr "Afinaliklar"
+
+#: maps/scenarios/sandbox_athenians.xml:38 maps/scenarios/sandbox_macedonians.xml:38
+msgid "The Spartans"
+msgstr "Spartaliklar"
+
+#: maps/scenarios/sandbox_athenians.xml:38 maps/scenarios/sandbox_macedonians.xml:38
+msgid "The Persians"
+msgstr "Forslar"
+
+#: maps/scenarios/sandbox_athenians.xml:38 maps/scenarios/sandbox_macedonians.xml:38
+msgid "The Gauls"
+msgstr "Gallar"
+
+#: maps/scenarios/sandbox_britons.xml:39
+msgid "Sandbox - The Britons"
+msgstr "Sinov maydoni - Britlar"
+
+#: maps/scenarios/sandbox_britons.xml:39 maps/scenarios/sandbox_gauls.xml:39
+msgid "Play around with the Gallic faction in an idyllic sandbox setting."
+msgstr "Gallar bilan osoyishta sinov maydonida bemalol o'ynab ko'ring."
+
+#: maps/scenarios/sandbox_britons.xml:39 maps/scenarios/sandbox_gauls.xml:39
+msgid "Roman Interlopers"
+msgstr "Rimlik chaqirilmagan mehmonlar"
+
+#: maps/scenarios/sandbox_carthaginians.xml:38
+msgid "Explore the Carthaginian Buildings and Units."
+msgstr "Karfagenliklarning binolari va birliklarini o'rganing."
+
+#: maps/scenarios/sandbox_carthaginians.xml:38
+msgid "Sandbox - The Carthaginians"
+msgstr "Sinov maydoni - Karfagenliklar"
+
+#: maps/scenarios/sandbox_carthaginians.xml:38
+msgid "Creeps"
+msgstr "Yovvoyilar"
+
+#: maps/scenarios/sandbox_carthaginians.xml:38 maps/scenarios/serengeti.xml:26
+msgid "Carthage"
+msgstr "Karfagen"
+
+#: maps/scenarios/sandbox_gauls.xml:39
+msgid "Sandbox - The Gauls"
+msgstr "Sinov maydoni - Gallar"
+
+#: maps/scenarios/sandbox_germans.xml:39
+msgid "Play around with the Germanic civilization in an idyllic sandbox setting."
+msgstr "German sivilizatsiyasi bilan osoyishta sinov maydonida bemalol o'ynab ko'ring."
+
+#: maps/scenarios/sandbox_germans.xml:39
+msgid "Sandbox - The Germanic tribes"
+msgstr "Sinov maydoni - German qabilalari"
+
+#: maps/scenarios/sandbox_han.xml:39
+msgid "A simple map showcasing the Han civilization's assets in the game."
+msgstr "Xan sivilizatsiyasining o'yindagi bino va birliklarini ko'rsatuvchi oddiy xarita."
+
+#: maps/scenarios/sandbox_han.xml:39
+msgid "Sandbox - The Han"
+msgstr "Sinov maydoni - Xan"
+
+#: maps/scenarios/sandbox_iberians.xml:38
+msgid "A demo map for the Iberians."
+msgstr "Iberlar uchun namoyish xaritasi."
+
+#: maps/scenarios/sandbox_iberians.xml:38
+msgid "Sandbox - The Iberians"
+msgstr "Sinov maydoni - Iberlar"
+
+#: maps/scenarios/sandbox_kushites.xml:39
+msgid "A simple map showcasing the Kushite civilization's assets in the game."
+msgstr "Kushitlar sivilizatsiyasining o'yindagi bino va birliklarini ko'rsatuvchi oddiy xarita."
+
+#: maps/scenarios/sandbox_kushites.xml:39
+msgid "Sandbox - The Kushites"
+msgstr "Sinov maydoni - Kushitlar"
+
+#: maps/scenarios/sandbox_macedonians.xml:38
+msgid "Play with the Macedonians faction in a non-threatening sandbox environment."
+msgstr "Makedonlar bilan xavf-xatarsiz sinov maydonida o'ynang."
+
+#: maps/scenarios/sandbox_macedonians.xml:38
+msgid "Sandbox - The Macedonians"
+msgstr "Sinov maydoni - Makedonlar"
+
+#: maps/scenarios/sandbox_macedonians.xml:38
+msgid "The Macedonians"
+msgstr "Makedonlar"
+
+#: maps/scenarios/sandbox_mauryas.xml:39
+msgid "A simple map showcasing the Maurya civilization's assets in the game."
+msgstr "Mauriya sivilizatsiyasining o'yindagi bino va birliklarini ko'rsatuvchi oddiy xarita."
+
+#: maps/scenarios/sandbox_mauryas.xml:39
+msgid "Sandbox - The Maurya Indians"
+msgstr "Sinov maydoni - Mauriya hindlari"
+
+#: maps/scenarios/sandbox_persians.xml:39
+msgid "A simple map showcasing the Persian civilization's assets in the game."
+msgstr "Fors sivilizatsiyasining o'yindagi bino va birliklarini ko'rsatuvchi oddiy xarita."
+
+#: maps/scenarios/sandbox_persians.xml:39
+msgid "Sandbox - The Achaemenid Persians"
+msgstr "Sinov maydoni - Ahamoniy forslar"
+
+#: maps/scenarios/sandbox_ptolemies.xml:38
+msgid "An islands map good for intense naval combat."
+msgstr "Shiddatli dengiz janglari uchun qulay orollar xaritasi."
+
+#: maps/scenarios/sandbox_ptolemies.xml:38
+msgid "Sandbox - The Ptolemaic Egyptians"
+msgstr "Sinov maydoni - Ptolemeylar Misri"
+
+#: maps/scenarios/sandbox_ptolemies.xml:38
+msgid "Ptolemaios A' Soter"
+msgstr "Ptolemaios A' Soter"
+
+#: maps/scenarios/sandbox_ptolemies.xml:38
+msgid "Kautilya"
+msgstr "Kautilya"
+
+#: maps/scenarios/sandbox_ptolemies_02.xml:38
+msgid "Play with the Ptolemaic Egyptians in a non-threatening sandbox setting."
+msgstr "Ptolemeylar Misri bilan xavf-xatarsiz sinov maydonida o'ynang."
+
+#: maps/scenarios/sandbox_ptolemies_02.xml:38
+msgid "Sandbox - The Ptolemaic Egyptians 2"
+msgstr "Sinov maydoni - Ptolemeylar Misri 2"
+
+#: maps/scenarios/sandbox_ptolemies_02.xml:38
+msgid "Ptolemy \"Savior\""
+msgstr "Ptolemey «Xaloskor»"
+
+#: maps/scenarios/sandbox_ptolemies_02.xml:38
+msgid "Seleucids"
+msgstr "Salavkiylar"
+
+#: maps/scenarios/sandbox_ptolemies_02.xml:38
+msgid "Libyans"
+msgstr "Liviyaliklar"
+
+#: maps/scenarios/sandbox_romans.xml:39
+msgid "A simple map showcasing the Republican Roman civilization's assets in the game."
+msgstr "Respublika davri Rim sivilizatsiyasining o'yindagi bino va birliklarini ko'rsatuvchi oddiy xarita."
+
+#: maps/scenarios/sandbox_romans.xml:39
+msgid "Sandbox - The Romans"
+msgstr "Sinov maydoni - Rimliklar"
+
+#: maps/scenarios/sandbox_seleucids.xml:38
+msgid "A sandbox scenario for players to try out the Seleucid civilisation."
+msgstr "O'yinchilar Salavkiylar sivilizatsiyasini sinab ko'rishi uchun sinov maydoni ssenariysi."
+
+#: maps/scenarios/sandbox_seleucids.xml:38
+msgid "Sandbox - The Seleucids"
+msgstr "Sinov maydoni - Salavkiylar"
+
+#: maps/scenarios/sandbox_seleucids.xml:38
+msgid "The Seleucids"
+msgstr "Salavkiylar"
+
+#: maps/scenarios/sandbox_seleucids.xml:38
+msgid "The Ptolemies"
+msgstr "Ptolemeylar"
+
+#: maps/scenarios/sandbox_spartans.xml:39
+msgid "A simple map showcasing the Spartan civilization's assets in the game."
+msgstr "Sparta sivilizatsiyasining o'yindagi bino va birliklarini ko'rsatuvchi oddiy xarita."
+
+#: maps/scenarios/sandbox_spartans.xml:39
+msgid "Sandbox - The Spartans"
+msgstr "Sinov maydoni - Spartaliklar"
+
+#: maps/scenarios/savanna_ravine.xml:38
+msgid "Savanna Ravine"
+msgstr "Savanna jarligi"
+
+#: maps/scenarios/savanna_ravine.xml:38
+msgid "A wide-open Savanna map with a small ravine running down the center, which is easily forded."
+msgstr "O'rtasidan osongina kechib o'tsa bo'ladigan kichik jarlik o'tgan keng ochiq savanna xaritasi."
+
+#: maps/scenarios/serengeti.xml:26
+msgid "The African serengeti has herds of animals criss crossing the plain. Mineral wealth is bountiful and wood is in full supply."
+msgstr "Afrikaning Serengeti tekisligini hayvon podalari u yoqdan-bu yoqqa kesib o'tadi. Ma'dan boyliklari mo'l, yog'och ham yetarli."
+
+#: maps/scenarios/serengeti.xml:26
+msgid "Serengeti 1"
+msgstr "Serengeti 1"
+
+#: maps/scenarios/serengeti.xml:26
+msgid "Iberia"
+msgstr "Iberiya"
+
+#: maps/scenarios/serengeti.xml:26
+msgid "Greece"
+msgstr "Gretsiya"
+
+#: maps/scenarios/serengeti.xml:26
+msgid "Persia"
+msgstr "Fors"
+
+#: maps/scenarios/ship_combat_demo.xml:39
+msgid "Ship Combat Demo."
+msgstr "Kemalar jangi namoyishi."
+
+#: maps/scenarios/ship_combat_demo.xml:39
+msgid "Ship Combat Demo"
+msgstr "Kemalar jangi namoyishi"
+
+#: maps/scenarios/ship_formations.xml:26
+msgid "Ship formations mockup."
+msgstr "Kemalar safi maketi."
+
+#: maps/scenarios/ship_formations.xml:26
+msgid "Ship Formations"
+msgstr "Kemalar safi"
+
+#: maps/scenarios/ship_formations.xml:26
+msgid "Ships"
+msgstr "Kemalar"
+
+#: maps/scenarios/shipattacks.xml:26
+msgid "Move ships around. Attack other ships."
+msgstr "Kemalarni u yoqdan-bu yoqqa yurgizing. Boshqa kemalarga hujum qiling."
+
+#: maps/scenarios/shipattacks.xml:26
+msgid "Ships Demo"
+msgstr "Kemalar namoyishi"
+
+#: maps/scenarios/siwa_oasis.xml:26
+msgid "Carthage vs. Macedon vs. Persia vs. Iberia! A large oasis acts as the hub of mountainous spokes that divide the home territories of each player."
+msgstr "Karfagen, Makedoniya, Fors va Iberiya bir-biriga qarshi! Katta voha markaz vazifasini o'taydi, undan tarqalgan tog' tizmalari har bir o'yinchining o'z hududini ajratib turadi."
+
+#: maps/scenarios/siwa_oasis.xml:26
+msgid "Siwa Oasis"
+msgstr "Siva vohasi"
+
+#: maps/scenarios/temperate_map.xml:26
+msgid "Base Temperate Map"
+msgstr "Asosiy mo''tadil xarita"
+
+#: maps/scenarios/territory_demo.xml:26
+msgid "A demo map showing the territory effects of each type of structure."
+msgstr "Har bir turdagi inshootning hududga ta'sirini ko'rsatuvchi namoyish xaritasi."
+
+#: maps/scenarios/territory_demo.xml:26
+msgid "Territory Demo"
+msgstr "Hudud namoyishi"
+
+#: maps/scenarios/test_foundation.xml:39
+msgid "This map is designed to help artists and modders find the adequate foundation for a specific building. This map is not meant to be playable."
+msgstr "Bu xarita rassomlar va mod yaratuvchilarga muayyan bino uchun mos poydevorni topishda yordam berish uchun yaratilgan. Xarita o'ynash uchun mo'ljallanmagan."
+
+#: maps/scenarios/test_foundation.xml:39
+msgid "Foundation Testing Map"
+msgstr "Poydevor sinov xaritasi"
+
+#: maps/scenarios/the_massacre_of_delphi.xml:38
+msgid "The Celts invade Greece. Fight through the central valley or cut through the rich highlands in order to secure the lands around Delphi!"
+msgstr "Keltlar Gretsiyaga bostirib kirdi. Delfi atrofidagi yerlarni egallash uchun markaziy vodiy orqali jang qilib o'ting yoki boy tog'liklarni kesib o'ting!"
+
+#: maps/scenarios/the_massacre_of_delphi.xml:38
+msgid "Massacre of Delphi"
+msgstr "Delfi qirg'ini"
+
+#: maps/scenarios/the_persian_gates.xml:26
+msgid "\"It has always been the Greek Dream to go East.\"\n\n\"Beware such pride. The East has a way of swallowing men and their dreams.\"\n\nWill Alexander push his way through The Persian Gates and fulfill his destiny, or will Ariobarzanes defend the rugged ancient land of Persis against a foreign invader?"
+msgstr "«Sharqqa yurish hamisha yunonlarning orzusi bo'lgan.»\n\n«Bunday mag'rurlikdan ehtiyot bo'l. Sharq odamlarni ham, ularning orzularini ham yutib yuboradi.»\n\nIskandar Fors darvozalaridan yorib o'tib, taqdirini ro'yobga chiqaradimi yoki Ariobarzan Persidaning notekis qadimiy yerini ajnabiy bosqinchidan himoya qila oladimi?"
+
+#: maps/scenarios/the_persian_gates.xml:26
+msgid "The Persian Gates"
+msgstr "Fors darvozalari"
+
+#: maps/scenarios/the_persian_gates.xml:26
+msgid "Alexandros Megas"
+msgstr "Alexandros Megas"
+
+#: maps/scenarios/the_persian_gates.xml:26
+msgid "Krateros"
+msgstr "Krateros"
+
+#: maps/scenarios/the_persian_gates.xml:26
+msgid "Ariobarzanes"
+msgstr "Ariobarzanes"
+
+#: maps/scenarios/the_persian_gates.xml:26
+msgid "Persians"
+msgstr "Forslar"
+
+#: maps/scenarios/third_macedonian_war.xml:26
+msgid "The Romans encroach upon Macedonian lands for the third and final time. Can the once-proud Macedonians prevail against the Roman juggernaut?"
+msgstr "Rimliklar uchinchi va oxirgi marta Makedoniya yerlariga bostirib kirmoqda. Bir paytlar mag'rur bo'lgan makedonlar Rimning yengilmas kuchiga bas kela oladimi?"
+
+#: maps/scenarios/third_macedonian_war.xml:26
+msgid "Third Macedonian War"
+msgstr "Uchinchi Makedoniya urushi"
+
+#: maps/scenarios/third_macedonian_war.xml:26
+msgid "Lucius Aemilius Paullus"
+msgstr "Lucius Aemilius Paullus"
+
+#: maps/scenarios/third_macedonian_war.xml:26
+msgid "Perseus of Macedon"
+msgstr "Makedoniyalik Persey"
+
+#: maps/scenarios/third_macedonian_war.xml:26
+msgid "Greek Allies"
+msgstr "Yunon ittifoqchilari"
+
+#: maps/scenarios/treasure_islands.js:9
+msgid "Collect the treasures before your enemy does! May the better win!"
+msgstr "Xazinalarni dushmaningizdan oldin yig'ib oling! Kuchlisi g'olib bo'lsin!"
+
+#: maps/scenarios/treasure_islands.js:28
+msgid "No winner yet, prepare for battle!"
+msgstr "Hozircha g'olib yo'q, jangga tayyorlaning!"
+
+#: maps/scenarios/treasure_islands.js:43
+msgid "Your enemy's treasury is filled to the brim, you lose!"
+msgstr "Dushmaningizning xazinasi limmo-lim to'ldi, siz yutqazdingiz!"
+
+#: maps/scenarios/treasure_islands.js:48
+msgid "Your treasury is filled to the brim, you are victorious!"
+msgstr "Xazinangiz limmo-lim to'ldi, siz g'olibsiz!"
+
+#: maps/scenarios/treasure_islands.js:60
+msgid "Hurry up! Your enemy is close to victory!"
+msgstr "Shoshiling! Dushmaningiz g'alabaga yaqin!"
+
+#: maps/scenarios/treasure_islands.js:71
+#, javascript-format
+msgid "Treasures remaining to collect for victory:  %(remainingTreasures)s!"
+msgstr "G'alaba uchun yana yig'ilishi kerak bo'lgan xazinalar:  %(remainingTreasures)s!"
+
+#: maps/scenarios/treasure_islands.js:79
+msgid "You have collected a treasure!"
+msgstr "Siz xazina yig'ib oldingiz!"
+
+#: maps/scenarios/treasure_islands.js:91
+msgid "Defeat your enemy to win!"
+msgstr "G'alaba qozonish uchun dushmaningizni yenging!"
+
+#: maps/scenarios/treasure_islands.js:100
+#, javascript-format
+msgid "%(lastPlayer)s has won (treasure collected)."
+msgid_plural "%(players)s and %(lastPlayer)s have won (treasure collected)."
+msgstr[0] "%(players)s va %(lastPlayer)s g'alaba qozondi (xazina yig'ildi)."
+
+#: maps/scenarios/treasure_islands.js:104
+#, javascript-format
+msgid "%(lastPlayer)s has been defeated (treasure collected)."
+msgid_plural "%(players)s and %(lastPlayer)s have been defeated (treasure collected)."
+msgstr[0] "%(players)s va %(lastPlayer)s mag'lub bo'ldi (xazina yig'ildi)."
+
+#: maps/scenarios/treasure_islands.xml:38
+msgid "Search treasures on small islands and on the water. Collect more treasures than your opponent to win."
+msgstr "Kichik orollardan va suv yuzidan xazinalarni qidiring. G'alaba qozonish uchun raqibingizdan ko'proq xazina yig'ing."
+
+#: maps/scenarios/treasure_islands.xml:38
+msgid "Treasure Islands"
+msgstr "Xazina orollari"
+
+#: maps/scenarios/triggers_demo.js:79
+msgid "Testing the yes-no dialog. Do you want to say sure or rather not?"
+msgstr "Ha-yo'q muloqot oynasi sinovi. «Albatta» deysizmi yoki «yaxshisi yo'q»mi?"
+
+#: maps/scenarios/triggers_demo.js:85
+msgid "Sure"
+msgstr "Albatta"
+
+#: maps/scenarios/triggers_demo.js:89
+msgid "Say sure"
+msgstr "«Albatta» deyish"
+
+#: maps/scenarios/triggers_demo.js:95
+msgid "Rather not"
+msgstr "Yaxshisi yo'q"
+
+#: maps/scenarios/triggers_demo.js:99
+msgid "Say rather not"
+msgstr "«Yaxshisi yo'q» deyish"
+
+#: maps/scenarios/triggers_demo.xml:39
+msgid "Demo map listening to various triggers and printing warning messages about them"
+msgstr "Turli triggerlarni kuzatib, ular haqida ogohlantirish xabarlarini chiqaradigan namoyish xaritasi"
+
+#: maps/scenarios/triggers_demo.xml:39
+msgid "Triggers Demo"
+msgstr "Triggerlar namoyishi"
+
+#: maps/scenarios/tropical_island.xml:38
+msgid "Multiplayer map. A tropical paradise."
+msgstr "Ko'p kishilik o'yin xaritasi. Tropik jannat."
+
+#: maps/scenarios/tropical_island.xml:38
+msgid "Tropical Island"
+msgstr "Tropik orol"
+
+#: maps/scenarios/unit_chasing_test.xml:40
+msgid "This map is designed to test a few different cases of units chasing each other."
+msgstr "Bu xarita birliklarning bir-birini quvishiga oid bir nechta turli holatni sinash uchun yaratilgan."
+
+#: maps/scenarios/unit_chasing_test.xml:40
+msgid "Unit Chasing test"
+msgstr "Birliklarning quvishi sinovi"
+
+#: maps/scenarios/unit_dancing_test.xml:40
+msgid "This map is designed to test a few different cases of 'Dancing'."
+msgstr "Bu xarita «raqs tushish»ning (o'qdan qochib u yoq-bu yoqqa yurish) bir nechta turli holatini sinash uchun yaratilgan."
+
+#: maps/scenarios/unit_dancing_test.xml:40
+msgid "Unit Dancing test"
+msgstr "Birliklarning «raqsi» sinovi"
+
+#: maps/scenarios/unit_motion_integration_test.xml:39
+msgid "This map is designed to test some basic unit movement cases. It will involve unitAI, unitMotion and the relevant pathfinders and thus acts as an integrated test map. Look for things such as stuck units, wrong animations, and weird pathing."
+msgstr "Bu xarita birliklar harakatining ba'zi oddiy holatlarini sinash uchun yaratilgan. Unda unitAI, unitMotion va tegishli yo'l topish algoritmlari ishtirok etadi, shuning uchun u yaxlit sinov xaritasi vazifasini bajaradi. Tiqilib qolgan birliklar, noto'g'ri animatsiyalar va g'alati yo'l tanlash kabi holatlarga e'tibor bering."
+
+#: maps/scenarios/unit_motion_integration_test.xml:39
+msgid "Unit Motion Integration Test"
+msgstr "Birliklar harakatining yaxlit sinovi"
+
+#: maps/scenarios/unit_pushing_test.xml:40
+msgid "This map is designed to test the performance & functionality of unit pushing."
+msgstr "Bu xarita birliklarning bir-birini surishi qanchalik tez va to'g'ri ishlashini sinash uchun yaratilgan."
+
+#: maps/scenarios/unit_pushing_test.xml:40
+msgid "Unit Pushing test"
+msgstr "Birliklarning surishi sinovi"
+
+#: maps/scenarios/units_demo.xml:27
+msgid "Units Demo"
+msgstr "Birliklar namoyishi"
+
+#: maps/scenarios/units_demo.xml:27
+msgid "Every unit in the game."
+msgstr "O'yindagi barcha birliklar."
+
+#: maps/scenarios/vertex_pathfinder_test.xml:40
+msgid "Small test map for vertex pathfinding"
+msgstr "Uchlar bo'yicha yo'l topish uchun kichik sinov xaritasi"
+
+#: maps/scenarios/vertex_pathfinder_test.xml:40
+msgid "Vertex pathfinder test"
+msgstr "Uchlar bo'yicha yo'l topish sinovi"
+
+#: maps/scenarios/walls.xml:26
+msgid "Walls."
+msgstr "Devorlar."
+
+#: maps/scenarios/walls.xml:26
+msgid "Walls"
+msgstr "Devorlar"
+
+#: maps/scenarios/walltest.xml:26
+msgid "WallTest"
+msgstr "WallTest"
+
+#: maps/scenarios/we_are_legion.xml:26
+msgid "We Are Legion"
+msgstr "Bizning nomimiz Legion"
+
+#: maps/scenarios/we_are_legion.xml:26
+msgid "A quick battle demo map using Roman legionaries."
+msgstr "Rim legionerlari ishtirokidagi tezkor jang namoyishi xaritasi."
+
+#: maps/scripts/CaptureTheRelic.js:144
+#, javascript-format
+msgid "%(_player_)s and their allies have captured all relics and will win in %(time)s."
+msgstr "%(_player_)s va ittifoqchilari barcha yodgorliklarni egalladi va %(time)s dan keyin g'alaba qozonadi."
+
+#: maps/scripts/CaptureTheRelic.js:145
+#, javascript-format
+msgid "%(_player_)s has captured all relics and will win in %(time)s."
+msgstr "%(_player_)s barcha yodgorliklarni egalladi va %(time)s dan keyin g'alaba qozonadi."
+
+#: maps/scripts/CaptureTheRelic.js:156
+#, javascript-format
+msgid "You and your allies have captured all relics and will win in %(time)s."
+msgstr "Siz va ittifoqchilaringiz barcha yodgorliklarni egalladingiz va %(time)s dan keyin g'alaba qozonasiz."
+
+#: maps/scripts/CaptureTheRelic.js:157
+#, javascript-format
+msgid "You have captured all relics and will win in %(time)s."
+msgstr "Siz barcha yodgorliklarni egalladingiz va %(time)s dan keyin g'alaba qozonasiz."
+
+#: maps/scripts/CaptureTheRelic.js:171
+#, javascript-format
+msgid "%(lastPlayer)s has won (Capture the Relic)."
+msgid_plural "%(players)s and %(lastPlayer)s have won (Capture the Relic)."
+msgstr[0] "%(players)s va %(lastPlayer)s g'alaba qozondi (Yodgorlikni egallash)."
+
+#: maps/scripts/CaptureTheRelic.js:175
+#, javascript-format
+msgid "%(lastPlayer)s has been defeated (Capture the Relic)."
+msgid_plural "%(players)s and %(lastPlayer)s have been defeated (Capture the Relic)."
+msgstr[0] "%(players)s va %(lastPlayer)s mag'lub bo'ldi (Yodgorlikni egallash)."
+
+#: maps/scripts/Conquest.js:5
+#, javascript-format
+msgid "%(player)s has been defeated (lost all critical units and structures)."
+msgstr "%(player)s mag'lub bo'ldi (barcha muhim birlik va inshootlaridan ayrildi)."
+
+#: maps/scripts/ConquestCivicCentres.js:5
+#, javascript-format
+msgid "%(player)s has been defeated (lost all civic centers)."
+msgstr "%(player)s mag'lub bo'ldi (barcha fuqarolik markazlaridan ayrildi)."
+
+#: maps/scripts/ConquestCivicCentres.js:9
+#, javascript-format
+msgid "%(player)s has been defeated (lost all civic centers and critical units and structures)."
+msgstr "%(player)s mag'lub bo'ldi (barcha fuqarolik markazlari hamda muhim birlik va inshootlaridan ayrildi)."
+
+#: maps/scripts/ConquestStructures.js:5
+#, javascript-format
+msgid "%(player)s has been defeated (lost all structures)."
+msgstr "%(player)s mag'lub bo'ldi (barcha inshootlaridan ayrildi)."
+
+#: maps/scripts/ConquestStructures.js:9
+#, javascript-format
+msgid "%(player)s has been defeated (lost all structures and critical units)."
+msgstr "%(player)s mag'lub bo'ldi (barcha inshootlari va muhim birliklaridan ayrildi)."
+
+#: maps/scripts/ConquestUnits.js:5
+#, javascript-format
+msgid "%(player)s has been defeated (lost all units)."
+msgstr "%(player)s mag'lub bo'ldi (barcha birliklaridan ayrildi)."
+
+#: maps/scripts/ConquestUnits.js:9
+#, javascript-format
+msgid "%(player)s has been defeated (lost all units and critical structures)."
+msgstr "%(player)s mag'lub bo'ldi (barcha birliklari va muhim inshootlaridan ayrildi)."
+
+#: maps/scripts/Regicide.js:130
+#, javascript-format
+msgid "%(player)s has been defeated (lost hero)."
+msgstr "%(player)s mag'lub bo'ldi (qahramonidan ayrildi)."
+
+#: maps/scripts/WonderVictory.js:80
+#, javascript-format
+msgid "%(_player_)s owns a Wonder and %(_player_)s and their allies will win in %(time)s."
+msgstr "%(_player_)s Mo'jizaga ega; %(_player_)s va ittifoqchilari %(time)s dan keyin g'alaba qozonadi."
+
+#: maps/scripts/WonderVictory.js:81
+#, javascript-format
+msgid "%(_player_)s owns a Wonder and will win in %(time)s."
+msgstr "%(_player_)s Mo'jizaga ega va %(time)s dan keyin g'alaba qozonadi."
+
+#: maps/scripts/WonderVictory.js:92
+#, javascript-format
+msgid "%(_player_)s owns a Wonder and you will win in %(time)s."
+msgstr "%(_player_)s Mo'jizaga ega va siz %(time)s dan keyin g'alaba qozonasiz."
+
+#: maps/scripts/WonderVictory.js:104
+#, javascript-format
+msgid "You own a Wonder and you and your allies will win in %(time)s."
+msgstr "Siz Mo'jizaga egasiz; siz va ittifoqchilaringiz %(time)s dan keyin g'alaba qozonasiz."
+
+#: maps/scripts/WonderVictory.js:105
+#, javascript-format
+msgid "You own a Wonder and will win in %(time)s."
+msgstr "Siz Mo'jizaga egasiz va %(time)s dan keyin g'alaba qozonasiz."
+
+#: maps/scripts/WonderVictory.js:139
+#, javascript-format
+msgid "%(lastPlayer)s has won (wonder victory)."
+msgid_plural "%(players)s and %(lastPlayer)s have won (wonder victory)."
+msgstr[0] "%(players)s va %(lastPlayer)s g'alaba qozondi (mo'jiza g'alabasi)."
+
+#: maps/scripts/WonderVictory.js:143
+#, javascript-format
+msgid "%(lastPlayer)s has been defeated (wonder victory)."
+msgid_plural "%(players)s and %(lastPlayer)s have been defeated (wonder victory)."
+msgstr[0] "%(players)s va %(lastPlayer)s mag'lub bo'ldi (mo'jiza g'alabasi)."
+
+#: maps/skirmishes/acropolis_bay_2p.xml:39
+msgid "Each player starts the match atop a large flat plateau, otherwise known as an acropolis.\n\nTo the East lies a large bay with fishing opportunities. To the West is a rugged hinterland with an unclaimed acropolis commanding the valley below."
+msgstr "Har bir o'yinchi o'yinni akropol deb ataladigan katta yassi tepalik ustida boshlaydi.\n\nSharqda baliq ovlash mumkin bo'lgan katta ko'rfaz joylashgan. G'arbda esa notekis ichki o'lka bor, undagi egasiz akropol pastdagi vodiyga hukmronlik qiladi."
+
+#: maps/skirmishes/acropolis_bay_2p.xml:39
+msgid "Acropolis Bay (2)"
+msgstr "Akropol ko'rfazi (2)"
+
+#: maps/skirmishes/alpine_mountains_3p.xml:39
+msgid "A map filled with impassable mountains and a great number of natural resources."
+msgstr "O'tib bo'lmas tog'lar va juda ko'p tabiiy resurslarga to'la xarita."
+
+#: maps/skirmishes/alpine_mountains_3p.xml:39
+msgid "Alpine Mountains (3)"
+msgstr "Alp tog'lari (3)"
+
+#: maps/skirmishes/alpine_valleys_2p.xml:39
+msgid "The high peaks and valleys of the Alps.\n\nEach player starts the match nestled in a safe green valley. Between lies the treacherous Alps mountain range."
+msgstr "Alp tog'larining baland cho'qqilari va vodiylari.\n\nHar bir o'yinchi o'yinni xavfsiz yashil vodiyda boshlaydi. Ularning orasida xatarli Alp tog' tizmasi yotadi."
+
+#: maps/skirmishes/alpine_valleys_2p.xml:39
+msgid "Alpine Valleys (2)"
+msgstr "Alp vodiylari (2)"
+
+#: maps/skirmishes/arabian_oases_2p.xml:39
+msgid "An old favorite. An otherwise wide-open, flat desert map is pierced in the center by two lush oases.\n\nThis represents the Arabian Desert, South of Mesopotamia."
+msgstr "Eski sevimli xarita. Keng ochiq, tekis sahro xaritasining markazida ikkita yam-yashil voha joylashgan.\n\nBu Mesopotamiyadan janubdagi Arabiston sahrosini ifodalaydi."
+
+#: maps/skirmishes/arabian_oases_2p.xml:39
+msgid "Arabian Oases (2)"
+msgstr "Arabiston vohalari (2)"
+
+#: maps/skirmishes/atlas_valleys_8p.xml:39
+msgid "Skirmish high in the Atlas mountains, where snowcapped mountains loom over desert oases. A wild landscape awaits; every player will experience different advantages and challenges based on their location."
+msgstr "Qorli cho'qqilar sahro vohalari uzra yuksalib turgan Atlas tog'larining balandliklarida erkin jang. Sizni yovvoyi manzara kutmoqda; har bir o'yinchi joylashuviga qarab turli afzallik va qiyinchiliklarga duch keladi."
+
+#: maps/skirmishes/atlas_valleys_8p.xml:39
+msgid "Atlas Valleys (8)"
+msgstr "Atlas vodiylari (8)"
+
+#: maps/skirmishes/bactria_2p.xml:39
+msgid "In the Eastern land of Bactria lies the rich valley carved by the Oxus River.\n\nSouth of the river are rich arable lands and plentiful wood and forage. North of the river lie a mountain range pierced by wide mountain passes and guarded by natural defensive positions.\n\nWithin the mountains can be found riches as well as danger. The player who can exploit the mountainous area the best will have a significant advantage over their adversary."
+msgstr "Sharqdagi Baqtriya o'lkasida Oks (Amudaryo) daryosi o'yib o'tgan boy vodiy yotadi.\n\nDaryodan janubda unumdor ekin yerlari, mo'l yog'och va terib olinadigan ne'matlar bor. Daryodan shimolda keng dovonlar kesib o'tgan va tabiiy mudofaa marralari bilan qo'riqlanadigan tog' tizmasi joylashgan.\n\nTog'lar ichida boylik ham, xavf ham bor. Tog'li hududdan eng yaxshi foydalana olgan o'yinchi raqibidan sezilarli ustunlikka ega bo'ladi."
+
+#: maps/skirmishes/bactria_2p.xml:39
+msgid "Bactriana (2)"
+msgstr "Baqtriya (2)"
+
+#: maps/skirmishes/barcania_3p.xml:26
+msgid "Barcania (3)"
+msgstr "Barkaniya (3)"
+
+#: maps/skirmishes/barcania_3p.xml:26
+msgid "A wild and wooded isle, full of forests, gold, and mystery. Mountains, seas, and thick forests make for a very dynamic and fast-paced 3-player map with lots of potential for skirmishing and guerrilla warfare as well as tough defensive fighting or aggressive maneuvers."
+msgstr "O'rmonlar, oltin va sirlarga to'la yovvoyi, daraxtzor orol. Tog'lar, dengizlar va qalin o'rmonlar tufayli bu juda jo'shqin va shiddatli 3 kishilik xarita: unda mayda to'qnashuvlar va partizan urushi uchun ham, qattiq mudofaa janglari yoki dadil hujumkor harakatlar uchun ham imkoniyat ko'p."
+
+#: maps/skirmishes/belgian_bog_2p.xml:39
+msgid "Two players face off across a large bog somewhere in the Rhine lowlands.\n\nWood is abundant, but Metal and Stone are hard to find and extract. Hunting and foraging is plentiful."
+msgstr "Ikki o'yinchi Reyn pasttekisliklarining qayeridadir katta botqoqning ikki tomonida yuzma-yuz turibdi.\n\nYog'och mo'l, lekin Metall va Toshni topish ham, qazib olish ham qiyin. Ov va terimchilik uchun ne'matlar ko'p."
+
+#: maps/skirmishes/belgian_bog_2p.xml:39
+msgid "Belgian Bog (2)"
+msgstr "Belgiya botqog'i (2)"
+
+#: maps/skirmishes/butana_steppe_2p.xml:39
+msgid "South of the Sahara, East of the Nile, lies a semi-arid region today known as the Butana Steppe."
+msgstr "Sahroi Kabirdan janubda, Nildan sharqda bugun Butana dashti deb ataladigan yarim qurg'oqchil o'lka yotadi."
+
+#: maps/skirmishes/butana_steppe_2p.xml:39
+msgid "Island of Meroë (2)"
+msgstr "Meroe oroli (2)"
+
+#: maps/skirmishes/caspian_sea_2pv2p.xml:39
+msgid "Two teams face off across a long, very large saltwater lake.\n\nFishing can be had in the central lake. The map is also well-endowed with Stone and Metal deposits."
+msgstr "Ikki jamoa uzun, juda katta sho'r ko'lning ikki tomonida yuzma-yuz turibdi.\n\nMarkaziy ko'lda baliq ovlash mumkin. Xarita Tosh va Metall konlariga ham boy."
+
+#: maps/skirmishes/caspian_sea_2pv2p.xml:39
+msgid "Caspian Sea (2v2)"
+msgstr "Kaspiy dengizi (2x2)"
+
+#: maps/skirmishes/cisalpine_winter_2p.xml:39
+msgid "Northern Italy near the Alps is called Cisalpine Gaul by the Romans. It's a fertile area contested by the Gauls, Etruscans, and Romans alike. \n\nCAUTION: Map has a lot of snow particles that could affect graphics performance on low-end hardware."
+msgstr "Alp tog'lari yaqinidagi Shimoliy Italiyani rimliklar Sizalp Galliyasi deb atagan. Bu gallar, etrusklar va rimliklar talashgan unumdor o'lka. \n\nDIQQAT: Xaritada qor zarrachalari juda ko'p, bu kuchsiz kompyuterlarda grafika tezligiga ta'sir qilishi mumkin."
+
+#: maps/skirmishes/cisalpine_winter_2p.xml:39
+msgid "Cisalpine Winter (2)"
+msgstr "Sizalp qishi (2)"
+
+#: maps/skirmishes/corinthian_isthmus_2p.xml:39
+msgid "Two Mediterranean land masses connected by a narrow spit of land, called an 'Isthmus.'"
+msgstr "«Bo'yin» (Isthmus) deb ataladigan tor quruqlik bilan tutashgan ikkita O'rta yer dengizi quruqligi."
+
+#: maps/skirmishes/corinthian_isthmus_2p.xml:39
+msgid "Corinthian Isthmus (2)"
+msgstr "Korinf bo'yni (2)"
+
+#: maps/skirmishes/corinthian_isthmus_4p.xml:39
+msgid "Corinthian Isthmus (4)"
+msgstr "Korinf bo'yni (4)"
+
+#: maps/skirmishes/corsica_and_sardinia_4p.xml:38
+msgid "The players start on two opposing islands, both with a very jagged relief that will make landing difficult.\n\nOriginally occupied by the Torreans, then marginally settled by Etruscans, Phocaeans and Syracusans. Rome conquered these two islands from Carthage during the First Punic War and in 238 BC created the \"Corsica et Sardinia\" province. The Corsicans regularly revolted and over the course of a century, the island lost two thirds of its Corsican population."
+msgstr "O'yinchilar bir-biriga qarama-qarshi ikkita orolda boshlaydi; ikkalasining ham relyefi juda notekis bo'lib, qirg'oqqa tushishni qiyinlashtiradi.\n\nBu orollarda dastlab torrealiklar yashagan, keyin u yerga oz sonli etrusklar, fokeyaliklar va sirakuzaliklar o'rnashgan. Rim Birinchi Puni urushi paytida bu ikki orolni Karfagendan tortib oldi va miloddan avvalgi 238-yilda «Corsica et Sardinia» provinsiyasini tuzdi. Korsikaliklar tez-tez qo'zg'olon ko'targan va bir asr ichida orol korsikalik aholisining uchdan ikki qismidan ayrilgan."
+
+#: maps/skirmishes/corsica_and_sardinia_4p.xml:38
+msgid "Corsica and Sardinia (4)"
+msgstr "Korsika va Sardiniya (4)"
+
+#: maps/skirmishes/crocodilopolis_4p.xml:39
+msgid "The ancient lake of Moeris near the Nile River in the Libyan Desert has been settled and used by the Egyptians since prehistoric times. \n\nThe surrounding lands are dotted with ancient and new monuments and temples, while the lake itself is stocked full of Tilapia, ready for fishing.  "
+msgstr "Liviya sahrosida, Nil daryosi yaqinidagi qadimiy Meris ko'li atrofida misrliklar tarixdan oldingi davrlardan beri yashab, undan foydalanib kelgan. \n\nAtrofdagi yerlarda qadimiy va yangi yodgorliklar hamda ibodatxonalar ko'p, ko'lning o'zi esa ovlashga tayyor tilapiya baliqlariga to'la.  "
+
+#: maps/skirmishes/crocodilopolis_4p.xml:39
+msgid "Crocodilopolis (4)"
+msgstr "Krokodilopol (4)"
+
+#: maps/skirmishes/cycladic_archipelago_2p.xml:39
+msgid "Cycladic Archipelago (2 players)"
+msgstr "Kiklad arxipelagi (2 o'yinchi)"
+
+#: maps/skirmishes/cycladic_archipelago_2p.xml:39
+#: maps/skirmishes/cycladic_archipelago_3p.xml:39
+msgid "A \"small island\"-style map set in the Aegean Sea."
+msgstr "Egey dengizidagi «kichik orol» uslubidagi xarita."
+
+#: maps/skirmishes/cycladic_archipelago_3p.xml:39
+msgid "Cycladic Archipelago (3 players)"
+msgstr "Kiklad arxipelagi (3 o'yinchi)"
+
+#: maps/skirmishes/death_canyon_2p.xml:38
+msgid "A deep rocky canyon slicing through the desert.\n\nEach player starts their colony on a plateau on either side of the ravine."
+msgstr "Sahroni kesib o'tgan chuqur toshloq kanyon.\n\nHar bir o'yinchi o'z koloniyasini jarlikning ikki tomonidagi yassi tepalikda boshlaydi."
+
+#: maps/skirmishes/death_canyon_2p.xml:38
+msgid "Death Canyon (2)"
+msgstr "O'lim kanyoni (2)"
+
+#: maps/skirmishes/deccan_plateau_2p.xml:39
+msgid "Two players square off across the heavily forested Deccan Plateau of central India.\n\nEach player starts the match with a free farmstead and free storehouse.\n\nVirgin resources lie to the lowlands on either side of the plateau. The lowlands also offer opportunity for expansion and strategic maneuvering."
+msgstr "Ikki o'yinchi Markaziy Hindistonning qalin o'rmonli Dekan yassitog'ligida yuzma-yuz turibdi.\n\nHar bir o'yinchi o'yinni bepul xo'jalik ombori va bepul ombor bilan boshlaydi.\n\nYassitog'likning ikki tomonidagi pasttekisliklarda qo'l tegmagan resurslar yotibdi. Pasttekisliklar kengayish va strategik manyovrlar uchun ham imkon beradi."
+
+#: maps/skirmishes/deccan_plateau_2p.xml:39
+msgid "Deccan Plateau (2)"
+msgstr "Dekan yassitog'ligi (2)"
+
+#: maps/skirmishes/dueling_cliffs_3pv3p.xml:39
+msgid "A foggy alpine landscape becomes a battleground as each team has an ally squashed precariously between two enemies. Two forest cliffs overlook the center lake, accessible from the sides of the map."
+msgstr "Tumanli Alp manzarasi jang maydoniga aylanadi: har bir jamoaning bir ittifoqchisi ikki dushman orasida qaltis ahvolda siqilib qolgan. O'rmon bilan qoplangan ikkita qoya markazdagi ko'lga qarab turadi, ularga xaritaning chetlaridan chiqish mumkin."
+
+#: maps/skirmishes/dueling_cliffs_3pv3p.xml:39
+msgid "Dueling Cliffs (3v3)"
+msgstr "Bahslashuvchi qoyalar (3x3)"
+
+#: maps/skirmishes/egypt_3pv3p.xml:39
+msgid "Egypt (3v3)"
+msgstr "Misr (3x3)"
+
+#: maps/skirmishes/egypt_3pv3p.xml:39
+msgid "Fight for the remains of ancient Egypt!\n\nPlayers start with full grown cities and small armies, each having distinct advantages and drawbacks. Take care, there are 7 mighty forts and marauding bandids!\n\nIt is the last century before 0 A.D. Egypt is internally divided between hellenistic (Alexandria, represented by Seleucids) and traditional influences (Memphis, represented by Ptolemies). Thebes in the southern clime of river Nile has already been taken over by the Kush. In the north western Al-Dschabal al-Achdar, where the mediterranean city of Cyrene is located the Romans are preparing their invasion. From the eastern desert at-Tih and mount Sinai enemies (represented by Persians) are pushing forward and the oasis Siwa. Charga (represented by Carthage) in the south western desert are trying to get a share of the pie as well.\nLocations:\n- Alexandria: library, harbor\n- Memphis: Necropolis, pyramids, Apis shrine\n- Thebes: temple district, Valley of the Kings \n- Cyrene: mediterranean Macchie, olive groves\n- Fayyum: crocodile shrine, nile dam\n- Eastern desert: mount Sinai, deep Wadi, Red Sea reefs\n- Western desert: Oasis Charga and Siwa, Qattara Depression\n"
+msgstr "Qadimgi Misr merosi uchun jang qiling!\n\nO'yinchilar tayyor shaharlar va kichik qo'shinlar bilan boshlaydi, har birining o'ziga xos afzallik va kamchiliklari bor. Ehtiyot bo'ling, 7 ta qudratli qo'rg'on va talonchi qaroqchilar bor!\n\n0 A.D. dan oldingi so'nggi asr. Misr ichkaridan ellinistik (Iskandariya, uni Salavkiylar ifodalaydi) va an'anaviy (Memfis, uni Ptolemeylar ifodalaydi) ta'sirlar o'rtasida bo'lingan. Nil daryosining janubiy qismidagi Fivani allaqachon Kush egallab olgan. Shimoli-g'arbda, O'rta yer dengizi bo'yidagi Kirena shahri joylashgan Al-Jabal al-Axdarda rimliklar bosqinga tayyorlanmoqda. Sharqiy at-Tih sahrosi va Sinay tog'i tomondan dushmanlar (ularni Forslar ifodalaydi) bostirib kelmoqda; janubi-g'arbiy sahrodagi Siva va Xarga vohalari (ularni Karfagen ifodalaydi) ham o'z ulushini olishga urinmoqda.\nJoylar:\n- Iskandariya: kutubxona, bandargoh\n- Memfis: Nekropol, piramidalar, Apis ziyoratgohi\n- Fiva: ibodatxonalar mavzesi, Shohlar vodiysi \n- Kirena: O'rta yer dengizi butazorlari, zaytunzorlar\n- Fayyum: timsoh ziyoratgohi, Nil to'g'oni\n- Sharqiy sahro: Sinay tog'i, chuqur vodiy, Qizil dengiz riflari\n- G'arbiy sahro: Xarga va Siva vohalari, Qattara botig'i\n"
+
+#: maps/skirmishes/egypt_3pv3p.xml:39
+msgid "Alexandria"
+msgstr "Iskandariya"
+
+#: maps/skirmishes/egypt_3pv3p.xml:39
+msgid "Siwa"
+msgstr "Siva"
+
+#: maps/skirmishes/egypt_3pv3p.xml:39
+msgid "Sinai"
+msgstr "Sinay"
+
+#: maps/skirmishes/egypt_3pv3p.xml:39
+msgid "Memphis"
+msgstr "Memfis"
+
+#: maps/skirmishes/egypt_3pv3p.xml:39
+msgid "Cyrene"
+msgstr "Kirena"
+
+#: maps/skirmishes/farmland_2p.xml:39
+msgid "Farmland in Eastern Europe."
+msgstr "Sharqiy Yevropadagi ekin yerlari."
+
+#: maps/skirmishes/farmland_2p.xml:39
+msgid "Farmland (2)"
+msgstr "Ekin yerlari (2)"
+
+#: maps/skirmishes/forest_battle_4p.xml:39
+msgid "A forest battle map where all players fight for supremacy and control over the middle."
+msgstr "Barcha o'yinchilar ustunlik va markazni nazorat qilish uchun kurashadigan o'rmon jangi xaritasi."
+
+#: maps/skirmishes/forest_battle_4p.xml:39
+msgid "Forest Battle (4)"
+msgstr "O'rmon jangi (4)"
+
+#: maps/skirmishes/gallic_fields_3p.xml:39
+msgid "Defend your Gallic outpost against attacks from your treacherous neighbors!\n\nEach player begins the match with a wooden palisade and some guard towers atop a low embankment.\n\nWatch out for Romans passing by!"
+msgstr "Gall qo'rg'oningizni xoin qo'shnilaringizning hujumlaridan himoya qiling!\n\nHar bir o'yinchi o'yinni past tuproq ko'tarma ustidagi yog'och to'siq va bir nechta qo'riqchi minoralari bilan boshlaydi.\n\nYonidan o'tib ketayotgan rimliklardan ehtiyot bo'ling!"
+
+#: maps/skirmishes/gallic_fields_3p.xml:39
+msgid "Gallic Fields (3)"
+msgstr "Galliya dalalari (3)"
+
+#: maps/skirmishes/gallic_highlands_2p.xml:39
+msgid "The Highlands of central Gaul."
+msgstr "Markaziy Galliya tog'liklari."
+
+#: maps/skirmishes/gallic_highlands_2p.xml:39
+msgid "Gallic Highlands (2)"
+msgstr "Galliya tog'liklari (2)"
+
+#: maps/skirmishes/gambia_river_3p.xml:39
+msgid "All players start on one bank of the river, with minimal harvestable metal. Across the Gambia River is a savanna with many deposits of metal to be claimed. \n\n(Warning: Large map. Good computer specs recommended)"
+msgstr "Barcha o'yinchilar daryoning bir qirg'og'ida, juda oz metall bilan boshlaydi. Gambiya daryosining narigi tomonida egallab olish mumkin bo'lgan ko'plab metall konlari bor savanna yotadi. \n\n(Ogohlantirish: katta xarita. Kuchli kompyuter tavsiya etiladi)"
+
+#: maps/skirmishes/gambia_river_3p.xml:39
+msgid "Gambia River (3)"
+msgstr "Gambiya daryosi (3)"
+
+#: maps/skirmishes/golden_island_2p.xml:39
+msgid "A ring of land borders a resource-rich island in the Mediterranean. Players can access the center via a narrow strip of shallow water or via boat."
+msgstr "O'rta yer dengizidagi resurslarga boy orolni quruqlik halqasi o'rab turadi. O'yinchilar markazga tor sayoz suv bo'lagi orqali yoki qayiqda yetib borishi mumkin."
+
+#: maps/skirmishes/golden_island_2p.xml:39
+msgid "Golden Island (2)"
+msgstr "Oltin orol (2)"
+
+#: maps/skirmishes/golden_oasis_2p.xml:38
+msgid "Players start around a small oasis in the center of the map which holds much of the available wood on the map.\n\nElsewhere, in the hinterlands, lies great riches, in the form of large deposits of gold and other metals."
+msgstr "O'yinchilar xarita markazidagi kichik voha atrofida boshlaydi; xaritadagi yog'ochning katta qismi shu vohada.\n\nBoshqa joylarda, ichki o'lkalarda esa katta boyliklar — yirik oltin va boshqa metall konlari yotibdi."
+
+#: maps/skirmishes/golden_oasis_2p.xml:38
+msgid "Gold Oasis (2)"
+msgstr "Oltin voha (2)"
+
+#: maps/skirmishes/greek_acropolis_2p.xml:38
+msgid "Greek Acropolis (2)"
+msgstr "Yunon akropoli (2)"
+
+#: maps/skirmishes/greek_acropolis_2p.xml:38 maps/skirmishes/greek_acropolis_night_2p.xml:38
+msgid "Two factions find themselves perched safely atop large rocky plateaus.\n\nScout the lands to find free treasures and to secure new resources."
+msgstr "Ikki tomon katta toshloq yassi tepaliklar ustida xavfsiz joylashgan.\n\nBepul xazinalarni topish va yangi resurslarni egallash uchun atrofni razvedka qiling."
+
+#: maps/skirmishes/greek_acropolis_4p.xml:39
+msgid "Three factions find themselves perched safely atop large rocky plateaus, whereas the fourth one is separated from their foes by a river branch.\n\nScout the lands to find free treasures and to secure new resources.."
+msgstr "Uch tomon katta toshloq yassi tepaliklar ustida xavfsiz joylashgan, to'rtinchisini esa raqiblaridan daryo tarmog'i ajratib turadi.\n\nBepul xazinalarni topish va yangi resurslarni egallash uchun atrofni razvedka qiling.."
+
+#: maps/skirmishes/greek_acropolis_4p.xml:39
+msgid "Greek Acropolis (4)"
+msgstr "Yunon akropoli (4)"
+
+#: maps/skirmishes/greek_acropolis_night_2p.xml:38
+msgid "Greek Acropolis Night (2)"
+msgstr "Yunon akropoli, tun (2)"
+
+#: maps/skirmishes/hindu_kush_2p.xml:39
+msgid "The Hindu Kush mountains separate India from Bactria (modern day Afghanistan) and form a frontier between the Seleucid and Mauryan realms. This area was later under the control of the Greco-Bactrian and Indo-Greek kingdoms of the later Hellenistic period. \n\nThe area is low on wood resources, but high on stone and metal. A trade route runs through the center of the map with Trade Depots that can be captured and used to gather resources via trade. "
+msgstr "Hindukush tog'lari Hindistonni Baqtriyadan (hozirgi Afg'oniston) ajratib turadi va Salavkiylar hamda Mauriyalar davlatlari o'rtasidagi chegarani tashkil etadi. Keyinchalik, kechki ellinizm davrida bu hudud Yunon-Baqtriya va Hind-Yunon podsholiklari nazoratida bo'lgan. \n\nBu yerda yog'och kam, lekin tosh va metall ko'p. Xarita markazidan savdo yo'li o'tadi; undagi Savdo omborlarini egallab, savdo orqali resurs yig'ish mumkin. "
+
+#: maps/skirmishes/hindu_kush_2p.xml:39
+msgid "Hindu Kush (2)"
+msgstr "Hindukush (2)"
+
+#: maps/skirmishes/hydaspes_river_4p.xml:39
+msgid "The Hydaspes, aka Jhelum, River in the Punjab of India. Here was the site of the great battle between the Macedonian forces under Alexander the Great and the Indian forces of the king Porus of Paurava."
+msgstr "Hindistonning Panjob o'lkasidagi Gidasp, ya'ni Jelam daryosi. Bu yerda Iskandar Zulqarnayn boshchiligidagi makedon qo'shinlari bilan Paurava podshohi Por boshchiligidagi hind qo'shinlari o'rtasida buyuk jang bo'lgan."
+
+#: maps/skirmishes/hydaspes_river_4p.xml:39
+msgid "Hydaspes River (4)"
+msgstr "Gidasp daryosi (4)"
+
+#: maps/skirmishes/isthmus_of_corinth_2p.xml:39
+msgid "isth·mus\n/ˈis(TH)məs/\nnoun\na narrow strip of land with sea on either side, forming a link between two larger areas of land.\n\nThis is the Ithmus at Corinth in Greece. The land is rich in raw resources and treasure, and the seas on either side of the isthmus are stocked with fish. Mercenary Camps can be found as well as large Metal Mine deposits.\n\nWatch out for pirate ships and brigands, though, as war-torn Greece is not without its share of dangers. And the enemy, marshaling their forces across the isthmus on the opposing landmass, will be looking for opportunities to invade your lands and take the strategic Corinthian Isthmus for themselves!"
+msgstr "isth·mus\n/ˈis(TH)məs/\not\nikki tomoni dengiz bo'lgan, ikkita kattaroq quruqlikni bog'lab turuvchi tor yer bo'lagi (bo'yin).\n\nBu Gretsiyadagi Korinf bo'yni. Yer xomashyo va xazinalarga boy, bo'yinning ikki tomonidagi dengizlar baliqqa to'la. Bu yerda Yollanma askarlar qarorgohlari va yirik Metall konlari ham uchraydi.\n\nLekin qaroqchi kemalari va yo'lto'sarlardan ehtiyot bo'ling, chunki urush vayron qilgan Gretsiya xavf-xatardan xoli emas. Bo'yinning narigi tomonidagi quruqlikda kuch to'playotgan dushman esa yerlaringizga bostirib kirish va strategik Korinf bo'ynini egallash uchun qulay fursat poylaydi!"
+
+#: maps/skirmishes/isthmus_of_corinth_2p.xml:39
+msgid "Isthmus of Corinth (2)"
+msgstr "Korinf bo'yni (2)"
+
+#: maps/skirmishes/libyan_oases_4p.xml:38
+msgid "An otherwise wide-open, flat desert map is pierced in the center by two lush oases.\n\nThis represents the Libyan Desert, part of the Saharan Desert, West of the Nile River in Egypt."
+msgstr "Keng ochiq, tekis sahro xaritasining markazida ikkita yam-yashil voha joylashgan.\n\nBu Misrdagi Nil daryosidan g'arbda joylashgan, Sahroi Kabirning bir qismi bo'lgan Liviya sahrosini ifodalaydi."
+
+#: maps/skirmishes/libyan_oases_4p.xml:38
+msgid "Libyan Oases (4)"
+msgstr "Liviya vohalari (4)"
+
+#: maps/skirmishes/libyan_oasis_2p.xml:39
+msgid "An old favorite. An otherwise wide-open, flat desert map is pierced in the center by a lush oasis.\n\nThis represents the Libyan Desert, part of the Saharan Desert, West of the Nile River in Egypt."
+msgstr "Eski sevimli xarita. Keng ochiq, tekis sahro xaritasining markazida yam-yashil voha joylashgan.\n\nBu Misrdagi Nil daryosidan g'arbda joylashgan, Sahroi Kabirning bir qismi bo'lgan Liviya sahrosini ifodalaydi."
+
+#: maps/skirmishes/libyan_oasis_2p.xml:39
+msgid "Libyan Oasis (2 players)"
+msgstr "Liviya vohasi (2 o'yinchi)"
+
+#: maps/skirmishes/libyan_oasis_2p.xml:39
+msgid "Northeast Player"
+msgstr "Shimoli-sharqiy o'yinchi"
+
+#: maps/skirmishes/libyan_oasis_2p.xml:39
+msgid "Southwest Player"
+msgstr "Janubi-g'arbiy o'yinchi"
+
+#: maps/skirmishes/lorraine_plain_2p.xml:39
+msgid "The map is cut through the center by a river traversing east-west with some shallows.\n\nFairly open-wooded and basically flat. Plenty of building room. Well balanced resources.\n\nCiv Territories are divided by main river and tributaries (with necessary shallows for crossings)."
+msgstr "Xaritani o'rtasidan sharqdan g'arbga oqadigan, ba'zi joylari sayoz daryo kesib o'tadi.\n\nDaraxtlari siyrak, deyarli tekis yer. Bino qurishga joy ko'p. Resurslar yaxshi muvozanatlangan.\n\nSivilizatsiyalar hududlarini asosiy daryo va uning irmoqlari ajratib turadi (kechib o'tish uchun kerakli sayozliklar bor)."
+
+#: maps/skirmishes/lorraine_plain_2p.xml:39
+msgid "Lorraine Plain (2)"
+msgstr "Lotaringiya tekisligi (2)"
+
+#: maps/skirmishes/magadha_2p.xml:39
+msgid "Two of India's greatest empires, the Maurya Empire and Gupta Empire, originated in Magadha, a region in Northern India near the sacred River Ganges.\n\nThis map was designed as a 1v1 map suitable for rated and tournament play."
+msgstr "Hindistonning eng buyuk imperiyalaridan ikkitasi — Mauriya va Gupta imperiyalari Shimoliy Hindistondagi muqaddas Gang daryosi yaqinida joylashgan Magadha o'lkasida vujudga kelgan.\n\nBu xarita reytingli va turnir o'yinlariga mos 1x1 xaritasi sifatida yaratilgan."
+
+#: maps/skirmishes/magadha_2p.xml:39
+msgid "Magadha (2)"
+msgstr "Magadha (2)"
+
+#: maps/skirmishes/median_oasis_2p.xml:39
+msgid "Median Oasis (2)"
+msgstr "Midiya vohasi (2)"
+
+#: maps/skirmishes/median_oasis_2p.xml:39 maps/skirmishes/median_oasis_4p.xml:38
+msgid "A large oasis acts as the hub of mountainous spokes that divide the home territories of each player."
+msgstr "Katta voha markaz vazifasini o'taydi, undan tarqalgan tog' tizmalari har bir o'yinchining o'z hududini ajratib turadi."
+
+#: maps/skirmishes/median_oasis_4p.xml:38
+msgid "Median Oasis (4)"
+msgstr "Midiya vohasi (4)"
+
+#: maps/skirmishes/mediterranean_cove_2p.xml:38
+msgid "A sheltered natural harbour on the Mediterranean coast provides the resources for battle."
+msgstr "O'rta yer dengizi sohilidagi pana tabiiy ko'rfaz jang uchun resurslar beradi."
+
+#: maps/skirmishes/mediterranean_cove_2p.xml:38
+msgid "Mediterranean Coves (2)"
+msgstr "O'rta yer dengizi qo'ltiqlari (2)"
+
+#: maps/skirmishes/miletus_peninsula_2p.xml:39
+msgid "Each player starts the match atop a large flat plateau, otherwise known as an acropolis.\n\nTo the East lies a large bay with fishing opportunities. To the West is an unclaimed acropolis overlooking the Aegean Sea."
+msgstr "Har bir o'yinchi o'yinni akropol deb ataladigan katta yassi tepalik ustida boshlaydi.\n\nSharqda baliq ovlash mumkin bo'lgan katta ko'rfaz joylashgan. G'arbda esa Egey dengiziga qarab turgan egasiz akropol bor."
+
+#: maps/skirmishes/miletus_peninsula_2p.xml:39
+msgid "Miletus Peninsula (2)"
+msgstr "Milet yarim oroli (2)"
+
+#: maps/skirmishes/neareastern_badlands_2p.xml:38
+msgid "Neareastern Badlands (2)"
+msgstr "Yaqin Sharq qaqir yerlari (2)"
+
+#: maps/skirmishes/neareastern_badlands_2p.xml:38
+#: maps/skirmishes/neareastern_badlands_4p.xml:38
+msgid "The 'Cappadocia' region of Central-Eastern Anatolia.\n\nAll players start on the Western end of the map, with a vast unclaimed wilderness lying open before them ripe for conquest and depredation.\n\nStone and Metal resources are in abundance, especially Stone, but Wood is somewhat scarce."
+msgstr "Markaziy-Sharqiy Anadoludagi «Kappadokiya» o'lkasi.\n\nBarcha o'yinchilar xaritaning g'arbiy chetida boshlaydi; ularning oldida zabt etish va talon-taroj uchun tayyor, egasiz ulkan yovvoyi yerlar yastanib yotibdi.\n\nTosh va Metall resurslari mo'l, ayniqsa Tosh, lekin Yog'och biroz tanqis."
+
+#: maps/skirmishes/neareastern_badlands_4p.xml:38
+msgid "Neareastern Badlands (4)"
+msgstr "Yaqin Sharq qaqir yerlari (4)"
+
+#: maps/skirmishes/nile_river_4p.xml:38
+msgid "An Egyptian desert map bisected by the broad Nile River. Organic resources cluster near the river, while mineral resources can be found in the desert hinterlands."
+msgstr "Keng Nil daryosi ikkiga bo'lib turgan Misr sahrosi xaritasi. O'simlik va hayvonot resurslari daryo yaqinida to'plangan, ma'dan resurslarini esa sahroning ichkarisidan topish mumkin."
+
+#: maps/skirmishes/nile_river_4p.xml:38
+msgid "Nile River (4)"
+msgstr "Nil daryosi (4)"
+
+#: maps/skirmishes/north_african_savanna_2p.xml:39
+msgid "The Savanna is open and foreboding, chock full of animal, both huntable and hunter. \n\nHere we have an example of the two seasons prevalent on the savanna: The wet season and the dry season."
+msgstr "Savanna ochiq va vahimali, ovlanadigan ham, ov qiladigan ham hayvonlarga to'la. \n\nBu yerda savannada hukm suradigan ikki fasl namunasini ko'ramiz: yomg'ir mavsumi va quruq mavsum."
+
+#: maps/skirmishes/north_african_savanna_2p.xml:39
+msgid "North African Savanna (2 players)"
+msgstr "Shimoliy Afrika savannasi (2 o'yinchi)"
+
+#: maps/skirmishes/northern_island_2p.xml:39
+msgid "Stranded in the cold North, 2 players fight for supremacy over the Island. One player starts in the Mountains to the West, the other player starts near the Bay in the East."
+msgstr "Sovuq Shimolda qolib ketgan 2 o'yinchi Orol ustidan hukmronlik uchun kurashadi. Bir o'yinchi g'arbdagi Tog'larda, ikkinchisi sharqdagi Ko'rfaz yonida boshlaydi."
+
+#: maps/skirmishes/northern_island_2p.xml:39
+msgid "Northern Island (2)"
+msgstr "Shimoliy orol (2)"
+
+#: maps/skirmishes/nubian_frontier_2p.xml:39
+msgid "The arid and treacherous frontier between Nubia and Egypt."
+msgstr "Nubiya va Misr o'rtasidagi qurg'oq va xatarli chegara o'lkasi."
+
+#: maps/skirmishes/nubian_frontier_2p.xml:39
+msgid "Nubian Frontier (2)"
+msgstr "Nubiya chegarasi (2)"
+
+#: maps/skirmishes/obedska_bog_4p.xml:39
+msgid "Obedska Bog (4)"
+msgstr "Obedska botqog'i (4)"
+
+#: maps/skirmishes/obedska_bog_4p.xml:39 maps/skirmishes/obedska_bog_night_4p.xml:39
+msgid "A lazy river meanders through these Serbian wetlands. Stone is scarce, but many lumps of bog iron sit waiting to be found.\n\n*This map makes heavy use of grass actors which may adversely affect performance."
+msgstr "Sust oqadigan daryo Serbiyaning bu botqoq yerlari bo'ylab ilon izi bo'lib o'tadi. Tosh tanqis, lekin ko'plab botqoq temiri bo'laklari topilishini kutib yotibdi.\n\n*Bu xaritada o't-o'lan obyektlari juda ko'p ishlatilgan, bu o'yin tezligiga salbiy ta'sir qilishi mumkin."
+
+#: maps/skirmishes/obedska_bog_night_4p.xml:39
+msgid "Obedska Bog Night (4)"
+msgstr "Obedska botqog'i, tun (4)"
+
+#: maps/skirmishes/oceanside_2p.xml:39
+msgid "A Lush temperate biome along an ocean. "
+msgstr "Okean bo'yidagi yam-yashil mo''tadil o'lka. "
+
+#: maps/skirmishes/oceanside_2p.xml:39
+msgid "Oceanside (2)"
+msgstr "Okean bo'yi (2)"
+
+#: maps/skirmishes/persian_highlands_4p.xml:38
+msgid "A dry central basin rich in minerals surrounded by rocky hills and highlands."
+msgstr "Toshloq tepaliklar va tog'liklar bilan o'ralgan, ma'danlarga boy quruq markaziy havza."
+
+#: maps/skirmishes/persian_highlands_4p.xml:38
+msgid "Persian Highlands (4)"
+msgstr "Fors tog'liklari (4)"
+
+#: maps/skirmishes/punjab_2p.xml:39
+msgid "Northwest India. Nearby rivers swell with monsoon rains, allowing for only a few treacherous crossings.\n\nThe rivers are heavily forested, while grasslands carpet the surrounding countryside. Watch out for Tigers in the tall grass! Asian elephants are also a common sight."
+msgstr "Shimoli-g'arbiy Hindiston. Yaqin atrofdagi daryolar musson yomg'irlaridan toshib, faqat bir nechta xatarli kechuv qolgan.\n\nDaryo bo'ylari qalin o'rmon bilan qoplangan, atrofdagi yerlarni esa o'tloqlar gilamdek yopgan. Baland o'tlar orasidagi yo'lbarslardan ehtiyot bo'ling! Osiyo fillari ham bu yerda tez-tez uchraydi."
+
+#: maps/skirmishes/punjab_2p.xml:39
+msgid "Punjab (2)"
+msgstr "Panjob (2)"
+
+#: maps/skirmishes/saharan_oases_2p.xml:39
+msgid "Saharan Oases (2)"
+msgstr "Sahroi Kabir vohalari (2)"
+
+#: maps/skirmishes/saharan_oases_2p.xml:39 maps/skirmishes/saharan_oases_4p.xml:39
+msgid "In the deep Sahara Desert of Africa lies an  area of rocky outcrops and small oases. \n\nLarge stone quarries can be found in the cliffs, while wood and animal resources can be found near the oases dotting the landscape. Nearby fruiting Date Palms give an nice initial burst of food."
+msgstr "Afrikadagi Sahroi Kabirning ichkarisida qoyali do'ngliklar va kichik vohalardan iborat hudud yotadi. \n\nQoyalarda katta tosh konlari, manzara bo'ylab sochilgan vohalar yaqinida esa yog'och va hayvonot resurslari bor. Yaqin atrofdagi mevali xurmo palmalari boshida oziq-ovqat zaxirasini yaxshigina to'ldirib beradi."
+
+#: maps/skirmishes/saharan_oases_4p.xml:39
+msgid "Saharan Oases (4)"
+msgstr "Sahroi Kabir vohalari (4)"
+
+#: maps/skirmishes/sahel_4p.xml:38
+msgid "Situated Southside of the Atlas mountain range in North Africa.\n\nA somewhat open map with an abundance of animals and mineral resources, while wood is scarce."
+msgstr "Shimoliy Afrikadagi Atlas tog' tizmasining janubida joylashgan.\n\nHayvonlar va ma'dan resurslari mo'l, yog'och esa tanqis bo'lgan ancha ochiq xarita."
+
+#: maps/skirmishes/sahel_4p.xml:38
+msgid "Sahel (4)"
+msgstr "Sahel (4)"
+
+#: maps/skirmishes/sahyadri_buttes_5p.xml:39
+msgid "The diverse rainforests nestled in the Sahyadri mountain range of the west coast of India. It goes without saying, wood is abundant.\n\nIberian players do not get full circuit walls, but 5 strategically placed wall towers.\n\nWARNING: This map uses a lot of floral actors on account of being a rainforest. Expect a drop in framerate, this is taxing on most mid range computers."
+msgstr "Hindistonning g'arbiy sohilidagi Sahyadri tog' tizmasi bag'ridagi rang-barang yomg'ir o'rmonlari. Yog'och mo'l ekanini aytmasa ham bo'ladi.\n\nIber o'yinchilari to'liq aylanma devor olmaydi, uning o'rniga strategik joylashtirilgan 5 ta devor minorasi beriladi.\n\nOGOHLANTIRISH: Yomg'ir o'rmoni bo'lgani uchun bu xaritada o'simlik obyektlari juda ko'p. Kadrlar tezligi pasayishini kuting — bu o'rtacha kompyuterlarning ko'pchiligi uchun og'ir."
+
+#: maps/skirmishes/sahyadri_buttes_5p.xml:39
+msgid "Sahyadri Buttes (5)"
+msgstr "Sahyadri qoyali tepaliklari (5)"
+
+#: maps/skirmishes/savanna_river_2p.xml:38
+msgid "A large savanna is bisected by a narrow jungle stream."
+msgstr "Katta savannani tor jungli soyi ikkiga bo'lib o'tadi."
+
+#: maps/skirmishes/savanna_river_2p.xml:38
+msgid "Savanna River (2)"
+msgstr "Savanna daryosi (2)"
+
+#: maps/skirmishes/scythia_4p.xml:39
+msgid "The steppes of central Asia. A wide open grassland with few trees (about 90% fewer trees than on a temperate or Aegean map). Animal life is plentiful though, so take advantage of the hunting available. "
+msgstr "Markaziy Osiyo dashtlari. Daraxti kam keng ochiq o'tloq (daraxtlar soni mo''tadil yoki Egey xaritasidagidan taxminan 90% farq bilan kam). Biroq hayvonlar mo'l, shuning uchun ov imkoniyatlaridan foydalaning. "
+
+#: maps/skirmishes/scythia_4p.xml:39
+msgid "Scythian Steppes (4)"
+msgstr "Skif dashtlari (4)"
+
+#: maps/skirmishes/sicilia_2p.xml:39
+msgid "The large Mediterranean island of Sicily is open for conquest."
+msgstr "O'rta yer dengizidagi katta Sitsiliya oroli zabt etilishini kutmoqda."
+
+#: maps/skirmishes/sicilia_2p.xml:39
+msgid "Sicilia (2)"
+msgstr "Sitsiliya (2)"
+
+#: maps/skirmishes/sicilia_nomad_2p.xml:34
+msgid "The large Mediterranean island of Sicily is open for conquest.\n[color=\"orange\"]Tip: docks are useful dropsite when you have no territory yet.[/color]"
+msgstr "O'rta yer dengizidagi katta Sitsiliya oroli zabt etilishini kutmoqda.\n[color=\"orange\"]Maslahat: hali hududingiz bo'lmaganda bandargohlar resurs topshirish uchun qulay joy.[/color]"
+
+#: maps/skirmishes/sicilia_nomad_2p.xml:34
+msgid "Sicilia Nomad (2)"
+msgstr "Sitsiliya, ko'chmanchi (2)"
+
+#: maps/skirmishes/skirmish_demo_2p.xml:38
+msgid "A demo Skirmish map."
+msgstr "Namoyish uchun Erkin jang xaritasi."
+
+#: maps/skirmishes/skirmish_demo_2p.xml:38
+msgid "Skirmish Demo (2)"
+msgstr "Erkin jang namoyishi (2)"
+
+#: maps/skirmishes/sporades_islands_2p.xml:39
+msgid "An islands map designed for intense naval combat."
+msgstr "Shiddatli dengiz janglari uchun mo'ljallangan orollar xaritasi."
+
+#: maps/skirmishes/sporades_islands_2p.xml:39
+msgid "Sporades Islands (2)"
+msgstr "Sporad orollari (2)"
+
+#: maps/skirmishes/syria_2p.xml:39
+msgid "A barren land with little wood and few animals. Treasures dot the landscape and will be essential to early growth.\n\nThe player who sets up a profitable trade caravan earliest may gain a decisive advantage."
+msgstr "Yog'ochi kam, hayvonlari oz taqir yer. Manzara bo'ylab xazinalar sochilgan, ular dastlabki o'sish uchun juda zarur bo'ladi.\n\nFoydali savdo karvonini eng erta yo'lga qo'ygan o'yinchi hal qiluvchi ustunlikka erishishi mumkin."
+
+#: maps/skirmishes/syria_2p.xml:39
+msgid "Coele-Syria (2)"
+msgstr "Kelesuriya (2)"
+
+#: maps/skirmishes/tarim_basin_2p.xml:39
+msgid "Tarim Basin (2)"
+msgstr "Tarim havzasi (2)"
+
+#: maps/skirmishes/tarim_basin_2p.xml:39 maps/skirmishes/tarim_basin_4p.xml:39
+msgid "A barren desert basin surrounded by mountainous valleys, the Tarim Basin is also called \"The Western Regions\" by the Han, and represents the furthest extent of their power.\n\nThe basin itself is bereft of life  and offers little in the way of defensibility. The rugged mountain valleys harbor the only life, in the form of hearty shrub and tree species and some goats."
+msgstr "Tog'li vodiylar bilan o'ralgan taqir sahro havzasi — Tarim havzasini xanlar «G'arbiy o'lkalar» deb ham atagan; u ularning hokimiyati yetib borgan eng chekka nuqtadir.\n\nHavzaning o'zida hayot yo'q  va mudofaa uchun deyarli hech qanday qulaylik bermaydi. Hayot faqat notekis tog' vodiylarida bor: u yerda chidamli buta va daraxt turlari hamda bir nechta echki uchraydi."
+
+#: maps/skirmishes/tarim_basin_4p.xml:39
+msgid "Tarim Basin (4)"
+msgstr "Tarim havzasi (4)"
+
+#: maps/skirmishes/team_oasis_2pv2p.xml:38
+msgid "An oasis surrounded by mountains and desert. Farmlands near the water's edge provide much-needed boost in farming, but foraging and hunting are in short supply."
+msgstr "Tog'lar va sahro bilan o'ralgan voha. Suv bo'yidagi unumdor yerlar dehqonchilikka juda kerakli turtki beradi, lekin terimchilik va ov uchun ne'matlar kam."
+
+#: maps/skirmishes/team_oasis_2pv2p.xml:38
+msgid "Team Oasis (2v2)"
+msgstr "Jamoaviy voha (2x2)"
+
+#: maps/skirmishes/temperate_roadway_2p.xml:39
+msgid "Temperate zone map with plentiful resources. Map Size: Small"
+msgstr "Resurslari mo'l mo''tadil mintaqa xaritasi. Xarita o'lchami: kichik"
+
+#: maps/skirmishes/temperate_roadway_2p.xml:39
+msgid "Temperate Roadway (2)"
+msgstr "Mo''tadil yo'l (2)"
+
+#: maps/skirmishes/thessalian_plains_4p.xml:38
+msgid "The rolling Thessalian plain is traversed with narrow streams, easily forded. Wide-open spaces allow for massive expansion, while each player starts the match safe atop a large plateau."
+msgstr "Past-baland Fessaliya tekisligini osongina kechib o'tsa bo'ladigan tor soylar kesib o'tadi. Keng ochiq maydonlar katta kengayishga imkon beradi, har bir o'yinchi esa o'yinni katta yassi tepalik ustida xavfsiz boshlaydi."
+
+#: maps/skirmishes/thessalian_plains_4p.xml:38
+msgid "Thessalian Plains (4)"
+msgstr "Fessaliya tekisliklari (4)"
+
+#: maps/skirmishes/tuscan_acropolis_4p.xml:39
+msgid "Four factions find themselves perched safely atop large rocky plateaus.\n\nScout the lands to find free treasures and to secure new resources."
+msgstr "To'rt tomon katta toshloq yassi tepaliklar ustida xavfsiz joylashgan.\n\nBepul xazinalarni topish va yangi resurslarni egallash uchun atrofni razvedka qiling."
+
+#: maps/skirmishes/tuscan_acropolis_4p.xml:39
+msgid "Tuscan Acropolis (4)"
+msgstr "Toskana akropoli (4)"
+
+#: maps/skirmishes/two_seas_6p.xml:39
+msgid "A large tropic map with two seas to the East and to the West. Good for two teams of three players or three teams of two players."
+msgstr "Sharqda va g'arbda ikkita dengizi bor katta tropik xarita. Uch o'yinchidan iborat ikki jamoa yoki ikki o'yinchidan iborat uch jamoa uchun qulay."
+
+#: maps/skirmishes/two_seas_6p.xml:39
+msgid "Two Seas (6)"
+msgstr "Ikki dengiz (6)"
+
+#: maps/skirmishes/vesuvius_6p.xml:39
+msgid "Skirmish as ash lightly falls around this recently erupted volcano. The scorched landscape offers little food, though the blasted forests are still laden with useful wood."
+msgstr "Yaqinda otilgan vulqon atrofida kul mayin yog'ib turganda erkin jang. Kuygan yer oziq-ovqatga kambag'al, lekin vayron bo'lgan o'rmonlarda hali ham foydali yog'och ko'p."
+
+#: maps/skirmishes/vesuvius_6p.xml:39
+msgid "Vesuvius (6)"
+msgstr "Vezuviy (6)"
+
+#: maps/skirmishes/via_augusta_4p.xml:39
+msgid "All Roads Lead To Rome. Via Julia Augusta a Roman road built in 13 BC."
+msgstr "Hamma yo'llar Rimga olib boradi. Via Julia Augusta — miloddan avvalgi 13-yilda qurilgan Rim yo'li."
+
+#: maps/skirmishes/via_augusta_4p.xml:39
+msgid "Via Augusta (4)"
+msgstr "Via Augusta (4)"
+
+#: maps/skirmishes/watering_holes_4p.xml:39
+msgid "A small Savanna map with 4 watering holes. \n\nAs with all Savanna maps, huntable animals foragable plants are abundant, but there are no farmlands on the entire map, so farming is difficult.\n\nWood is scattered, but comes in high-yield Baobab trees. The watering holes give life to clusters of trees and life to dangerous fauna, such as crocodiles and elephants."
+msgstr "4 ta suvloqli kichik savanna xaritasi. \n\nBarcha savanna xaritalaridagi kabi, ovlanadigan hayvonlar va terib olinadigan o'simliklar mo'l, lekin butun xaritada unumdor ekin yerlari yo'q, shuning uchun dehqonchilik qiyin.\n\nYog'och tarqoq joylashgan, lekin u serhosil baobab daraxtlaridan olinadi. Suvloqlar daraxt to'plariga ham, timsoh va fil kabi xavfli hayvonlarga ham hayot baxsh etadi."
+
+#: maps/skirmishes/watering_holes_4p.xml:39
+msgid "Watering Holes (4 players)"
+msgstr "Suvloqlar (4 o'yinchi)"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml:39
+msgid "Foreigners are invading Britannia. The native Britons must fight against a massive enemy invasion force to secure their homeland for the next generation!\n\nPlayer 1 is the Britons. Players 2-5 are the invasion force, garrisoned aboard their stout ships in the channel off the White Cliffs of Dover. \n\nTeams are set by the map script, but can be altered by the players in setup if they wish to play the map contrary to the scenario defined by the designer. In that case, the game host should set a ceasefire so that the players in the boats can land peacefully and attempt to find a suitable place to plant their first settlements.\n\nAssigned civilizations are merely suggestions, and the host should set starting resources to 1000 so that Civic Centers can be built at the start."
+msgstr "Ajnabiylar Britaniyaga bostirib kirmoqda. Mahalliy britlar o'z vatanini kelajak avlod uchun saqlab qolish maqsadida ulkan dushman bosqinchi qo'shiniga qarshi jang qilishi kerak!\n\n1-o'yinchi — britlar. 2–5-o'yinchilar — bosqinchi qo'shin; ular Duvrning Oq qoyalari ro'parasidagi bo'g'ozda, o'zlarining baquvvat kemalari ichida joylashgan. \n\nJamoalarni xarita skripti belgilaydi, lekin o'yinchilar xaritani muallif belgilagan ssenariydan boshqacha o'ynamoqchi bo'lsa, ularni sozlash paytida o'zgartirishi mumkin. Bunday holda o'yin mezboni sulh muddatini belgilashi kerak, shunda qayiqlardagi o'yinchilar tinchgina qirg'oqqa tushib, ilk manzilgohlarini qurish uchun qulay joy qidira oladi.\n\nBelgilangan sivilizatsiyalar shunchaki tavsiya; boshida Fuqarolik markazlarini qurish mumkin bo'lishi uchun mezbon boshlang'ich resurslarni 1000 qilib belgilashi kerak."
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml:39
+msgid "White Cliffs of Dover (5)"
+msgstr "Duvrning Oq qoyalari (5)"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml:39
+msgid "Invader 1"
+msgstr "1-bosqinchi"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml:39
+msgid "Invader 2"
+msgstr "2-bosqinchi"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml:39
+msgid "Invader 3"
+msgstr "3-bosqinchi"
+
+#: maps/skirmishes/white_cliffs_of_dover_5p.xml:39
+msgid "Invader 4"
+msgstr "4-bosqinchi"
+
+#: maps/skirmishes/yangtze_2p.xml:39
+msgid "The Yangtze River in China. "
+msgstr "Xitoydagi Yanszi daryosi. "
+
+#: maps/skirmishes/yangtze_2p.xml:39
+msgid "Chang Jiang (2)"
+msgstr "Chang Jiang (2)"
+
+#: maps/skirmishes/zagros_mountains_2p.xml:39
+msgid "The mountains buffering the Persian homeland, straddling Persis, Susiana, and Media. This map simulates the many valleys and choke points that criss cross the mountain range. \n\nPlayers start the match nestled in their own province with 1 free Persian temple. Access to untapped resources and territories can be found through the rugged hinterlands, but is also chock full of dangerous animals, such as Asian bears and Caspian tigers.\n\nThe central valley is wide open for expansion, with an unclaimed Civic Center, farms, and Trading Posts. Cliffs along the valley's edge may offer vantage points for defensive or offensive fortifications."
+msgstr "Forslar vatanini to'sib turgan, Persida, Suziana va Midiya hududlariga yoyilgan tog'lar. Bu xarita tog' tizmasini u yoqdan-bu yoqqa kesib o'tgan ko'plab vodiylar va tor o'tish joylarini aks ettiradi. \n\nO'yinchilar o'yinni o'z viloyatida, 1 ta bepul Fors ibodatxonasi bilan boshlaydi. Qo'l tegmagan resurslar va hududlarga notekis ichki o'lkalar orqali yetish mumkin, lekin u yerlar Osiyo ayiqlari va Kaspiy yo'lbarslari kabi xavfli hayvonlarga ham to'la.\n\nMarkaziy vodiy kengayish uchun ochiq: unda egasiz Fuqarolik markazi, ekin dalalari va Savdo postlari bor. Vodiy chetidagi qoyalar mudofaa yoki hujum istehkomlari uchun qulay marra bo'lishi mumkin."
+
+#: maps/skirmishes/zagros_mountains_2p.xml:39
+msgid "Zagros Mountains (2)"
+msgstr "Zagros tog'lari (2)"

@@ -1,0 +1,1294 @@
+[
+{
+"i": 0,
+"uz": "%(playerName)s (%(nameCount)i)"
+},
+{
+"i": 1,
+"uz": "Sun'iy intellekt (SI) sozlamalari"
+},
+{
+"i": 2,
+"uz": "OK"
+},
+{
+"i": 3,
+"uz": "Bu o'yinchi uchun SI o'chirib qo'yiladi."
+},
+{
+"i": 4,
+"uz": "SI xulq-atvori"
+},
+{
+"i": 5,
+"uz": "SI qiyinlik darajasi"
+},
+{
+"i": 6,
+"uz": "Yo'q"
+},
+{
+"i": 7,
+"uz": "SI o'yinchi"
+},
+{
+"i": 8,
+"uz": "%(setting)s:"
+},
+{
+"i": 9,
+"uz": "Ha"
+},
+{
+"i": 10,
+"uz": "Yo'q"
+},
+{
+"i": 11,
+"uz": "Noma'lum"
+},
+{
+"i": 12,
+"uz": "Xarita"
+},
+{
+"i": 13,
+"uz": "O'yinchi"
+},
+{
+"i": 14,
+"uz": "O'yin turi"
+},
+{
+"i": 15,
+"uz": "SI ni sozlash: %(description)s."
+},
+{
+"i": 16,
+"uz": "O'yinchini tanlang."
+},
+{
+"i": 17,
+"uz": "SI: %(ai)s"
+},
+{
+"i": 18,
+"uz": "Biriktirilmagan"
+},
+{
+"i": 19,
+"uz": "Olib tashlangan"
+},
+{
+"i": 20,
+"uz": "Bu o'yinchi uchun sivilizatsiyani tanlang."
+},
+{
+"i": 21,
+"uz": "Tasodifiy"
+},
+{
+"i": 22,
+"uz": "O'yin boshlanganda tasodifiy bitta sivilizatsiyani tanlaydi."
+},
+{
+"i": 23,
+"uz": "Rang tanlang."
+},
+{
+"i": 24,
+"uz": "O'yinchining jamoasini tanlang."
+},
+{
+"i": 25,
+"uz": "Yo'q"
+},
+{
+"i": 26,
+"uz": "O'yinchi nomi"
+},
+{
+"i": 27,
+"uz": "Rang"
+},
+{
+"i": 28,
+"uz": "Sivilizatsiya"
+},
+{
+"i": 29,
+"uz": "Jamoa"
+},
+{
+"i": 30,
+"uz": "Xaritalarni ko'rish"
+},
+{
+"i": 31,
+"uz": "Mavjud xaritalar ro'yxatini ko'rish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 32,
+"uz": "Ittifoqchilar ko'rinishi"
+},
+{
+"i": 33,
+"uz": "Ittifoqchilar ko'rinishini yoqish/o'chirish (ittifoqchilaringiz ko'rgan narsani siz ham ko'rasiz)."
+},
+{
+"i": 34,
+"uz": "Hiyla kodlari"
+},
+{
+"i": 35,
+"uz": "Hiyla kodlaridan foydalanishga ruxsatni yoqish/o'chirish."
+},
+{
+"i": 36,
+"uz": "O'rganilgan xarita"
+},
+{
+"i": 37,
+"uz": "O'rganilgan xaritani yoqish/o'chirish (xaritaning dastlabki holati ko'rinadi)."
+},
+{
+"i": 38,
+"uz": "Oxirgi omon qolgan"
+},
+{
+"i": 39,
+"uz": "G'olib kim bo'lishini tanlang: oxirgi qolgan bitta o'yinchimi yoki oxirgi qolgan ittifoqchilar guruhimi."
+},
+{
+"i": 40,
+"uz": "Jamoalar qulflangan"
+},
+{
+"i": 41,
+"uz": "Jamoalarni qulflashni yoqish/o'chirish."
+},
+{
+"i": 42,
+"uz": "Ko'chmanchi"
+},
+{
+"i": 43,
+"uz": "Ko'chmanchi rejimida o'yinchilar bir nechtagina birlik bilan boshlaydi va shahar qurish uchun qulay joyni o'zlari topishi kerak. Sulh o'rnatish tavsiya etiladi."
+},
+{
+"i": 44,
+"uz": "Reytingli o'yin"
+},
+{
+"i": 45,
+"uz": "Bu o'yin peshqadamlar jadvali uchun reytingga hisoblanishini yoqish/o'chirish."
+},
+{
+"i": 46,
+"uz": "Qahramonni ichkariga joylash"
+},
+{
+"i": 47,
+"uz": "Qahramonlarni binolar ichiga joylash mumkinligini yoqish/o'chirish."
+},
+{
+"i": 48,
+"uz": "Ochiq xarita"
+},
+{
+"i": 49,
+"uz": "Ochiq xaritani yoqish/o'chirish (hamma narsa ko'rinadi)."
+},
+{
+"i": 50,
+"uz": "Josuslarni o'chirish"
+},
+{
+"i": 51,
+"uz": "O'yin davomida josuslarni o'chirib qo'yish."
+},
+{
+"i": 52,
+"uz": "Xazinalarni o'chirish"
+},
+{
+"i": 53,
+"uz": "Xaritaga xazinalar qo'shilmasin."
+},
+{
+"i": 54,
+"uz": "Biom"
+},
+{
+"i": 55,
+"uz": "O'simlik va hayvonot dunyosini tanlang."
+},
+{
+"i": 56,
+"uz": "Tasodifiy"
+},
+{
+"i": 57,
+"uz": "Biomni tasodifiy tanlash."
+},
+{
+"i": 58,
+"uz": "Kun vaqti"
+},
+{
+"i": 59,
+"uz": "O'yin kunduzi yoki tunda o'tishini tanlang."
+},
+{
+"i": 60,
+"uz": "Tasodifiy"
+},
+{
+"i": 61,
+"uz": "Kun vaqtini tasodifiy tanlash."
+},
+{
+"i": 62,
+"uz": "O'yin tezligi"
+},
+{
+"i": 63,
+"uz": "O'yin tezligini tanlang."
+},
+{
+"i": 64,
+"uz": "Tasodifiy"
+},
+{
+"i": 65,
+"uz": "Tasodifiy landshaftni tanlash."
+},
+{
+"i": 66,
+"uz": "Landshaft"
+},
+{
+"i": 67,
+"uz": "Ushbu xaritaning landshaftlaridan birini tanlang."
+},
+{
+"i": 68,
+"uz": "Xarita filtri"
+},
+{
+"i": 69,
+"uz": "Xarita filtrini tanlang."
+},
+{
+"i": 70,
+"uz": "Xarita"
+},
+{
+"i": 71,
+"uz": "Xaritani tanlash"
+},
+{
+"i": 72,
+"uz": "O'ynash uchun xaritani tanlang."
+},
+{
+"i": 73,
+"uz": "Tasodifiy"
+},
+{
+"i": 74,
+"uz": "Berilgan xaritalardan istalganini tasodifiy tanlash."
+},
+{
+"i": 75,
+"uz": "Xarita o'lchami"
+},
+{
+"i": 76,
+"uz": "Xarita o'lchamini tanlang. (Katta o'lchamlar o'yin tezligini pasaytirishi mumkin.)"
+},
+{
+"i": 77,
+"uz": "Xarita turi"
+},
+{
+"i": 78,
+"uz": "Xarita turini tanlang."
+},
+{
+"i": 79,
+"uz": "O'yinchilar soni"
+},
+{
+"i": 80,
+"uz": "O'yinchilar sonini tanlang."
+},
+{
+"i": 81,
+"uz": "O'yinchilarning joylashuvi"
+},
+{
+"i": 82,
+"uz": "Ushbu xaritadagi boshlang'ich joylashuv tartiblaridan birini tanlang."
+},
+{
+"i": 83,
+"uz": "Tasodifiy"
+},
+{
+"i": 84,
+"uz": "O'yin boshlanganda o'yinchilarning joylashuv tartibi tasodifiy tanlanadi."
+},
+{
+"i": 85,
+"uz": "Cheklanmagan"
+},
+{
+"i": 86,
+"uz": "Har bir o'yinchiga"
+},
+{
+"i": 87,
+"uz": "Ogohlantirish: bu sozlamalar barcha o'yinchilar eng yuqori aholi chegarasiga yetganda o'yinning sezilarli darajada qotishiga olib kelishi mumkin."
+},
+{
+"i": 88,
+"uz": "Aholi chegarasi turi"
+},
+{
+"i": 89,
+"uz": "Aholi chegarasi turini tanlang."
+},
+{
+"i": 90,
+"uz": "Boshlang'ich resurslar"
+},
+{
+"i": 91,
+"uz": "O'yinning boshlang'ich resurslarini tanlang."
+},
+{
+"i": 92,
+"uz": "Har bir resursning boshlang'ich miqdori: %(resources)s."
+},
+{
+"i": 93,
+"uz": "Har bir o'yinchiga"
+},
+{
+"i": 94,
+"uz": "Qiyinlik darajasi"
+},
+{
+"i": 95,
+"uz": "Ushbu ssenariyning qiyinlik darajasini tanlang."
+},
+{
+"i": 96,
+"uz": "Suv sathi"
+},
+{
+"i": 97,
+"uz": "Ushbu xaritaning suv sathini tanlang."
+},
+{
+"i": 98,
+"uz": "Sulh"
+},
+{
+"i": 99,
+"uz": "Hech qanday hujum qilib bo'lmaydigan vaqtni belgilang."
+},
+{
+"i": 100,
+"uz": "Sulh yo'q"
+},
+{
+"i": 101,
+"uz": "%(minutes)s daqiqa"
+},
+{
+"i": 102,
+"uz": "Yodgorliklar soni"
+},
+{
+"i": 103,
+"uz": "%(number)s ta yodgorlik"
+},
+{
+"i": 104,
+"uz": "Xaritada paydo bo'ladigan yodgorliklarning umumiy soni. Yodgorlik g'alabasi faqat bitta yoki ikkita yodgorlik bilan eng haqqoniy bo'ladi. Soni ko'proq bo'lsa, yodgorliklarni egallash aura bonuslarini olish uchun muhim."
+},
+{
+"i": 105,
+"uz": "Yodgorlik muddati"
+},
+{
+"i": 106,
+"uz": "O'yinchi Yodgorlik g'alabasiga erishguncha o'tadigan daqiqalar."
+},
+{
+"i": 107,
+"uz": "%(min)s daqiqa"
+},
+{
+"i": 108,
+"uz": "Darhol g'alaba."
+},
+{
+"i": 109,
+"uz": "Dengiz sathi ko'tarilish vaqti"
+},
+{
+"i": 110,
+"uz": "Suv qachon ko'tarila boshlashini belgilang."
+},
+{
+"i": 111,
+"uz": "%(minutes)s daqiqa"
+},
+{
+"i": 112,
+"uz": "Mo'jiza muddati"
+},
+{
+"i": 113,
+"uz": "O'yinchi Mo'jiza g'alabasiga erishguncha o'tadigan daqiqalar"
+},
+{
+"i": 114,
+"uz": "Orqaga"
+},
+{
+"i": 115,
+"uz": "Lobbiga qaytish."
+},
+{
+"i": 116,
+"uz": "Bosh menyuga qaytish."
+},
+{
+"i": 117,
+"uz": "%(hotkey_civinfo)s / %(hotkey_structree)s: Sivilizatsiya sharhi / Binolar daraxtini ko'rish\nBosilganda oxirgi ochilgani qayta ochiladi."
+},
+{
+"i": 118,
+"uz": "Ko'p kishilik o'yin lobbisini alohida oynada ko'rsatish."
+},
+{
+"i": 119,
+"uz": "Men tayyorman"
+},
+{
+"i": 120,
+"uz": "Tayyor holda qolish"
+},
+{
+"i": 121,
+"uz": "Men tayyor emasman!"
+},
+{
+"i": 122,
+"uz": "O'ynashga tayyor ekaningizni bildiring."
+},
+{
+"i": 123,
+"uz": "O'yin sozlamalari o'zgarsa ham tayyor holda qoling."
+},
+{
+"i": 124,
+"uz": "O'ynashga tayyor emasligingizni bildiring."
+},
+{
+"i": 125,
+"uz": "Tanlangan barcha sivilizatsiyalarni boshlang'ich holatga (tasodifiy) qaytarish."
+},
+{
+"i": 126,
+"uz": "Barcha jamoalarni boshlang'ich holatga qaytarish."
+},
+{
+"i": 127,
+"uz": "Saqlangan o'yin"
+},
+{
+"i": 128,
+"uz": "O'yin ochuvchi saqlangan o'yinni yukladi."
+},
+{
+"i": 129,
+"uz": "O'yinni boshlash!"
+},
+{
+"i": 130,
+"uz": "Joriy sozlamalar bilan yangi o'yinni boshlash."
+},
+{
+"i": 131,
+"uz": "Joriy sozlamalar bilan yangi o'yinni boshlash (barcha o'yinchilar tayyor bo'lmaguncha o'chirilgan)."
+},
+{
+"i": 132,
+"uz": "O'yinchi nomlari yoki sozlamalarni avtomatik to'ldirish uchun %(hotkey)s tugmasini bosing."
+},
+{
+"i": 133,
+"uz": "Noma'lum o'yinchi"
+},
+{
+"i": 134,
+"uz": "<%(username)s>"
+},
+{
+"i": 135,
+"uz": "%(username)s %(message)s"
+},
+{
+"i": 136,
+"uz": "%(username)s qo'shildi"
+},
+{
+"i": 137,
+"uz": "%(username)s chiqib ketdi"
+},
+{
+"i": 138,
+"uz": "%(username)s chiqarib yuborildi"
+},
+{
+"i": 139,
+"uz": "%(username)s bloklandi"
+},
+{
+"i": 140,
+"uz": "* %(username)s tayyor emas."
+},
+{
+"i": 141,
+"uz": "* %(username)s tayyor!"
+},
+{
+"i": 142,
+"uz": "O'yin sozlamalari o'zgartirildi"
+},
+{
+"i": 143,
+"uz": "Yuborish"
+},
+{
+"i": 144,
+"uz": "== %(message)s"
+},
+{
+"i": 145,
+"uz": "%(time)s %(message)s"
+},
+{
+"i": 146,
+"uz": "\\[%(time)s]"
+},
+{
+"i": 147,
+"uz": "HH:mm"
+},
+{
+"i": 148,
+"uz": "Hiyla kodlari yoqilgan."
+},
+{
+"i": 149,
+"uz": "Reytingli o'yin."
+},
+{
+"i": 150,
+"uz": "“%(name)s” sozlamalar bo'limini ochish/yopish uchun bosing."
+},
+{
+"i": 151,
+"uz": "Xarita tanlanmagan"
+},
+{
+"i": 152,
+"uz": "Mavjud xaritalar ro'yxatini ko'rish uchun bosing."
+},
+{
+"i": 153,
+"uz": "Bu xabar keyingi safar ham ko'rsatilsin."
+},
+{
+"i": 154,
+"uz": "Yuklanmoqda"
+},
+{
+"i": 155,
+"uz": "Xarita ma'lumotlari yuklanmoqda. Iltimos, kuting…"
+},
+{
+"i": 156,
+"uz": "O'yinni sozlash"
+},
+{
+"i": 157,
+"uz": "%(name)s o'yini"
+},
+{
+"i": 158,
+"uz": "Iltimos, to'g'ri server nomini kiriting."
+},
+{
+"i": 159,
+"uz": "Server port raqami %(min)s va %(max)s oralig'ida bo'lishi kerak."
+},
+{
+"i": 160,
+"uz": "Serverga ulanilmoqda..."
+},
+{
+"i": 161,
+"uz": "Server ishlamayapti."
+},
+{
+"i": 162,
+"uz": "Parol noto'g'ri."
+},
+{
+"i": 163,
+"uz": "Siz bloklangansiz."
+},
+{
+"i": 164,
+"uz": "Serverning mahalliy IP manzilini aniqlab bo'lmadi (u shu tarmoqda deb taxmin qilingan edi)."
+},
+{
+"i": 165,
+"uz": "\\[Noto'g'ri qiymat %(reason)s]"
+},
+{
+"i": 166,
+"uz": "Serverga ulanib bo'lmadi."
+},
+{
+"i": 167,
+"uz": "Ulanish amalga oshmadi"
+},
+{
+"i": 168,
+"uz": "Serverda ro'yxatdan o'tilmoqda..."
+},
+{
+"i": 169,
+"uz": "O'yin allaqachon boshlangan, qayta qo'shilinmoqda..."
+},
+{
+"i": 170,
+"uz": "Bu o'yin nomi allaqachon band."
+},
+{
+"i": 171,
+"uz": "O'yin ochib bo'lmadi: %(message)s."
+},
+{
+"i": 172,
+"uz": "Xato"
+},
+{
+"i": 173,
+"uz": "O'yinga qo'shilib bo'lmadi: %(message)s."
+},
+{
+"i": 174,
+"uz": "%(playername)s o'yini"
+},
+{
+"i": 175,
+"uz": "Ko'p kishilik o'yin"
+},
+{
+"i": 176,
+"uz": "Mavjud o'yinga qo'shilish."
+},
+{
+"i": 177,
+"uz": "O'yinchi nomi:"
+},
+{
+"i": 178,
+"uz": "Server nomi yoki IP manzili:"
+},
+{
+"i": 179,
+"uz": "Server porti:"
+},
+{
+"i": 180,
+"uz": "Standart portdan foydalanish uchun bo'sh qoldiring."
+},
+{
+"i": 181,
+"uz": "O'yin ochish uchun serveringizni sozlang."
+},
+{
+"i": 182,
+"uz": "Server nomi:"
+},
+{
+"i": 183,
+"uz": "Server paroli:"
+},
+{
+"i": 184,
+"uz": "Parol talab qilinmasligi uchun bo'sh qoldiring."
+},
+{
+"i": 185,
+"uz": "Davom etish"
+},
+{
+"i": 186,
+"uz": "Bekor qilish"
+},
+{
+"i": 187,
+"uz": "Parol:"
+},
+{
+"i": 188,
+"uz": "Tasdiqlash"
+},
+{
+"i": 189,
+"uz": "%(percentage)s%%"
+},
+{
+"i": 190,
+"uz": "“%(map)s” yaratilmoqda"
+},
+{
+"i": 191,
+"uz": "“%(map)s” yuklanmoqda"
+},
+{
+"i": 192,
+"uz": "“Zevs \\[…] o'z qonunini o'rnatdi: donolik azob-uqubat orqali keladi. \\[…] Shu tariqa odamlar o'z xohishiga qarshi me'yorni saqlashni o'rganadilar. \\[…] Bunday marhamat qattiq va shafqatsizdir.” \\n— Esxil (“Agamemnon”, 176–183)"
+},
+{
+"i": 193,
+"uz": "“U \\[Yelena] Ilionga sep qilib halokat olib keldi.” \\n— Esxil (“Agamemnon”, 406)"
+},
+{
+"i": 194,
+"uz": "“Har bir zolimning qalbida oxir-oqibat shunday zahar unib chiqadi: u do'stiga ishona olmaydi.” \\n— Esxil (“Zanjirband Prometey”, 224–225)"
+},
+{
+"i": 195,
+"uz": "“Vaqt o'tishi bilan hamma narsani o'rgatadi.” \\n— Esxil (“Zanjirband Prometey”, 981)"
+},
+{
+"i": 196,
+"uz": "“Uning ahdi — eng yaxshi bo'lib ko'rinish emas, balki chindan ham eng yaxshi bo'lish.” \\n— Esxil (“Yetti kishi Fivaga qarshi”, 592)"
+},
+{
+"i": 197,
+"uz": "“Omadi chopgan ahmoq — og'ir yuk.” \\n— Esxil (383-parcha)"
+},
+{
+"i": 198,
+"uz": "“Xudolar o'ziga o'zi yordam berganlarga yordam beradi.” \\n— Ezop (“Gerakl va aravakash”)"
+},
+{
+"i": 199,
+"uz": "“Ertangi kun ehtiyojiga bugundan tayyorlanish — tejamkorlikdir.” \\n— Ezop (“Chumoli va chigirtka”)"
+},
+{
+"i": 200,
+"uz": "“Birlikda — kuch.” \\n— Ezop (“Bir bog'lam cho'p”)"
+},
+{
+"i": 201,
+"uz": "“O'zi qiyin ahvolga tushib qolgan odamning maslahatiga hech qachon ishonma.” \\n— Ezop (“Tulki va echki”)"
+},
+{
+"i": 202,
+"uz": "“Yaqindan tanish bo'lish mensimaslikni tug'diradi; tanishish esa noto'g'ri tasavvurlarni yumshatadi.” \\n— Ezop (“Tulki va sher”)"
+},
+{
+"i": 203,
+"uz": "“Manmanlik odamni halokatga olib borishi mumkin.” \\n— Ezop (“Qurbaqa va ho'kiz”)"
+},
+{
+"i": 204,
+"uz": "“Shoshmasdan, bir maromda yurgan poygada yutadi.” \\n— Ezop (“Quyon va toshbaqa”)"
+},
+{
+"i": 205,
+"uz": "“O'z boshingga tushgan kulfatdan ko'ra, o'zgalar kulfatidan saboq olgan afzal.” \\n— Ezop (“Sher, eshak va tulki ovda”)"
+},
+{
+"i": 206,
+"uz": "“Dushmanning va'dasi buzilish uchun beriladi.” \\n— Ezop (“Enaga va bo'ri”)"
+},
+{
+"i": 207,
+"uz": "“Zolimga har qanday bahona yetarli.” \\n— Ezop (“Bo'ri va qo'zichoq”)"
+},
+{
+"i": 208,
+"uz": "“Agar biror olijanob ish qilgan bo'lsam, shuning o'zi yetarli yodgorlik; qilmagan bo'lsam, dunyodagi barcha haykallar ham xotiramni saqlab qololmaydi.” \\n— Spartalik Agesilay II (Plutarx, “Axloqiy asarlar”, “Spartaliklarning hikmatlari”, 215a)"
+},
+{
+"i": 209,
+"uz": "“Spartaliklar dushman nechta deb so'ramaydi, faqat qayerda deb so'raydi.” \\n— Spartalik Agis II (Plutarx, “Axloqiy asarlar”, “Spartaliklarning hikmatlari”, 215d)"
+},
+{
+"i": 210,
+"uz": "“Men uchun yig'lamang: nohaq azob chekayotgan bo'lsam-da, men o'z qotillarimdan baxtliroq ahvoldaman.” \\n— Spartalik Agis IV, jallodlaridan biri yig'layotganini ko'rib (Plutarx, “Qiyosiy hayotnomalar”, “Agis”, 20-bo'lim)"
+},
+{
+"i": 211,
+"uz": "“Faqat jinsiy yaqinlik va uyqugina menga o'limga mahkum banda ekanimni eslatadi.” \\n— Iskandar Zulqarnayn (Plutarx, “Qiyosiy hayotnomalar”, “Iskandar”, 22-bo'lim)"
+},
+{
+"i": 212,
+"uz": "“Dabdabada yashash — qullarga xos, mehnat qilish esa shohlarga xos ish. \\[…] Fathning maqsadi va mohiyati mag'lublarning illatlari va zaifliklaridan saqlanish ekanini bilmaysizlarmi?” \\n— Iskandar Zulqarnayn (Plutarx, “Qiyosiy hayotnomalar”, “Iskandar”, 40-bo'lim)"
+},
+{
+"i": 213,
+"uz": "“Mashaqqat chekib, xavf-xatarga tik boradiganlarning ishlari shonlidir; mardona yashab, o'zidan o'lmas shuhrat qoldirib o'lish esa huzurbaxshdir.” \\n— Iskandar Zulqarnayn, o'z qo'shiniga murojaat qilib (Arrian, “Iskandarning yurishi”, 5.26)"
+},
+{
+"i": 214,
+"uz": "“Menimcha, mard odam uchun mashaqqatlarning chegarasi yo'q, faqat mashaqqatlarning o'zi bor — agar ular shonli yutuqlarga olib borsa.” \\n— Iskandar Zulqarnayn, o'z qo'shiniga murojaat qilib (Arrian, “Iskandarning yurishi”, 5.26)"
+},
+{
+"i": 215,
+"uz": "“Agar men Iskandar bo'lmaganimda, \\[Sinop shahridan bo'lgan] Diogen bo'lishni istardim.” \\n— Iskandar Zulqarnayn, o'zi uchratgan faylasufning soddaligidan ta'sirlanib (Plutarx, “Axloqiy asarlar”, “Iskandar Zulqarnaynning omadi haqida”, 332a–b)"
+},
+{
+"i": 216,
+"uz": "“Eng kuchlisiga!” \\n— Iskandar Zulqarnayn, o'lim to'shagida undan keyin kim shoh bo'lishi so'ralganda (Arrian, “Iskandarning yurishi”, 7.26)"
+},
+{
+"i": 217,
+"uz": "“Men g'alabani o'g'irlamayman.” \\n— Iskandar Zulqarnayn, forslarga tunda hujum qilish taklif etilganda (Plutarx, “Qiyosiy hayotnomalar”, “Iskandar”, 31-bo'lim)"
+},
+{
+"i": 218,
+"uz": "“Yozilgan qonunlar o'rgimchak to'riga o'xshaydi: ular zaif va kambag'alni tutib qoladi, ammo boy va qudratlilar ularni yirtib tashlaydi.” \\n— Anaxarsis (Plutarx, “Qiyosiy hayotnomalar”, “Solon”, 5-bo'lim)"
+},
+{
+"i": 219,
+"uz": "“Agora — odamlar bir-birini aldashi va ochko'zlik qilishi uchun maxsus ajratilgan joy.” \\n— Anaxarsis, Yunonistonga sayohat qilgan skif faylasufi (Diogen Laertiy, “Mashhur faylasuflarning hayoti va qarashlari”, “Anaxarsis”, 5-bo'lim)"
+},
+{
+"i": 220,
+"uz": "“Biz bu dalalarni dalalarga emas, balki o'zimizga g'amxo'rlik qilish orqali qo'lga kiritganmiz.” \\n— Spartalik Anaksandrid II (Plutarx, “Axloqiy asarlar”, “Spartaliklarning hikmatlari”, 217a)"
+},
+{
+"i": 221,
+"uz": "“Yaxshi odamni yomonidan ajrata olmay qolgan davlatlar halokatga mahkum.” \\n— Antisfen (Diogen Laertiy, “Mashhur faylasuflarning hayoti va qarashlari”, “Antisfen”, 5-bo'lim)"
+},
+{
+"i": 222,
+"uz": "“Tulki ko'p hiyla biladi, tipratikan esa bittasini — ammo zo'rini.” \\n— Arxilox (201-parcha)"
+},
+{
+"i": 223,
+"uz": "“Menga tayanch nuqtasini bering — men dunyoni joyidan qo'zg'ataman.” \\n— Arximed, richagdan foydalanishi haqida (Diodor Sitsiliyalik, “Tarixiy kutubxona”, XXVI kitob parchalari, 18-bo'lim)"
+},
+{
+"i": 224,
+"uz": "“Shaharlar baland devorlar va harbiy kemalar qurish sabog'ini do'stlaridan emas, dushmanlaridan oladi.” \\n— Aristofan (“Qushlar”)"
+},
+{
+"i": 225,
+"uz": "“Haqiqatni himoya qilish yo'lida hatto eng yaqin shaxsiy rishtalarni ham qurbon qilish, ayniqsa faylasuf uchun, majburiydir.” \\n— Arastu (“Nikomax axloqi”, I. 1096a.11)"
+},
+{
+"i": 226,
+"uz": "“Baxt bo'sh vaqtga bog'liq: zero biz bo'sh vaqtga ega bo'lish uchun band bo'lamiz va tinch yashash uchun urush qilamiz.” \\n— Arastu (“Nikomax axloqi”, X. 1177b.4)"
+},
+{
+"i": 227,
+"uz": "“Inson tabiatan siyosiy mavjudotdir.” \\n— Arastu (“Siyosat”, I. 1253a.2)"
+},
+{
+"i": 228,
+"uz": "“Oligarx ham, zolim ham xalqqa ishonmaydi, shu bois uni qurolidan mahrum qiladi.” \\n— Arastu (“Siyosat, V. 1311a.11)"
+},
+{
+"i": 229,
+"uz": "“Falsafadan olgan foydam shuki: boshqalar faqat qonundan qo'rqib qiladigan ishni men buyruqsiz qilaman.” \\n— Arastu (Diogen Laertiy, “Mashhur faylasuflarning hayoti va qarashlari”, “Arastu”, 20-bo'lim)"
+},
+{
+"i": 230,
+"uz": "“Men dushmanlarini yengganni emas, o'z istaklarini yengganni mardroq deb bilaman, chunki eng og'ir g'alaba — o'z ustingdan qozonilgan g'alabadir.” \\n— Arastu (Stobey, “Gulchambar”, 223)"
+},
+{
+"i": 231,
+"uz": "“Iskandarning o'zi tashnalikdan qiynalgan bo'lsa-da, katta azob va mashaqqat bilan qo'shinni piyoda boshlab bordi \\[…]. Shu payt yengil qurollangan askarlardan bir nechtasi \\[…] ozgina suv topib \\[…], uni dubulg'aga quyib, uning oldiga olib keldi. U suvni oldi, olib kelganlarga minnatdorlik bildirdi va shu zahoti hammaning ko'z o'ngida yerga to'kib yubordi.” \\n— Arrian Iskandarning Gedrosiya sahrosi orqali yurishi haqida (“Iskandarning yurishi”, 6.26)"
+},
+{
+"i": 232,
+"uz": "“U \\[Iskandar] nayzasini Mitridatning yuziga sanchib, uni yerga qulatdi. Shunda Roysak \\[bir fors] \\[…] uning boshiga qilich bilan urdi. \\[…] Iskandar nayzasini uning sovutidan o'tkazib ko'kragiga sanchdi va uni ham yerga qulatdi. Spitridat \\[bir fors] orqadan Iskandarga qilich ko'targan edi hamki, Klit \\[…] uning qo'lini chopib tashladi.” \\n— Arrian Granik jangi haqida (“Iskandarning yurishi”, 1.15)"
+},
+{
+"i": 233,
+"uz": "“Har bir kishi o'z avlodlariga eslatsinki, ular ham askardir va ota-bobolarining safini tashlab ketmasligi, qo'rqoqlik qilib chekinmasligi kerak.” \\n— Aspasiya (Aflotun, “Meneksen”, 246b)"
+},
+{
+"i": 234,
+"uz": "“Kvintiliy Var, legionlarimni qaytarib ber!” \\n— Avgust, Tevtoburg o'rmonidagi jangda uchta legion qirib tashlanganidan so'ng (Svetoniy, “Ilohiy Avgust”, 23-bo'lim)"
+},
+{
+"i": 235,
+"uz": "“O'n to'qqiz yoshimda o'z tashabbusim bilan va o'z hisobimdan qo'shin to'pladim hamda u bilan bir guruhning zulmi ostida ezilgan davlatni ozod qildim.” \\n— Avgust, o'z tarjimai holida (“Res Gestae Divi Augusti”, 1-bo'lim)"
+},
+{
+"i": 236,
+"uz": "“Men butun dunyo bo'ylab, dengizda va quruqlikda fuqarolar urushlari va tashqi urushlar olib bordim va g'olib bo'lgach, afv so'ragan barcha fuqarolarni ayadim. Xavfsiz ravishda afv etish mumkin bo'lgan begona xalqlarni esa yo'q qilishdan ko'ra saqlab qolishni afzal ko'rdim.” \\n— Avgust, o'z tarjimai holida (“Res Gestae Divi Augusti”, 3-bo'lim)"
+},
+{
+"i": 237,
+"uz": "“Tutadigan yo'lingni obdon o'ylab tanla; ammo tanlaganingdan keyin unda qat'iyat bilan sobit tur.” \\n— Priyenalik Biant (Diogen Laertiy, “Mashhur faylasuflarning hayoti va qarashlari”, “Biant”, 5-bo'lim)"
+},
+{
+"i": 238,
+"uz": "“Shohning qayg'udan sochini yulishi qanchalik ahmoqlik edi — go'yo kallik g'amga davo bo'ladigandek.” \\n— Borisfenlik Bion (Sitseron, “Tuskulum suhbatlari”, III. 26)"
+},
+{
+"i": 239,
+"uz": "“U boylikka ega bo'lgani yo'q; boylik unga ega bo'lib olgan.” \\n— Borisfenlik Bion, bir boy xasis haqida (Diogen Laertiy, “Mashhur faylasuflarning hayoti va qarashlari”, “Bion”, 50-bo'lim)"
+},
+{
+"i": 240,
+"uz": "“Mag'lublarning holiga voy!” \\n— Brenn, Rimni (Kapitoliy tepaligidagi garnizondan tashqari) bosib olgan gallar sardori. Kamill Veyidan yetib kelib, uni qamal qilganida, u 1000 funt oltin evaziga chiqib ketishga kelishdi, biroq soxta tarozi toshlarini ishlatdi, rimliklar shikoyat qilganda esa tarozi pallasiga qilichini ham tashladi (Polibiy, “Tarix”, II. 18)"
+},
+{
+"i": 241,
+"uz": "“Talonchilik, qirg'in va bosqinni ular \\[ya'ni rimliklar] yolg'ondan imperiya deb ataydi; ular yerni sahroga aylantirib, buni tinchlik deydi.” \\n— Kalgak, Kaledoniya sardori, Graupiy tog'i jangi oldidan so'zlagan nutqida (Tatsit, “Agrikola”, 30)"
+},
+{
+"i": 242,
+"uz": "“O'g'rini tutish uchun o'g'rini yubor.” \\n— Kallimax (“Epigrammalar”, 44)"
+},
+{
+"i": 243,
+"uz": "“Butun insoniyat o'z ayollari ustidan hukmronlik qiladi, biz esa butun insoniyat ustidan, ammo bizning ustimizdan ayollarimiz hukmronlik qiladi.” \\n— Katta Katon (Plutarx, “Axloqiy asarlar”, “Rimliklarning hikmatlari”, 198e)"
+},
+{
+"i": 244,
+"uz": "“Eng yomon hukmdor — o'zini boshqara olmaydigan hukmdor.” \\n— Katta Katon (Plutarx, “Axloqiy asarlar”, “Rimliklarning hikmatlari”, 198f)"
+},
+{
+"i": 245,
+"uz": "“Donolar ahmoqlardan ahmoqlar donolardan o'rganganidan ko'ra ko'proq narsa o'rganadi.” \\n— Katta Katon (Plutarx, “Qiyosiy hayotnomalar”, “Katta Katon”, 9-bo'lim)"
+},
+{
+"i": 246,
+"uz": "“Bundan tashqari, men Karfagen vayron qilinishi kerak deb hisoblayman.” \\n— Katta Katon, umrining so'nggi yillarida barcha nutqlarini shu so'zlar bilan tugatgan (Plutarx, “Qiyosiy hayotnomalar”, “Katta Katon”, 27-bo'lim)"
+},
+{
+"i": 247,
+"uz": "“Yunoniston taqdiri qil ustida turganida biz chekinmadik va uni qutqarish uchun jonimizni berdik.” \\n— Korinfliklarning Fors urushlarida halok bo'lganlar qabriga bitgan yozuvi (Plutarx, “Axloqiy asarlar”, “Gerodotning g'arazgo'yligi haqida”, 870e)"
+},
+{
+"i": 248,
+"uz": "“Shunda chinakam qon to'kildi, chunki ikki saf shu qadar yaqin ediki, qalqon qalqonga urilar, ular qilichlarini bir-birining yuziga sanchar edi. Zaif yoki qo'rqoqlarning chekinishiga imkon yo'q edi; ular xuddi yakkama-yakka olishuvdagidek birma-bir jang qildi.” \\n— Kursiy Ruf Iss jangi haqida (“Iskandar Zulqarnayn tarixi”, III. 11.5)"
+},
+{
+"i": 249,
+"uz": "“Men forslarga saltanat barpo qilib bergan Kirman. Shuning uchun suyaklarimni yopib turgan shu bir hovuch tuproqni mendan qizg'anma.” \\n— Buyuk Kirning qabr toshidagi yozuv (Plutarx, “Qiyosiy hayotnomalar”, “Iskandar”, 69-bo'lim)"
+},
+{
+"i": 250,
+"uz": "“Men Doroman, buyuk shoh, shohlar shohi, Fors shohi, mamlakatlar shohi, \\[…] jami 23 ta yurt.” \\n— Doro I (Behistun bitigi, I ustun, 1–6)"
+},
+{
+"i": 251,
+"uz": "“Fraort qo'lga olinib, huzurimga keltirildi. Men uning burni, quloqlari va tilini kesdim, bir ko'zini o'ydim; u saroyim darvozasi oldida kishanda saqlandi va butun xalq uni ko'rdi. So'ng uni Ekbatanada xochga tortdim; uning eng yaqin tarafdorlari bo'lganlarning esa \\[…] terisini shilib, ichiga somon tiqib osib qo'ydim.” \\n— Doro I (Behistun bitigi, II ustun, 32)"
+},
+{
+"i": 252,
+"uz": "“Kambag'al odam kam narsa istash bilan o'zini boy qiladi.” \\n— Demokrit (parcha)"
+},
+{
+"i": 253,
+"uz": "“O'zingdan past odamning hukmi ostida bo'lish og'ir.” \\n— Demokrit (parcha)"
+},
+{
+"i": 254,
+"uz": "“Jismoniy kuch faqat chorva molida qadrli, insonda esa xarakter kuchi qadrlidir.” \\n— Demokrit (parcha)"
+},
+{
+"i": 255,
+"uz": "“Adolatsizlik, qasamxo'rlik va xiyonat ustiga mustahkam hokimiyat qurib bo'lmaydi.” \\n— Demosfen, kuchayib borayotgan Makedoniyalik Filipp II ga qarshi ko'plab nutqlaridan birida (“Ikkinchi Olinf nutqi”, 10)"
+},
+{
+"i": 256,
+"uz": "“Ijro, ijro va yana ijro.” \\n— Demosfen, notiqlikning eng muhim uch unsuri nima deb so'ralganda (Sitseron, “Notiq haqida”, 3.213)"
+},
+{
+"i": 257,
+"uz": "“Avval makedonlar vahimali hayqiriq ko'tardi, keyin forslar javob qaytardi, shunda jang maydoniga tutash butun tog' yonbag'ri aks sado berdi; besh yuz ming kishi bir ovozdan qichqirgani uchun bu ikkinchi na'ra makedonlarning jangovar hayqirig'idan balandroq edi.” \\n— Diodor Sitsiliyalik Iss jangi haqida (“Tarixiy kutubxona”, XVII., 33-bo'lim)"
+},
+{
+"i": 258,
+"uz": "“Brasid kema ko'prigida turib olib, o'ziga yopirilgan afinaliklar to'dasini o'sha yerdan qaytarib turdi. Avvaliga u hujum qilganlarning ko'pini o'ldirdi, ammo bir muddat o'tgach, unga behisob o'q-nayzalar yog'ilib, tanasining old qismidan ko'p jarohat oldi.” \\n— Diodor Sitsiliyalik, Pilos jangidagi jasur spartalik haqida (“Tarixiy kutubxona”, XXII., 62-bo'lim)"
+},
+{
+"i": 259,
+"uz": "“Aflotun insonni ikki oyoqli, patsiz jonzot deb ta'riflagan va olqishga sazovor bo'lgan edi. \\[Sinop shahridan bo'lgan] Diogen xo'rozning patini yulib, uni dars xonasiga olib kirdi va: “Mana Aflotunning odami”, — dedi. Shundan keyin ta'rifga “keng tirnoqli” degan so'zlar qo'shildi.” \\n— Diogen Laertiy (“Mashhur faylasuflarning hayoti va qarashlari”, “Diogen”, 40-bo'lim)"
+},
+{
+"i": 260,
+"uz": "“Men dunyo fuqarosiman.” \\n— Sinoplik Diogen (Diogen Laertiy, “Mashhur faylasuflarning hayoti va qarashlari”, “Diogen”, 63-bo'lim)"
+},
+{
+"i": 261,
+"uz": "“Men aqldan ozgan emasman, shunchaki mening kallam siznikidan boshqacha.” \\n— Sinoplik Diogen (Stobey, “Gulchambar”, 51)"
+},
+{
+"i": 262,
+"uz": "“Ha, sal chetroq tur, quyoshimni to'smagin.” \\n— Sinoplik Diogen, biror yordam kerakmi deb so'ragan Iskandar Zulqarnaynga (Plutarx, “Qiyosiy hayotnomalar”, “Iskandar”, 14-bo'lim)"
+},
+{
+"i": 263,
+"uz": "“Mag'lub o'zini mag'lub deb hisoblamas ekan, g'olib g'olib emas.” \\n— Enniy (“Yilnomalar”, 31.493-parcha)"
+},
+{
+"i": 264,
+"uz": "“Ey yo'lovchi, borib spartaliklarga ayt: biz ularning qonunlariga sodiq qolib, shu yerda yotibmiz.” \\n— Fermopildagi Leonid va uning jangchilari qabriga bitilgan yozuv (Gerodot, “Tarix”, VII. 228)"
+},
+{
+"i": 265,
+"uz": "“Qo'rqoq yuz o'giradi, mard esa xavf-xatarni tanlaydi.” \\n— Evripid (“Ifigeniya Tavridada”)"
+},
+{
+"i": 266,
+"uz": "“Sinovlar mardlarni yanada dadil qiladi, qo'rqoqlar esa hech narsaga erisha olmaydi.” \\n— Evripid (“Ifigeniya Tavridada”)"
+},
+{
+"i": 267,
+"uz": "“Qo'rqoqlar jangda hisobga kirmaydi; ular o'sha yerda bo'ladi-yu, ammo jangda bo'lmaydi.” \\n— Evripid (“Meleagr”)"
+},
+{
+"i": 268,
+"uz": "“Omad doim ehtiyotkorlar tomonida jang qiladi.” \\n— Evripid (“Pirifoy”)"
+},
+{
+"i": 269,
+"uz": "“Qalqoning bilan qayt yoki qalqon ustida.” \\n— Spartalik ayollarning o'z jangchilariga aytadigan xayrlashuv so'zi; bunda qo'rqoqlar jangda qochish uchun qalqonini tashlab ketishiga ishora qilingan (Plutarx, “Axloqiy asarlar”, “Spartalik ayollarning hikmatlari”, 241f)"
+},
+{
+"i": 270,
+"uz": "“Keldim, ko'rdim, yengdim.” \\n— Sezar, Pontlik Farnak II ni birinchi hujumdayoq tor-mor etganidan so'ng (Plutarx, “Qiyosiy hayotnomalar”, “Sezar”, 50-bo'lim)"
+},
+{
+"i": 271,
+"uz": "“Odamlar o'zlari istagan narsaga bajonidil ishonadilar.” \\n— Sezar (“Gall urushi haqida”, III. 18)"
+},
+{
+"i": 272,
+"uz": "“Men to'q, uzun sochli odamdan emas, rangpar va och ko'rinadiganidan qo'rqaman.” \\n— Sezar (Plutarx, “Qiyosiy hayotnomalar”, “Antoniy”, 11-bo'lim)"
+},
+{
+"i": 273,
+"uz": "“Tushdan to deyarli kun botguncha jang qilinib, g'alaba kim tomonda ekani noma'lum bo'lib turganida, germanlar bir tomondan zich saf bo'lib dushmanga tashlandi va uni orqaga surib tashladi; dushman qochishga tushgach esa kamonchilar qurshab olinib, qirib tashlandi.” \\n— Sezar Aleziya jangi haqida (“Gall urushi haqida”, VII. 80)"
+},
+{
+"i": 274,
+"uz": "“To'rtinchi kogortaning barcha senturionlari halok bo'ldi, bayroqdor o'ldirildi, bayroqning o'zi qo'ldan ketdi, boshqa kogortalarning deyarli barcha senturionlari yaralandi yoki halok bo'ldi; ular orasida legionning bosh senturioni, juda jasur inson Publiy Sekstiy Bakul ham bor edi — u ko'p va og'ir jarohatlardan shu qadar holdan toygan ediki, endi oyoqda tura olmas edi.” \\n— Sezar Sabis jangi haqida (“Gall urushi haqida”, II. 25)"
+},
+{
+"i": 275,
+"uz": "“Ammo dushman \\[…] shunday buyuk jasorat ko'rsatdiki, oldingi saf yiqilganda, ortdagilar ularning ustiga chiqib, jasadlar ustidan jangni davom ettirdi; bular ham o'ldirilgach, jasadlar uyumi yanada balandladi, tirik qolganlar esa bu uyumdan bizning askarlarimizga o'q-nayza otish yoki bizning nayzalarimizni ilib olib, qaytarib otish uchun qulay tepalik sifatida foydalandi.” \\n— Sezar Sabis jangi haqida (“Gall urushi haqida”, II. 27)"
+},
+{
+"i": 276,
+"uz": "“Qur'a tashlandi.” \\n— Sezar, o'z legioni bilan Rubikon daryosidan o'tib Italiyaga kirayotganda; bu o'lim jazosiga loyiq jinoyat bo'lib, uning Pompeyga qarshi fuqarolar urushiga sabab bo'lgan (Svetoniy, “O'n ikki Sezar hayoti”, 32)"
+},
+{
+"i": 277,
+"uz": "“Rimda ikkinchi bo'lgandan ko'ra, shu yerda birinchi bo'lganim afzal.” \\n— Sezar, Alp tog'laridagi bir varvar qishlog'idan o'tayotganda (Plutarx, “Qiyosiy hayotnomalar”, “Sezar”, 11-bo'lim)"
+},
+{
+"i": 278,
+"uz": "“Qonunlardan iqtibos keltirishni bas qiling, bizning qo'limizda qurol bor!” \\n— Pompey (Plutarx, “Qiyosiy hayotnomalar”, “Pompey”, 10-bo'lim)"
+},
+{
+"i": 279,
+"uz": "“Agar kishi boshqa birovning ko'zini o'yib olsa, uning ham ko'zi o'yib olinsin.” \\n— Hammurapi (Hammurapi qonunlari, 196-modda)"
+},
+{
+"i": 280,
+"uz": "“Men italiyaliklarga qarshi urush qilgani emas, italiyaliklarga Rimga qarshi yordam bergani keldim.” \\n— Gannibal (Polibiy, “Tarix”, III. 85)"
+},
+{
+"i": 281,
+"uz": "“Keling, bir qariyaning o'limini kuta olmayotgan rimliklarning tashvishiga endi chek qo'yaylik.” \\n— Gannibalning o'z joniga qasd qilish oldidan aytgan so'nggi so'zlari; u surgunda edi, Flaminiy esa mahalliy hukmdorni uni topshirishga majburlayotgan edi (Liviy, “Rim tarixi”, XXXIX. 51)"
+},
+{
+"i": 282,
+"uz": "“Xalqlar ichida eng shafqatsiz va eng takabbur bo'lgan ular \\[ya'ni rimliklar] dunyoni o'zlariniki va o'z xohishlariga bo'ysunadigan deb hisoblaydi. Biz kim bilan urushishimiz, kim bilan tinch yashashimizni ham o'zlari hal qilishni to'g'ri deb biladi.” \\n— Gannibal, o'z qo'shiniga murojaat qilib (Liviy, “Rim tarixi”, XXI. 44)"
+},
+{
+"i": 283,
+"uz": "“Siz mard bo'lishingiz va g'alaba yoki o'limdan boshqa har qanday umiddan voz kechishingiz kerak.” \\n— Gannibal, o'z qo'shiniga murojaat qilib (Liviy, “Rim tarixi”, XXI. 44)"
+},
+{
+"i": 284,
+"uz": "“Urush — hamma narsaning otasi va shohi: u birovlarni xudo, birovlarni inson qilgan; birovlarni qul, birovlarni ozod qilgan.” \\n— Geraklit (Ippolit, “Barcha bid'atlarning raddiyasi”, IX. 4)"
+},
+{
+"i": 285,
+"uz": "“Bir daryoga ikki marta tusha olmaysan.” \\n— Geraklit (Aflotun, “Kratil”, 402a)"
+},
+{
+"i": 286,
+"uz": "“Senga achinishganidan ko'ra, hasad qilishgani yaxshiroq.” \\n— Gerodot (“Tarix”, III. 52)"
+},
+{
+"i": 287,
+"uz": "“Mayin o'lkalarda nozik odamlar tug'iladi.” \\n— Gerodot (“Tarix”, IX. 122)"
+},
+{
+"i": 288,
+"uz": "“Odamlar orasidagi eng achchiq dard — ko'p narsani bilib turib, hech narsaga qodir bo'lmaslik.” \\n— Gerodot (“Tarix”, IX. 16)"
+},
+{
+"i": 289,
+"uz": "“Uning \\[Kserks] qo'shini ko'p bo'lsa-da, mardlari kam edi.” \\n— Gerodot (“Tarix”, VII. 210)"
+},
+{
+"i": 290,
+"uz": "“Lakedemonliklar \\[spartaliklar] unutilmas jang qildi; ular o'zlari usta ekanini va havaskorlarga qarshi jang qilayotganini yaqqol ko'rsatdi.” \\n— Gerodot (“Tarix”, VII. 211)"
+},
+{
+"i": 291,
+"uz": "“Varvarlar kamondan o'q uzganida o'qlarining ko'pligidan quyosh nurini to'sib qo'yishi \\[…] aytilganda, u \\[Diyenek] \\[…] mehmon ularga \\[…] juda yaxshi xabar keltirganini aytdi: agar midiyaliklar quyoshni to'sib qo'ysa, ular bilan jang oftobda emas, soyada bo'ladi.” \\n— Gerodot Diyenek haqida; u Fermopildagi eng jasur spartalik jangchi sanalgan (Polibiy, “Tarix”, VII. 226)"
+},
+{
+"i": 292,
+"uz": "“Ikkala bashoratgoh \\[Delfi va Fiva] ham Krezga bir xil javob berdi: agar u forslarga qarshi qo'shin yuborsa, buyuk bir saltanatni vayron qiladi.” \\n— Gerodot; u keyinroq Krez vayron qilgan saltanat o'zining saltanati bo'lganini aytadi (“Tarix”, I. 53)"
+},
+{
+"i": 293,
+"uz": "“U \\[shoh Doro] afinaliklar kimligini so'radi va bilgach, kamonini olib kelishni buyurdi; o'qni kamon ipiga qo'yib, osmonga qarata otdi va o'qni uchirar ekan: “Ey Zevs, menga afinaliklardan o'ch olishni nasib et!” — dedi.” \\n— Gerodot, afinaliklarning Ioniya qo'zg'olonini qo'llab-quvvatlashi Fors shohi Doro I ning g'azabini qanday qo'zg'agani haqida (“Tarix”, V. 105)"
+},
+{
+"i": 294,
+"uz": "“U \\[shoh Doro] xizmatkorlaridan biriga har kuni dasturxon yozilganda uch marta: “Hukmdor, afinaliklarni yodingda tut!” — deb takrorlashni buyurdi.” \\n— Gerodot, afinaliklarning Ioniya qo'zg'olonini qo'llab-quvvatlashi Fors urushlariga qanday olib kelgani haqida (“Tarix”, V. 105)"
+},
+{
+"i": 295,
+"uz": "“Zabt etilgan Yunoniston o'zining yovvoyi g'olibini asir qildi va san'atlarini qishloqi Latsiyga olib kirdi.” \\n— Goratsiy (“Maktublar”, I maktub, 156–157)"
+},
+{
+"i": 296,
+"uz": "“G'azab — bir lahzalik telbalik, shuning uchun ehtirosingni jilovla, aks holda u seni jilovlaydi.” \\n— Goratsiy (“Maktublar”, II maktub, 62)"
+},
+{
+"i": 297,
+"uz": "“Qo'shningning devori yonayotgan bo'lsa, bu sening ham ishingdir.” \\n— Goratsiy (“Maktublar”, XVIII maktub, 84)"
+},
+{
+"i": 298,
+"uz": "“Vatan uchun o'lmoq shirin va sharaflidir.” \\n— Goratsiy (“Qasidalar”, III., II qasida, 13)"
+},
+{
+"i": 299,
+"uz": "“Men Kirman, olam shohi…” \\n— Bitik (Kir silindri)"
+},
+{
+"i": 300,
+"uz": "“Tinchlik paytida o'g'illar otalarini dafn etadi, urush paytida esa otalar o'g'illarini.” \\n— Krez, Lidiya shohi (Gerodot, “Tarix”, I. 87)"
+},
+{
+"i": 301,
+"uz": "“Qattiq jazo beradigan kishi xalqning nafratiga uchraydi; yengil jazo beradigani esa mensilmaydi. Ammo jazoni qilmishga yarasha beradigan kishi hurmat qozonadi.”\\n— Kautilya (“Arthashastra”, I.4.8–10)"
+},
+{
+"i": 302,
+"uz": "“Agar shoh g'ayratli bo'lsa, uning fuqarolari ham shunday g'ayratli bo'ladi.”\\n— Kautilya (“Arthashastra” I.19.1)"
+},
+{
+"i": 303,
+"uz": "“Yaxshi odamga turmushga chiq va yaxshi farzandlar tug'.” \\n— Leonid, Fermopilga jo'nash oldidan, u halok bo'lsa nima qilishini so'ragan xotiniga (Plutarx, “Axloqiy asarlar”, “Spartaliklarning hikmatlari”, 225a)"
+},
+{
+"i": 304,
+"uz": "“Kelib olinglar!” \\n— Leonid, undan va jangchilaridan qurolni tashlashni talab qilgan fors elchisiga (Plutarx, “Axloqiy asarlar”, “Spartaliklarning hikmatlari”, 225c)"
+},
+{
+"i": 305,
+"uz": "“Ba'zilari sonlari va paylari kesilgan holda tirik yotgan edi; ular bo'yin va tomoqlarini ochib, g'oliblardan qolgan qonlarini ham oqizib yuborishni so'rardi. Boshqalarining boshi yerga qazilgan chuqurlarga ko'milgan holda topildi. Aftidan, bu chuqurlarni ular o'zlari uchun o'zlari qazigan edi.” \\n— Liviy, Kann jangidan keyingi manzarani tasvirlab; bu jangda Gannibal rimliklarni butun tarixidagi eng og'ir mag'lubiyatga uchratgan (“Rim tarixi”, XXII. 51)"
+},
+{
+"i": 306,
+"uz": "“U yerda minglab-minglab rimliklar yotardi \\[…]. O'liklar orasidan u yer-bu yerda tong sovug'idan yaralari zirqiray boshlagan qonga belangan odam ko'tarilar va dushmanlari uni chopib tashlar edi.” \\n— Liviy, Kann jangidan keyingi manzarani tasvirlab; bu jangda Gannibal rimliklarni butun tarixidagi eng og'ir mag'lubiyatga uchratgan (“Rim tarixi”, XXII. 51)"
+},
+{
+"i": 307,
+"uz": "“G'isht o'rniga mardlardan devori bor shahar yaxshi mustahkamlangan shahardir.” \\n— Spartalik Likurg (Plutarx, “Qiyosiy hayotnomalar”, “Likurg”, 19-bo'lim)"
+},
+{
+"i": 308,
+"uz": "“Qochish — ha, lekin bu safar oyoqlarim bilan emas, qo'llarim bilan.” \\n— Brut, Sezar uchun qasos oluvchilarga qarshi jangda yengilgach, o'z joniga qasd qilish oldidan (Plutarx, “Qiyosiy hayotnomalar”, “Brut”, 52-bo'lim)"
+},
+{
+"i": 309,
+"uz": "“O zamonlar, o odatlar!” \\n— Sitseron (“Katilinaga qarshi”, I.)"
+},
+{
+"i": 310,
+"uz": "“Ideal davlat o'z sha'ni yoki xavfsizligini himoya qilishdan boshqa maqsadda hech qachon urush boshlamaydi.” \\n— Sitseron (“Davlat haqida”, III., 23)"
+},
+{
+"i": 311,
+"uz": "“Insonning birinchi burchi — haqiqatni izlash va tadqiq etish.” \\n— Sitseron (“Burchlar haqida”, I., 13)"
+},
+{
+"i": 312,
+"uz": "“Hech kim yana bir yil yashay olmayman deb o'ylaydigan darajada qari emas.” \\n— Sitseron (“Keksalik haqida”, 24-bo'lim)"
+},
+{
+"i": 313,
+"uz": "“Xalq farovonligi oliy qonun bo'lsin.” \\n— Sitseron (“Qonunlar haqida”, III., 3-bo'lim)"
+},
+{
+"i": 314,
+"uz": "“Tuganmas pul — urushning paylaridir.” \\n— Sitseron (“Filippikalar”, V., 5-bo'lim)"
+},
+{
+"i": 315,
+"uz": "“Urush paytida qonunlar sukut saqlaydi.” \\n— Sitseron (“Milonni himoya qilib”, IV., 11-bo'lim)"
+},
+{
+"i": 316,
+"uz": "“Senatorlar, to'dalarning “marhamati” mana shundan iborat: ular birovni o'ldirmay qo'yadi, keyin esa uni ayaganliklari bilan maqtanadi!” \\n— Sitseron, uni (hozircha) o'ldirmagan Mark Antoniyni qoralab (“Filippikalar”, II., 5-bo'lim)"
+},
+{
+"i": 317,
+"uz": "“Kemalar allaqachon jangovar o'rinlarini egallab bo'lganida ham u flotini ko'zdan kechirish uchun o'rnidan turmadi, balki chalqancha yotib osmonga tikilib turdi va Mark Agrippa dushmanni tor-mor qilmaguncha tirikligini bildirish uchun ham qo'zg'almadi.” \\n— Mark Antoniy, flot qo'mondoni vazifalarini boshqaga topshirgan Avgustni mazax qilib (Svetoniy, “Ilohiy Avgust”, 16-bo'lim)"
+},
+{
+"i": 318,
+"uz": "“Biz xohlaganimizdek emas, qo'limizdan kelganicha yashaymiz.” \\n— Menandr (“Androslik ayol”, 50-parcha)"
+},
+{
+"i": 319,
+"uz": "“Qochgan odam yana jang qila oladi.” \\n— Menandr (“Bir satrli hikmatlar”)"
+},
+{
+"i": 320,
+"uz": "“Xudolar suygan banda yosh o'ladi.” \\n— Menandr (“Ikki karra aldovchi”, 4-parcha)"
+},
+{
+"i": 321,
+"uz": "“Men anjirni anjir, belkurakni belkurak deb atayman.” \\n— Menandr (545 K parcha)"
+},
+{
+"i": 322,
+"uz": "“Eng buyuk shon-shuhrat eng katta xavf-xatarlardan qozoniladi. Otalarimiz forslarga qarshi chiqqanida ularning boyliklari biznikiga teng kelmas edi. Aslida, ular bor narsasidan ham voz kechgan edi. So'ng omad yoki moddiy ustunlik bilan emas, balki oqilona maslahat va dadil ishlar bilan bosqinchilarni quvib chiqardi hamda shahrimizni bugungi holiga keltirdi.” \\n— Perikl (Fukidid, “Peloponnes urushi tarixi”, I. 144.3–4)"
+}
+]

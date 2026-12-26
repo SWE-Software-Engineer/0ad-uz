@@ -1,0 +1,479 @@
+# 0 A.D. — o'zbekcha tarjima (Uzbek translation). https://github.com/SWE-Software-Engineer/0ad-uz
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. 0.28.0\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: gui/colormixer/colormixer.js:6
+msgid "Red"
+msgstr "Qizil"
+
+#: gui/colormixer/colormixer.js:6
+msgid "Green"
+msgstr "Yashil"
+
+#: gui/colormixer/colormixer.js:6
+msgid "Blue"
+msgstr "Ko'k"
+
+#: gui/colormixer/colormixer.js:7
+msgid "Save"
+msgstr "Saqlash"
+
+#: gui/colormixer/colormixer.js:7 gui/modio/modio.js:140 gui/modmod/modmod.xml:196
+msgid "Cancel"
+msgstr "Bekor qilish"
+
+#: gui/colormixer/colormixer.js:36
+msgid "Color"
+msgstr "Rang"
+
+#: gui/colormixer/colormixer.js:38
+msgid "Move the sliders to change the Red, Green and Blue components of the Color"
+msgstr "Rangning qizil, yashil va ko'k tarkibini o'zgartirish uchun surgichlarni suring"
+
+#: gui/common/functions_msgbox.js:36
+#, javascript-format
+msgid "Opening %(url)s\n in default web browser. Please wait…"
+msgstr "%(url)s\n standart brauzerda ochilmoqda. Iltimos, kuting…"
+
+#: gui/common/functions_msgbox.js:39
+msgid "Opening page"
+msgstr "Sahifa ochilmoqda"
+
+#: gui/common/l10n.js:9
+msgctxt "filesize unit"
+msgid "B"
+msgstr "B"
+
+#: gui/common/l10n.js:10
+msgctxt "filesize unit"
+msgid "KiB"
+msgstr "KiB"
+
+#: gui/common/l10n.js:11
+msgctxt "filesize unit"
+msgid "MiB"
+msgstr "MiB"
+
+#: gui/common/l10n.js:12
+msgctxt "filesize unit"
+msgid "GiB"
+msgstr "GiB"
+
+#: gui/common/l10n.js:33
+#, javascript-format
+msgid "%(filesize)s %(unit)s"
+msgstr "%(filesize)s %(unit)s"
+
+#: gui/common/l10n.js:46
+msgid "mm:ss"
+msgstr "mm:ss"
+
+#: gui/common/l10n.js:46
+msgid "HH:mm:ss"
+msgstr "HH:mm:ss"
+
+#: gui/common/l10n.js:143
+msgctxt "enumeration"
+msgid ", "
+msgstr ", "
+
+#: gui/common/mod.js:20
+#, javascript-format
+msgctxt "Mod comparison"
+msgid "%(mod)s (%(version)s)"
+msgstr "%(mod)s (%(version)s)"
+
+#: gui/common/mod.js:31
+msgid ", "
+msgstr ", "
+
+#: gui/common/mod.js:39
+#, javascript-format
+msgctxt "Mod comparison"
+msgid "Required: %(mods)s"
+msgstr "Talab qilinadi: %(mods)s"
+
+#: gui/common/mod.js:41
+#, javascript-format
+msgctxt "Mod comparison"
+msgid "Active: %(mods)s"
+msgstr "Faol: %(mods)s"
+
+#: gui/incompatible_mods/incompatible_mods.txt:1
+msgid "[font=\"sans-bold-20\"]You tried to start the game with incompatible or missing mods![/font]"
+msgstr "[font=\"sans-bold-20\"]Siz o'yinni mos kelmaydigan yoki yetishmayotgan modlar bilan ishga tushirmoqchi bo'ldingiz![/font]"
+
+#: gui/incompatible_mods/incompatible_mods.txt:2
+msgid "[font=\"sans-16\"]"
+msgstr "[font=\"sans-16\"]"
+
+#: gui/incompatible_mods/incompatible_mods.txt:3
+msgid "Solve the compatibility issue by disabling invalid mods or enabling required dependencies. You can then save & start the game."
+msgstr "Muammoni hal qilish uchun yaroqsiz modlarni o'chiring yoki kerakli bog'liq modlarni yoqing. Shundan so'ng saqlab, o'yinni ishga tushirishingiz mumkin."
+
+#: gui/incompatible_mods/incompatible_mods.txt:5
+msgid "Incompatible mods will appear in red in the list of enabled mods (bottom panel). Dependencies can be added by enabling them in the upper panel."
+msgstr "Mos kelmaydigan modlar yoqilgan modlar ro'yxatida (pastki panel) qizil rangda ko'rinadi. Bog'liq modlarni yuqori panelda yoqib qo'shish mumkin."
+
+#: gui/incompatible_mods/incompatible_mods.txt:6
+msgid "[/font]"
+msgstr "[/font]"
+
+#: gui/incompatible_mods/incompatible_mods.xml:12
+msgid "Incompatible mods"
+msgstr "Mos kelmaydigan modlar"
+
+#: gui/incompatible_mods/incompatible_mods.xml:19
+msgid "Ok"
+msgstr "Xo'p"
+
+#: gui/modio/Disclaimer.txt:1
+msgid "0 A.D. Empires Ascendant mod.io Disclaimer"
+msgstr "0 A.D. Empires Ascendant — mod.io haqida ogohlantirish"
+
+#: gui/modio/Disclaimer.txt:3
+msgid "Document Date: 2023-07-27"
+msgstr "Hujjat sanasi: 2023-07-27"
+
+#: gui/modio/Disclaimer.txt:5
+msgid "You are about to connect to the mod.io online service."
+msgstr "Siz mod.io onlayn xizmatiga ulanmoqchisiz."
+
+#: gui/modio/Disclaimer.txt:6
+msgid "This service provides an easy way to download and install community-made mods and is provided by DBolical Pty Ltd, the company behind IndieDB and ModDB."
+msgstr "Bu xizmat hamjamiyat yaratgan modlarni oson yuklab olish va o'rnatish imkonini beradi. Uni IndieDB va ModDB saytlari egasi bo'lgan DBolical Pty Ltd kompaniyasi taqdim etadi."
+
+#: gui/modio/Disclaimer.txt:7
+msgid "The service is for users age 13 and over."
+msgstr "Xizmat 13 yosh va undan katta foydalanuvchilar uchun mo'ljallangan."
+
+#: gui/modio/Disclaimer.txt:9
+msgid "Wildfire Games has taken care to make this connection secure and reviewed the mods for security flaws, but cannot guarantee that this does not pose any risks."
+msgstr "Wildfire Games bu ulanishni xavfsiz qilishga harakat qildi va modlarni xavfsizlik kamchiliklari bor-yo'qligiga tekshirdi, ammo bu hech qanday xavf tug'dirmasligiga kafolat bera olmaydi."
+
+#: gui/modio/Disclaimer.txt:11
+msgid "By using the service, you understand that mod.io's Terms of Use and Privacy Policy apply and that Wildfire Games is not liable for any damages resulting from this service."
+msgstr "Xizmatdan foydalanar ekansiz, mod.io ning Foydalanish shartlari va Maxfiylik siyosati amal qilishini hamda Wildfire Games bu xizmat oqibatida yetgan har qanday zarar uchun javobgar emasligini tushunasiz."
+
+#: gui/modio/modio.js:71
+#, javascript-format
+msgctxt "mod.io error message"
+msgid "Game ID could not be retrieved.\n\n%(technicalDetails)s"
+msgstr "O'yin identifikatorini olib bo'lmadi.\n\n%(technicalDetails)s"
+
+#: gui/modio/modio.js:74
+msgctxt "mod.io error message"
+msgid "Initialization Error"
+msgstr "Ishga tushirish xatosi"
+
+#: gui/modio/modio.js:75 gui/modio/modio.js:90 gui/modio/modio.js:105
+msgid "Retry"
+msgstr "Qayta urinish"
+
+#: gui/modio/modio.js:75 gui/modio/modio.js:90 gui/modio/modio.js:105 gui/modio/modio.js:120
+msgid "Abort"
+msgstr "To'xtatish"
+
+#: gui/modio/modio.js:86
+#, javascript-format
+msgctxt "mod.io error message"
+msgid "Mod List could not be retrieved.\n\n%(technicalDetails)s"
+msgstr "Modlar ro'yxatini olib bo'lmadi.\n\n%(technicalDetails)s"
+
+#: gui/modio/modio.js:89
+msgctxt "mod.io error message"
+msgid "Fetch Error"
+msgstr "Ro'yxatni olish xatosi"
+
+#: gui/modio/modio.js:101
+#, javascript-format
+msgctxt "mod.io error message"
+msgid "File download failed.\n\n%(technicalDetails)s"
+msgstr "Faylni yuklab olib bo'lmadi.\n\n%(technicalDetails)s"
+
+#: gui/modio/modio.js:104
+msgctxt "mod.io error message"
+msgid "Download Error"
+msgstr "Yuklab olish xatosi"
+
+#: gui/modio/modio.js:116
+#, javascript-format
+msgctxt "mod.io error message"
+msgid "File verification error.\n\n%(technicalDetails)s"
+msgstr "Faylni tekshirishda xato.\n\n%(technicalDetails)s"
+
+#: gui/modio/modio.js:119
+msgctxt "mod.io error message"
+msgid "Verification Error"
+msgstr "Tekshirish xatosi"
+
+#: gui/modio/modio.js:137
+msgid "Initializing mod.io interface."
+msgstr "mod.io interfeysi ishga tushirilmoqda."
+
+#: gui/modio/modio.js:138
+msgid "Initializing"
+msgstr "Ishga tushirilmoqda"
+
+#: gui/modio/modio.js:235
+#, javascript-format
+msgid "Invalid mod: %(error)s"
+msgstr "Yaroqsiz mod: %(error)s"
+
+#: gui/modio/modio.js:258
+msgid "Fetching and updating list of available mods."
+msgstr "Mavjud modlar ro'yxati olinmoqda va yangilanmoqda."
+
+#: gui/modio/modio.js:259
+msgid "Updating"
+msgstr "Yangilanmoqda"
+
+#: gui/modio/modio.js:261
+msgid "Cancel Update"
+msgstr "Yangilashni bekor qilish"
+
+#: gui/modio/modio.js:279
+#, javascript-format
+msgid "Downloading “%(modname)s”"
+msgstr "“%(modname)s” yuklab olinmoqda"
+
+#: gui/modio/modio.js:282
+msgid "Downloading"
+msgstr "Yuklab olinmoqda"
+
+#: gui/modio/modio.js:284
+msgid "Cancel Download"
+msgstr "Yuklab olishni bekor qilish"
+
+#: gui/modio/modio.js:348
+#, javascript-format
+msgid "%(current)s / %(total)s (%(percent)s%%)"
+msgstr "%(current)s / %(total)s (%(percent)s%%)"
+
+#: gui/modio/modio.js:358
+#, javascript-format
+msgid "Time Elapsed: %(elapsed)s\nEstimated Time Remaining: %(remaining)s\nAverage Speed: %(avgSpeed)s"
+msgstr "O'tgan vaqt: %(elapsed)s\nTaxminiy qolgan vaqt: %(remaining)s\nO'rtacha tezlik: %(avgSpeed)s"
+
+#: gui/modio/modio.js:360
+msgid "∞"
+msgstr "∞"
+
+#: gui/modio/modio.js:362
+#, javascript-format
+msgid "%(number)s %(unit)s/s"
+msgstr "%(number)s %(unit)s/s"
+
+#: gui/modio/modio.xml:13
+msgid "mod.io Mods"
+msgstr "mod.io modlari"
+
+#: gui/modio/modio.xml:20 gui/modmod/modmod.xml:70
+msgid "Available Mods"
+msgstr "Mavjud modlar"
+
+#: gui/modio/modio.xml:30
+msgctxt "placeholder text for input field to filter mods"
+msgid "Filter"
+msgstr "Saralash"
+
+#: gui/modio/modio.xml:49 gui/modmod/modmod.xml:90 gui/modmod/modmod.xml:131
+msgid "Name"
+msgstr "Nomi"
+
+#: gui/modio/modio.xml:52 gui/modmod/modmod.xml:93 gui/modmod/modmod.xml:134
+msgid "Version"
+msgstr "Versiya"
+
+#: gui/modio/modio.xml:55 gui/modmod/modmod.xml:99 gui/modmod/modmod.xml:140
+msgid "Mod Label"
+msgstr "Mod yorlig'i"
+
+#: gui/modio/modio.xml:58
+msgid "File Size"
+msgstr "Fayl hajmi"
+
+#: gui/modio/modio.xml:61 gui/modmod/modmod.xml:102 gui/modmod/modmod.xml:143
+msgid "Dependencies"
+msgstr "Bog'liq modlar"
+
+#: gui/modio/modio.xml:77
+msgid "Filter valid mods"
+msgstr "Faqat yaroqli modlar"
+
+#: gui/modio/modio.xml:83
+msgid "Back"
+msgstr "Orqaga"
+
+#: gui/modio/modio.xml:87
+msgid "Refresh List"
+msgstr "Ro'yxatni yangilash"
+
+#: gui/modio/modio.xml:92
+msgid "Download"
+msgstr "Yuklab olish"
+
+#: gui/modmod/help/help.txt:1
+msgid "0 A.D. is designed to be easily modded. Mods are distributed in the form of .pyromod files, which can be opened like .zip files."
+msgstr "0 A.D. osongina o'zgartirish (mod qilish) mumkin bo'lgan qilib yaratilgan. Modlar .pyromod fayllari ko'rinishida tarqatiladi, ularni .zip fayllari kabi ochish mumkin."
+
+#: gui/modmod/help/help.txt:3
+msgid "In order to install a mod, just open the file with 0 A.D. (either double-click on the file and choose to open it with the game, or run \"pyrogenesis file.pyromod\" in a terminal). The mod will then be available in the mod selector. You can enable it and disable it at will. You can delete the mod manually using your file browser if needed (see https://gitea.wildfiregames.com/0ad/0ad/wiki/GameDataPaths)."
+msgstr "Modni o'rnatish uchun faylni 0 A.D. bilan oching (faylni ikki marta bosib, o'yin orqali ochishni tanlang yoki terminalda \"pyrogenesis file.pyromod\" buyrug'ini bering). Shundan so'ng mod modlar tanlagichida paydo bo'ladi. Uni istagan paytda yoqish va o'chirish mumkin. Kerak bo'lsa, modni fayl boshqaruvchisi orqali qo'lda o'chirib tashlashingiz mumkin (qarang: https://gitea.wildfiregames.com/0ad/0ad/wiki/GameDataPaths)."
+
+#: gui/modmod/help/help.txt:5
+msgid "For more information about modding the game, see the Modding Guide online (click the Modding Guide button below)."
+msgstr "O'yinga mod yaratish haqida batafsil ma'lumot olish uchun internetdagi Mod yaratish qo'llanmasiga qarang (pastdagi \"Mod yaratish qo'llanmasi\" tugmasini bosing)."
+
+#: gui/modmod/help/help.txt:7
+msgid "The mod.io service is developed by DBolical, the company behind IndieDB and ModDB. Those websites have spread the word about 0 A.D. and other indie projects for a long time! Today, mod.io allows us to list and download all the mods that were verified by the team. Click \"Download Mods\" to try it out and install some!"
+msgstr "mod.io xizmatini IndieDB va ModDB saytlari egasi bo'lgan DBolical kompaniyasi ishlab chiqqan. Bu saytlar uzoq yillardan beri 0 A.D. va boshqa mustaqil loyihalarni ommaga tanitib keladi! Bugun mod.io jamoamiz tekshirgan barcha modlarni ko'rish va yuklab olish imkonini beradi. Sinab ko'rish va bir nechta mod o'rnatish uchun \"Modlarni yuklab olish\" tugmasini bosing!"
+
+#: gui/modmod/help/help.xml:13
+msgid "Pyrogenesis Mod Selector"
+msgstr "Pyrogenesis modlar tanlagichi"
+
+#: gui/modmod/help/help.xml:21
+msgid "Close"
+msgstr "Yopish"
+
+#: gui/modmod/help/help.xml:24
+msgid "Modding Guide"
+msgstr "Mod yaratish qo'llanmasi"
+
+#: gui/modmod/help/help.xml:28
+msgid "Visit mod.io"
+msgstr "mod.io saytiga o'tish"
+
+#: gui/modmod/modmod.js:49
+msgid "This mod does not exist"
+msgstr "Bunday mod mavjud emas"
+
+#: gui/modmod/modmod.js:138 gui/modmod/modmod.js:434
+msgctxt "mod activation"
+msgid "Enable"
+msgstr "Yoqish"
+
+#: gui/modmod/modmod.js:153
+msgid "Dependencies not met"
+msgstr "Bog'liq modlar yetishmaydi"
+
+#: gui/modmod/modmod.js:435
+msgctxt "mod activation"
+msgid "Disable"
+msgstr "O'chirish"
+
+#: gui/modmod/modmod.js:443
+msgid "No mod has been selected."
+msgstr "Hech qanday mod tanlanmagan."
+
+#: gui/modmod/modmod.js:446
+msgid "Enable at least 0ad mod"
+msgstr "Kamida 0ad modini yoqing"
+
+#: gui/modmod/modmod.xml:12
+msgid "Modifications"
+msgstr "Modlar"
+
+#: gui/modmod/modmod.xml:24
+msgid "Filter"
+msgstr "Saralash"
+
+#: gui/modmod/modmod.xml:37
+msgid "Negate"
+msgstr "Teskarisi"
+
+#: gui/modmod/modmod.xml:51
+msgid "Filter compatible"
+msgstr "Faqat mos keladiganlar"
+
+#: gui/modmod/modmod.xml:63
+msgid "Description"
+msgstr "Tavsif"
+
+#: gui/modmod/modmod.xml:96 gui/modmod/modmod.xml:137
+msgid "(Folder)"
+msgstr "(Papka)"
+
+#: gui/modmod/modmod.xml:105 gui/modmod/modmod.xml:146
+msgid "Website"
+msgstr "Veb-sayt"
+
+#: gui/modmod/modmod.xml:114
+msgid "Enabled Mods"
+msgstr "Yoqilgan modlar"
+
+#: gui/modmod/modmod.xml:115
+msgid "Enabled mods are loaded from top to bottom. Mods loaded later might overwrite settings of mods loaded earlier. It is advisable to have more complex mods loaded last. Use the arrows on the right to change the loading order."
+msgstr "Yoqilgan modlar yuqoridan pastga qarab yuklanadi. Keyinroq yuklangan modlar oldin yuklangan modlarning sozlamalarini almashtirib yuborishi mumkin. Murakkabroq modlarni oxirida yuklagan ma'qul. Yuklanish tartibini o'zgartirish uchun o'ngdagi strelkalardan foydalaning."
+
+#: gui/modmod/modmod.xml:161 gui/modmod/modmod.xml:175
+msgid "Change the order in which mods are launched. This should match the mods dependencies."
+msgstr "Modlarning ishga tushish tartibini o'zgartirish. Bu tartib modlarning bir-biriga bog'liqligiga mos bo'lishi kerak."
+
+#: gui/modmod/modmod.xml:183
+msgid "Visit Website"
+msgstr "Veb-saytga o'tish"
+
+#: gui/modmod/modmod.xml:192
+msgid "Quit"
+msgstr "Chiqish"
+
+#: gui/modmod/modmod.xml:201
+msgid "Help"
+msgstr "Yordam"
+
+#: gui/modmod/modmod.xml:206
+msgid "Download Mods"
+msgstr "Modlarni yuklab olish"
+
+#: gui/modmod/modmod.xml:211
+msgid "Save Configuration"
+msgstr "Sozlamani saqlash"
+
+#: gui/modmod/modmod.xml:216
+msgid "Save and Restart"
+msgstr "Saqlash va qayta ishga tushirish"
+
+#: gui/modmod/modmodio.js:5
+msgid "Disclaimer"
+msgstr "Ogohlantirish"
+
+#: gui/modmod/modmodio.js:12
+msgid "mod.io Terms"
+msgstr "mod.io shartlari"
+
+#: gui/modmod/modmodio.js:16
+msgid "mod.io Privacy Policy"
+msgstr "mod.io maxfiylik siyosati"
+
+#: gui/msgbox/msgbox.js:24 gui/timedconfirmation/timedconfirmation.js:45
+msgid "OK"
+msgstr "Xo'p"
+
+#: gui/termsdialog/termsdialog.js:39
+msgid "View online"
+msgstr "Internetda ko'rish"
+
+#: gui/termsdialog/termsdialog.js:47
+#, javascript-format
+msgid "Open %(url)s in the browser."
+msgstr "%(url)s manzilini brauzerda ochish."
+
+#: gui/termsdialog/termsdialog.xml:15
+msgid "Language"
+msgstr "Til"
+
+#: gui/termsdialog/termsdialog.xml:33
+msgid "Decline"
+msgstr "Rad etish"
+
+#: gui/termsdialog/termsdialog.xml:37
+msgid "Accept"
+msgstr "Qabul qilish"

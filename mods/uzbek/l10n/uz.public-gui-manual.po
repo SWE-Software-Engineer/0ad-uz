@@ -1,0 +1,589 @@
+# 0 A.D. — o'zbekcha tarjima (Uzbek translation). https://github.com/SWE-Software-Engineer/0ad-uz
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. 0.28.0\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: gui/manual/intro.txt:1
+msgid "[font=\"sans-bold-18\"]0 A.D. in-game manual[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-18\"]0 A.D. o'yin ichidagi qo'llanma[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:2
+msgid "Thank you for installing 0 A.D.! This page will give a brief overview of the features available in this incomplete, under-development, alpha version of the game."
+msgstr "0 A.D. ni o'rnatganingiz uchun rahmat! Bu sahifada o'yinning hali tugallanmagan, ishlab chiqilayotgan alfa versiyasidagi imkoniyatlar haqida qisqacha ma'lumot beriladi."
+
+#: gui/manual/intro.txt:4
+msgid "[font=\"sans-bold-16\"]Graphics settings[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-16\"]Grafika sozlamalari[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:5
+msgid "You can switch between fullscreen and windowed mode by pressing Alt + Enter. In windowed mode, you can resize the window. If the game runs too slowly, you can change some settings in the options window: try disabling the “High-quality water effects” and “Shadows” options."
+msgstr "Alt + Enter tugmalarini bosib, to'liq ekran va oyna rejimi o'rtasida almashishingiz mumkin. Oyna rejimida oyna o'lchamini o'zgartirsa bo'ladi. Agar o'yin juda sekin ishlasa, sozlamalar oynasida ayrim sozlamalarni o'zgartirishingiz mumkin: “Yuqori sifatli suv effektlari” va “Soyalar” sozlamalarini o'chirib ko'ring."
+
+#: gui/manual/intro.txt:7
+msgid "[font=\"sans-bold-16\"]Playing the game[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-16\"]O'yinni o'ynash[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:8
+msgid "The controls and gameplay should be familiar to players of traditional real-time strategy (RTS) games. There are currently a lot of missing features and poorly-balanced stats – you will probably have to wait until a beta release for it to work well."
+msgstr "Boshqaruv va o'yin jarayoni an'anaviy real vaqt strategiyalarini (RTS) o'ynaganlarga tanish bo'lishi kerak. Hozircha ko'p imkoniyatlar yetishmaydi va ko'rsatkichlar yaxshi muvozanatlanmagan — o'yin yaxshi ishlashi uchun, ehtimol, beta versiyani kutishingizga to'g'ri keladi."
+
+#: gui/manual/intro.txt:10
+msgid "Basic controls (by default):"
+msgstr "Asosiy boshqaruv (standart holatda):"
+
+#: gui/manual/intro.txt:11
+msgid "• Left-click to select units"
+msgstr "• Birliklarni tanlash uchun sichqonchaning chap tugmasini bosing"
+
+#: gui/manual/intro.txt:12
+msgid "• Left-click-and-drag to select groups of units"
+msgstr "• Birliklar guruhini tanlash uchun chap tugmani bosib turib torting"
+
+#: gui/manual/intro.txt:13
+msgid "• Right-click to order units to the target"
+msgstr "• Birliklarni nishonga yuborish uchun o'ng tugmani bosing"
+
+#: gui/manual/intro.txt:14
+msgid "• Arrow keys or WASD keys to move the camera"
+msgstr "• Kamerani siljitish uchun strelka tugmalari yoki WASD tugmalari"
+
+#: gui/manual/intro.txt:15
+msgid "• Ctrl + arrow keys, or shift + mouse wheel, to rotate the camera"
+msgstr "• Kamerani burish uchun Ctrl + strelka tugmalari yoki Shift + sichqoncha g'ildiragi"
+
+#: gui/manual/intro.txt:16
+msgid "• Mouse wheel, or “hotkey.camera.zoom.in” and “hotkey.camera.zoom.out” keys, to zoom"
+msgstr "• Yaqinlashtirish va uzoqlashtirish uchun sichqoncha g'ildiragi yoki “hotkey.camera.zoom.in” va “hotkey.camera.zoom.out” tugmalari"
+
+#: gui/manual/intro.txt:18
+msgid "[font=\"sans-bold-16\"]Modes[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-16\"]Rejimlar[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:19
+msgid "The main menu gives access to two game modes:"
+msgstr "Bosh menyu orqali ikkita o'yin rejimiga kirish mumkin:"
+
+#: gui/manual/intro.txt:20
+msgid "• [font=\"sans-bold-14\"]Single-player[font=\"sans-14\"] – Play a sandbox game or against one or more computer players (AI). The default AI (Petra) is under development and may not always be up to date on the new features, but you can play the game with or against it nonetheless."
+msgstr "• [font=\"sans-bold-14\"]Yakka o'yin[font=\"sans-14\"] – Erkin (raqibsiz) o'yin o'ynang yoki bir yoxud bir necha kompyuter o'yinchisiga (sun'iy intellekt, SI) qarshi o'ynang. Standart SI (Petra) hali ishlab chiqilmoqda va har doim ham yangi imkoniyatlardan xabardor bo'lmasligi mumkin, shunga qaramay u bilan birga yoki unga qarshi o'ynay olasiz."
+
+#: gui/manual/intro.txt:21
+msgid "• [font=\"sans-bold-14\"]Multiplayer[font=\"sans-14\"] – Play against human opponents over the internet."
+msgstr "• [font=\"sans-bold-14\"]Ko'p kishilik o'yin[font=\"sans-14\"] – Internet orqali jonli raqiblarga qarshi o'ynang."
+
+#: gui/manual/intro.txt:23
+msgid "To set up a multiplayer game, one player must select the “Host game” option. The game uses UDP port 20595, so the host must configure their NAT/firewall/etc. to allow this. Other players can then select “Join game” and enter the host's IP address."
+msgstr "Ko'p kishilik o'yin tashkil qilish uchun o'yinchilardan biri “O'yin ochish” bandini tanlashi kerak. O'yin 20595-UDP portidan foydalanadi, shuning uchun o'yin ochuvchi (xost) NAT, xavfsizlik devori va shu kabilarni bunga ruxsat beradigan qilib sozlashi lozim. Shundan so'ng boshqa o'yinchilar “O'yinga qo'shilish” bandini tanlab, xostning IP manzilini kiritishi mumkin."
+
+#: gui/manual/intro.txt:25
+msgid "[font=\"sans-bold-16\"]Game setup[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-16\"]O'yinni sozlash[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:26
+msgid "In a multiplayer game, only the host can alter the game setup options."
+msgstr "Ko'p kishilik o'yinda o'yin sozlamalarini faqat xost o'zgartira oladi."
+
+#: gui/manual/intro.txt:28
+msgid "First, select what type of map you want to play:"
+msgstr "Avval qaysi turdagi xaritada o'ynashni tanlang:"
+
+#: gui/manual/intro.txt:29
+msgid "• [font=\"sans-bold-14\"]Random map[font=\"sans-14\"] – A map created automatically from a script"
+msgstr "• [font=\"sans-bold-14\"]Tasodifiy xarita[font=\"sans-14\"] – Skript yordamida avtomatik yaratiladigan xarita"
+
+#: gui/manual/intro.txt:30
+msgid "• [font=\"sans-bold-14\"]Scenario map[font=\"sans-14\"] – A map created by map designers and with fixed civilizations"
+msgstr "• [font=\"sans-bold-14\"]Ssenariy xaritasi[font=\"sans-14\"] – Xarita mualliflari yaratgan, sivilizatsiyalari oldindan belgilangan xarita"
+
+#: gui/manual/intro.txt:31
+msgid "• [font=\"sans-bold-14\"]Skirmish map[font=\"sans-14\"] – A map created by map designers but where the civilizations can be chosen"
+msgstr "• [font=\"sans-bold-14\"]Erkin jang xaritasi[font=\"sans-14\"] – Xarita mualliflari yaratgan, lekin sivilizatsiyalarni tanlash mumkin bo'lgan xarita"
+
+#: gui/manual/intro.txt:33
+msgid "Then the maps can be further filtered. The default maps are generally playable maps. Naval maps are maps where not all opponents can be reached over land and demo maps are maps used for testing purposes (generally not useful to play on). The “All Maps” filter shows all maps together in one list."
+msgstr "So'ngra xaritalarni yana saralash mumkin. Standart xaritalar — odatda o'ynashga yaroqli xaritalar. Dengiz xaritalari — hamma raqiblarga ham quruqlik orqali yetib bo'lmaydigan xaritalar, namoyish xaritalari esa sinov maqsadida ishlatiladigan xaritalar (odatda ularda o'ynashdan foyda yo'q). “Barcha xaritalar” filtri hamma xaritalarni bitta ro'yxatda ko'rsatadi."
+
+#: gui/manual/intro.txt:35
+msgid "Finally change the settings. For random maps this includes the number of players, the size of a map, etc. For scenarios you can only select who controls which player (decides where you start on the map etc.). The options are either a human player, an AI or no player at all (the opponent will just be idle)."
+msgstr "Oxirida sozlamalarni o'zgartiring. Tasodifiy xaritalarda bunga o'yinchilar soni, xarita o'lchami va boshqalar kiradi. Ssenariylarda faqat qaysi o'yinchini kim boshqarishini tanlay olasiz (bu xaritada qayerdan boshlashingizni va hokazoni belgilaydi). Tanlovlar: jonli o'yinchi, SI yoki umuman o'yinchisiz (raqib shunchaki harakatsiz turadi)."
+
+#: gui/manual/intro.txt:37
+msgid "When you are ready to start, click the “Start game” button."
+msgstr "Boshlashga tayyor bo'lgach, “O'yinni boshlash” tugmasini bosing."
+
+#: gui/manual/intro.txt:39
+msgid "[font=\"sans-bold-16\"]Hotkeys[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-16\"]Tezkor tugmalar[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:40
+msgid "You may change hotkeys in [font=\"sans-bold-14\"]Options > Hotkeys[font=\"sans-14\"] to suit your liking."
+msgstr "Tezkor tugmalarni [font=\"sans-bold-14\"]Sozlamalar > Tezkor tugmalar[font=\"sans-14\"] bo'limida o'zingizga qulay qilib o'zgartirishingiz mumkin."
+
+#: gui/manual/intro.txt:42
+msgid "[font=\"sans-bold-14\"]Program-wide[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-14\"]Butun dasturda[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:43
+msgid "  hotkey.exit – Immediately close the game, without asking for confirmation"
+msgstr "  hotkey.exit – Tasdiq so'ramasdan o'yinni darhol yopish"
+
+#: gui/manual/intro.txt:44
+msgid "  hotkey.togglefullscreen – Toggle between fullscreen and windowed"
+msgstr "  hotkey.togglefullscreen – To'liq ekran va oyna rejimi o'rtasida almashish"
+
+#: gui/manual/intro.txt:45
+msgid "  hotkey.console.toggle – Toggle console"
+msgstr "  hotkey.console.toggle – Konsolni ochish/yopish"
+
+#: gui/manual/intro.txt:46
+msgid "  hotkey.fps.toggle – Toggle frame counter (FPS)"
+msgstr "  hotkey.fps.toggle – Kadrlar hisoblagichini (FPS) yoqish/o'chirish"
+
+#: gui/manual/intro.txt:47
+msgid "  hotkey.profile.toggle – Toggle real-time profiler (cycles through the displays of information)"
+msgstr "  hotkey.profile.toggle – Real vaqt profilerini yoqish/o'chirish (ma'lumot ko'rinishlarini navbatma-navbat almashtiradi)"
+
+#: gui/manual/intro.txt:48
+msgid "  hotkey.profile.save – Save current profiler data to “logs/profile.txt”"
+msgstr "  hotkey.profile.save – Joriy profiler ma'lumotlarini “logs/profile.txt” fayliga saqlash"
+
+#: gui/manual/intro.txt:49
+msgid "  hotkey.screenshot – Take screenshot (in .png format, location is displayed in the top left of the GUI after the file has been saved, and can also be seen in the console/logs if you miss it there)"
+msgstr "  hotkey.screenshot – Skrinshot olish (.png formatida; fayl saqlangach, uning joylashuvi interfeysning yuqori chap burchagida ko'rsatiladi, u yerda ko'rmay qolsangiz, konsol yoki jurnallardan ham ko'rishingiz mumkin)"
+
+#: gui/manual/intro.txt:50
+msgid "  hotkey.bigscreenshot – Take huge screenshot (6400×4800 pixels, in .bmp format, location is displayed in the top left of the GUI after the file has been saved, and can also be seen in the console/logs if you miss it there)"
+msgstr "  hotkey.bigscreenshot – Ulkan skrinshot olish (6400×4800 piksel, .bmp formatida; fayl saqlangach, uning joylashuvi interfeysning yuqori chap burchagida ko'rsatiladi, u yerda ko'rmay qolsangiz, konsol yoki jurnallardan ham ko'rishingiz mumkin)"
+
+#: gui/manual/intro.txt:51
+msgid "  hotkey.tab.next – Switch to the next tab"
+msgstr "  hotkey.tab.next – Keyingi varaqqa o'tish"
+
+#: gui/manual/intro.txt:52
+msgid "  hotkey.tab.prev – Switch to the previous tab"
+msgstr "  hotkey.tab.prev – Oldingi varaqqa o'tish"
+
+#: gui/manual/intro.txt:53
+msgid "  hotkey.item.next – Switch to the next item of a list"
+msgstr "  hotkey.item.next – Ro'yxatning keyingi bandiga o'tish"
+
+#: gui/manual/intro.txt:54
+msgid "  hotkey.item.prev – Switch to the previous item of a list"
+msgstr "  hotkey.item.prev – Ro'yxatning oldingi bandiga o'tish"
+
+#: gui/manual/intro.txt:56
+msgid "[font=\"sans-bold-14\"]In Game[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-14\"]O'yin ichida[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:57
+msgid "  Double Left Click \\[on unit] – Select all of your units of the same kind on the screen (even if they're different ranks)"
+msgstr "  Chap tugmani ikki marta bosish \\[birlik ustida] – Ekrandagi shu turdagi barcha birliklaringizni tanlash (darajalari har xil bo'lsa ham)"
+
+#: gui/manual/intro.txt:58
+msgid "  Triple Left Click \\[on unit] – Select all of your units of the same kind and the same rank on the screen"
+msgstr "  Chap tugmani uch marta bosish \\[birlik ustida] – Ekrandagi shu turdagi va shu darajadagi barcha birliklaringizni tanlash"
+
+#: gui/manual/intro.txt:59
+msgid "  Alt + Double Left Click \\[on unit] – Select all your units of the same kind on the entire map (even if they have different ranks)"
+msgstr "  Alt + chap tugmani ikki marta bosish \\[birlik ustida] – Butun xaritadagi shu turdagi barcha birliklaringizni tanlash (darajalari har xil bo'lsa ham)"
+
+#: gui/manual/intro.txt:60
+msgid "  Alt + Triple Left Click \\[on unit] – Select all your units of the same kind and rank on the entire map"
+msgstr "  Alt + chap tugmani uch marta bosish \\[birlik ustida] – Butun xaritadagi shu turdagi va shu darajadagi barcha birliklaringizni tanlash"
+
+#: gui/manual/intro.txt:61
+msgid "  hotkey.quicksave – Quicksave"
+msgstr "  hotkey.quicksave – Tezkor saqlash"
+
+#: gui/manual/intro.txt:62
+msgid "  hotkey.quickload – Quickload"
+msgstr "  hotkey.quickload – Tezkor yuklash"
+
+#: gui/manual/intro.txt:63
+msgid "  hotkey.session.gui.menu.toggle – Toggle menu"
+msgstr "  hotkey.session.gui.menu.toggle – Menyuni ochish/yopish"
+
+#: gui/manual/intro.txt:64
+msgid "  hotkey.timeelapsedcounter.toggle – Toggle time elapsed counter"
+msgstr "  hotkey.timeelapsedcounter.toggle – O'tgan vaqt hisoblagichini yoqish/o'chirish"
+
+#: gui/manual/intro.txt:65
+msgid "  hotkey.cancel – Close all dialogs (chat, menu)"
+msgstr "  hotkey.cancel – Barcha oynachalarni yopish (chat, menyu)"
+
+#: gui/manual/intro.txt:66
+msgid "  hotkey.confirm – Open chat or send message"
+msgstr "  hotkey.confirm – Chatni ochish yoki xabar yuborish"
+
+#: gui/manual/intro.txt:67
+msgid "  hotkey.teamchat – Send team chat"
+msgstr "  hotkey.teamchat – Jamoa chatiga yozish"
+
+#: gui/manual/intro.txt:68
+msgid "  hotkey.privatechat – Chat with the previously selected private chat partner"
+msgstr "  hotkey.privatechat – Avval tanlangan shaxsiy suhbatdosh bilan yozishish"
+
+#: gui/manual/intro.txt:69
+msgid "  hotkey.pause – Pause or resume the game"
+msgstr "  hotkey.pause – O'yinni to'xtatib turish yoki davom ettirish"
+
+#: gui/manual/intro.txt:70
+msgid "  hotkey.session.kill – Delete currently selected unit(s)/structure(s), ask for confirmation"
+msgstr "  hotkey.session.kill – Tanlangan birlik(lar)/bino(lar)ni o'chirish, tasdiq so'raladi"
+
+#: gui/manual/intro.txt:71
+msgid "    • With hotkey.session.noconfirmation – Immediately delete currently selected unit(s)/structure(s), without asking for confirmation"
+msgstr "    • hotkey.session.noconfirmation bilan birga – Tanlangan birlik(lar)/bino(lar)ni tasdiq so'ramasdan darhol o'chirish"
+
+#: gui/manual/intro.txt:72
+msgid "  hotkey.selection.add – Modifier – add to selection (works with clicking and hotkeys, e.g. the idle hotkeys)"
+msgstr "  hotkey.selection.add – Modifikator – tanlovga qo'shish (sichqoncha bosishlari va tezkor tugmalar bilan ishlaydi, masalan, bo'sh turganlarni tanlash tugmalari bilan)"
+
+#: gui/manual/intro.txt:73
+msgid "  hotkey.selection.remove – Modifier – remove from selection (works with clicking and hotkeys, e.g. the idle hotkeys)"
+msgstr "  hotkey.selection.remove – Modifikator – tanlovdan chiqarish (sichqoncha bosishlari va tezkor tugmalar bilan ishlaydi, masalan, bo'sh turganlarni tanlash tugmalari bilan)"
+
+#: gui/manual/intro.txt:74
+msgid "  hotkey.selection.offscreen – Modifier – add all units, including offscreen units, to selection"
+msgstr "  hotkey.selection.offscreen – Modifikator – barcha birliklarni, jumladan ekrandan tashqaridagilarini ham tanlovga qo'shish"
+
+#: gui/manual/intro.txt:75
+msgid "  hotkey.selection.cancel – Unselect all units, cancel building placement"
+msgstr "  hotkey.selection.cancel – Barcha birliklardan tanlovni olib tashlash, bino joylashtirishni bekor qilish"
+
+#: gui/manual/intro.txt:76
+msgid "  hotkey.selection.idlebuilder – Select idle builder"
+msgstr "  hotkey.selection.idlebuilder – Bo'sh turgan quruvchini tanlash"
+
+#: gui/manual/intro.txt:77
+msgid "  hotkey.selection.idlewarrior – Select idle fighter"
+msgstr "  hotkey.selection.idlewarrior – Bo'sh turgan jangchini tanlash"
+
+#: gui/manual/intro.txt:78
+msgid "  hotkey.selection.idleworker – Select idle worker (including citizen-soldiers)"
+msgstr "  hotkey.selection.idleworker – Bo'sh turgan ishchini tanlash (fuqaro-askarlar ham kiradi)"
+
+#: gui/manual/intro.txt:79
+msgid "  hotkey.selection.idleunit – Select idle unit"
+msgstr "  hotkey.selection.idleunit – Bo'sh turgan birlikni tanlash"
+
+#: gui/manual/intro.txt:80
+msgid "  hotkey.session.stop – Stop (halt) the currently selected units"
+msgstr "  hotkey.session.stop – Tanlangan birliklarni to'xtatish"
+
+#: gui/manual/intro.txt:81
+msgid "  hotkey.session.backtowork – The unit will go back to work"
+msgstr "  hotkey.session.backtowork – Birlik ishiga qaytadi"
+
+#: gui/manual/intro.txt:82
+msgid "  hotkey.session.unload – Unload the garrisoned units of the selected structure(s)"
+msgstr "  hotkey.session.unload – Tanlangan bino(lar) ichiga joylangan birliklarni chiqarish"
+
+#: gui/manual/intro.txt:83
+msgid "  hotkey.selection.group.save.1 – Create control group 1 (by default, respectively 2,3, ...) from the selected unit(s)/structure(s)"
+msgstr "  hotkey.selection.group.save.1 – Tanlangan birlik(lar)/bino(lar)dan 1-boshqaruv guruhini tuzish (standart holatda, mos ravishda 2, 3, ...)"
+
+#: gui/manual/intro.txt:84
+msgid "  hotkey.selection.group.select.1 – Select the unit(s)/structure(s) in control group 1"
+msgstr "  hotkey.selection.group.select.1 – 1-boshqaruv guruhidagi birlik(lar)/bino(lar)ni tanlash"
+
+#: gui/manual/intro.txt:85
+msgid "  hotkey.selection.group.add.1 – Add control group 1 (to 0) to the selected unit(s)/structure(s)"
+msgstr "  hotkey.selection.group.add.1 – 1-boshqaruv guruhini (0 gacha) tanlangan birlik(lar)/bino(lar)ga qo'shish"
+
+#: gui/manual/intro.txt:86
+msgid "  hotkey.camera.jump.set.1 – Mark the current camera position, for jumping back to later (by default, there are 4 possible positions)"
+msgstr "  hotkey.camera.jump.set.1 – Keyinroq qaytib sakrash uchun kameraning joriy holatini belgilab qo'yish (standart holatda 4 ta joy belgilash mumkin)"
+
+#: gui/manual/intro.txt:87
+msgid "  hotkey.camera.jump.1 – Move the camera to a marked position. Jump back to the last location if the camera is already over the marked position"
+msgstr "  hotkey.camera.jump.1 – Kamerani belgilangan joyga ko'chirish. Kamera allaqachon belgilangan joy ustida bo'lsa, oldingi joyga qaytadi"
+
+#: gui/manual/intro.txt:88
+msgid "  hotkey.session.queueunit.1, hotkey.session.queueunit.2, hotkey.session.queueunit.3, hotkey.session.queueunit.4, hotkey.session.queueunit.5, hotkey.session.queueunit.6, hotkey.session.queueunit.7 – With training structure selected. Add the 1st, 2nd, … unit shown to the training queue for all the selected structures"
+msgstr "  hotkey.session.queueunit.1, hotkey.session.queueunit.2, hotkey.session.queueunit.3, hotkey.session.queueunit.4, hotkey.session.queueunit.5, hotkey.session.queueunit.6, hotkey.session.queueunit.7 – Tayyorlov binosi tanlangan holda. Ko'rsatilgan 1-, 2-, … birlikni barcha tanlangan binolarning tayyorlash navbatiga qo'shish"
+
+#: gui/manual/intro.txt:89
+msgid "  hotkey.session.highlightguarded with unit(s) selected – Highlight the unit(s)/structure(s) guarded by the selection"
+msgstr "  hotkey.session.highlightguarded, birlik(lar) tanlangan holda – Tanlanganlar qo'riqlayotgan birlik(lar)/bino(lar)ni ajratib ko'rsatish"
+
+#: gui/manual/intro.txt:90
+msgid "  hotkey.session.highlightguarding with unit(s)/structure(s) selected – Highlight the unit(s) guarding the selection"
+msgstr "  hotkey.session.highlightguarding, birlik(lar)/bino(lar) tanlangan holda – Tanlanganlarni qo'riqlayotgan birlik(lar)ni ajratib ko'rsatish"
+
+#: gui/manual/intro.txt:91
+msgid "  highlightguarding.showstatusbars – See all status bars (which would also show the building progress)"
+msgstr "  highlightguarding.showstatusbars – Barcha holat chiziqlarini ko'rish (qurilish jarayoni ham ko'rinadi)"
+
+#: gui/manual/intro.txt:92
+msgid "  hotkey.summary – Toggle summary window"
+msgstr "  hotkey.summary – Yakuniy hisobot oynasini ochish/yopish"
+
+#: gui/manual/intro.txt:93
+msgid "  hotkey.lobby – Show the multiplayer lobby in a dialog window"
+msgstr "  hotkey.lobby – Ko'p kishilik o'yin lobbisini alohida oynachada ko'rsatish"
+
+#: gui/manual/intro.txt:94
+msgid "  hotkey.session.gui.diplomacy.toggle – Toggle in-game diplomacy panel"
+msgstr "  hotkey.session.gui.diplomacy.toggle – O'yin ichidagi diplomatiya panelini ochish/yopish"
+
+#: gui/manual/intro.txt:95
+msgid "  hotkey.session.gui.barter.toggle – Toggle in-game barter and trade panel"
+msgstr "  hotkey.session.gui.barter.toggle – O'yin ichidagi ayirboshlash va savdo panelini ochish/yopish"
+
+#: gui/manual/intro.txt:96
+msgid "  hotkey.session.gui.matchsettings.toggle – Toggle in-game match settings panel"
+msgstr "  hotkey.session.gui.matchsettings.toggle – O'yin ichidagi o'yin sozlamalari panelini ochish/yopish"
+
+#: gui/manual/intro.txt:97
+msgid "  hotkey.session.gui.tutorial.toggle – Toggle in-game tutorial panel"
+msgstr "  hotkey.session.gui.tutorial.toggle – O'yin ichidagi o'quv qo'llanma panelini ochish/yopish"
+
+#: gui/manual/intro.txt:98
+msgid "  hotkey.structree – Toggle structure tree panel"
+msgstr "  hotkey.structree – Binolar daraxti panelini ochish/yopish"
+
+#: gui/manual/intro.txt:99
+msgid "  hotkey.civinfo – Toggle civilization info panel"
+msgstr "  hotkey.civinfo – Sivilizatsiya ma'lumotlari panelini ochish/yopish"
+
+#: gui/manual/intro.txt:101
+msgid "[font=\"sans-bold-14\"]Modify mouse action[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-14\"]Sichqoncha amalini o'zgartirish[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:102
+msgid "  hotkey.session.garrison + Right Click on structure – Garrison"
+msgstr "  hotkey.session.garrison + bino ustida o'ng tugma – Ichkariga joylash (garnizon)"
+
+#: gui/manual/intro.txt:103
+msgid "  hotkey.session.repair + Right Click on structure – Repair"
+msgstr "  hotkey.session.repair + bino ustida o'ng tugma – Ta'mirlash"
+
+#: gui/manual/intro.txt:104
+msgid "  hotkey.session.patrol + Right Click – Patrol"
+msgstr "  hotkey.session.patrol + o'ng tugma – Qo'riqlab aylanish (patrul)"
+
+#: gui/manual/intro.txt:105
+msgid "  hotkey.session.queue + Right Click – Queue the move/build/gather/etc. order"
+msgstr "  hotkey.session.queue + o'ng tugma – Yurish/qurish/yig'ish va h.k. buyrug'ini navbatga qo'yish"
+
+#: gui/manual/intro.txt:106
+msgid "  hotkey.session.pushorderfront + Right Click – Modifier to push any order in front of the order queue"
+msgstr "  hotkey.session.pushorderfront + o'ng tugma – Istalgan buyruqni buyruqlar navbatining boshiga qo'yadigan modifikator"
+
+#: gui/manual/intro.txt:107
+msgid "  hotkey.session.orderone + Right Click – Order one unit from the current selection to move/build/gather/etc. and unselect it. Used to quickly dispatch units with specific tasks"
+msgstr "  hotkey.session.orderone + o'ng tugma – Joriy tanlovdagi bitta birlikka yurish/qurish/yig'ish va h.k. buyrug'ini berish va uni tanlovdan chiqarish. Birliklarni aniq vazifalarga tez taqsimlash uchun ishlatiladi"
+
+#: gui/manual/intro.txt:108
+msgid "  hotkey.session.batchtrain + Left Click when training units – Add units in batches (the batch size is 5 by default and can be changed in the options)"
+msgstr "  hotkey.session.batchtrain + birlik tayyorlashda chap tugma – Birliklarni to'da-to'da qilib qo'shish (to'da hajmi standart holatda 5 ta, uni sozlamalarda o'zgartirish mumkin)"
+
+#: gui/manual/intro.txt:109
+msgid "  hotkey.selection.add + Left Click or Left Drag over unit on map – Add unit to selection"
+msgstr "  hotkey.selection.add + xaritadagi birlik ustida chap tugma yoki chap tugma bilan tortish – Birlikni tanlovga qo'shish"
+
+#: gui/manual/intro.txt:110
+msgid "  hotkey.selection.remove + Left Click or Left Drag over unit on map – Remove unit from selection"
+msgstr "  hotkey.selection.remove + xaritadagi birlik ustida chap tugma yoki chap tugma bilan tortish – Birlikni tanlovdan chiqarish"
+
+#: gui/manual/intro.txt:111
+msgid "  hotkey.selection.militaryonly + Left Drag over units on map – Only select military units"
+msgstr "  hotkey.selection.militaryonly + xaritadagi birliklar ustidan chap tugma bilan tortish – Faqat harbiy birliklarni tanlash"
+
+#: gui/manual/intro.txt:112
+msgid "  hotkey.selection.nonmilitaryonly + Left Drag over units on map – Only select non-military units"
+msgstr "  hotkey.selection.nonmilitaryonly + xaritadagi birliklar ustidan chap tugma bilan tortish – Faqat harbiy bo'lmagan birliklarni tanlash"
+
+#: gui/manual/intro.txt:113
+msgid "  hotkey.selection.idleonly + Left Drag over units on map – Only select idle units"
+msgstr "  hotkey.selection.idleonly + xaritadagi birliklar ustidan chap tugma bilan tortish – Faqat bo'sh turgan birliklarni tanlash"
+
+#: gui/manual/intro.txt:114
+msgid "  hotkey.selection.woundedonly + Left Drag over units on map – Only select wounded units"
+msgstr "  hotkey.selection.woundedonly + xaritadagi birliklar ustidan chap tugma bilan tortish – Faqat yarador birliklarni tanlash"
+
+#: gui/manual/intro.txt:115
+msgid "  hotkey.selection.singleselection – Modifier to select units individually, opposed to per formation."
+msgstr "  hotkey.selection.singleselection – Birliklarni butun saf bilan emas, alohida-alohida tanlash uchun modifikator."
+
+#: gui/manual/intro.txt:116
+msgid "  Right Click with a structure(s) selected – Set a rally point for units created/ungarrisoned from that structure"
+msgstr "  Bino(lar) tanlangan holda o'ng tugma – Shu binoda yaratilgan yoki undan chiqarilgan birliklar uchun yig'ilish nuqtasini belgilash"
+
+#: gui/manual/intro.txt:117
+msgid "  hotkey.session.garrison + Right Click with unit(s) selected – Garrison (If the cursor is over an own or allied structure)"
+msgstr "  hotkey.session.garrison + birlik(lar) tanlangan holda o'ng tugma – Ichkariga joylash (agar kursor o'zingizning yoki ittifoqchining binosi ustida bo'lsa)"
+
+#: gui/manual/intro.txt:118
+msgid "  hotkey.session.attack + Right Click with unit(s) selected – Attack (instead of another action)"
+msgstr "  hotkey.session.attack + birlik(lar) tanlangan holda o'ng tugma – Hujum qilish (boshqa amal o'rniga)"
+
+#: gui/manual/intro.txt:119
+msgid "  hotkey.session.attackmove + Right Click with unit(s) selected – Attack move (by default all enemy units and structures along the way are targeted)"
+msgstr "  hotkey.session.attackmove + birlik(lar) tanlangan holda o'ng tugma – Hujum qilib yurish (standart holatda yo'ldagi barcha dushman birliklari va binolari nishonga olinadi)"
+
+#: gui/manual/intro.txt:120
+msgid "  hotkey.session.attackmoveUnit + Right Click with unit(s) selected – Attack move, only units along the way are targeted"
+msgstr "  hotkey.session.attackmoveUnit + birlik(lar) tanlangan holda o'ng tugma – Hujum qilib yurish, yo'ldagi faqat birliklar nishonga olinadi"
+
+#: gui/manual/intro.txt:121
+msgid "  hotkey.session.capture + Right Click with unit(s) selected – Capture (instead of another action)"
+msgstr "  hotkey.session.capture + birlik(lar) tanlangan holda o'ng tugma – Egallab olish (boshqa amal o'rniga)"
+
+#: gui/manual/intro.txt:122
+msgid "  hotkey.session.snaptoedges + Mouse Move near structures – Align the new structure with an existing nearby structure"
+msgstr "  hotkey.session.snaptoedges + binolar yonida sichqonchani siljitish – Yangi binoni yaqin atrofdagi mavjud binoga tekislab joylash"
+
+#: gui/manual/intro.txt:123
+msgid "  hotkey.session.flare + Right Click – Send a flare to your allies"
+msgstr "  hotkey.session.flare + o'ng tugma – Ittifoqchilaringizga signal yuborish"
+
+#: gui/manual/intro.txt:125
+msgid "[font=\"sans-bold-14\"]Overlays[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-14\"]Qo'shimcha ko'rinishlar[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:126
+msgid "  hotkey.session.gui.toggle – Toggle the GUI"
+msgstr "  hotkey.session.gui.toggle – Interfeysni ko'rsatish/yashirish"
+
+#: gui/manual/intro.txt:127
+msgid "  hotkey.session.devcommands.toggle – Toggle developer overlay (with developer options)"
+msgstr "  hotkey.session.devcommands.toggle – Dasturchi panelini ochish/yopish (dasturchi sozlamalari bilan)"
+
+#: gui/manual/intro.txt:128
+msgid "  hotkey.wireframe – Toggle wireframe mode (press once to get wireframes overlaid over the textured models, twice to get just the wireframes colored by the textures, thrice to get back to normal textured mode)"
+msgstr "  hotkey.wireframe – Sim karkas rejimini almashtirish (bir marta bossangiz, karkas teksturali modellar ustiga chiziladi; ikki marta bossangiz, faqat tekstura rangidagi karkas qoladi; uch marta bossangiz, oddiy teksturali rejimga qaytadi)"
+
+#: gui/manual/intro.txt:129
+msgid "  hotkey.silhouettes – Toggle unit silhouettes (might give a small performance boost)"
+msgstr "  hotkey.silhouettes – Birlik siluetlarini yoqish/o'chirish (o'yin tezligini biroz oshirishi mumkin)"
+
+#: gui/manual/intro.txt:130
+msgid "  hotkey.session.diplomacycolors – Toggle diplomacy colors"
+msgstr "  hotkey.session.diplomacycolors – Diplomatiya ranglarini yoqish/o'chirish"
+
+#: gui/manual/intro.txt:131
+msgid "  hotkey.session.toggleattackrange – Toggle attack range visualizations of selected units and structures"
+msgstr "  hotkey.session.toggleattackrange – Tanlangan birlik va binolarning hujum masofasi ko'rsatkichini yoqish/o'chirish"
+
+#: gui/manual/intro.txt:132
+msgid "  hotkey.session.toggleaurasrange – Toggle aura range visualizations of selected units and structures"
+msgstr "  hotkey.session.toggleaurasrange – Tanlangan birlik va binolarning aura masofasi ko'rsatkichini yoqish/o'chirish"
+
+#: gui/manual/intro.txt:133
+msgid "  hotkey.session.togglehealrange – Toggle heal range visualizations of selected units"
+msgstr "  hotkey.session.togglehealrange – Tanlangan birliklarning davolash masofasi ko'rsatkichini yoqish/o'chirish"
+
+#: gui/manual/intro.txt:135
+msgid "[font=\"sans-bold-14\"]Camera manipulation[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-14\"]Kamerani boshqarish[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:136
+msgid "  hotkey.camera.up – Pan screen up"
+msgstr "  hotkey.camera.up – Ekranni yuqoriga surish"
+
+#: gui/manual/intro.txt:137
+msgid "  hotkey.camera.down – Pan screen down"
+msgstr "  hotkey.camera.down – Ekranni pastga surish"
+
+#: gui/manual/intro.txt:138
+msgid "  hotkey.camera.left – Pan screen left"
+msgstr "  hotkey.camera.left – Ekranni chapga surish"
+
+#: gui/manual/intro.txt:139
+msgid "  hotkey.camera.right – Pan screen right"
+msgstr "  hotkey.camera.right – Ekranni o'ngga surish"
+
+#: gui/manual/intro.txt:140
+msgid "  hotkey.camera.rotate.up – Rotate camera to look upward"
+msgstr "  hotkey.camera.rotate.up – Kamerani yuqoriga qaratib burish"
+
+#: gui/manual/intro.txt:141
+msgid "  hotkey.camera.rotate.down – Rotate camera to look downward"
+msgstr "  hotkey.camera.rotate.down – Kamerani pastga qaratib burish"
+
+#: gui/manual/intro.txt:142
+msgid "  hotkey.camera.rotate.cw – Rotate camera clockwise around terrain"
+msgstr "  hotkey.camera.rotate.cw – Kamerani yer ustida soat mili bo'yicha aylantirish"
+
+#: gui/manual/intro.txt:143
+msgid "  hotkey.camera.rotate.ccw – Rotate camera counter-clockwise around terrain"
+msgstr "  hotkey.camera.rotate.ccw – Kamerani yer ustida soat miliga qarshi aylantirish"
+
+#: gui/manual/intro.txt:144
+msgid "  hotkey.camera.rotate.wheel.cw – Rotate camera clockwise around terrain"
+msgstr "  hotkey.camera.rotate.wheel.cw – Kamerani yer ustida soat mili bo'yicha aylantirish"
+
+#: gui/manual/intro.txt:145
+msgid "  hotkey.camera.rotate.wheel.ccw – Rotate camera counter-clockwise around terrain"
+msgstr "  hotkey.camera.rotate.wheel.ccw – Kamerani yer ustida soat miliga qarshi aylantirish"
+
+#: gui/manual/intro.txt:146
+msgid "  hotkey.camera.follow – Follow the selected unit (move the camera to stop following the unit)"
+msgstr "  hotkey.camera.follow – Tanlangan birlikni kuzatib borish (kuzatishni to'xtatish uchun kamerani siljiting)"
+
+#: gui/manual/intro.txt:147
+msgid "  hotkey.camera.reset – Reset camera zoom and orientation"
+msgstr "  hotkey.camera.reset – Kamera masshtabi va yo'nalishini asl holiga qaytarish"
+
+#: gui/manual/intro.txt:148
+msgid "  hotkey.camera.zoom.in, hotkey.camera.zoom.wheel.in – Zoom in (keep pressed for continuous zoom)"
+msgstr "  hotkey.camera.zoom.in, hotkey.camera.zoom.wheel.in – Yaqinlashtirish (uzluksiz yaqinlashtirish uchun bosib turing)"
+
+#: gui/manual/intro.txt:149
+msgid "  hotkey.camera.zoom.out, hotkey.camera.zoom.wheel.out – Zoom out (keep pressed for continuous zoom)"
+msgstr "  hotkey.camera.zoom.out, hotkey.camera.zoom.wheel.out – Uzoqlashtirish (uzluksiz uzoqlashtirish uchun bosib turing)"
+
+#: gui/manual/intro.txt:150
+msgid "  hotkey.camera.pan – Keep pressed and move the mouse to pan"
+msgstr "  hotkey.camera.pan – Ekranni surish uchun bosib turib sichqonchani siljiting"
+
+#: gui/manual/intro.txt:152
+msgid "[font=\"sans-bold-14\"]During Structure Placement[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-14\"]Bino joylashtirish paytida[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:153
+msgid "  hotkey.session.rotate.ccw – Rotate structure 15 degrees counter-clockwise"
+msgstr "  hotkey.session.rotate.ccw – Binoni soat miliga qarshi 15 gradusga burish"
+
+#: gui/manual/intro.txt:154
+msgid "  hotkey.session.rotate.cw – Rotate structure 15 degrees clockwise"
+msgstr "  hotkey.session.rotate.cw – Binoni soat mili bo'yicha 15 gradusga burish"
+
+#: gui/manual/intro.txt:155
+msgid "  Left Drag – Rotate structure using mouse (foundation will be placed on mouse release)"
+msgstr "  Chap tugma bilan tortish – Binoni sichqoncha yordamida burish (tugma qo'yib yuborilganda poydevor joylashtiriladi)"
+
+#: gui/manual/intro.txt:157
+msgid "[font=\"sans-bold-14\"]When loading a saved game[font=\"sans-14\"]"
+msgstr "[font=\"sans-bold-14\"]Saqlangan o'yinni yuklashda[font=\"sans-14\"]"
+
+#: gui/manual/intro.txt:158
+msgid "  hotkey.cancel – Cancel"
+msgstr "  hotkey.cancel – Bekor qilish"
+
+#: gui/manual/intro.txt:159
+msgid "  hotkey.session.savedgames.delete – Delete the selected saved game, ask for confirmation"
+msgstr "  hotkey.session.savedgames.delete – Tanlangan saqlangan o'yinni o'chirish, tasdiq so'raladi"
+
+#: gui/manual/intro.txt:160
+msgid "    • With hotkey.session.savedgames.noconfirmation – Don't ask for confirmation"
+msgstr "    • hotkey.session.savedgames.noconfirmation bilan birga – Tasdiq so'ramaslik"
+
+#: gui/manual/manual.xml:13
+msgid "Manual"
+msgstr "Qo'llanma"
+
+#: gui/manual/manual.xml:21
+msgid "Close"
+msgstr "Yopish"
+
+#: gui/manual/manual.xml:25
+msgid "View Online"
+msgstr "Internetda ko'rish"

@@ -1,0 +1,442 @@
+[
+{
+"i": 0,
+"uz": "0 A.D. o'quv qo'llanmasiga xush kelibsiz."
+},
+{
+"i": 1,
+"uz": "Tinch fuqaroni sichqonchaning chap tugmasi bilan tanlang, so'ng rezavor butasiga o'ng tugmani bosing — u oziq-ovqat yig'ishni boshlaydi. Tinch fuqarolar meva-sabzavotni boshqa birliklardan tezroq yig'adi."
+},
+{
+"i": 2,
+"uz": "Fuqaro-askarni tanlang va yog'och yig'ishni boshlash uchun Fuqarolik markazi yonidagi daraxtga o'ng tugmani bosing. Fuqaro-askarlar yog'ochni Tinch fuqarolardan tezroq yig'adi."
+},
+{
+"i": 3,
+"uz": "Fuqarolik markazi binosini tanlang va %(hotkey)s tugmasini bosib turib, Hoplit belgisiga bir marta bosing — bir guruh Hoplit tayyorlash boshlanadi."
+},
+{
+"i": 4,
+"uz": "Bir nechta birlik tayyorlash uchun bosayotganda guruhlab tayyorlash tugmasini ushlab turishni unutmang."
+},
+{
+"i": 5,
+"uz": "Hoplit belgisiga bosing."
+},
+{
+"i": 6,
+"uz": "Bo'sh turgan ikkita Tinch fuqaroni tanlang va Uy belgisini tanlab, yaqin atrofda Uy quring. Uyni joylashtirish uchun yerning biror joyiga chap tugmani bosing."
+},
+{
+"i": 7,
+"uz": "Yangi tayyorlangan Hoplitlar chiqqach, ularni tanlang va yaqindagi daraxtlar yonida Ombor qurishga yuboring. Ombor bitgach, ular yog'och yig'ishni boshlaydi."
+},
+{
+"i": 8,
+"uz": "%(hotkey)s tugmasini bosib turib, Fuqarolik markazidagi Nayza otuvchi belgisiga bosing va bir guruh Nayza otuvchi tayyorlang."
+},
+{
+"i": 9,
+"uz": "Nayza otuvchi belgisiga bosing."
+},
+{
+"i": 10,
+"uz": "Bo'sh turgan quruvchilar yordamida Fuqarolik markazi yonidagi ochiq joyda Xo'jalik ombori quring."
+},
+{
+"i": 11,
+"uz": "Xo'jalik ombori qurib bo'linishini kutamiz."
+},
+{
+"i": 12,
+"uz": "Xo'jalik ombori qurib bo'lingach, quruvchilar yaqin atrofda oziq-ovqat bo'lsa, uni o'zlari yig'ishga kirishadi. Quruvchilarni tanlang va buning o'rniga Xo'jalik ombori yonida Ekin dalasi qurdiring."
+},
+{
+"i": 13,
+"uz": "Endi Ekin dalasini qurganlar o'zlari undan oziq-ovqat yig'ishni boshlaydi. Yangi tayyorlangan nayza otuvchilar guruhiga yaqin atrofda yana bitta Uy qurdiring."
+},
+{
+"i": 14,
+"uz": "Fuqarolik markazida bir guruh Hoplit tayyorlang. Fuqarolik markazini tanlang va u tanlangan holda yaqindagi daraxtga o'ng tugmani bosing. Endi Fuqarolik markazidan chiqqan birliklar o'zlari yog'och yig'ishga boradi."
+},
+{
+"i": 15,
+"uz": "Fuqarolik markazini tanlang, so'ng kursorni daraxt ustiga olib boring va kursor yog'och belgisiga aylanganda o'ng tugmani bosing."
+},
+{
+"i": 16,
+"uz": "Yaqin atrofda Kazarma quring. Aholi chegarasiga yetganingizda, bo'sh turgan istalgan quruvchi bilan qo'shimcha Uy quring. Bu siz qurgan beshinchi Qishloq bosqichi inshooti bo'ladi va Shaharcha bosqichiga o'tishga imkon beradi."
+},
+{
+"i": 17,
+"uz": "Fuqarolik markazini yana tanlang va II belgisiga bosib, Shaharcha bosqichiga o'ting (avval kazarma qurib bo'linishini kutish kerak). Shundan so'ng Shaharcha bosqichi binolarini qurish mumkin bo'ladi."
+},
+{
+"i": 18,
+"uz": "Bosqich almashishini kutayotganda bo'sh turgan ishchilaringizni yetishmayotgan resurslarni yig'ishga yuborishingiz mumkin."
+},
+{
+"i": 19,
+"uz": "Bo'sh turgan Nayza otuvchilarga shimoli-sharqda, hududingiz chekkasida kuzatuv posti qurishni buyuring."
+},
+{
+"i": 20,
+"uz": "Fuqarolik markazida bir guruh Tinch fuqaro tayyorlashni boshlang va yig'ilish nuqtasini Ekin dalasiga belgilang (unga o'ng tugmani bosing)."
+},
+{
+"i": 21,
+"uz": "Tinch fuqaro belgisiga bosing."
+},
+{
+"i": 22,
+"uz": "Dushman o'yinchining hujumiga tayyorlaning. Kazarmada ko'proq askar tayyorlang va bo'sh turgan askarlarga Kuzatuv posti yonida Minora qurdiring."
+},
+{
+"i": 23,
+"uz": "Temirchilik ustaxonasi quring va piyodalarning chopish zarbasini kuchaytirish uchun «Piyodalar mashqi» texnologiyasini (qilich belgisi) tadqiq qiling."
+},
+{
+"i": 24,
+"uz": "Dushman kelyapti. Dushmanni qaytarish uchun ko'proq askar tayyorlang."
+},
+{
+"i": 25,
+"uz": "Hujumni qaytarishga harakat qiling."
+},
+{
+"i": 26,
+"uz": "Dushman hujumi qaytarildi. Endi bozor va ibodatxona quring, yangi birliklarni esa kerakli resurslarni yig'ishga yuboring."
+},
+{
+"i": 27,
+"uz": "Shahar bosqichi talablarini bajarganingizdan so'ng Fuqarolik markazini tanlang va Shahar bosqichiga o'ting."
+},
+{
+"i": 28,
+"uz": "Bosqich almashishini kutayotganda Kazarmada ko'proq askar tayyorlashingiz mumkin."
+},
+{
+"i": 29,
+"uz": "Endi Shahar bosqichidasiz. Yaqin atrofda Qurol-yarog' ustaxonasi quring va unda 2 ta Devorbuzar yasang."
+},
+{
+"i": 30,
+"uz": "Barcha askarlaringizni resurs yig'ishdan to'xtating va kichik guruhlarni xaritadan dushmanning Fuqarolik markazini topishga yuboring. Dushman bazasi topilgach, uni vayron qilish uchun Qamal qurollaringizni va qolgan barcha askarlarni yuboring.\n"
+},
+{
+"i": 31,
+"uz": "Tinch fuqarolar resurs yig'ishda davom etsin."
+},
+{
+"i": 32,
+"uz": "Dushman mag'lub bo'ldi. O'quv qo'llanmasining vazifalari bajarildi."
+},
+{
+"i": 33,
+"uz": "Bu 0 A.D. o'ynashni boshlashingizga yordam beradigan oddiy o'quv qo'llanmasi."
+},
+{
+"i": 34,
+"uz": "Kirish qo'llanmasi"
+},
+{
+"i": 35,
+"uz": "2-o'yinchi"
+},
+{
+"i": 36,
+"uz": "1-o'yinchi"
+},
+{
+"i": 37,
+"uz": "Bu qo'llanma iqtisodiyotni rivojlantirish asoslarini o'rgatadi. Odatda o'yinni Qishloq bosqichida bitta Fuqarolik markazi va bir nechta birlik bilan boshlaysiz. Asosiy maqsadingiz — imperiyangizni rivojlantirish va kengaytirish, buning uchun ko'pincha keyinroq Shaharcha va Shahar bosqichlariga o'tiladi.\n"
+},
+{
+"i": 38,
+"uz": "\nBoshlashdan oldin %(hotkey)s yordamida to'liq ekran va oyna rejimlari o'rtasida almashishingiz mumkin."
+},
+{
+"i": 39,
+"uz": "Sichqoncha g'ildiragi bilan tasvirni yaqinlashtirish va uzoqlashtirish, klaviaturadagi yo'nalish tugmalari bilan esa kamerani surish mumkin.\n"
+},
+{
+"i": 40,
+"uz": "O'yin oynasini o'zingizga qulay qilib sozlang.\n"
+},
+{
+"i": 41,
+"uz": "\nShuningdek, %(hotkey)s yordamida bu qo'llanma panelini istalgan paytda ko'rsatish yoki yashirish mumkin.\n"
+},
+{
+"i": 42,
+"uz": "Boshlash uchun binongizni — Fuqarolik markazini ustiga bosib tanlang. Bosganingizdan so'ng o'yinchi rangingizdagi tanlov halqasi paydo bo'ladi."
+},
+{
+"i": 43,
+"uz": "Fuqarolik markazi tanlangach, ekranning o'ng pastki qismida ishlab chiqarish paneli paydo bo'ladi. Unda bino bajara oladigan amallar ko'rsatiladi. Mavjud amallar hech qanday rang bilan qoplanmagan bo'ladi; kulrang bilan qoplangan belgi amal hali ochilmaganini, qizil qoplama esa uni bajarishga resurslaringiz yetmasligini bildiradi. Bundan tashqari, kursorni istalgan belgi ustiga olib borsangiz, batafsil ma'lumotli izoh chiqadi.\n"
+},
+{
+"i": 44,
+"uz": "Tugmalarning yuqori qatorida shu binoda tayyorlanadigan birliklarning suratlari, pastki bir yoki ikki qatorda esa tadqiq qilinadigan texnologiyalar joylashgan. Kursorni II belgisi ustiga olib boring. Izohda Shaharcha bosqichiga o'tish uchun ko'proq inshoot qurish hamda ko'proq oziq-ovqat va yog'och kerakligi aytiladi."
+},
+{
+"i": 45,
+"uz": "Boshlang'ich birliklaringiz ikki asosiy turga bo'linadi: Tinch fuqarolar va Fuqaro-askarlar. Tinch fuqarolar faqat xo'jalik ishlari bilan shug'ullanadi; ularning sog'lig'i past, hujumi esa juda kuchsiz yoki umuman yo'q. Fuqaro-askarlar odatda ishchi bo'lib ishlaydi, lekin zarur paytda qurol olib jang qila oladi. Fuqaro-askarlar ikki toifaga bo'linadi: Piyoda va Otliq. Tinch fuqarolar va Piyoda Fuqaro-askarlar quruqlikdagi har qanday resursni yig'a oladi, Otliq Fuqaro-askarlar esa faqat hayvonlardan go'sht yig'adi.\n"
+},
+{
+"i": 46,
+"uz": "Umumiy qoida shunday: chap tugma — tanlash, biror narsa tanlangan holda o'ng tugma — buyruq berish (yig'ish, qurish, jang qilish va hokazo).\n"
+},
+{
+"i": 47,
+"uz": "Hozircha iqtisodiyotni rivojlantirish uchun eng muhim resurslar — oziq-ovqat va yog'och, shuning uchun oziq-ovqat yig'ishdan boshlaymiz. Tinch fuqarolar meva-sabzavotni boshqa birliklardan tezroq yig'adi.\n"
+},
+{
+"i": 48,
+"uz": "Birliklarni tanlashning uchta asosiy usuli bor:\n"
+},
+{
+"i": 49,
+"uz": "1) Sichqonchaning chap tugmasini bosib turib, tanlamoqchi bo'lgan birliklarni o'rab oladigan to'rtburchak chizing.\n"
+},
+{
+"i": 50,
+"uz": "2) Ulardan biriga bosing, so'ng %(hotkey)s tugmasini bosib turib, har bir qo'shimcha birlikka bosish orqali ularni tanlovga qo'shing (yoki yuqoridagi tanlov to'rtburchagi bilan ham qo'shish mumkin).\n"
+},
+{
+"i": 51,
+"uz": "3) Birlikka ikki marta bosing. Shunda ekranda ko'rinib turgan shu turdagi barcha birliklar tanlanadi. %(hotkey)s+ikki marta bosish butun xaritadagi shu turdagi barcha birliklarni tanlaydi.\n"
+},
+{
+"i": 52,
+"uz": "Tanlovni bekor qilish uchun xaritaning bo'sh joyiga bosing. Shu usullarning har birini sinab ko'ring, so'ng barcha Tinch fuqarolarni tanlab, Fuqarolik markazidan janubi-sharqdagi rezavorlarga o'ng tugmani bosing va ularni rezavor yig'ishga yuboring."
+},
+{
+"i": 53,
+"uz": "Endi Piyoda Fuqaro-askarlar bilan yog'och yig'amiz. Piyoda Fuqaro-askarlaringizni tanlang va eng yaqin daraxtga o'ng tugmani bosib, ularga yog'och yig'ishni buyuring."
+},
+{
+"i": 54,
+"uz": "Otliq Fuqaro-askarlar ovga juda mos. Otlig'ingizni tanlang va xuddi shu usulda unga Fuqarolik markazi atrofidagi tovuqlarni so'yishni buyuring."
+},
+{
+"i": 55,
+"uz": "Endi barcha birliklaringiz resurs yig'yapti. Yana birlik tayyorlashimiz kerak!\n"
+},
+{
+"i": 56,
+"uz": "Avval yig'ilish nuqtasini belgilaymiz. Birlik tayyorlay oladigan binoga yig'ilish nuqtasi belgilansa, yangi birlik tayyor bo'lishi bilan o'zi shu vazifaga kirishadi. Biz yangi birliklarni Fuqarolik markazidan janubdagi daraxtlar to'pidan yog'och yig'ishga yubormoqchimiz. Buning uchun Fuqarolik markazini ustiga bosib tanlang, so'ng daraxtlardan biriga o'ng tugmani bosing.\n"
+},
+{
+"i": 57,
+"uz": "Yig'ilish nuqtasi ko'k chiziq uchidagi kichik bayroqcha bilan ko'rsatiladi."
+},
+{
+"i": 58,
+"uz": "Fuqarolik markazini tanlang, so'ng kursorni daraxt ustiga olib boring va kursor yog'och belgisiga aylanganda o'ng tugmani bosing."
+},
+{
+"i": 59,
+"uz": "Yig'ilish nuqtasi belgilandi, endi qo'shimcha birliklar tayyorlasak, ular topshirilgan vazifani o'zlari bajaradi.\n"
+},
+{
+"i": 60,
+"uz": "Fuqaro-askarlar yog'ochni Tinch fuqarolardan tezroq yig'adi. Fuqarolik markazini tanlang va %(hotkey)s tugmasini bosib turib, ikkinchi birlik belgisiga — Hoplitlarga bosing (%(hotkey)s bosib turilsa, birdaniga besh birlikdan iborat guruh tayyorlanadi). Shunchaki bosib, birliklarni bittadan tayyorlash ham mumkin, lekin 5 ta birlikni birga tayyorlash ularni alohida-alohida tayyorlashdan kamroq vaqt oladi."
+},
+{
+"i": 61,
+"uz": "Bir nechta birlik tayyorlash uchun bosayotganda tugmani ushlab turishni unutmang."
+},
+{
+"i": 62,
+"uz": "Ikkinchi belgi — Hoplitlar."
+},
+{
+"i": 63,
+"uz": "Birliklar tayyor bo'lishini kutamiz.\n"
+},
+{
+"i": 64,
+"uz": "Kutayotganda ekranning yuqorisidagi panelga e'tibor bering. Yuqori chap tomonda hozirgi resurs zaxirangizni ko'rasiz (oziq-ovqat, yog'och, tosh va metall). Har bir ishchi resursni Fuqarolik markaziga (yoki boshqa topshirish joyiga) olib kelganda, tegishli resurs miqdori ortganini ko'rasiz.\n"
+},
+{
+"i": 65,
+"uz": "Buni yodda tutish juda muhim: yig'ilgan resurs hisobga qo'shilishi uchun uni topshirish joyiga olib kelish kerak. Yig'ish samaradorligini oshirish uchun resurs bilan eng yaqin topshirish joyi orasidagi masofani doim imkon qadar qisqartirishga harakat qiling."
+},
+{
+"i": 66,
+"uz": "Yangi tayyorlangan birliklar o'zlari daraxtlar oldiga borib, yog'och yig'ishni boshlaydi.\n"
+},
+{
+"i": 67,
+"uz": "Lekin ular yog'ochni topshirish uchun Fuqarolik markaziga qaytib kelishi kerak, masofa uzoq bo'lgani uchun yig'ish samaradorligi pasayadi. Buni tuzatish uchun daraxtlar yaqinida Ombor — yog'och, tosh va metall topshiriladigan joy — qurish mumkin. Buning uchun yangi tayyorlangan beshta Fuqaro-askarni tanlang, o'ng pastdagi qurilish panelidan Ombor belgisiga bosing, sichqonchani yog'och yig'moqchi bo'lgan daraxtlarga iloji boricha yaqin olib boring va binoni qurish mumkin bo'lgan joyga bosing.\n"
+},
+{
+"i": 68,
+"uz": "Yaroqsiz (to'silgan) joylarda binoning oldindan ko'rinishi qizil rangda bo'ladi."
+},
+{
+"i": 69,
+"uz": "Poydevor qo'yilishi bilan tanlangan fuqarolar binoni o'zlari qurishni boshlaydi."
+},
+{
+"i": 70,
+"uz": "Qurilish tugagach, quruvchilar o'zlari yog'och yig'ishga o'tadi.\n"
+},
+{
+"i": 71,
+"uz": "Bu orada yog'och yig'ayotgan ishchilarimiz yetarli bo'lib qoldi. Fuqarolik markazining yog'och yig'ishga qaratilgan yig'ilish nuqtasini olib tashlashimiz kerak. Buning uchun Fuqarolik markazi tanlangan holda uning o'ziga o'ng tugmani bosing (yig'ilish nuqtasini bildiruvchi bayroqcha belgisi ustiga chiziq tortilgan bo'ladi)."
+},
+{
+"i": 72,
+"uz": "Ko'proq oziq-ovqat yig'ish uchun Tinch fuqarolar tayyorlaymiz. Fuqarolik markazini tanlang, %(hotkey)s tugmasini bosib turib, Tinch fuqaro belgisiga bosing — beshta Tinch fuqaro tayyorlanadi."
+},
+{
+"i": 73,
+"uz": "Bir nechta birlik tayyorlash uchun tugmani ushlab turib bosishni unutmang."
+},
+{
+"i": 74,
+"uz": "Birinchi belgi — Tinch fuqarolar."
+},
+{
+"i": 75,
+"uz": "Birliklar tez orada tayyor bo'ladi.\n"
+},
+{
+"i": 76,
+"uz": "Bu orada yuqori paneldagi aholi soniga e'tibor bering. U chapdan beshinchi o'rinda, resurslardan keyin turadi. Uni kuzatib borgan ma'qul. U hozirgi aholingizni (tayyorlanayotganlar bilan birga) va qurgan inshootlaringizga bog'liq bo'lgan aholi chegarasini ko'rsatadi."
+},
+{
+"i": 77,
+"uz": "Aholi chegarasiga deyarli yetib qoldingiz, shuning uchun yana birlik tayyorlamoqchi bo'lsangiz, yangi inshootlar qurib, chegarani oshirishingiz kerak. Aholi chegarasini oshirishning eng arzon yo'li — Uy qurish.\n"
+},
+{
+"i": 78,
+"uz": "Birliklar tayyor bo'ldi, endi bir nechta Uyni ketma-ket qurishni ko'ramiz."
+},
+{
+"i": 79,
+"uz": "Yangi tayyorlangan Tinch fuqarolardan ikkitasini tanlang va ularga Fuqarolik markazidan sharqdagi bo'sh joyda Uylar qurishni buyuring. O'ng pastdagi panelda Uy belgisiga bosing. %(hotkey)s tugmasini bosib turib, xaritada Uy qurmoqchi bo'lgan joylarga bosing. Tinch fuqarolar uylarni navbati bilan qura boshlaydi. (%(hotkey)s tugmasini bosib turib buyruq bersangiz, u navbatga qo'yiladi; birliklar joriy buyruqni tugatgach, navbatdagi buyruqqa o'zlari o'tadi.) Uy kursoridan qutulish va xaritani keraksiz Uylar bilan to'ldirib yubormaslik uchun Escape tugmasini bosing.\n"
+},
+{
+"i": 80,
+"uz": "Eslatma: faqat ikkita Tinch fuqaroni tanlash uchun birinchisiga bosing, so'ng %(hotkey)s tugmasini bosib turib, ikkinchisiga bosing."
+},
+{
+"i": 81,
+"uz": "Rezavorlar tugaydigan oziq-ovqat manbai ekanini payqagan bo'lsangiz kerak. Bizga uzoqroqqa yetadigan manba kerak. Ekin dalalari cheksiz oziq-ovqat beradi, lekin undan yig'ish terib olinadigan mevalarga qaraganda sekinroq.\n"
+},
+{
+"i": 82,
+"uz": "Lekin dala bilan oziq-ovqat topshiriladigan joy orasidagi masofani qisqartirish uchun avval Xo'jalik ombori quramiz."
+},
+{
+"i": 83,
+"uz": "Qolgan uchta (bo'sh turgan) Tinch fuqaroni tanlang va ularga Fuqarolik markazidan g'arbdagi katta ochiq maydonning o'rtasida Xo'jalik ombori qurishni buyuring.\n"
+},
+{
+"i": 84,
+"uz": "Ekin dalalarini qurish uchun Xo'jalik ombori atrofida yetarlicha bo'sh joy kerak bo'ladi. Bundan tashqari, g'arb tomonda echkilar ko'rinyapti — ularni ovlashga qaror qilsak, oziq-ovqat yig'ish samaradorligimiz yanada oshadi.\n"
+},
+{
+"i": 85,
+"uz": "Bo'sh turgan uchta Tinch fuqaroni ustidan tanlov to'rtburchagini chizib tanlamoqchi bo'lsangiz, bexosdan boshqa birliklar ham tanlanib qolishi mumkin. Bunga yo'l qo'ymaslik uchun tanlayotganda %(hotkey)s tugmasini bosib turing — shunda faqat bo'sh turgan birliklar tanlanadi. Agar bexosdan otliq birlik tanlanib qolsa, Ctrl tugmasini bosib turib, ekran pastidagi tanlov panelida otliq birlik belgisiga bosing — u tanlovdan chiqariladi."
+},
+{
+"i": 86,
+"uz": "Xo'jalik ombori qurib bo'lingach, quruvchilar o'zlari oziq-ovqat qidiradi va bu safar yaqindagi echkilarga yo'l oladi.\n"
+},
+{
+"i": 87,
+"uz": "Uy quruvchilaringiz esa faqat quradigan boshqa narsa qidiradi va hech narsa topmasa, bo'sh turib qoladi. Ular Uylarni qurib bo'lishini kutamiz."
+},
+{
+"i": 88,
+"uz": "Ikkala Uy ham qurib bo'lingach, ikkita Tinch fuqaroni tanlang va ularga Xo'jalik omboriga iloji boricha yaqin joyda Ekin dalasi qurishni buyuring. Xo'jalik ombori — har qanday oziq-ovqat topshiriladigan joy."
+},
+{
+"i": 89,
+"uz": "Ekin dalasi tayyor bo'lgach, quruvchilar o'zlari undan hosil yig'ishni boshlaydi.\n"
+},
+{
+"i": 90,
+"uz": "Otliq birlik shu paytgacha barcha tovuqlarni so'yib bo'lgan bo'lishi kerak. Uni tanlang va Fuqarolik markazidan janubdagi hududni o'rganing: u yerda ko'l bor, atrofida tuyalar yuribdi. Otliqni yurgizish uchun bormoqchi bo'lgan joyingizga o'ng tugmani bosing, tuyalar to'dasini ko'rganingizda esa ov qilib oziq-ovqat yig'ish uchun ulardan biriga o'ng tugmani bosing."
+},
+{
+"i": 91,
+"uz": "Bitta Ekin dalasida ko'pi bilan beshta Ishchi ishlay oladi. Yana Ishchi qo'shish uchun Fuqarolik markazini tanlang va Ekin dalasiga o'ng tugmani bosib, unga yig'ilish nuqtasini belgilang. Ekin dalasi hali bitmagan bo'lsa, yig'ilish nuqtasi orqali yuborilgan yangi Ishchilar uni qurishga yordam beradi, bitgach esa oziq-ovqat yig'adi."
+},
+{
+"i": 92,
+"uz": "Fuqarolik markazini tanlang va Ekin dalasiga o'ng tugmani bosing."
+},
+{
+"i": 93,
+"uz": "Endi o'ng pastdagi panelda Tinch fuqaro belgisiga uch marta bosing — yana uchta dehqon tayyorlanadi."
+},
+{
+"i": 94,
+"uz": "Bitta birlik tayyorlash uchun hech qanday tugmani ushlab turmasdan bosing."
+},
+{
+"i": 95,
+"uz": "Ba'zi binolarda mavjud yangi texnologiyalarni tadqiq qilib, ishchilaringizning yig'ish tezligini oshirishingiz mumkin.\n"
+},
+{
+"i": 96,
+"uz": "Masalan, dehqonchilik tezligini Xo'jalik omboridagi texnologiya bilan oshirish mumkin. Xo'jalik omborini tanlang va o'ng pastdagi ishlab chiqarish paneliga qarang. U yerda tadqiq qilish mumkin bo'lgan bir nechta texnologiyani ko'rasiz. Narxi va ta'sirini ko'rish uchun kursorni ularning ustiga olib boring va tadqiq qilmoqchi bo'lganingizga bosing."
+},
+{
+"i": 97,
+"uz": "Shaharcha bosqichiga o'tishga tayyorlana boshlashimiz kerak — u juda ko'p yangi birlik va binolarni ochadi. Fuqarolik markazini tanlang va yana nima kerakligini ko'rish uchun kursorni Shaharcha bosqichi belgisi ustiga olib boring.\n"
+},
+{
+"i": 98,
+"uz": "Resurslarimiz endi yetarli, lekin bitta inshoot yetishmayapti. Bu iqtisodiyotga oid qo'llanma bo'lsa-da, hujum bo'lib qolsa himoyaga tayyor turish foydali, shuning uchun Kazarma quramiz.\n"
+},
+{
+"i": 99,
+"uz": "Askarlaringizdan to'rttasini tanlang va ularga Kazarma qurdiring: avvalgidek, askarlarni tanlang, ishlab chiqarish panelida Kazarma belgisiga bosing, so'ng Fuqarolik markazidan uzoq bo'lmagan, qurmoqchi bo'lgan joyingizga poydevor qo'ying."
+},
+{
+"i": 100,
+"uz": "Kazarma qurib bo'linishini kutamiz. Bu qurilish uzoq davom etadi, shuning uchun tezlashtirish maqsadida yana ikkita askar qo'shishingiz mumkin. Buning uchun Fuqarolik markazini tanlang va Kazarma poydevoriga o'ng tugmani bosib, unga yig'ilish nuqtasini belgilang (bolg'a belgisini ko'rishingiz kerak). So'ng Hoplit belgisiga ikki marta bosib, yana ikkita quruvchi tayyorlang."
+},
+{
+"i": 101,
+"uz": "Endi Shaharcha bosqichini tadqiq qila olishingiz kerak. Fuqarolik markazini tanlang va texnologiya belgisiga bosing.\n"
+},
+{
+"i": 102,
+"uz": "Agar hali ba'zi resurslar yetishmasa (belgi qizil qoplama bilan ko'rsatiladi), ishchilaringiz ularni yig'ib bo'lishini kuting."
+},
+{
+"i": 103,
+"uz": "Keyingi bosqichlarda kattaroq inshootlar qurish va kuchliroq askarlar tayyorlash uchun odatda tosh va metall kerak bo'ladi. Shuning uchun tadqiqot tugashini kutayotganda bo'sh turgan (Kazarmani qurib bo'lgan) Fuqaro-askarlaringizning yarmini tosh, qolgan yarmini metall yig'ishga yuborasiz.\n"
+},
+{
+"i": 104,
+"uz": "Buning uchun uchta Fuqaro-askarni tanlab, Fuqarolik markazidan g'arbdagi tosh koniga o'ng tugmani bosish mumkin (askarlar tanlangan holda kursorni tosh koni ustiga olib borsangiz, kursor o'zgaradi). Biroq bu askarlar yog'och yig'ayotgan edi, shuning uchun ularning qo'lida hali yog'och qolgan bo'lishi mumkin — boshqa resurs yig'ishni boshlasa, u yo'qoladi."
+},
+{
+"i": 105,
+"uz": "Shu sababli ularga yo'l-yo'lakay yog'ochni Fuqarolik markaziga topshirishni buyurishimiz kerak. Buning uchun buyruqlarni navbatga qo'yish maqsadida bosayotganda %(hotkey)s tugmasini ushlab turamiz: askarlaringizni tanlang, %(hotkey)s tugmasini bosib turib, yog'ochni topshirish uchun Fuqarolik markaziga o'ng tugmani bosing, so'ng %(hotkey)s tugmasini bosib turib, tosh yig'ish uchun tosh koniga o'ng tugmani bosing.\n"
+},
+{
+"i": 106,
+"uz": "Qolgan askarlar va g'arbdagi metall koni bilan ham xuddi shunday buyruqlar navbatini bajaring."
+},
+{
+"i": 107,
+"uz": "Qo'llanma shu yerda tugaydi. U sizga iqtisodiyotni yo'lga qo'yish asoslari haqida yaxshi tasavvur bergan bo'lishi kerak."
+},
+{
+"i": 108,
+"uz": "Bu xarita o'yinni samarali boshlash bo'yicha umumiy yo'l-yo'riq beradi. O'yin boshida eng muhimi — resurslarni iloji boricha tez yig'ish, shunda keyinroq yetarlicha qo'shin tayyorlay olasiz."
+},
+{
+"i": 109,
+"uz": "Iqtisodiyotni boshlash bo'yicha qo'llanma"
+}
+]

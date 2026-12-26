@@ -50,6 +50,35 @@ brew uninstall --cask 0-ad
 
 DMG orqali o‘rnatgan bo‘lsangiz, **Applications** ichidagi **0 A.D.** ni Trash’ga tashlang. Sozlamalar va saqlangan o‘yinlar `~/Library/Application Support/0ad` papkasida turadi.
 
+## O‘yinni o‘zbekcha qilish
+
+O‘yin to‘liq o‘zbek tiliga tarjima qilingan: menyular, sozlamalar, binolar, jangchilar, texnologiyalar, xaritalar, o‘rgatuvchi dars va tarixiy ma’lumotlar — jami 6 976 ta yozuv. Tarjima alohida «uzbek» modi sifatida keladi, o‘yinning o‘zi o‘zgarmaydi. Ovozlar asl holicha qoladi.
+
+![O‘zbekcha 0 A.D.](media/uzbekcha.jpg)
+
+**Oson yo‘l (skript bilan):**
+
+1. Avval o‘yinni yuqoridagi usullardan biri bilan o‘rnating va kamida bir marta ochib-yoping.
+2. Shu sahifaning tepasidagi yashil **Code → Download ZIP** tugmasi bilan reponi yuklab oling va ZIP faylni ikki marta bosib oching.
+3. **Terminal** ilovasini oching, `cd ` deb yozing (oxirida bo‘sh joy bilan), ochilgan papkani Terminal oynasiga sudrab tashlang va Enter bosing.
+4. Quyidagi buyruqni yozib Enter bosing:
+
+```bash
+./install-uzbek.sh
+```
+
+5. 0 A.D. ni oching — hammasi o‘zbekcha bo‘ladi.
+
+**Qo‘lda:**
+
+1. `mods/uzbek` papkasini `~/Library/Application Support/0ad/mods/` ichiga nusxalang (Finder’da **Go → Go to Folder…** orqali shu manzilni oching).
+2. O‘yinda **Settings → Mod Selection** ni oching, **uzbek** modini tanlab **Enable**, keyin **Save and Restart** bosing.
+3. **Settings → Language** da **oʻzbek** tilini tanlang.
+
+**Inglizchaga qaytarish:** `./install-uzbek.sh --remove`
+
+Mod ko‘p kishilik o‘yinga xalaqit bermaydi: tarjimasi yo‘q o‘yinchilar bilan ham birga o‘ynay olasiz.
+
 ## Qanday o‘ynaladi
 
 To‘liq qo‘llanma: [docs/oynash-qollanmasi.md](docs/oynash-qollanmasi.md)
@@ -73,7 +102,7 @@ Hamma o‘yinchida o‘yin versiyasi bir xil (0.28.0) bo‘lishi kerak. O‘yin 
 
 ## O‘zimiz kiritadigan o‘zgarishlar
 
-0 A.D. modlar orqali o‘zgartiriladi: bular asl o‘yin ustiga yuklanadigan kichik skript va sozlama papkalari, dvigatelni qayta yig‘ish kerak emas. Biz kiritadigan har bir o‘zgarish shu reponing [`mods/`](mods/) papkasida e’lon qilinadi.
+0 A.D. modlar orqali o‘zgartiriladi: bular asl o‘yin ustiga yuklanadigan kichik skript va sozlama papkalari, dvigatelni qayta yig‘ish kerak emas. Biz kiritadigan har bir o‘zgarish shu reponing [`mods/`](mods/) papkasida e’lon qilinadi. Hozircha bitta mod bor: [`mods/uzbek`](mods/uzbek) — to‘liq o‘zbekcha tarjima. Tarjima matnlari [`translations/uz`](translations/uz) papkasida turadi; ularni tuzatgach `python3 tools/build_po.py translations/pot translations/uz mods/uzbek/l10n` buyrug‘i modni qayta yig‘adi.
 
 ## Loyiha haqida
 

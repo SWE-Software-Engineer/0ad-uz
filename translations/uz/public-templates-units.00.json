@@ -1,0 +1,3234 @@
+[
+{
+"i": 0,
+"uz": "Tabarruk"
+},
+{
+"i": 1,
+"uz": "Katafalk"
+},
+{
+"i": 2,
+"uz": "Buyuk yo'lboshchining xoki saqlanadigan katafalk."
+},
+{
+"i": 3,
+"uz": "Bosib olish"
+},
+{
+"i": 4,
+"uz": "So'yish"
+},
+{
+"i": 5,
+"uz": "Otliq"
+},
+{
+"i": 6,
+"uz": "Oddiy"
+},
+{
+"i": 7,
+"uz": "Askar"
+},
+{
+"i": 8,
+"uz": "Fuqaro"
+},
+{
+"i": 9,
+"uz": "Yaqin jang otlig'i"
+},
+{
+"i": 10,
+"uz": "Yaqin jang"
+},
+{
+"i": 11,
+"uz": "Bolta"
+},
+{
+"i": 12,
+"uz": "Otliq boltachi"
+},
+{
+"i": 13,
+"uz": "Boltachi"
+},
+{
+"i": 14,
+"uz": "Gurzi"
+},
+{
+"i": 15,
+"uz": "Otliq gurzichi"
+},
+{
+"i": 16,
+"uz": "Gurzichi"
+},
+{
+"i": 17,
+"uz": "Nayza"
+},
+{
+"i": 18,
+"uz": "Otliq nayzachi"
+},
+{
+"i": 19,
+"uz": "Ustunlik: otliqlarga qarshi 1.75×."
+},
+{
+"i": 20,
+"uz": "Nayzachi"
+},
+{
+"i": 21,
+"uz": "Qilich"
+},
+{
+"i": 22,
+"uz": "Otliq qilichboz"
+},
+{
+"i": 23,
+"uz": "Qilichboz"
+},
+{
+"i": 24,
+"uz": "Uzoqdan otuvchi"
+},
+{
+"i": 25,
+"uz": "Uzoqdan otuvchi otliq"
+},
+{
+"i": 26,
+"uz": "Kamon"
+},
+{
+"i": 27,
+"uz": "Kamonchi"
+},
+{
+"i": 28,
+"uz": "Otliq kamonchi"
+},
+{
+"i": 29,
+"uz": "Arbalet"
+},
+{
+"i": 30,
+"uz": "Otliq arbaletchi"
+},
+{
+"i": 31,
+"uz": "Arbaletchi"
+},
+{
+"i": 32,
+"uz": "Otma nayza"
+},
+{
+"i": 33,
+"uz": "Otliq nayza otuvchi"
+},
+{
+"i": 34,
+"uz": "Nayza otuvchi"
+},
+{
+"i": 35,
+"uz": "Saralangan jangchi"
+},
+{
+"i": 36,
+"uz": "Saralangan birlik"
+},
+{
+"i": 37,
+"uz": "Saralangan otliq"
+},
+{
+"i": 38,
+"uz": "Saralangan otliq kamonchi"
+},
+{
+"i": 39,
+"uz": "Saralangan otliq boltachi"
+},
+{
+"i": 40,
+"uz": "Saralangan otliq arbaletchi"
+},
+{
+"i": 41,
+"uz": "Saralangan otliq nayza otuvchi"
+},
+{
+"i": 42,
+"uz": "Saralangan otliq gurzichi"
+},
+{
+"i": 43,
+"uz": "Saralangan otliq nayzachi"
+},
+{
+"i": 44,
+"uz": "Saralangan otliq qilichboz"
+},
+{
+"i": 45,
+"uz": "Jangovar fil"
+},
+{
+"i": 46,
+"uz": "Fil"
+},
+{
+"i": 47,
+"uz": "Xartum"
+},
+{
+"i": 48,
+"uz": "Doiraviy"
+},
+{
+"i": 49,
+"uz": "Piyoda"
+},
+{
+"i": 50,
+"uz": "Saralangan piyoda"
+},
+{
+"i": 51,
+"uz": "Saralangan kamonchi"
+},
+{
+"i": 52,
+"uz": "Saralangan boltachi"
+},
+{
+"i": 53,
+"uz": "Saralangan piyoda arbaletchi"
+},
+{
+"i": 54,
+"uz": "Saralangan piyoda nayza otuvchi"
+},
+{
+"i": 55,
+"uz": "Saralangan piyoda gurzichi"
+},
+{
+"i": 56,
+"uz": "Uzun nayza"
+},
+{
+"i": 57,
+"uz": "Saralangan uzun nayzachi"
+},
+{
+"i": 58,
+"uz": "Ustunlik: otliqlarga qarshi 2.5×."
+},
+{
+"i": 59,
+"uz": "Uzun nayzachi"
+},
+{
+"i": 60,
+"uz": "Saralangan nayzachi"
+},
+{
+"i": 61,
+"uz": "Saralangan qilichboz"
+},
+{
+"i": 62,
+"uz": "Karnaychi"
+},
+{
+"i": 63,
+"uz": "Saralangan piyoda karnaychi"
+},
+{
+"i": 64,
+"uz": "Saralangan tabib"
+},
+{
+"i": 65,
+"uz": "Tabib"
+},
+{
+"i": 66,
+"uz": "So'yloq tishlar"
+},
+{
+"i": 67,
+"uz": "Jangovar it"
+},
+{
+"i": 68,
+"uz": "Inshootlar, kemalar va qamal qurollariga hujum qila olmaydi."
+},
+{
+"i": 69,
+"uz": "It"
+},
+{
+"i": 70,
+"uz": "Fil ustidagi kamonchi"
+},
+{
+"i": 71,
+"uz": "Go'shtidan oziq-ovqat olish uchun o'ldiring."
+},
+{
+"i": 72,
+"uz": "Go'shtidan tez oziq-ovqat olish uchun o'ldiring."
+},
+{
+"i": 73,
+"uz": "Oziq-ovqat uchun so'ying."
+},
+{
+"i": 74,
+"uz": "Qahramon"
+},
+{
+"i": 75,
+"uz": "Otliq qahramon"
+},
+{
+"i": 76,
+"uz": "Qahramon otliq kamonchi"
+},
+{
+"i": 77,
+"uz": "Qahramon otliq boltachi"
+},
+{
+"i": 78,
+"uz": "Qahramon otliq arbaletchi"
+},
+{
+"i": 79,
+"uz": "Qahramon otliq nayza otuvchi"
+},
+{
+"i": 80,
+"uz": "Qahramon otliq gurzichi"
+},
+{
+"i": 81,
+"uz": "Qahramon otliq nayzachi"
+},
+{
+"i": 82,
+"uz": "Qahramon otliq qilichboz"
+},
+{
+"i": 83,
+"uz": "Fil mingan qahramon"
+},
+{
+"i": 84,
+"uz": "Yordamchi"
+},
+{
+"i": 85,
+"uz": "Qahramon kamonchi"
+},
+{
+"i": 86,
+"uz": "Qahramon boltachi"
+},
+{
+"i": 87,
+"uz": "Qahramon piyoda arbaletchi"
+},
+{
+"i": 88,
+"uz": "Qahramon piyoda nayza otuvchi"
+},
+{
+"i": 89,
+"uz": "Qahramon piyoda gurzichi"
+},
+{
+"i": 90,
+"uz": "Qahramon uzun nayzachi"
+},
+{
+"i": 91,
+"uz": "Ustunlik: otliqlarga qarshi 3×."
+},
+{
+"i": 92,
+"uz": "Qahramon nayzachi"
+},
+{
+"i": 93,
+"uz": "Qahramon qilichboz"
+},
+{
+"i": 94,
+"uz": "Ishchi"
+},
+{
+"i": 95,
+"uz": "Yaqin jang piyodasi"
+},
+{
+"i": 96,
+"uz": "Piyoda gurzichi"
+},
+{
+"i": 97,
+"uz": "Piyoda arbaletchi"
+},
+{
+"i": 98,
+"uz": "Piyoda nayza otuvchi"
+},
+{
+"i": 99,
+"uz": "Palaxmon"
+},
+{
+"i": 100,
+"uz": "Palaxmonchi"
+},
+{
+"i": 101,
+"uz": "Kema"
+},
+{
+"i": 102,
+"uz": "Alanga"
+},
+{
+"i": 103,
+"uz": "Olovli kema"
+},
+{
+"i": 104,
+"uz": "Ustunlik: kemalar va binolarga qarshi 3×. Ichiga birlik joylab bo'lmaydi, yondirilgandan keyin esa ta'mirlab bo'lmaydi. Taran kemalariga qarshi kuchli."
+},
+{
+"i": 105,
+"uz": "Olovli kema"
+},
+{
+"i": 106,
+"uz": "Harbiy kema"
+},
+{
+"i": 107,
+"uz": "Yoqilg'i qo'shib, olovli kemani ulkan alangaga aylantiring — u atrofidagilarga zarar yetkazadi."
+},
+{
+"i": 108,
+"uz": "Garpun"
+},
+{
+"i": 109,
+"uz": "Baliqchi qayig'i"
+},
+{
+"i": 110,
+"uz": "Oziq-ovqat uchun suvda baliq tuting."
+},
+{
+"i": 111,
+"uz": "Baliqchi qayig'i"
+},
+{
+"i": 112,
+"uz": "Savdo kemasi"
+},
+{
+"i": 113,
+"uz": "Bandargohlar o'rtasida savdo qiling. Qo'shimcha foyda uchun kemaga savdogar joylang (har bir joylangani uchun +20% foyda). Foyda keltiradigan suv xazinalarini yig'ing. Bozorda dengiz savdosini yaxshilang."
+},
+{
+"i": 114,
+"uz": "Pora bilan og'dirsa bo'ladi"
+},
+{
+"i": 115,
+"uz": "Savdogar"
+},
+{
+"i": 116,
+"uz": "Kamon o'qi"
+},
+{
+"i": 117,
+"uz": "Kamonchilar kemasi"
+},
+{
+"i": 118,
+"uz": "Kamonchilar kemasi"
+},
+{
+"i": 119,
+"uz": "Ustunlik: kemalarga qarshi 3×. Suv orqali tashish uchun birliklarni ichiga joylang."
+},
+{
+"i": 120,
+"uz": "Kema tarani"
+},
+{
+"i": 121,
+"uz": "Taran kemasi"
+},
+{
+"i": 122,
+"uz": "Suv orqali tashish uchun birliklarni ichiga joylang."
+},
+{
+"i": 123,
+"uz": "Taran kemasi"
+},
+{
+"i": 124,
+"uz": "Razvedka kemasi"
+},
+{
+"i": 125,
+"uz": "Razvedka kemasi"
+},
+{
+"i": 126,
+"uz": "Ustunlik: kemalarga qarshi 3×. Qirg'oqlarni razvedka qiling. Suv orqali tashish uchun birliklarni ichiga joylang."
+},
+{
+"i": 127,
+"uz": "Tosh"
+},
+{
+"i": 128,
+"uz": "Qamal kemasi"
+},
+{
+"i": 129,
+"uz": "Suv orqali tashish uchun birliklarni ichiga joylang. Kemalar va inshootlarga qarshi yaxshi."
+},
+{
+"i": 130,
+"uz": "Qamal kemasi"
+},
+{
+"i": 131,
+"uz": "Og'ir"
+},
+{
+"i": 132,
+"uz": "Qamal"
+},
+{
+"i": 133,
+"uz": "Ballista o'qi"
+},
+{
+"i": 134,
+"uz": "Chiziqli"
+},
+{
+"i": 135,
+"uz": "O'q otar (ballista)"
+},
+{
+"i": 136,
+"uz": "O'q otar (ballista)"
+},
+{
+"i": 137,
+"uz": "Olov"
+},
+{
+"i": 138,
+"uz": "O't sochar"
+},
+{
+"i": 139,
+"uz": "Devorbuzar"
+},
+{
+"i": 140,
+"uz": "Devorbuzar"
+},
+{
+"i": 141,
+"uz": "Ekin dalalari va tirik birliklarga hujum qila olmaydi."
+},
+{
+"i": 142,
+"uz": "Devorbuzar"
+},
+{
+"i": 143,
+"uz": "Tosh otar"
+},
+{
+"i": 144,
+"uz": "Qamal katapultasi"
+},
+{
+"i": 145,
+"uz": "Qamal minorasi"
+},
+{
+"i": 146,
+"uz": "Qamal minorasi"
+},
+{
+"i": 147,
+"uz": "Tashish va otish kuchini oshirish uchun birliklarni ichiga joylang."
+},
+{
+"i": 148,
+"uz": "Xanjar"
+},
+{
+"i": 149,
+"uz": "Tinch fuqaro"
+},
+{
+"i": 150,
+"uz": "Ishchi fil"
+},
+{
+"i": 151,
+"uz": "Ayol fuqaro"
+},
+{
+"i": 152,
+"uz": "Birliklarni davolang."
+},
+{
+"i": 153,
+"uz": "Qul"
+},
+{
+"i": 154,
+"uz": "Umri cheklangan yig'uvchi. Kon qazish va daraxt kesishda ustunlikka ega."
+},
+{
+"i": 155,
+"uz": "O'z bozorlaringiz va ittifoqchilaringiz bozorlari o'rtasida resurslar bilan savdo qiling."
+},
+{
+"i": 156,
+"uz": "Arava"
+},
+{
+"i": 157,
+"uz": "Topshirish joyi"
+},
+{
+"i": 158,
+"uz": "Ta'minot aravasi"
+},
+{
+"i": 159,
+"uz": "Ko'chma topshirish joyi"
+},
+{
+"i": 160,
+"uz": "Barcha resurslar uchun ko'chma topshirish joyi."
+},
+{
+"i": 161,
+"uz": "Afina katafalki"
+},
+{
+"i": 162,
+"uz": "Solon"
+},
+{
+"i": 163,
+"uz": "Tajribali"
+},
+{
+"i": 164,
+"uz": "Pródromos"
+},
+{
+"i": 165,
+"uz": "Oliy"
+},
+{
+"i": 166,
+"uz": "Qilich"
+},
+{
+"i": 167,
+"uz": "Yunon otlig'i"
+},
+{
+"i": 168,
+"uz": "Hippeús"
+},
+{
+"i": 169,
+"uz": "Shahar qo'riqchisi"
+},
+{
+"i": 170,
+"uz": "Epílektos"
+},
+{
+"i": 171,
+"uz": "Afina dengiz piyodasi"
+},
+{
+"i": 172,
+"uz": "Epibátēs Athēnaîos"
+},
+{
+"i": 173,
+"uz": "Skif kamonchisi"
+},
+{
+"i": 174,
+"uz": "Speusínios"
+},
+{
+"i": 175,
+"uz": "Gippokrat"
+},
+{
+"i": 176,
+"uz": "Ifikrat"
+},
+{
+"i": 177,
+"uz": "Iphikratēs"
+},
+{
+"i": 178,
+"uz": "Perikl"
+},
+{
+"i": 179,
+"uz": "Periklēs"
+},
+{
+"i": 180,
+"uz": "Femistokl"
+},
+{
+"i": 181,
+"uz": "Themistoklēs"
+},
+{
+"i": 182,
+"uz": "Ksenofont"
+},
+{
+"i": 183,
+"uz": "Xenophōn"
+},
+{
+"i": 184,
+"uz": "Kritlik yollanma kamonchi"
+},
+{
+"i": 185,
+"uz": "Toxótēs Krētikós"
+},
+{
+"i": 186,
+"uz": "Frakiyalik peltast"
+},
+{
+"i": 187,
+"uz": "Peltastḗs Thrâx"
+},
+{
+"i": 188,
+"uz": "Afinalik lashkar palaxmonchisi"
+},
+{
+"i": 189,
+"uz": "Psilòs Athēnaîos"
+},
+{
+"i": 190,
+"uz": "Afina hopliti"
+},
+{
+"i": 191,
+"uz": "Hoplítēs Athēnaîos"
+},
+{
+"i": 192,
+"uz": "Triḗrēs Athēnaía"
+},
+{
+"i": 193,
+"uz": "Ploîon Halieutikón"
+},
+{
+"i": 194,
+"uz": "Ploîon Phortēgikón"
+},
+{
+"i": 195,
+"uz": "Pentēkóntoros"
+},
+{
+"i": 196,
+"uz": "Lithobólos"
+},
+{
+"i": 197,
+"uz": "Oxybelḗs"
+},
+{
+"i": 198,
+"uz": "Krios"
+},
+{
+"i": 199,
+"uz": "Afinalik hunarmand"
+},
+{
+"i": 200,
+"uz": "Thēs"
+},
+{
+"i": 201,
+"uz": "Gýnē Athēnaía"
+},
+{
+"i": 202,
+"uz": "Afinalik ayol"
+},
+{
+"i": 203,
+"uz": "Jarroh"
+},
+{
+"i": 204,
+"uz": "Iatros"
+},
+{
+"i": 205,
+"uz": "Doûlos"
+},
+{
+"i": 206,
+"uz": "Émporos"
+},
+{
+"i": 207,
+"uz": "Brit katafalki"
+},
+{
+"i": 208,
+"uz": "Cassiuellaunos"
+},
+{
+"i": 209,
+"uz": "Marcacos"
+},
+{
+"i": 210,
+"uz": "Bosqinchi otliq"
+},
+{
+"i": 211,
+"uz": "Eporedos"
+},
+{
+"i": 212,
+"uz": "Kelt otlig'i"
+},
+{
+"i": 213,
+"uz": "Kelt jang aravasi"
+},
+{
+"i": 214,
+"uz": "Essedon"
+},
+{
+"i": 215,
+"uz": "Brit saralangan jangchisi"
+},
+{
+"i": 216,
+"uz": "Argos"
+},
+{
+"i": 217,
+"uz": "Boudikka"
+},
+{
+"i": 218,
+"uz": "Boudica"
+},
+{
+"i": 219,
+"uz": "Karatak"
+},
+{
+"i": 220,
+"uz": "Caratacos"
+},
+{
+"i": 221,
+"uz": "Kunobelin"
+},
+{
+"i": 222,
+"uz": "Cunobelinos"
+},
+{
+"i": 223,
+"uz": "Adretos"
+},
+{
+"i": 224,
+"uz": "Kelt palaxmonchisi"
+},
+{
+"i": 225,
+"uz": "Talmoris"
+},
+{
+"i": 226,
+"uz": "Kelt nayzachisi"
+},
+{
+"i": 227,
+"uz": "Catucos"
+},
+{
+"i": 228,
+"uz": "Pontos"
+},
+{
+"i": 229,
+"uz": "Brit olovli kemasi"
+},
+{
+"i": 230,
+"uz": "Longos"
+},
+{
+"i": 231,
+"uz": "Nauson"
+},
+{
+"i": 232,
+"uz": "Yengil qayiq"
+},
+{
+"i": 233,
+"uz": "Molton"
+},
+{
+"i": 234,
+"uz": "Brit dehqoni"
+},
+{
+"i": 235,
+"uz": "Ambactos"
+},
+{
+"i": 236,
+"uz": "Kelt ayoli"
+},
+{
+"i": 237,
+"uz": "Bena"
+},
+{
+"i": 238,
+"uz": "Druid"
+},
+{
+"i": 239,
+"uz": "Uogition"
+},
+{
+"i": 240,
+"uz": "Agrocuna"
+},
+{
+"i": 241,
+"uz": "Karfagen katafalki"
+},
+{
+"i": 242,
+"uz": "Gasdrubal (ta'minotchi)"
+},
+{
+"i": 243,
+"uz": "Numidiya otlig'i"
+},
+{
+"i": 244,
+"uz": "Ḥayyāl Raḫūv Masili"
+},
+{
+"i": 245,
+"uz": "Italik otliq"
+},
+{
+"i": 246,
+"uz": "Ḥayyāl Romaḥ Raḫūv"
+},
+{
+"i": 247,
+"uz": "Gall yollanma otlig'i"
+},
+{
+"i": 248,
+"uz": "Ḥayyāl Ḥerev Raḫūv"
+},
+{
+"i": 249,
+"uz": "Iber og'ir otlig'i"
+},
+{
+"i": 250,
+"uz": "Muqaddas bo'linma otlig'i"
+},
+{
+"i": 251,
+"uz": "Astarta muqaddas bo'linmasi"
+},
+{
+"i": 252,
+"uz": "Shimoliy Afrika jangovar fili"
+},
+{
+"i": 253,
+"uz": "Pil Malḥamit"
+},
+{
+"i": 254,
+"uz": "Muqaddas bo'linma piyodasi"
+},
+{
+"i": 255,
+"uz": "Baal muqaddas bo'linmasi"
+},
+{
+"i": 256,
+"uz": "Muqaddas bo'linma uzun nayzachisi"
+},
+{
+"i": 257,
+"uz": "Mašal"
+},
+{
+"i": 258,
+"uz": "Gamilkar Barka"
+},
+{
+"i": 259,
+"uz": "Ḥimelqart Baraq"
+},
+{
+"i": 260,
+"uz": "Gannibal Barka"
+},
+{
+"i": 261,
+"uz": "Ḥannibaʿal Baraq"
+},
+{
+"i": 262,
+"uz": "Magarbal"
+},
+{
+"i": 263,
+"uz": "Maharbaʿal"
+},
+{
+"i": 264,
+"uz": "Mavritaniyalik kamonchi"
+},
+{
+"i": 265,
+"uz": "Qešet"
+},
+{
+"i": 266,
+"uz": "Iber yollanma nayza otuvchisi"
+},
+{
+"i": 267,
+"uz": "Sǝḫīr Kidōn"
+},
+{
+"i": 268,
+"uz": "Balear palaxmonchisi"
+},
+{
+"i": 269,
+"uz": "Qallāʿ Ibušimi"
+},
+{
+"i": 270,
+"uz": "Liviyalik nayzachi"
+},
+{
+"i": 271,
+"uz": "Sǝḫīr Ḥanīt"
+},
+{
+"i": 272,
+"uz": "Seḫīr Romaḥ"
+},
+{
+"i": 273,
+"uz": "Gall yollanma qilichbozi"
+},
+{
+"i": 274,
+"uz": "Seḫīr Ḥerev"
+},
+{
+"i": 275,
+"uz": "Tlat-Mašōt"
+},
+{
+"i": 276,
+"uz": "Noon-Mašōt"
+},
+{
+"i": 277,
+"uz": "Seḥer"
+},
+{
+"i": 278,
+"uz": "Bandargohlar o'rtasida savdo qiling. Qo'shimcha foyda uchun kemaga savdogar joylang (har bir joylangani uchun +20% foyda). Foyda keltiradigan suv xazinalarini yig'ing. Karfagenliklar dengizda +25% savdo ustunligiga ega."
+},
+{
+"i": 279,
+"uz": "Du-Mašōt"
+},
+{
+"i": 280,
+"uz": "Ḥameš-Mašōt"
+},
+{
+"i": 281,
+"uz": "Ballista"
+},
+{
+"i": 282,
+"uz": "Karfagenlik hunarmand"
+},
+{
+"i": 283,
+"uz": "Ḥaroš"
+},
+{
+"i": 284,
+"uz": "Aštāh"
+},
+{
+"i": 285,
+"uz": "Karfagenlik ayol"
+},
+{
+"i": 286,
+"uz": "Kehinit"
+},
+{
+"i": 287,
+"uz": "Mekir"
+},
+{
+"i": 288,
+"uz": "Gall katafalki"
+},
+{
+"i": 289,
+"uz": "Ambioriks"
+},
+{
+"i": 290,
+"uz": "Gall zodagon otlig'i"
+},
+{
+"i": 291,
+"uz": "Uerouicos"
+},
+{
+"i": 292,
+"uz": "Yalang'och jangari"
+},
+{
+"i": 293,
+"uz": "Bariogaisatos"
+},
+{
+"i": 294,
+"uz": "Soliduros"
+},
+{
+"i": 295,
+"uz": "Carnucos"
+},
+{
+"i": 296,
+"uz": "Brenn"
+},
+{
+"i": 297,
+"uz": "Brennos"
+},
+{
+"i": 298,
+"uz": "Versingetoriks"
+},
+{
+"i": 299,
+"uz": "Uercingetorix"
+},
+{
+"i": 300,
+"uz": "Viridomar"
+},
+{
+"i": 301,
+"uz": "Britomaros"
+},
+{
+"i": 302,
+"uz": "Gall olovli kemasi"
+},
+{
+"i": 303,
+"uz": "Gall ishchisi"
+},
+{
+"i": 304,
+"uz": "Bashoratchi Ganna"
+},
+{
+"i": 305,
+"uz": "Tigurin yengil otlig'i"
+},
+{
+"i": 306,
+"uz": "Skeutazridjô"
+},
+{
+"i": 307,
+"uz": "Kimvr nayzali otlig'i"
+},
+{
+"i": 308,
+"uz": "Gaizazridjô"
+},
+{
+"i": 309,
+"uz": "Kimvr zodagon otlig'i"
+},
+{
+"i": 310,
+"uz": "Aþalazridjô"
+},
+{
+"i": 311,
+"uz": "Vǫlva"
+},
+{
+"i": 312,
+"uz": "Bashoratchi ayol"
+},
+{
+"i": 313,
+"uz": "Kimvr bosqinchisi"
+},
+{
+"i": 314,
+"uz": "Slōgijanōz"
+},
+{
+"i": 315,
+"uz": "Partizan"
+},
+{
+"i": 316,
+"uz": "Kimvr to'qmoqchisi"
+},
+{
+"i": 317,
+"uz": "Kulbawigô"
+},
+{
+"i": 318,
+"uz": "Boyoriks"
+},
+{
+"i": 319,
+"uz": "Lugiy"
+},
+{
+"i": 320,
+"uz": "Tevtobod"
+},
+{
+"i": 321,
+"uz": "Ambron nayza otuvchisi"
+},
+{
+"i": 322,
+"uz": "Gaizawerpanaz"
+},
+{
+"i": 323,
+"uz": "Kelt-german palaxmonchisi"
+},
+{
+"i": 324,
+"uz": "Slingwanaz"
+},
+{
+"i": 325,
+"uz": "Kimvr nayzachisi"
+},
+{
+"i": 326,
+"uz": "Gaizamannaz"
+},
+{
+"i": 327,
+"uz": "Tevton qilichbozi"
+},
+{
+"i": 328,
+"uz": "Swerdamannaz"
+},
+{
+"i": 329,
+"uz": "Harjaskipą"
+},
+{
+"i": 330,
+"uz": "German olovli kemasi"
+},
+{
+"i": 331,
+"uz": "Brandabaitaz"
+},
+{
+"i": 332,
+"uz": "German baliqchisi"
+},
+{
+"i": 333,
+"uz": "Fiskārijaz"
+},
+{
+"i": 334,
+"uz": "Reyn savdo kemasi"
+},
+{
+"i": 335,
+"uz": "Mangārī"
+},
+{
+"i": 336,
+"uz": "Skeutabaitaz"
+},
+{
+"i": 337,
+"uz": "Xoda devorbuzar"
+},
+{
+"i": 338,
+"uz": "Rammabagmaz"
+},
+{
+"i": 339,
+"uz": "Usti yopiq darvozabuzar"
+},
+{
+"i": 340,
+"uz": "Gataslahanaz"
+},
+{
+"i": 341,
+"uz": "German ishchisi"
+},
+{
+"i": 342,
+"uz": "Būraz"
+},
+{
+"i": 343,
+"uz": "German kohini"
+},
+{
+"i": 344,
+"uz": "Gudjô"
+},
+{
+"i": 345,
+"uz": "German savdogari"
+},
+{
+"i": 346,
+"uz": "Kaupô"
+},
+{
+"i": 347,
+"uz": "Wagnaz"
+},
+{
+"i": 348,
+"uz": "Xan katafalki"
+},
+{
+"i": 349,
+"uz": "Imperator U (Lyu Che)"
+},
+{
+"i": 350,
+"uz": "Gōng Qíbīng"
+},
+{
+"i": 351,
+"uz": "Xan otliq arbaletchisi"
+},
+{
+"i": 352,
+"uz": "Máo Qíbīng"
+},
+{
+"i": 353,
+"uz": "Dāo Qíbīng"
+},
+{
+"i": 354,
+"uz": "Youchjou otlig'i"
+},
+{
+"i": 355,
+"uz": "Yōuzhōu Tūqí"
+},
+{
+"i": 356,
+"uz": "Xan jang aravasi"
+},
+{
+"i": 357,
+"uz": "Zhanche"
+},
+{
+"i": 358,
+"uz": "Saroy gvardiyasi kamonchisi"
+},
+{
+"i": 359,
+"uz": "Yǔ Lín"
+},
+{
+"i": 360,
+"uz": "Juezhang"
+},
+{
+"i": 361,
+"uz": "Yo'lbars gvardiyasi nayzachisi"
+},
+{
+"i": 362,
+"uz": "Hǔ Bēn"
+},
+{
+"i": 363,
+"uz": "Hán Xìn"
+},
+{
+"i": 364,
+"uz": "Liú Bāng"
+},
+{
+"i": 365,
+"uz": "Wèi Qīng"
+},
+{
+"i": 366,
+"uz": "Shè Shǒu"
+},
+{
+"i": 367,
+"uz": "Nǔ Shǒu"
+},
+{
+"i": 368,
+"uz": "Szi (oybolta)"
+},
+{
+"i": 369,
+"uz": "Oyboltachi"
+},
+{
+"i": 370,
+"uz": "Jǐ Bīng"
+},
+{
+"i": 371,
+"uz": "Máo Bīng"
+},
+{
+"i": 372,
+"uz": "Dāo Bīng"
+},
+{
+"i": 373,
+"uz": "Lóu Chuán"
+},
+{
+"i": 374,
+"uz": "Yú Chuán"
+},
+{
+"i": 375,
+"uz": "Shāng Chuán"
+},
+{
+"i": 376,
+"uz": "Zhàn Chuán"
+},
+{
+"i": 377,
+"uz": "Dà Lóu Chuán"
+},
+{
+"i": 378,
+"uz": "Manjaniq"
+},
+{
+"i": 379,
+"uz": "Pào"
+},
+{
+"i": 380,
+"uz": "Gōngchéng Chuí"
+},
+{
+"i": 381,
+"uz": "Nǔ Chē"
+},
+{
+"i": 382,
+"uz": "Gōngchéng Tǎ"
+},
+{
+"i": 383,
+"uz": "Xan dehqoni"
+},
+{
+"i": 384,
+"uz": "Nóng"
+},
+{
+"i": 385,
+"uz": "Fù Nǚ"
+},
+{
+"i": 386,
+"uz": "Yīshī"
+},
+{
+"i": 387,
+"uz": "Imperator vaziri"
+},
+{
+"i": 388,
+"uz": "Qīng"
+},
+{
+"i": 389,
+"uz": "Yaqin atrofdagi birliklar va binolarning samaradorligini oshirish uchun foydalaning."
+},
+{
+"i": 390,
+"uz": "Vazir"
+},
+{
+"i": 391,
+"uz": "Shāngrén"
+},
+{
+"i": 392,
+"uz": "Iber katafalki"
+},
+{
+"i": 393,
+"uz": "Mandoniy"
+},
+{
+"i": 394,
+"uz": "Kantabriako Zaldun"
+},
+{
+"i": 395,
+"uz": "Lantzari"
+},
+{
+"i": 396,
+"uz": "Leial Zalduneria"
+},
+{
+"i": 397,
+"uz": "Leial Ezpatari"
+},
+{
+"i": 398,
+"uz": "Karos"
+},
+{
+"i": 399,
+"uz": "Indibil"
+},
+{
+"i": 400,
+"uz": "Viriat"
+},
+{
+"i": 401,
+"uz": "Lusitano Ezpatari"
+},
+{
+"i": 402,
+"uz": "Habailari"
+},
+{
+"i": 403,
+"uz": "Ezkutari"
+},
+{
+"i": 404,
+"uz": "Ezpatari"
+},
+{
+"i": 405,
+"uz": "Ponti"
+},
+{
+"i": 406,
+"uz": "Iber olovli kemasi"
+},
+{
+"i": 407,
+"uz": "Arrantza Ontzi"
+},
+{
+"i": 408,
+"uz": "Merkataritza Itsasontzi"
+},
+{
+"i": 409,
+"uz": "Ahariburu"
+},
+{
+"i": 410,
+"uz": "Iber shaharligi"
+},
+{
+"i": 411,
+"uz": "Iltiŕse"
+},
+{
+"i": 412,
+"uz": "Emazteki"
+},
+{
+"i": 413,
+"uz": "Iber ayoli"
+},
+{
+"i": 414,
+"uz": "Ataekina kohinasi"
+},
+{
+"i": 415,
+"uz": "Emakumezko Apaiz de Ataekina"
+},
+{
+"i": 416,
+"uz": "Merkatari"
+},
+{
+"i": 417,
+"uz": "Kushit katafalki"
+},
+{
+"i": 418,
+"uz": "Shanakdaxeto"
+},
+{
+"i": 419,
+"uz": "Iry hr ssmwtt"
+},
+{
+"i": 420,
+"uz": "Napata yengil otlig'i"
+},
+{
+"i": 421,
+"uz": "Blemmiy sahro bosqinchisi"
+},
+{
+"i": 422,
+"uz": "Nhw Bulahau gml"
+},
+{
+"i": 423,
+"uz": "Tuya"
+},
+{
+"i": 424,
+"uz": "Meroe og'ir otlig'i"
+},
+{
+"i": 425,
+"uz": "Htr"
+},
+{
+"i": 426,
+"uz": "Zodagon otliq"
+},
+{
+"i": 427,
+"uz": "Htr Msʿ n mh-ib"
+},
+{
+"i": 428,
+"uz": "Meroe jangovar fili"
+},
+{
+"i": 429,
+"uz": "Abore ʿhȝ"
+},
+{
+"i": 430,
+"uz": "Napata ibodatxona qo'riqchisi"
+},
+{
+"i": 431,
+"uz": "Rs ʿImn"
+},
+{
+"i": 432,
+"uz": "Meroe ibodatxona qo'riqchisi"
+},
+{
+"i": 433,
+"uz": "Rs ʿIprmk"
+},
+{
+"i": 434,
+"uz": "Zodagon kamonchi"
+},
+{
+"i": 435,
+"uz": "Hry pdty"
+},
+{
+"i": 436,
+"uz": "Amanirenas"
+},
+{
+"i": 437,
+"uz": "Amnirense qore li kdwe li"
+},
+{
+"i": 438,
+"uz": "Arakamani"
+},
+{
+"i": 439,
+"uz": "I͗rk-k-I͗mn H̱nm-ı͗-Rʿ"
+},
+{
+"i": 440,
+"uz": "Xarsiotef"
+},
+{
+"i": 441,
+"uz": "Ḥr-sȝ-it.f Sȝ-mrı͗-I͗mn"
+},
+{
+"i": 442,
+"uz": "Nastasen"
+},
+{
+"i": 443,
+"uz": "N-ı͗-s-tȝ-s-nn Kȝ-ʿnḫ-Rʿ"
+},
+{
+"i": 444,
+"uz": "Nubiyalik kamonchi"
+},
+{
+"i": 445,
+"uz": "Pdty Nhsyw"
+},
+{
+"i": 446,
+"uz": "Noba nayza otuvchisi"
+},
+{
+"i": 447,
+"uz": "Nhw ʿhȝw Noba"
+},
+{
+"i": 448,
+"uz": "Noba gurzichisi"
+},
+{
+"i": 449,
+"uz": "Nhw Noba"
+},
+{
+"i": 450,
+"uz": "Meroe uzun nayzachisi"
+},
+{
+"i": 451,
+"uz": "Siȝwrd"
+},
+{
+"i": 452,
+"uz": "Nubiyalik nayzachi"
+},
+{
+"i": 453,
+"uz": "Iry-rdwy Nhsyw"
+},
+{
+"i": 454,
+"uz": "Meroe qilichbozi"
+},
+{
+"i": 455,
+"uz": "Knw hps"
+},
+{
+"i": 456,
+"uz": "Shry ʿȝ"
+},
+{
+"i": 457,
+"uz": "Whʿ-rmw"
+},
+{
+"i": 458,
+"uz": "Nil savdo barjasi"
+},
+{
+"i": 459,
+"uz": "Dȝy sbt"
+},
+{
+"i": 460,
+"uz": "Kushit qamal minorasi"
+},
+{
+"i": 461,
+"uz": "Iwn n ms"
+},
+{
+"i": 462,
+"uz": "Kushit ishchisi"
+},
+{
+"i": 463,
+"uz": "Sḫtj"
+},
+{
+"i": 464,
+"uz": "Shmt"
+},
+{
+"i": 465,
+"uz": "Kushit ayoli"
+},
+{
+"i": 466,
+"uz": "Kohin"
+},
+{
+"i": 467,
+"uz": "Wʿb nsw"
+},
+{
+"i": 468,
+"uz": "Nil savdogari"
+},
+{
+"i": 469,
+"uz": "Rmt sbt"
+},
+{
+"i": 470,
+"uz": "Makedon katafalki"
+},
+{
+"i": 471,
+"uz": "Filipp V"
+},
+{
+"i": 472,
+"uz": "Odris nayza otuvchi otlig'i"
+},
+{
+"i": 473,
+"uz": "Hippakontistḕs Odrysós"
+},
+{
+"i": 474,
+"uz": "Fessaliyalik nayzador otliq"
+},
+{
+"i": 475,
+"uz": "Xystophóros Thessalikós"
+},
+{
+"i": 476,
+"uz": "Safdosh otliq"
+},
+{
+"i": 477,
+"uz": "Hetaîros"
+},
+{
+"i": 478,
+"uz": "Gastraphetophoros"
+},
+{
+"i": 479,
+"uz": "Makedon qalqonbardori"
+},
+{
+"i": 480,
+"uz": "Hypaspistḗs"
+},
+{
+"i": 481,
+"uz": "Hypaspistḗs Argyraspídi"
+},
+{
+"i": 482,
+"uz": "Rhomphaiaphoros"
+},
+{
+"i": 483,
+"uz": "Iskandar Zulqarnayn (Aleksandr III)"
+},
+{
+"i": 484,
+"uz": "Alexandros ho Megas"
+},
+{
+"i": 485,
+"uz": "Ustunlik: qahramonlarga qarshi 1.2×."
+},
+{
+"i": 486,
+"uz": "Krater"
+},
+{
+"i": 487,
+"uz": "Krateros"
+},
+{
+"i": 488,
+"uz": "Demetriy I Qamalchi"
+},
+{
+"i": 489,
+"uz": "Dēmētrios Poliorkētēs"
+},
+{
+"i": 490,
+"uz": "Makedoniyalik Filipp II"
+},
+{
+"i": 491,
+"uz": "Philippos B' ho Makedōn"
+},
+{
+"i": 492,
+"uz": "Epirlik Pirr I"
+},
+{
+"i": 493,
+"uz": "Pyrrhos ho Epeiros"
+},
+{
+"i": 494,
+"uz": "Agrian peltasti"
+},
+{
+"i": 495,
+"uz": "Peltastḗs Agrías"
+},
+{
+"i": 496,
+"uz": "Piyoda safdosh"
+},
+{
+"i": 497,
+"uz": "Pezétairos"
+},
+{
+"i": 498,
+"uz": "Rodoslik palaxmonchi"
+},
+{
+"i": 499,
+"uz": "Sphendonḗtēs Rhódios"
+},
+{
+"i": 500,
+"uz": "Tetrērēs"
+},
+{
+"i": 501,
+"uz": "Triḗrēs Makedonikḗ"
+},
+{
+"i": 502,
+"uz": "Hemiolos"
+},
+{
+"i": 503,
+"uz": "Helépolis"
+},
+{
+"i": 504,
+"uz": "Makedon ishchisi"
+},
+{
+"i": 505,
+"uz": "Geōrgos Makedonikos"
+},
+{
+"i": 506,
+"uz": "Gýnē Makedonikḗ"
+},
+{
+"i": 507,
+"uz": "Makedon ayoli"
+},
+{
+"i": 508,
+"uz": "Mauriya katafalki"
+},
+{
+"i": 509,
+"uz": "Bindusara"
+},
+{
+"i": 510,
+"uz": "Hind yengil otlig'i"
+},
+{
+"i": 511,
+"uz": "Ashwarohi"
+},
+{
+"i": 512,
+"uz": "Hind bosqinchi otlig'i"
+},
+{
+"i": 513,
+"uz": "Aśvārohagaṇaḥ"
+},
+{
+"i": 514,
+"uz": "Jang aravasi"
+},
+{
+"i": 515,
+"uz": "Rath"
+},
+{
+"i": 516,
+"uz": "Hind jangovar fili"
+},
+{
+"i": 517,
+"uz": "Gajendra"
+},
+{
+"i": 518,
+"uz": "Jangchi"
+},
+{
+"i": 519,
+"uz": "Yōddha"
+},
+{
+"i": 520,
+"uz": "Qiz soqchi"
+},
+{
+"i": 521,
+"uz": "Visha Kanya"
+},
+{
+"i": 522,
+"uz": "Qiz soqchi kamonchi"
+},
+{
+"i": 523,
+"uz": "Og'ir zirhli birliklarga qarshi kuchli."
+},
+{
+"i": 524,
+"uz": "Vachii Gaja"
+},
+{
+"i": 525,
+"uz": "Buyuk Ashoka"
+},
+{
+"i": 526,
+"uz": "Aśoka Devānāmpriya"
+},
+{
+"i": 527,
+"uz": "Qahramon xususiyati: \\\"Ashoka farmonlari\\\" - Ashoka hayotligida Ashokaning farmon ustunlarini qurish mumkin."
+},
+{
+"i": 528,
+"uz": "Achariya Chanakya"
+},
+{
+"i": 529,
+"uz": "Acharya Chāṇakya"
+},
+{
+"i": 530,
+"uz": "Chandragupta Mauriya"
+},
+{
+"i": 531,
+"uz": "Bu Chandragupta Mauriyaga jangovar filini beradi."
+},
+{
+"i": 532,
+"uz": "Uzun kamonchi"
+},
+{
+"i": 533,
+"uz": "Dhanurdhar"
+},
+{
+"i": 534,
+"uz": "Bambuk nayzachi"
+},
+{
+"i": 535,
+"uz": "Kauntika"
+},
+{
+"i": 536,
+"uz": "Hind qilichbozi"
+},
+{
+"i": 537,
+"uz": "Khadagdhari"
+},
+{
+"i": 538,
+"uz": "Yudhpot"
+},
+{
+"i": 539,
+"uz": "Baliqchi"
+},
+{
+"i": 540,
+"uz": "Matsyapalak"
+},
+{
+"i": 541,
+"uz": "Savdo kemasi"
+},
+{
+"i": 542,
+"uz": "Vanijyik Nauka"
+},
+{
+"i": 543,
+"uz": "Hind ishchisi"
+},
+{
+"i": 544,
+"uz": "Kammakara"
+},
+{
+"i": 545,
+"uz": "Karmākara Gaja"
+},
+{
+"i": 546,
+"uz": "Naari"
+},
+{
+"i": 547,
+"uz": "Hind ayoli"
+},
+{
+"i": 548,
+"uz": "Brahman kohin"
+},
+{
+"i": 549,
+"uz": "Brāhmaṇa Pujari"
+},
+{
+"i": 550,
+"uz": "Vaishya"
+},
+{
+"i": 551,
+"uz": "Romfeya"
+},
+{
+"i": 552,
+"uz": "Frakiyalik qora ridoli"
+},
+{
+"i": 553,
+"uz": "Rhomphaiophoros"
+},
+{
+"i": 554,
+"uz": "Zirhli qilichboz"
+},
+{
+"i": 555,
+"uz": "Thōrakitēs"
+},
+{
+"i": 556,
+"uz": "Og'ir qurollangan nayza otuvchi"
+},
+{
+"i": 557,
+"uz": "Thyreophoros"
+},
+{
+"i": 558,
+"uz": "Mankar Cirya"
+},
+{
+"i": 559,
+"uz": "Fors olmabardori"
+},
+{
+"i": 560,
+"uz": "Arštibara"
+},
+{
+"i": 561,
+"uz": "Fors katafalki"
+},
+{
+"i": 562,
+"uz": "Artaxšaçā"
+},
+{
+"i": 563,
+"uz": "Parfiyalik otliq kamonchi"
+},
+{
+"i": 564,
+"uz": "Asabāra Parθava"
+},
+{
+"i": 565,
+"uz": "Girkaniya otlig'i"
+},
+{
+"i": 566,
+"uz": "Asabāra Varkaniya"
+},
+{
+"i": 567,
+"uz": "Midiya yengil otlig'i"
+},
+{
+"i": 568,
+"uz": "Asabāra Māda"
+},
+{
+"i": 569,
+"uz": "Kappadokiya otlig'i"
+},
+{
+"i": 570,
+"uz": "Asabāra Katpatuka"
+},
+{
+"i": 571,
+"uz": "Baqtriya og'ir nayzador otlig'i"
+},
+{
+"i": 572,
+"uz": "Asabāra Baxtriš"
+},
+{
+"i": 573,
+"uz": "Baqtriya og'ir otliq kamonchisi"
+},
+{
+"i": 574,
+"uz": "Bobil o'roqli jang aravasi"
+},
+{
+"i": 575,
+"uz": "Raθa Bābiruviya"
+},
+{
+"i": 576,
+"uz": "Pila Hinduya"
+},
+{
+"i": 577,
+"uz": "Fors o'lmas jangchisi"
+},
+{
+"i": 578,
+"uz": "Anušiya"
+},
+{
+"i": 579,
+"uz": "O'lmas"
+},
+{
+"i": 580,
+"uz": "Kamon va o'qdan foydalanishga o'ting."
+},
+{
+"i": 581,
+"uz": "Nayza va qalqondan foydalanishga o'ting."
+},
+{
+"i": 582,
+"uz": "Buyuk Kir II"
+},
+{
+"i": 583,
+"uz": "Kuruš"
+},
+{
+"i": 584,
+"uz": "Buyuk Doro I"
+},
+{
+"i": 585,
+"uz": "Dārayavahuš"
+},
+{
+"i": 586,
+"uz": "Kserks I"
+},
+{
+"i": 587,
+"uz": "Xšayāršā"
+},
+{
+"i": 588,
+"uz": "So'g'd kamonchisi"
+},
+{
+"i": 589,
+"uz": "Θanuvaniya Suguda"
+},
+{
+"i": 590,
+"uz": "Lidiyalik yordamchi askar"
+},
+{
+"i": 591,
+"uz": "Pastiš Spardiya"
+},
+{
+"i": 592,
+"uz": "Qalqonbardor"
+},
+{
+"i": 593,
+"uz": "Sparabara"
+},
+{
+"i": 594,
+"uz": "Kardak hopliti"
+},
+{
+"i": 595,
+"uz": "Hoplites Kardakes"
+},
+{
+"i": 596,
+"uz": "Kardak nayza otuvchisi"
+},
+{
+"i": 597,
+"uz": "Peltastes Kardakes"
+},
+{
+"i": 598,
+"uz": "Hamaraniyanava Vazarka"
+},
+{
+"i": 599,
+"uz": "Masiyakara"
+},
+{
+"i": 600,
+"uz": "Ioniya savdo kemasi"
+},
+{
+"i": 601,
+"uz": "Nauš Yauna"
+},
+{
+"i": 602,
+"uz": "Hamaraniyanava"
+},
+{
+"i": 603,
+"uz": "Ossuriya qamal devorbuzari"
+},
+{
+"i": 604,
+"uz": "Hamaranakuba Aθuriya"
+},
+{
+"i": 605,
+"uz": "Fors ishchisi"
+},
+{
+"i": 606,
+"uz": "Martiyā"
+},
+{
+"i": 607,
+"uz": "Banu Miyanrudani"
+},
+{
+"i": 608,
+"uz": "Mesopotamiyalik ayol"
+},
+{
+"i": 609,
+"uz": "Midiyalik mug'"
+},
+{
+"i": 610,
+"uz": "Maguš Māda"
+},
+{
+"i": 611,
+"uz": "Oromiy savdogar"
+},
+{
+"i": 612,
+"uz": "Tamkarum Arami"
+},
+{
+"i": 613,
+"uz": "O'z bozorlaringiz va ittifoqchilaringiz bozorlari o'rtasida resurslar bilan savdo qiling. Forslar quruqlik savdosida +25% qo'shimcha foyda oladi."
+},
+{
+"i": 614,
+"uz": "Rodoslik talonchi"
+},
+{
+"i": 615,
+"uz": "Qamalni yorib o'tuvchi kema"
+},
+{
+"i": 616,
+"uz": "Xazina kemasi"
+},
+{
+"i": 617,
+"uz": "Bu kemani yo'q qilib, undagi katta xazinani o'lja qilib oling."
+},
+{
+"i": 618,
+"uz": "Kilikiya qaroqchi kemasi"
+},
+{
+"i": 619,
+"uz": "Pulemyotlar"
+},
+{
+"i": 620,
+"uz": "P-51 Mustang"
+},
+{
+"i": 621,
+"uz": "Ikkinchi jahon urushi davridagi Amerika qiruvchi samolyoti."
+},
+{
+"i": 622,
+"uz": "Ptolemey katafalki"
+},
+{
+"i": 623,
+"uz": "Ptolemey III Everget (Saxovatli)"
+},
+{
+"i": 624,
+"uz": "Nabatiy tuyali kamonchi"
+},
+{
+"i": 625,
+"uz": "Mutsābiq Gamal Nabatu"
+},
+{
+"i": 626,
+"uz": "Tarentlik ko'chkindi otliq"
+},
+{
+"i": 627,
+"uz": "Hippeús Tarantînos"
+},
+{
+"i": 628,
+"uz": "Makedon ko'chkindi otlig'i"
+},
+{
+"i": 629,
+"uz": "Hippeús Makedonikós"
+},
+{
+"i": 630,
+"uz": "Qirol gvardiyasi otlig'i"
+},
+{
+"i": 631,
+"uz": "Ágēma Basiléōs"
+},
+{
+"i": 632,
+"uz": "Minorali jangovar fil"
+},
+{
+"i": 633,
+"uz": "Polémou Eléphantos"
+},
+{
+"i": 634,
+"uz": "Qirol gvardiyasi piyodasi"
+},
+{
+"i": 635,
+"uz": "Phalangitès Agema"
+},
+{
+"i": 636,
+"uz": "Bahaybat kema"
+},
+{
+"i": 637,
+"uz": "Tessarakonterēs"
+},
+{
+"i": 638,
+"uz": "Kleopatra VII"
+},
+{
+"i": 639,
+"uz": "Kleopatra H' Philopatōr"
+},
+{
+"i": 640,
+"uz": "Ptolemey I"
+},
+{
+"i": 641,
+"uz": "Ptolemaios A' Sōter"
+},
+{
+"i": 642,
+"uz": "Ptolemey IV"
+},
+{
+"i": 643,
+"uz": "Ptolemaios D' Philopatōr"
+},
+{
+"i": 644,
+"uz": "Tureos qalqonli yollanma nayza otuvchi"
+},
+{
+"i": 645,
+"uz": "Thureophóros Akrobolistḗs"
+},
+{
+"i": 646,
+"uz": "Misrlik uzun nayzachi"
+},
+{
+"i": 647,
+"uz": "Phalaggomákhimos"
+},
+{
+"i": 648,
+"uz": "Yahudiyalik palaxmonchi"
+},
+{
+"i": 649,
+"uz": "Hebraikós Sphendonḗtēs"
+},
+{
+"i": 650,
+"uz": "Tureos qalqonli yollanma nayzachi"
+},
+{
+"i": 651,
+"uz": "Thureophóros Misthophóros"
+},
+{
+"i": 652,
+"uz": "Gallikós Mistophorós"
+},
+{
+"i": 653,
+"uz": "Pentērēs"
+},
+{
+"i": 654,
+"uz": "Dierēs"
+},
+{
+"i": 655,
+"uz": "Octērēs"
+},
+{
+"i": 656,
+"uz": "Polybolos"
+},
+{
+"i": 657,
+"uz": "Misrlik ishchi"
+},
+{
+"i": 658,
+"uz": "Geōrgos Aigyptios"
+},
+{
+"i": 659,
+"uz": "Gýnē Aigýptia"
+},
+{
+"i": 660,
+"uz": "Misrlik ayol"
+},
+{
+"i": 661,
+"uz": "Rim katafalki"
+},
+{
+"i": 662,
+"uz": "Lūcius Iūnius Brūtus"
+},
+{
+"i": 663,
+"uz": "Yordamchi otliq nayza otuvchi"
+},
+{
+"i": 664,
+"uz": "Eques Alaris Numidarum"
+},
+{
+"i": 665,
+"uz": "Yordamchi askar"
+},
+{
+"i": 666,
+"uz": "Ittifoqchi otliq"
+},
+{
+"i": 667,
+"uz": "Eques Socius"
+},
+{
+"i": 668,
+"uz": "Yordamchi otliq nayzachi"
+},
+{
+"i": 669,
+"uz": "Eques Alaris"
+},
+{
+"i": 670,
+"uz": "Rim otlig'i"
+},
+{
+"i": 671,
+"uz": "Eques Rōmānus"
+},
+{
+"i": 672,
+"uz": "Eques Cōnsulāris"
+},
+{
+"i": 673,
+"uz": "Konsul tansoqchisi"
+},
+{
+"i": 674,
+"uz": "Gladiator"
+},
+{
+"i": 675,
+"uz": "Gladiator nayzachi"
+},
+{
+"i": 676,
+"uz": "Hoplomachus"
+},
+{
+"i": 677,
+"uz": "Gladiator qilichboz"
+},
+{
+"i": 678,
+"uz": "Murmillo"
+},
+{
+"i": 679,
+"uz": "Italik og'ir piyoda"
+},
+{
+"i": 680,
+"uz": "Extrāōrdinārius"
+},
+{
+"i": 681,
+"uz": "Mariy legioneri"
+},
+{
+"i": 682,
+"uz": "Legiōnārius"
+},
+{
+"i": 683,
+"uz": "Rim senturioni"
+},
+{
+"i": 684,
+"uz": "Centuriō"
+},
+{
+"i": 685,
+"uz": "Pretorian gvardiyachisi"
+},
+{
+"i": 686,
+"uz": "Praetorianus"
+},
+{
+"i": 687,
+"uz": "Senturionlar oliy darajali yaqin jang fuqaro-piyodalari orasidan ko'tarilishi mumkin, Mariy islohotlaridan keyin esa Qal'ada tayyorlanadi."
+},
+{
+"i": 688,
+"uz": "Senturion"
+},
+{
+"i": 689,
+"uz": "Birinchi kogorta legioneri"
+},
+{
+"i": 690,
+"uz": "Cohors Prima Legiōnārius"
+},
+{
+"i": 691,
+"uz": "Legioner"
+},
+{
+"i": 692,
+"uz": "Mārcus Claudius Mārcellus"
+},
+{
+"i": 693,
+"uz": "Quīntus Fabius Maximus Verrūcōsus Cūnctātor"
+},
+{
+"i": 694,
+"uz": "Pūblius Cornēlius Scīpiō Āfricānus"
+},
+{
+"i": 695,
+"uz": "Legioner nayza otuvchi"
+},
+{
+"i": 696,
+"uz": "Antesignānus"
+},
+{
+"i": 697,
+"uz": "Rim nayza otuvchisi"
+},
+{
+"i": 698,
+"uz": "Vēles"
+},
+{
+"i": 699,
+"uz": "Jang ko'rgan nayzachi"
+},
+{
+"i": 700,
+"uz": "Triārius"
+},
+{
+"i": 701,
+"uz": "Oliy darajali nayzachilarni saralangan senturion darajasiga ko'tarish mumkin."
+},
+{
+"i": 702,
+"uz": "Safarbar qilingan yordamchi nayzachi"
+},
+{
+"i": 703,
+"uz": "Peditatus Auxilia"
+},
+{
+"i": 704,
+"uz": "Majburiy chaqirilgan nayzachilarning darajasi ko'tarilmaydi."
+},
+{
+"i": 705,
+"uz": "Bu jang ko'rgan askarga senturion unvonini bering."
+},
+{
+"i": 706,
+"uz": "Rim qilichbozi"
+},
+{
+"i": 707,
+"uz": "Hastātus"
+},
+{
+"i": 708,
+"uz": "Oliy darajali qilichbozlarni saralangan senturion darajasiga ko'tarish mumkin."
+},
+{
+"i": 709,
+"uz": "Servus"
+},
+{
+"i": 710,
+"uz": "Trirēmis Rōmāna"
+},
+{
+"i": 711,
+"uz": "Nāvicula Piscātōria"
+},
+{
+"i": 712,
+"uz": "Corbīta"
+},
+{
+"i": 713,
+"uz": "Quadrirēmis Rōmāna"
+},
+{
+"i": 714,
+"uz": "Liburna"
+},
+{
+"i": 715,
+"uz": "Quīnquerēmis Rōmāna"
+},
+{
+"i": 716,
+"uz": "Onager"
+},
+{
+"i": 717,
+"uz": "Ariēs"
+},
+{
+"i": 718,
+"uz": "Scorpiō"
+},
+{
+"i": 719,
+"uz": "Plebey"
+},
+{
+"i": 720,
+"uz": "Plebeius"
+},
+{
+"i": 721,
+"uz": "Rōmāna"
+},
+{
+"i": 722,
+"uz": "Rimlik ayol"
+},
+{
+"i": 723,
+"uz": "Shifokor"
+},
+{
+"i": 724,
+"uz": "Medicus"
+},
+{
+"i": 725,
+"uz": "Plebey savdogar"
+},
+{
+"i": 726,
+"uz": "Mercātor"
+},
+{
+"i": 727,
+"uz": "Samnit nayza otuvchisi"
+},
+{
+"i": 728,
+"uz": "Samnit nayzachisi"
+},
+{
+"i": 729,
+"uz": "Samnit qilichbozi"
+},
+{
+"i": 730,
+"uz": "Salavkiy katafalki"
+},
+{
+"i": 731,
+"uz": "Antiox I Soter (Xaloskor)"
+},
+{
+"i": 732,
+"uz": "Dax otliq kamonchisi"
+},
+{
+"i": 733,
+"uz": "Hippotoxotès Dahae"
+},
+{
+"i": 734,
+"uz": "Lashkar otlig'i"
+},
+{
+"i": 735,
+"uz": "Hippakontistès Politès"
+},
+{
+"i": 736,
+"uz": "Hippos Hetairike"
+},
+{
+"i": 737,
+"uz": "Salavkiy katafrakti"
+},
+{
+"i": 738,
+"uz": "Seleukidón Kataphraktos"
+},
+{
+"i": 739,
+"uz": "O'roqli jang aravasi"
+},
+{
+"i": 740,
+"uz": "Drepanèphoros"
+},
+{
+"i": 741,
+"uz": "Zirhli jangovar fil"
+},
+{
+"i": 742,
+"uz": "Thorakisménos Eléphantos"
+},
+{
+"i": 743,
+"uz": "Kumush qalqon"
+},
+{
+"i": 744,
+"uz": "Argyraspis"
+},
+{
+"i": 745,
+"uz": "Rimcha qurollangan og'ir qilichboz"
+},
+{
+"i": 746,
+"uz": "Thorakitès Rhomaïkós"
+},
+{
+"i": 747,
+"uz": "Buyuk Antiox III"
+},
+{
+"i": 748,
+"uz": "Antiokhos G' Megas"
+},
+{
+"i": 749,
+"uz": "Antiox IV"
+},
+{
+"i": 750,
+"uz": "Antiokhos D' Epiphanēs"
+},
+{
+"i": 751,
+"uz": "Salavk I"
+},
+{
+"i": 752,
+"uz": "Seleukos A' Nikatōr"
+},
+{
+"i": 753,
+"uz": "Suriyalik kamonchi"
+},
+{
+"i": 754,
+"uz": "Toxótēs Syrías"
+},
+{
+"i": 755,
+"uz": "Arab nayza otuvchisi"
+},
+{
+"i": 756,
+"uz": "Pezakontistès Aravikós"
+},
+{
+"i": 757,
+"uz": "Falangit"
+},
+{
+"i": 758,
+"uz": "Phalangitēs"
+},
+{
+"i": 759,
+"uz": "Tureos qalqonli lashkar nayzachisi"
+},
+{
+"i": 760,
+"uz": "Thureophóros Politès"
+},
+{
+"i": 761,
+"uz": "Frakiyalik yollanma qilichboz"
+},
+{
+"i": 762,
+"uz": "Rhomphaiaphoros Thrakikós"
+},
+{
+"i": 763,
+"uz": "Seleukidó̱n Triērēs"
+},
+{
+"i": 764,
+"uz": "Seleukidó̱n Tetrērēs"
+},
+{
+"i": 765,
+"uz": "Pentères"
+},
+{
+"i": 766,
+"uz": "Suriyalik ishchi"
+},
+{
+"i": 767,
+"uz": "Geōrgos Syrikos"
+},
+{
+"i": 768,
+"uz": "Syrías Gýnē"
+},
+{
+"i": 769,
+"uz": "Suriyalik ayol"
+},
+{
+"i": 770,
+"uz": "Sparta katafalki"
+},
+{
+"i": 771,
+"uz": "Likurg"
+},
+{
+"i": 772,
+"uz": "Perioyk otlig'i"
+},
+{
+"i": 773,
+"uz": "Pródromos Perioïkós"
+},
+{
+"i": 774,
+"uz": "Yunon ittifoqchi otlig'i"
+},
+{
+"i": 775,
+"uz": "Hippeús Symmakhikós"
+},
+{
+"i": 776,
+"uz": "Sparta uzun nayzachisi"
+},
+{
+"i": 777,
+"uz": "Phalangites Spartiatis"
+},
+{
+"i": 778,
+"uz": "Sparta hopliti"
+},
+{
+"i": 779,
+"uz": "Spartiátēs"
+},
+{
+"i": 780,
+"uz": "Sparta olimpiyachi hopliti"
+},
+{
+"i": 781,
+"uz": "Skirit maxsus jangchisi"
+},
+{
+"i": 782,
+"uz": "Ékdromos Skirítēs"
+},
+{
+"i": 783,
+"uz": "Agis III"
+},
+{
+"i": 784,
+"uz": "Agis"
+},
+{
+"i": 785,
+"uz": "Brasid"
+},
+{
+"i": 786,
+"uz": "Leonid I"
+},
+{
+"i": 787,
+"uz": "Leōnidēs"
+},
+{
+"i": 788,
+"uz": "Ilot nayza otuvchi"
+},
+{
+"i": 789,
+"uz": "Akontistḗs Heílōs"
+},
+{
+"i": 790,
+"uz": "Perioyk hopliti"
+},
+{
+"i": 791,
+"uz": "Hoplítēs Períoikos"
+},
+{
+"i": 792,
+"uz": "Neodamod hopliti"
+},
+{
+"i": 793,
+"uz": "Neodamōdeis"
+},
+{
+"i": 794,
+"uz": "Triḗrēs"
+},
+{
+"i": 795,
+"uz": "Ilot"
+},
+{
+"i": 796,
+"uz": "Heilōs"
+},
+{
+"i": 797,
+"uz": "Spartalik ayol"
+},
+{
+"i": 798,
+"uz": "Spartiâtis"
+},
+{
+"i": 799,
+"uz": "Émporos Períoikos"
+},
+{
+"i": 800,
+"uz": "Fiva muqaddas bo'linmasi hopliti"
+},
+{
+"i": 801,
+"uz": "Hieroû Thebaíou Lókhou Hoplítai"
+},
+{
+"i": 802,
+"uz": "Saralangan nayzachi."
+},
+{
+"i": 803,
+"uz": "O't qo'yuvchi"
+},
+{
+"i": 804,
+"uz": "Pyrobolos"
+},
+{
+"i": 805,
+"uz": "Fespiyalik qora ridoli"
+},
+{
+"i": 806,
+"uz": "Melanochitones"
+},
+{
+"i": 807,
+"uz": "Uzun kema"
+}
+]

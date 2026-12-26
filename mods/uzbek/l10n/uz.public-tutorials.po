@@ -1,0 +1,464 @@
+# 0 A.D. — o'zbekcha tarjima (Uzbek translation). https://github.com/SWE-Software-Engineer/0ad-uz
+msgid ""
+msgstr ""
+"Project-Id-Version: 0 A.D. 0.28.0\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: maps/tutorials/introductory_tutorial.js:3
+msgid "Welcome to the 0 A.D. tutorial."
+msgstr "0 A.D. o'quv qo'llanmasiga xush kelibsiz."
+
+#: maps/tutorials/introductory_tutorial.js:6
+msgid "Left-click on a Civilian and then right-click on a berry bush to make that Civilian gather food. Civilians gather vegetables faster than other units."
+msgstr "Tinch fuqaroni sichqonchaning chap tugmasi bilan tanlang, so'ng rezavor butasiga o'ng tugmani bosing — u oziq-ovqat yig'ishni boshlaydi. Tinch fuqarolar meva-sabzavotni boshqa birliklardan tezroq yig'adi."
+
+#: maps/tutorials/introductory_tutorial.js:15
+msgid "Select the Citizen Soldier, right-click on a tree near the Civic Center to begin gathering wood. Citizen Soldiers gather wood faster than Civilians."
+msgstr "Fuqaro-askarni tanlang va yog'och yig'ishni boshlash uchun Fuqarolik markazi yonidagi daraxtga o'ng tugmani bosing. Fuqaro-askarlar yog'ochni Tinch fuqarolardan tezroq yig'adi."
+
+#: maps/tutorials/introductory_tutorial.js:26
+#, javascript-format
+msgid "Select the Civic Center building and hold %(hotkey)s while clicking on the Hoplite icon once to begin training a batch of Hoplites."
+msgstr "Fuqarolik markazi binosini tanlang va %(hotkey)s tugmasini bosib turib, Hoplit belgisiga bir marta bosing — bir guruh Hoplit tayyorlash boshlanadi."
+
+#: maps/tutorials/introductory_tutorial.js:37 maps/tutorials/introductory_tutorial.js:79
+#: maps/tutorials/introductory_tutorial.js:161 maps/tutorials/introductory_tutorial.js:245
+msgid "Do not forget to press the batch training hotkey while clicking to produce multiple units."
+msgstr "Bir nechta birlik tayyorlash uchun bosayotganda guruhlab tayyorlash tugmasini ushlab turishni unutmang."
+
+#: maps/tutorials/introductory_tutorial.js:38 maps/tutorials/introductory_tutorial.js:162
+msgid "Click on the Hoplite icon."
+msgstr "Hoplit belgisiga bosing."
+
+#: maps/tutorials/introductory_tutorial.js:46
+msgid "Select the two idle Civilians and build a House nearby by selecting the House icon. Place the House by left-clicking on a piece of land."
+msgstr "Bo'sh turgan ikkita Tinch fuqaroni tanlang va Uy belgisini tanlab, yaqin atrofda Uy quring. Uyni joylashtirish uchun yerning biror joyiga chap tugmani bosing."
+
+#: maps/tutorials/introductory_tutorial.js:54
+msgid "When they are ready, select the newly trained Hoplites and assign them to build a Storehouse beside some nearby trees. They will begin to gather wood when it's constructed."
+msgstr "Yangi tayyorlangan Hoplitlar chiqqach, ularni tanlang va yaqindagi daraxtlar yonida Ombor qurishga yuboring. Ombor bitgach, ular yog'och yig'ishni boshlaydi."
+
+#: maps/tutorials/introductory_tutorial.js:64
+#, javascript-format
+msgid "Train a batch of Skirmishers by holding %(hotkey)s and clicking on the Skirmisher icon in the Civic Center."
+msgstr "%(hotkey)s tugmasini bosib turib, Fuqarolik markazidagi Nayza otuvchi belgisiga bosing va bir guruh Nayza otuvchi tayyorlang."
+
+#: maps/tutorials/introductory_tutorial.js:80
+msgid "Click on the Skirmisher icon."
+msgstr "Nayza otuvchi belgisiga bosing."
+
+#: maps/tutorials/introductory_tutorial.js:88
+msgid "Build a Farmstead in an open space beside the Civic Center using any idle builders."
+msgstr "Bo'sh turgan quruvchilar yordamida Fuqarolik markazi yonidagi ochiq joyda Xo'jalik ombori quring."
+
+#: maps/tutorials/introductory_tutorial.js:100
+msgid "Let's wait for the Farmstead to be built."
+msgstr "Xo'jalik ombori qurib bo'linishini kutamiz."
+
+#: maps/tutorials/introductory_tutorial.js:112
+msgid "Once the Farmstead is constructed, its builders will automatically begin gathering food if there is any nearby. Select the builders and instead make them construct a Field beside the Farmstead."
+msgstr "Xo'jalik ombori qurib bo'lingach, quruvchilar yaqin atrofda oziq-ovqat bo'lsa, uni o'zlari yig'ishga kirishadi. Quruvchilarni tanlang va buning o'rniga Xo'jalik ombori yonida Ekin dalasi qurdiring."
+
+#: maps/tutorials/introductory_tutorial.js:136
+msgid "The Field's builders will now automatically begin gathering food from the Field. Using the newly created group of skirmishers, get them to build another House nearby."
+msgstr "Endi Ekin dalasini qurganlar o'zlari undan oziq-ovqat yig'ishni boshlaydi. Yangi tayyorlangan nayza otuvchilar guruhiga yaqin atrofda yana bitta Uy qurdiring."
+
+#: maps/tutorials/introductory_tutorial.js:144
+msgid "Train a batch of Hoplites at the Civic Center. Select the Civic Center and with it selected right-click on a tree nearby. Units from the Civic Center will now automatically gather wood."
+msgstr "Fuqarolik markazida bir guruh Hoplit tayyorlang. Fuqarolik markazini tanlang va u tanlangan holda yaqindagi daraxtga o'ng tugmani bosing. Endi Fuqarolik markazidan chiqqan birliklar o'zlari yog'och yig'ishga boradi."
+
+#: maps/tutorials/introductory_tutorial.js:176
+msgid "Select the Civic Center, then hover the cursor over the tree and right-click when you see your cursor change into a wood icon."
+msgstr "Fuqarolik markazini tanlang, so'ng kursorni daraxt ustiga olib boring va kursor yog'och belgisiga aylanganda o'ng tugmani bosing."
+
+#: maps/tutorials/introductory_tutorial.js:185
+msgid "Build a Barracks nearby. Whenever your population limit is reached, build an extra House using any available builder units. This will be the fifth Village Phase structure that you have built, allowing you to advance to the Town Phase."
+msgstr "Yaqin atrofda Kazarma quring. Aholi chegarasiga yetganingizda, bo'sh turgan istalgan quruvchi bilan qo'shimcha Uy quring. Bu siz qurgan beshinchi Qishloq bosqichi inshooti bo'ladi va Shaharcha bosqichiga o'tishga imkon beradi."
+
+#: maps/tutorials/introductory_tutorial.js:193
+msgid "Select the Civic Center again and advance to Town Phase by clicking on the II icon (you have to wait for the barracks to be built first). This will allow Town Phase buildings to be constructed."
+msgstr "Fuqarolik markazini yana tanlang va II belgisiga bosib, Shaharcha bosqichiga o'ting (avval kazarma qurib bo'linishini kutish kerak). Shundan so'ng Shaharcha bosqichi binolarini qurish mumkin bo'ladi."
+
+#: maps/tutorials/introductory_tutorial.js:205
+msgid "While waiting for the phasing up, you may reassign your idle workers to gathering the resources you are short of."
+msgstr "Bosqich almashishini kutayotganda bo'sh turgan ishchilaringizni yetishmayotgan resurslarni yig'ishga yuborishingiz mumkin."
+
+#: maps/tutorials/introductory_tutorial.js:220
+msgid "Order the idle Skirmishers to build an outpost to the north east at the edge of your territory."
+msgstr "Bo'sh turgan Nayza otuvchilarga shimoli-sharqda, hududingiz chekkasida kuzatuv posti qurishni buyuring."
+
+#: maps/tutorials/introductory_tutorial.js:228
+msgid "Start training a batch of Civilians in the Civic Center and set its rally point to the Field (right click on it)."
+msgstr "Fuqarolik markazida bir guruh Tinch fuqaro tayyorlashni boshlang va yig'ilish nuqtasini Ekin dalasiga belgilang (unga o'ng tugmani bosing)."
+
+#: maps/tutorials/introductory_tutorial.js:246
+#: maps/tutorials/starting_economy_walkthrough.js:365
+msgid "Click on the Civilian icon."
+msgstr "Tinch fuqaro belgisiga bosing."
+
+#: maps/tutorials/introductory_tutorial.js:266
+msgid "Prepare for an attack by an enemy player. Train more soldiers using the Barracks, and get idle soldiers to build a Tower near your Outpost."
+msgstr "Dushman o'yinchining hujumiga tayyorlaning. Kazarmada ko'proq askar tayyorlang va bo'sh turgan askarlarga Kuzatuv posti yonida Minora qurdiring."
+
+#: maps/tutorials/introductory_tutorial.js:274
+msgid "Build a Forge and research the Infantry Training technology (sword icon) to improve infantry hack attack."
+msgstr "Temirchilik ustaxonasi quring va piyodalarning chopish zarbasini kuchaytirish uchun «Piyodalar mashqi» texnologiyasini (qilich belgisi) tadqiq qiling."
+
+#: maps/tutorials/introductory_tutorial.js:282
+msgid "The enemy is coming. Train more soldiers to fight off the enemies."
+msgstr "Dushman kelyapti. Dushmanni qaytarish uchun ko'proq askar tayyorlang."
+
+#: maps/tutorials/introductory_tutorial.js:290
+msgid "Try to repel the attack."
+msgstr "Hujumni qaytarishga harakat qiling."
+
+#: maps/tutorials/introductory_tutorial.js:300
+msgid "The enemy attack has been thwarted. Now build a market and a temple while you assign new units to gather required resources."
+msgstr "Dushman hujumi qaytarildi. Endi bozor va ibodatxona quring, yangi birliklarni esa kerakli resurslarni yig'ishga yuboring."
+
+#: maps/tutorials/introductory_tutorial.js:321
+msgid "Once you meet the City Phase requirements, select your Civic Center and advance to City Phase."
+msgstr "Shahar bosqichi talablarini bajarganingizdan so'ng Fuqarolik markazini tanlang va Shahar bosqichiga o'ting."
+
+#: maps/tutorials/introductory_tutorial.js:333
+msgid "While waiting for the phase change, you may train more soldiers at the Barracks."
+msgstr "Bosqich almashishini kutayotganda Kazarmada ko'proq askar tayyorlashingiz mumkin."
+
+#: maps/tutorials/introductory_tutorial.js:345
+msgid "Now that you are in City Phase, build the Arsenal nearby and then use it to construct 2 Battering Rams."
+msgstr "Endi Shahar bosqichidasiz. Yaqin atrofda Qurol-yarog' ustaxonasi quring va unda 2 ta Devorbuzar yasang."
+
+#: maps/tutorials/introductory_tutorial.js:367
+msgid "Stop all your soldiers gathering resources and instead task small groups to find the enemy Civic Center on the map. Once the enemy's base has been spotted, send your Siege Engines and all remaining soldiers to destroy it.\n"
+msgstr "Barcha askarlaringizni resurs yig'ishdan to'xtating va kichik guruhlarni xaritadan dushmanning Fuqarolik markazini topishga yuboring. Dushman bazasi topilgach, uni vayron qilish uchun Qamal qurollaringizni va qolgan barcha askarlarni yuboring.\n"
+
+#: maps/tutorials/introductory_tutorial.js:368
+msgid "Civilians should continue to gather resources."
+msgstr "Tinch fuqarolar resurs yig'ishda davom etsin."
+
+#: maps/tutorials/introductory_tutorial.js:379
+msgid "The enemy has been defeated. These tutorial tasks are now completed."
+msgstr "Dushman mag'lub bo'ldi. O'quv qo'llanmasining vazifalari bajarildi."
+
+#: maps/tutorials/introductory_tutorial.xml:39
+msgid "This is a basic tutorial to get you started playing 0 A.D."
+msgstr "Bu 0 A.D. o'ynashni boshlashingizga yordam beradigan oddiy o'quv qo'llanmasi."
+
+#: maps/tutorials/introductory_tutorial.xml:39
+msgid "Introductory Tutorial"
+msgstr "Kirish qo'llanmasi"
+
+#: maps/tutorials/introductory_tutorial.xml:39
+msgid "Player 2"
+msgstr "2-o'yinchi"
+
+#: maps/tutorials/introductory_tutorial.xml:39
+#: maps/tutorials/starting_economy_walkthrough.xml:39
+msgid "Player 1"
+msgstr "1-o'yinchi"
+
+#: maps/tutorials/starting_economy_walkthrough.js:4
+msgid "This tutorial will teach the basics of developing your economy. Typically, you will start with a Civic Center and a couple units in Village Phase and ultimately, your goal will be to develop and expand your empire, often by evolving to Town Phase and City Phase afterward.\n"
+msgstr "Bu qo'llanma iqtisodiyotni rivojlantirish asoslarini o'rgatadi. Odatda o'yinni Qishloq bosqichida bitta Fuqarolik markazi va bir nechta birlik bilan boshlaysiz. Asosiy maqsadingiz — imperiyangizni rivojlantirish va kengaytirish, buning uchun ko'pincha keyinroq Shaharcha va Shahar bosqichlariga o'tiladi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:6
+#, javascript-format
+msgid "\nBefore starting, you can toggle between fullscreen and windowed mode using %(hotkey)s."
+msgstr "\nBoshlashdan oldin %(hotkey)s yordamida to'liq ekran va oyna rejimlari o'rtasida almashishingiz mumkin."
+
+#: maps/tutorials/starting_economy_walkthrough.js:9
+msgid "You can change the level of zoom using the mouse wheel and the camera view using any of your keyboard's arrow keys.\n"
+msgstr "Sichqoncha g'ildiragi bilan tasvirni yaqinlashtirish va uzoqlashtirish, klaviaturadagi yo'nalish tugmalari bilan esa kamerani surish mumkin.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:10
+msgid "Adjust the game window to your preferences.\n"
+msgstr "O'yin oynasini o'zingizga qulay qilib sozlang.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:12
+#, javascript-format
+msgid "\nYou may also toggle between showing and hiding this tutorial panel at any moment using %(hotkey)s.\n"
+msgstr "\nShuningdek, %(hotkey)s yordamida bu qo'llanma panelini istalgan paytda ko'rsatish yoki yashirish mumkin.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:19
+msgid "To start off, select your building, the Civic Center, by clicking on it. A selection ring in the color of your player will be displayed after clicking."
+msgstr "Boshlash uchun binongizni — Fuqarolik markazini ustiga bosib tanlang. Bosganingizdan so'ng o'yinchi rangingizdagi tanlov halqasi paydo bo'ladi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:24
+msgid "Now that the Civic Center is selected, you will notice that a production panel will appear on the lower right of your screen detailing the actions that the buildings supports. For the production panel, available actions are not masked in any color, while an icon masked in gray indicates that the action has not been unlocked and a red mask indicates that you do not have sufficient resources to perform that action. Additionally, you can hover the cursor over any icon to show a tooltip with more details.\n"
+msgstr "Fuqarolik markazi tanlangach, ekranning o'ng pastki qismida ishlab chiqarish paneli paydo bo'ladi. Unda bino bajara oladigan amallar ko'rsatiladi. Mavjud amallar hech qanday rang bilan qoplanmagan bo'ladi; kulrang bilan qoplangan belgi amal hali ochilmaganini, qizil qoplama esa uni bajarishga resurslaringiz yetmasligini bildiradi. Bundan tashqari, kursorni istalgan belgi ustiga olib borsangiz, batafsil ma'lumotli izoh chiqadi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:25
+msgid "The top row of buttons contains portraits of units that may be trained at the building while the bottom one or two rows will have researchable technologies. Hover the cursor over the II icon. The tooltip will tell us that advancing to Town Phase requires both more constructed structures as well as more food and wood resources."
+msgstr "Tugmalarning yuqori qatorida shu binoda tayyorlanadigan birliklarning suratlari, pastki bir yoki ikki qatorda esa tadqiq qilinadigan texnologiyalar joylashgan. Kursorni II belgisi ustiga olib boring. Izohda Shaharcha bosqichiga o'tish uchun ko'proq inshoot qurish hamda ko'proq oziq-ovqat va yog'och kerakligi aytiladi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:30
+msgid "You have two main types of starting units: Civilians and Citizen Soldiers. Civilians are purely economic units; they have low health and little to no attack. Citizen Soldiers are workers by default, but in times of need, can utilize a weapon to fight. You have two categories of Citizen Soldiers: Infantry and Cavalry. Civilians and Infantry Citizen Soldiers can gather any land resources while Cavalry Citizen Soldiers can only gather meat from animals.\n"
+msgstr "Boshlang'ich birliklaringiz ikki asosiy turga bo'linadi: Tinch fuqarolar va Fuqaro-askarlar. Tinch fuqarolar faqat xo'jalik ishlari bilan shug'ullanadi; ularning sog'lig'i past, hujumi esa juda kuchsiz yoki umuman yo'q. Fuqaro-askarlar odatda ishchi bo'lib ishlaydi, lekin zarur paytda qurol olib jang qila oladi. Fuqaro-askarlar ikki toifaga bo'linadi: Piyoda va Otliq. Tinch fuqarolar va Piyoda Fuqaro-askarlar quruqlikdagi har qanday resursni yig'a oladi, Otliq Fuqaro-askarlar esa faqat hayvonlardan go'sht yig'adi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:35
+msgid "As a general rule of thumb, left-clicking represents selection while right-clicking with an entity selected represents an order (gather, build, fight, etc.).\n"
+msgstr "Umumiy qoida shunday: chap tugma — tanlash, biror narsa tanlangan holda o'ng tugma — buyruq berish (yig'ish, qurish, jang qilish va hokazo).\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:40
+msgid "At this point, food and wood are the most important resources for developing your economy, so let's start with gathering food. Civilians gather vegetables faster than other units.\n"
+msgstr "Hozircha iqtisodiyotni rivojlantirish uchun eng muhim resurslar — oziq-ovqat va yog'och, shuning uchun oziq-ovqat yig'ishdan boshlaymiz. Tinch fuqarolar meva-sabzavotni boshqa birliklardan tezroq yig'adi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:41
+msgid "There are primarily three ways to select units:\n"
+msgstr "Birliklarni tanlashning uchta asosiy usuli bor:\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:42
+msgid "1) Hold the left mouse button and drag a selection rectangle that encloses the units you want to select.\n"
+msgstr "1) Sichqonchaning chap tugmasini bosib turib, tanlamoqchi bo'lgan birliklarni o'rab oladigan to'rtburchak chizing.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:44
+#, javascript-format
+msgid "2) Click on one of them and then add additional units to your selection by holding %(hotkey)s and clicking each additional unit (or also via the above selection rectangle).\n"
+msgstr "2) Ulardan biriga bosing, so'ng %(hotkey)s tugmasini bosib turib, har bir qo'shimcha birlikka bosish orqali ularni tanlovga qo'shing (yoki yuqoridagi tanlov to'rtburchagi bilan ham qo'shish mumkin).\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:48
+#, javascript-format
+msgid "3) Double-click on a unit. This will select every unit of the same type as the specified unit in your visible window. %(hotkey)s+double-click will select all units of the same type on the entire map.\n"
+msgstr "3) Birlikka ikki marta bosing. Shunda ekranda ko'rinib turgan shu turdagi barcha birliklar tanlanadi. %(hotkey)s+ikki marta bosish butun xaritadagi shu turdagi barcha birliklarni tanlaydi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:51
+msgid "You can click on an empty space on the map to reset the selection. Try each of these methods before tasking all of your Civilians to gather the berries to the southeast of your Civic Center by right-clicking on the berries when you have all the Civilians selected."
+msgstr "Tanlovni bekor qilish uchun xaritaning bo'sh joyiga bosing. Shu usullarning har birini sinab ko'ring, so'ng barcha Tinch fuqarolarni tanlab, Fuqarolik markazidan janubi-sharqdagi rezavorlarga o'ng tugmani bosing va ularni rezavor yig'ishga yuboring."
+
+#: maps/tutorials/starting_economy_walkthrough.js:62
+msgid "Now, let's gather some wood with your Infantry Citizen Soldiers. Select your Infantry Citizen Soldiers and order them to gather wood by right-clicking on the nearest tree."
+msgstr "Endi Piyoda Fuqaro-askarlar bilan yog'och yig'amiz. Piyoda Fuqaro-askarlaringizni tanlang va eng yaqin daraxtga o'ng tugmani bosib, ularga yog'och yig'ishni buyuring."
+
+#: maps/tutorials/starting_economy_walkthrough.js:73
+msgid "Cavalry Citizen Soldiers are good for hunting. Select your Cavalry and order him to slaughter the chickens around your Civic Center in similar fashion."
+msgstr "Otliq Fuqaro-askarlar ovga juda mos. Otlig'ingizni tanlang va xuddi shu usulda unga Fuqarolik markazi atrofidagi tovuqlarni so'yishni buyuring."
+
+#: maps/tutorials/starting_economy_walkthrough.js:84
+msgid "All your units are now gathering resources. We should train more units!\n"
+msgstr "Endi barcha birliklaringiz resurs yig'yapti. Yana birlik tayyorlashimiz kerak!\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:85
+msgid "First, let's set a rally point. Setting a rally point on a building that can train units will automatically designate a task to the new unit upon completion of training. We want to send the newly trained units to gather wood on the group of trees to the south of the Civic Center. To do so, select the Civic Center by clicking on it and then right-click on one of the trees.\n"
+msgstr "Avval yig'ilish nuqtasini belgilaymiz. Birlik tayyorlay oladigan binoga yig'ilish nuqtasi belgilansa, yangi birlik tayyor bo'lishi bilan o'zi shu vazifaga kirishadi. Biz yangi birliklarni Fuqarolik markazidan janubdagi daraxtlar to'pidan yog'och yig'ishga yubormoqchimiz. Buning uchun Fuqarolik markazini ustiga bosib tanlang, so'ng daraxtlardan biriga o'ng tugmani bosing.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:86
+msgid "Rally points are indicated by a small flag at the end of the blue line."
+msgstr "Yig'ilish nuqtasi ko'k chiziq uchidagi kichik bayroqcha bilan ko'rsatiladi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:94
+msgid "Select the Civic Center, then hover the cursor over a tree and right-click when you see the cursor change into a wood icon."
+msgstr "Fuqarolik markazini tanlang, so'ng kursorni daraxt ustiga olib boring va kursor yog'och belgisiga aylanganda o'ng tugmani bosing."
+
+#: maps/tutorials/starting_economy_walkthrough.js:103
+msgid "Now that the rally point is set, we can produce additional units and they will do their assigned task automatically.\n"
+msgstr "Yig'ilish nuqtasi belgilandi, endi qo'shimcha birliklar tayyorlasak, ular topshirilgan vazifani o'zlari bajaradi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:105
+#, javascript-format
+msgid "Citizen Soldiers gather wood faster than Civilians. Select the Civic Center and, while holding %(hotkey)s, click on the second unit icon, the Hoplites (holding %(hotkey)s trains a batch of five units). You can also train units individually by simply clicking, but training 5 units together takes less time than training 5 units individually."
+msgstr "Fuqaro-askarlar yog'ochni Tinch fuqarolardan tezroq yig'adi. Fuqarolik markazini tanlang va %(hotkey)s tugmasini bosib turib, ikkinchi birlik belgisiga — Hoplitlarga bosing (%(hotkey)s bosib turilsa, birdaniga besh birlikdan iborat guruh tayyorlanadi). Shunchaki bosib, birliklarni bittadan tayyorlash ham mumkin, lekin 5 ta birlikni birga tayyorlash ularni alohida-alohida tayyorlashdan kamroq vaqt oladi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:117
+msgid "Do not forget to hold the hotkey while clicking to train several units."
+msgstr "Bir nechta birlik tayyorlash uchun bosayotganda tugmani ushlab turishni unutmang."
+
+#: maps/tutorials/starting_economy_walkthrough.js:118
+msgid "The second icon represents the Hoplites."
+msgstr "Ikkinchi belgi — Hoplitlar."
+
+#: maps/tutorials/starting_economy_walkthrough.js:127
+msgid "Let's wait for the units to be trained.\n"
+msgstr "Birliklar tayyor bo'lishini kutamiz.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:128
+msgid "While waiting, direct your attention to the panel at the top of your screen. On the upper left, you will see your current resource supply (food, wood, stone, and metal). As each worker brings resources back to the Civic Center (or another dropsite), you will see the amount of the corresponding resource increase.\n"
+msgstr "Kutayotganda ekranning yuqorisidagi panelga e'tibor bering. Yuqori chap tomonda hozirgi resurs zaxirangizni ko'rasiz (oziq-ovqat, yog'och, tosh va metall). Har bir ishchi resursni Fuqarolik markaziga (yoki boshqa topshirish joyiga) olib kelganda, tegishli resurs miqdori ortganini ko'rasiz.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:129
+msgid "This is a very important concept to keep in mind: gathered resources have to be brought back to a dropsite to be accounted, and you should always try to minimize the distance between resource and nearest dropsite to improve your gathering efficiency."
+msgstr "Buni yodda tutish juda muhim: yig'ilgan resurs hisobga qo'shilishi uchun uni topshirish joyiga olib kelish kerak. Yig'ish samaradorligini oshirish uchun resurs bilan eng yaqin topshirish joyi orasidagi masofani doim imkon qadar qisqartirishga harakat qiling."
+
+#: maps/tutorials/starting_economy_walkthrough.js:138
+msgid "The newly trained units automatically go to the trees and start gathering wood.\n"
+msgstr "Yangi tayyorlangan birliklar o'zlari daraxtlar oldiga borib, yog'och yig'ishni boshlaydi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:139
+msgid "But as they have to bring it back to the Civic Center to deposit it, their gathering efficiency suffers from the distance. To fix that, we can build a Storehouse, a dropsite for wood, stone, and metal, close to the trees. To do so, select your five newly trained Citizen Soldiers and look for the construction panel on the bottom right, click on the Storehouse icon, move the mouse as close as possible to the trees you want to gather and click on a valid place to build the dropsite.\n"
+msgstr "Lekin ular yog'ochni topshirish uchun Fuqarolik markaziga qaytib kelishi kerak, masofa uzoq bo'lgani uchun yig'ish samaradorligi pasayadi. Buni tuzatish uchun daraxtlar yaqinida Ombor — yog'och, tosh va metall topshiriladigan joy — qurish mumkin. Buning uchun yangi tayyorlangan beshta Fuqaro-askarni tanlang, o'ng pastdagi qurilish panelidan Ombor belgisiga bosing, sichqonchani yog'och yig'moqchi bo'lgan daraxtlarga iloji boricha yaqin olib boring va binoni qurish mumkin bo'lgan joyga bosing.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:140
+msgid "Invalid (obstructed) positions will show the building preview overlay in red."
+msgstr "Yaroqsiz (to'silgan) joylarda binoning oldindan ko'rinishi qizil rangda bo'ladi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:150
+msgid "The selected Citizens will automatically start constructing the building once you place the foundation."
+msgstr "Poydevor qo'yilishi bilan tanlangan fuqarolar binoni o'zlari qurishni boshlaydi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:161
+msgid "When construction finishes, the builders default to gathering wood automatically.\n"
+msgstr "Qurilish tugagach, quruvchilar o'zlari yog'och yig'ishga o'tadi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:162
+msgid "In the meantime, we seem to have enough workers gathering wood. We should remove the current rally point of the Civic Center away from gathering wood. For that purpose, right-click on the Civic Center when it is selected (and the flag icon indicating the rally point is crossed out)."
+msgstr "Bu orada yog'och yig'ayotgan ishchilarimiz yetarli bo'lib qoldi. Fuqarolik markazining yog'och yig'ishga qaratilgan yig'ilish nuqtasini olib tashlashimiz kerak. Buning uchun Fuqarolik markazi tanlangan holda uning o'ziga o'ng tugmani bosing (yig'ilish nuqtasini bildiruvchi bayroqcha belgisi ustiga chiziq tortilgan bo'ladi)."
+
+#: maps/tutorials/starting_economy_walkthrough.js:177
+#, javascript-format
+msgid "Let's train some Civilians to gather more food. Select the Civic Center, hold %(hotkey)s and click on the Civilian icon to train five Civilians."
+msgstr "Ko'proq oziq-ovqat yig'ish uchun Tinch fuqarolar tayyorlaymiz. Fuqarolik markazini tanlang, %(hotkey)s tugmasini bosib turib, Tinch fuqaro belgisiga bosing — beshta Tinch fuqaro tayyorlanadi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:193
+msgid "Do not forget to hold the hotkey and click to train several units."
+msgstr "Bir nechta birlik tayyorlash uchun tugmani ushlab turib bosishni unutmang."
+
+#: maps/tutorials/starting_economy_walkthrough.js:194
+msgid "The first icon represents the Civilians."
+msgstr "Birinchi belgi — Tinch fuqarolar."
+
+#: maps/tutorials/starting_economy_walkthrough.js:203
+msgid "The units should be ready soon.\n"
+msgstr "Birliklar tez orada tayyor bo'ladi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:204
+msgid "In the meantime, direct your attention to your population count on the top panel. It is the fifth item from the left, after the resources. It would be prudent to keep an eye on it. It indicates your current population (including those being trained) and the current population limit, which is determined by your built structures."
+msgstr "Bu orada yuqori paneldagi aholi soniga e'tibor bering. U chapdan beshinchi o'rinda, resurslardan keyin turadi. Uni kuzatib borgan ma'qul. U hozirgi aholingizni (tayyorlanayotganlar bilan birga) va qurgan inshootlaringizga bog'liq bo'lgan aholi chegarasini ko'rsatadi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:217
+msgid "As you have nearly reached the population limit, you must increase it by building some new structures if you want to train more units. The most cost effective structure to increase your population limit is the House.\n"
+msgstr "Aholi chegarasiga deyarli yetib qoldingiz, shuning uchun yana birlik tayyorlamoqchi bo'lsangiz, yangi inshootlar qurib, chegarani oshirishingiz kerak. Aholi chegarasini oshirishning eng arzon yo'li — Uy qurish.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:218
+msgid "Now that the units are ready, let's see how to build several Houses in a row."
+msgstr "Birliklar tayyor bo'ldi, endi bir nechta Uyni ketma-ket qurishni ko'ramiz."
+
+#: maps/tutorials/starting_economy_walkthrough.js:224
+#, javascript-format
+msgid "Select two of your newly-trained Civilians and order them to build these Houses in the empty space to the east of the Civic Center. Click on the House icon in the bottom right panel. While holding %(hotkey)s click on positions on the map where you want to build Houses. The Civilians will then start to build the houses in order. (When you give a command while holding %(hotkey)s, you put the command in a queue; units automatically switch to the next command in their queue when they finish their current command). Press Escape to get rid of the House cursor so you don't spam Houses all over the map.\n"
+msgstr "Yangi tayyorlangan Tinch fuqarolardan ikkitasini tanlang va ularga Fuqarolik markazidan sharqdagi bo'sh joyda Uylar qurishni buyuring. O'ng pastdagi panelda Uy belgisiga bosing. %(hotkey)s tugmasini bosib turib, xaritada Uy qurmoqchi bo'lgan joylarga bosing. Tinch fuqarolar uylarni navbati bilan qura boshlaydi. (%(hotkey)s tugmasini bosib turib buyruq bersangiz, u navbatga qo'yiladi; birliklar joriy buyruqni tugatgach, navbatdagi buyruqqa o'zlari o'tadi.) Uy kursoridan qutulish va xaritani keraksiz Uylar bilan to'ldirib yubormaslik uchun Escape tugmasini bosing.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:228
+#, javascript-format
+msgid "Reminder: to select only two Civilians, click on the first one and then hold %(hotkey) and click on the second one."
+msgstr "Eslatma: faqat ikkita Tinch fuqaroni tanlash uchun birinchisiga bosing, so'ng %(hotkey)s tugmasini bosib turib, ikkinchisiga bosing."
+
+#: maps/tutorials/starting_economy_walkthrough.js:263
+msgid "You may notice that berries are a finite supply of food. We will need a more lasting food source. Fields produce an unlimited food resource, but are slower to gather than forageable fruits.\n"
+msgstr "Rezavorlar tugaydigan oziq-ovqat manbai ekanini payqagan bo'lsangiz kerak. Bizga uzoqroqqa yetadigan manba kerak. Ekin dalalari cheksiz oziq-ovqat beradi, lekin undan yig'ish terib olinadigan mevalarga qaraganda sekinroq.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:264
+msgid "But to minimize the distance between a farm and its corresponding food dropsite, we will first build a Farmstead."
+msgstr "Lekin dala bilan oziq-ovqat topshiriladigan joy orasidagi masofani qisqartirish uchun avval Xo'jalik ombori quramiz."
+
+#: maps/tutorials/starting_economy_walkthrough.js:275
+msgid "Select the three remaining (idle) Civilians and order them to build a Farmstead in the center of the large open area to the west of the Civic Center.\n"
+msgstr "Qolgan uchta (bo'sh turgan) Tinch fuqaroni tanlang va ularga Fuqarolik markazidan g'arbdagi katta ochiq maydonning o'rtasida Xo'jalik ombori qurishni buyuring.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:276
+msgid "We will need a decent chunk of space around the Farmstead to build Fields. In addition, we can see goats on the west side to further improve our food gathering efficiency should we ever decide to hunt them.\n"
+msgstr "Ekin dalalarini qurish uchun Xo'jalik ombori atrofida yetarlicha bo'sh joy kerak bo'ladi. Bundan tashqari, g'arb tomonda echkilar ko'rinyapti — ularni ovlashga qaror qilsak, oziq-ovqat yig'ish samaradorligimiz yanada oshadi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:278
+#, javascript-format
+msgid "If you try to select the three idle Civilians by clicking and dragging a selection rectangle over them, you might accidentally select additional units. To avoid that, hold %(hotkey)s while selecting so that only idle units are selected. If you accidentally select a cavalry unit, hold Ctrl and click on the cavalry unit icon of the selection panel at the bottom of the screen to remove the cavalry unit from the current selection."
+msgstr "Bo'sh turgan uchta Tinch fuqaroni ustidan tanlov to'rtburchagini chizib tanlamoqchi bo'lsangiz, bexosdan boshqa birliklar ham tanlanib qolishi mumkin. Bunga yo'l qo'ymaslik uchun tanlayotganda %(hotkey)s tugmasini bosib turing — shunda faqat bo'sh turgan birliklar tanlanadi. Agar bexosdan otliq birlik tanlanib qolsa, Ctrl tugmasini bosib turib, ekran pastidagi tanlov panelida otliq birlik belgisiga bosing — u tanlovdan chiqariladi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:295
+msgid "When the Farmstead construction is finished, its builders will automatically look for food, and in this case, they will go after the nearby goats.\n"
+msgstr "Xo'jalik ombori qurib bo'lingach, quruvchilar o'zlari oziq-ovqat qidiradi va bu safar yaqindagi echkilarga yo'l oladi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:296
+msgid "But your House builders will only look for something else to build and, if nothing found, become idle. Let's wait for them to build the Houses."
+msgstr "Uy quruvchilaringiz esa faqat quradigan boshqa narsa qidiradi va hech narsa topmasa, bo'sh turib qoladi. Ular Uylarni qurib bo'lishini kutamiz."
+
+#: maps/tutorials/starting_economy_walkthrough.js:312
+msgid "When both Houses are built, select your two Civilians and order them to build a Field as close as possible to the Farmstead, which is a dropsite for all types of food."
+msgstr "Ikkala Uy ham qurib bo'lingach, ikkita Tinch fuqaroni tanlang va ularga Xo'jalik omboriga iloji boricha yaqin joyda Ekin dalasi qurishni buyuring. Xo'jalik ombori — har qanday oziq-ovqat topshiriladigan joy."
+
+#: maps/tutorials/starting_economy_walkthrough.js:322
+msgid "When the Field is ready, the builders will automatically start gathering it.\n"
+msgstr "Ekin dalasi tayyor bo'lgach, quruvchilar o'zlari undan hosil yig'ishni boshlaydi.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:323
+msgid "The cavalry unit should have slaughtered all chickens by now. Select it and explore the area to the south of the Civic Center: there is a lake with some camels around. Move your cavalry by right-clicking on the point you want to go, and when you see a herd of camels, right-click on one of them to start hunting for food."
+msgstr "Otliq birlik shu paytgacha barcha tovuqlarni so'yib bo'lgan bo'lishi kerak. Uni tanlang va Fuqarolik markazidan janubdagi hududni o'rganing: u yerda ko'l bor, atrofida tuyalar yuribdi. Otliqni yurgizish uchun bormoqchi bo'lgan joyingizga o'ng tugmani bosing, tuyalar to'dasini ko'rganingizda esa ov qilib oziq-ovqat yig'ish uchun ulardan biriga o'ng tugmani bosing."
+
+#: maps/tutorials/starting_economy_walkthrough.js:334
+msgid "Up to five Workers can gather from a Field. To add additional Workers, select the Civic Center and set a rally point on a Field by right-clicking on it. If the Field is not yet finished, new Workers sent by a rally point will help building it, and when built, they will gather food."
+msgstr "Bitta Ekin dalasida ko'pi bilan beshta Ishchi ishlay oladi. Yana Ishchi qo'shish uchun Fuqarolik markazini tanlang va Ekin dalasiga o'ng tugmani bosib, unga yig'ilish nuqtasini belgilang. Ekin dalasi hali bitmagan bo'lsa, yig'ilish nuqtasi orqali yuborilgan yangi Ishchilar uni qurishga yordam beradi, bitgach esa oziq-ovqat yig'adi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:342
+msgid "Select the Civic Center and right-click on the Field."
+msgstr "Fuqarolik markazini tanlang va Ekin dalasiga o'ng tugmani bosing."
+
+#: maps/tutorials/starting_economy_walkthrough.js:350
+msgid "Now click three times on the Civilian icon in the bottom right panel to train three additional farmers."
+msgstr "Endi o'ng pastdagi panelda Tinch fuqaro belgisiga uch marta bosing — yana uchta dehqon tayyorlanadi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:364
+msgid "Click without holding a hotkey to train a single unit."
+msgstr "Bitta birlik tayyorlash uchun hech qanday tugmani ushlab turmasdan bosing."
+
+#: maps/tutorials/starting_economy_walkthrough.js:375
+msgid "You can increase the gather rates of your workers by researching new technologies available in some buildings.\n"
+msgstr "Ba'zi binolarda mavjud yangi texnologiyalarni tadqiq qilib, ishchilaringizning yig'ish tezligini oshirishingiz mumkin.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:376
+msgid "The farming rate, for example, can be improved with a researchable technology in the Farmstead. Select the Farmstead and look at its production panel on the bottom right. You will see several researchable technologies. Hover the cursor over them to see their costs and effects and click on the one you want to research."
+msgstr "Masalan, dehqonchilik tezligini Xo'jalik omboridagi texnologiya bilan oshirish mumkin. Xo'jalik omborini tanlang va o'ng pastdagi ishlab chiqarish paneliga qarang. U yerda tadqiq qilish mumkin bo'lgan bir nechta texnologiyani ko'rasiz. Narxi va ta'sirini ko'rish uchun kursorni ularning ustiga olib boring va tadqiq qilmoqchi bo'lganingizga bosing."
+
+#: maps/tutorials/starting_economy_walkthrough.js:391
+msgid "We should start preparing to phase up into Town Phase, which will unlock many more units and buildings. Select the Civic Center and hover the cursor over the Town Phase icon to see what is still needed.\n"
+msgstr "Shaharcha bosqichiga o'tishga tayyorlana boshlashimiz kerak — u juda ko'p yangi birlik va binolarni ochadi. Fuqarolik markazini tanlang va yana nima kerakligini ko'rish uchun kursorni Shaharcha bosqichi belgisi ustiga olib boring.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:392
+msgid "We now have enough resources, but one structure is missing. Although this is an economic tutorial, it is nonetheless useful to be prepared for defense in case of attack, so let's build Barracks.\n"
+msgstr "Resurslarimiz endi yetarli, lekin bitta inshoot yetishmayapti. Bu iqtisodiyotga oid qo'llanma bo'lsa-da, hujum bo'lib qolsa himoyaga tayyor turish foydali, shuning uchun Kazarma quramiz.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:393
+msgid "Select four of your soldiers and ask them to build a Barracks: as before, start selecting the soldiers, click on the Barracks icon in the production panel and then lay down a foundation not far from your Civic Center where you want to build."
+msgstr "Askarlaringizdan to'rttasini tanlang va ularga Kazarma qurdiring: avvalgidek, askarlarni tanlang, ishlab chiqarish panelida Kazarma belgisiga bosing, so'ng Fuqarolik markazidan uzoq bo'lmagan, qurmoqchi bo'lgan joyingizga poydevor qo'ying."
+
+#: maps/tutorials/starting_economy_walkthrough.js:404
+msgid "Let's wait for the Barracks to be built. As this construction is lengthy, you can add two soldiers to build it faster. To do so, select your Civic Center and set up a rally point on the Barracks foundation by right-clicking on it (you should see a hammer icon). Then produce two more builders by clicking on the Hoplite icon twice."
+msgstr "Kazarma qurib bo'linishini kutamiz. Bu qurilish uzoq davom etadi, shuning uchun tezlashtirish maqsadida yana ikkita askar qo'shishingiz mumkin. Buning uchun Fuqarolik markazini tanlang va Kazarma poydevoriga o'ng tugmani bosib, unga yig'ilish nuqtasini belgilang (bolg'a belgisini ko'rishingiz kerak). So'ng Hoplit belgisiga ikki marta bosib, yana ikkita quruvchi tayyorlang."
+
+#: maps/tutorials/starting_economy_walkthrough.js:414
+msgid "You should now be able to research Town Phase. Select the Civic Center and click on the technology icon.\n"
+msgstr "Endi Shaharcha bosqichini tadqiq qila olishingiz kerak. Fuqarolik markazini tanlang va texnologiya belgisiga bosing.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:415
+msgid "If you still miss some resources (icon with red overlay), wait for them to be gathered by your workers."
+msgstr "Agar hali ba'zi resurslar yetishmasa (belgi qizil qoplama bilan ko'rsatiladi), ishchilaringiz ularni yig'ib bo'lishini kuting."
+
+#: maps/tutorials/starting_economy_walkthrough.js:429
+msgid "In later phases, you need usually stone and metal to build bigger structures and train better soldiers. Hence, while waiting for the research to be done, you will send half of your idle Citizen Soldiers (who have finished building the Barracks) to gather stone and the other half to gather metal.\n"
+msgstr "Keyingi bosqichlarda kattaroq inshootlar qurish va kuchliroq askarlar tayyorlash uchun odatda tosh va metall kerak bo'ladi. Shuning uchun tadqiqot tugashini kutayotganda bo'sh turgan (Kazarmani qurib bo'lgan) Fuqaro-askarlaringizning yarmini tosh, qolgan yarmini metall yig'ishga yuborasiz.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:430
+msgid "To do so, we could select three Citizen Soldiers and right-click on the stone quarry on the west of the Civic Center (the cursor changes when hovering the stone quarry while your soldiers are selected). However, these soldiers were gathering wood, so they may still carry some wood which would be lost when starting to gather another resource."
+msgstr "Buning uchun uchta Fuqaro-askarni tanlab, Fuqarolik markazidan g'arbdagi tosh koniga o'ng tugmani bosish mumkin (askarlar tanlangan holda kursorni tosh koni ustiga olib borsangiz, kursor o'zgaradi). Biroq bu askarlar yog'och yig'ayotgan edi, shuning uchun ularning qo'lida hali yog'och qolgan bo'lishi mumkin — boshqa resurs yig'ishni boshlasa, u yo'qoladi."
+
+#: maps/tutorials/starting_economy_walkthrough.js:436
+#, javascript-format
+msgid "Thus, we should order them to deposit their wood in the Civic Center along the way. To do so, we will hold %(hotkey)s while clicking to queue orders: select your soldiers, hold %(hotkey)s and right-click on the Civic Center to deposit their wood and then hold %(hotkey)s and right-click on the stone quarry to gather it.\n"
+msgstr "Shu sababli ularga yo'l-yo'lakay yog'ochni Fuqarolik markaziga topshirishni buyurishimiz kerak. Buning uchun buyruqlarni navbatga qo'yish maqsadida bosayotganda %(hotkey)s tugmasini ushlab turamiz: askarlaringizni tanlang, %(hotkey)s tugmasini bosib turib, yog'ochni topshirish uchun Fuqarolik markaziga o'ng tugmani bosing, so'ng %(hotkey)s tugmasini bosib turib, tosh yig'ish uchun tosh koniga o'ng tugmani bosing.\n"
+
+#: maps/tutorials/starting_economy_walkthrough.js:439
+msgid "Perform a similar order queue with the remaining soldiers and the metal mine in the west."
+msgstr "Qolgan askarlar va g'arbdagi metall koni bilan ham xuddi shunday buyruqlar navbatini bajaring."
+
+#: maps/tutorials/starting_economy_walkthrough.js:473
+msgid "This is the end of the walkthrough. This should give you a good idea of the basics of setting up your economy."
+msgstr "Qo'llanma shu yerda tugaydi. U sizga iqtisodiyotni yo'lga qo'yish asoslari haqida yaxshi tasavvur bergan bo'lishi kerak."
+
+#: maps/tutorials/starting_economy_walkthrough.xml:39
+msgid "This map will give a rough guide for starting the game effectively. Early in the game the most important thing is to gather resources as fast as possible so you are able to build enough troops later."
+msgstr "Bu xarita o'yinni samarali boshlash bo'yicha umumiy yo'l-yo'riq beradi. O'yin boshida eng muhimi — resurslarni iloji boricha tez yig'ish, shunda keyinroq yetarlicha qo'shin tayyorlay olasiz."
+
+#: maps/tutorials/starting_economy_walkthrough.xml:39
+msgid "Starting Economy Walkthrough"
+msgstr "Iqtisodiyotni boshlash bo'yicha qo'llanma"

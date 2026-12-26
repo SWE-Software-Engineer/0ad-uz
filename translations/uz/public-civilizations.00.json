@@ -1,0 +1,1162 @@
+[
+{
+"i": 0,
+"uz": "Kumush boyqushlar"
+},
+{
+"i": 1,
+"uz": "Attikadagi Lavrion konlari Afinani mo'l kumush bilan ta'minlagan; undan mashhur va juda qadrlangan tanga — Afina boyqushi zarb qilingan."
+},
+{
+"i": 2,
+"uz": "Ishchilar: har bir bosqichga o'tishda metall yig'ish tezligi +10%."
+},
+{
+"i": 3,
+"uz": "Epilektoi piyodalari"
+},
+{
+"i": 4,
+"uz": "Goplitlarning eng sarasi tanlab olinib, ulardan saralangan professional askarlar guruhi tuzilgan."
+},
+{
+"i": 5,
+"uz": "Saralangan darajali goplitlar saralangan nayzachilarga aylanishi mumkin."
+},
+{
+"i": 6,
+"uz": "Alkiviad"
+},
+{
+"i": 7,
+"uz": "Aristid"
+},
+{
+"i": 8,
+"uz": "Kalliy"
+},
+{
+"i": 9,
+"uz": "Xabriy"
+},
+{
+"i": 10,
+"uz": "Kimon"
+},
+{
+"i": 11,
+"uz": "Klisfen"
+},
+{
+"i": 12,
+"uz": "Kleon"
+},
+{
+"i": 13,
+"uz": "Kleofont"
+},
+{
+"i": 14,
+"uz": "Konon"
+},
+{
+"i": 15,
+"uz": "Demosfen"
+},
+{
+"i": 16,
+"uz": "Efialt"
+},
+{
+"i": 17,
+"uz": "Gippiy"
+},
+{
+"i": 18,
+"uz": "Miltiad"
+},
+{
+"i": 19,
+"uz": "Nikiy"
+},
+{
+"i": 20,
+"uz": "Fokion"
+},
+{
+"i": 21,
+"uz": "Pisistrat"
+},
+{
+"i": 22,
+"uz": "Frasibul"
+},
+{
+"i": 23,
+"uz": "Fukidid"
+},
+{
+"i": 24,
+"uz": "Ksenofont"
+},
+{
+"i": 25,
+"uz": "Adminiy"
+},
+{
+"i": 26,
+"uz": "Kassivelaun"
+},
+{
+"i": 27,
+"uz": "Kogidubn"
+},
+{
+"i": 28,
+"uz": "Kommiy"
+},
+{
+"i": 29,
+"uz": "Komuks"
+},
+{
+"i": 30,
+"uz": "Dubnovellaun"
+},
+{
+"i": 31,
+"uz": "Imanuentiy"
+},
+{
+"i": 32,
+"uz": "Mandubrakiy"
+},
+{
+"i": 33,
+"uz": "Prasutag"
+},
+{
+"i": 34,
+"uz": "Venutiy"
+},
+{
+"i": 35,
+"uz": "Voseniy"
+},
+{
+"i": 36,
+"uz": "Deas Celtica"
+},
+{
+"i": 37,
+"uz": "Keltlarning dini va druidlar ta'limoti ularning jangovar ruhini ilhomlantirgan."
+},
+{
+"i": 38,
+"uz": "Druidlar yonidagi askarlarning zarba berish tezligini 5 foizga oshiradi."
+},
+{
+"i": 39,
+"uz": "Savdo ustalari"
+},
+{
+"i": 40,
+"uz": "Karfagenliklar O'rta yer dengizi bo'ylab keng ko'lamli savdosi bilan hammaga tanilgan."
+},
+{
+"i": 41,
+"uz": "Savdo kemalari Qishloq bosqichidayoq mavjud."
+},
+{
+"i": 42,
+"uz": "Konchilik iqtisodiyoti"
+},
+{
+"i": 43,
+"uz": "Karfagen iqtisodiyoti konchilikka tayangan, Karfagen inshootlarining katta qismi esa toshdan qurilgan."
+},
+{
+"i": 44,
+"uz": "Tosh qazish texnologiyalari bepul va bir zumda tadqiq qilinadi."
+},
+{
+"i": 45,
+"uz": "Numidiya otliqlari"
+},
+{
+"i": 46,
+"uz": "Numidiya otliqlarining otlari — barbar otining ajdodlari — o'sha davrning boshqa otlariga qaraganda kichik bo'lgan va uzoq masofalarga tez yurishga yaxshi moslashgan."
+},
+{
+"i": 47,
+"uz": "Otliq nayza otuvchilar: yurish tezligi +10%."
+},
+{
+"i": 48,
+"uz": "Gasdrubal Barka"
+},
+{
+"i": 49,
+"uz": "Gasdrubal Giskon"
+},
+{
+"i": 50,
+"uz": "Katta Gannon"
+},
+{
+"i": 51,
+"uz": "Magon Barka"
+},
+{
+"i": 52,
+"uz": "Go'zal Gasdrubal"
+},
+{
+"i": 53,
+"uz": "Buyuk Gannon"
+},
+{
+"i": 54,
+"uz": "Gimilkon"
+},
+{
+"i": 55,
+"uz": "Gampsikora"
+},
+{
+"i": 56,
+"uz": "Gannibal Giskon"
+},
+{
+"i": 57,
+"uz": "Didona"
+},
+{
+"i": 58,
+"uz": "Ksantipp"
+},
+{
+"i": 59,
+"uz": "Gimilkon Famey"
+},
+{
+"i": 60,
+"uz": "Gasdrubal Boetarx"
+},
+{
+"i": 61,
+"uz": "Kativolk"
+},
+{
+"i": 62,
+"uz": "Singetoriks"
+},
+{
+"i": 63,
+"uz": "Ambioriks"
+},
+{
+"i": 64,
+"uz": "Lisk"
+},
+{
+"i": 65,
+"uz": "Orgetoriks"
+},
+{
+"i": 66,
+"uz": "Valetiak"
+},
+{
+"i": 67,
+"uz": "Viridoviks"
+},
+{
+"i": 68,
+"uz": "Divikon"
+},
+{
+"i": 69,
+"uz": "Folbin ayollar"
+},
+{
+"i": 70,
+"uz": "Folbin ayollar german qo'shinlariga hamrohlik qilgan va qurbonliklarga qarab g'alaba haqida bashorat qilgan."
+},
+{
+"i": 71,
+"uz": "Shahar bosqichida noyob saralangan tabib birligi mavjud bo'ladi."
+},
+{
+"i": 72,
+"uz": "Klaodik"
+},
+{
+"i": 73,
+"uz": "Sezoriks"
+},
+{
+"i": 74,
+"uz": "Lyu In"
+},
+{
+"i": 75,
+"uz": "Lyu Gun"
+},
+{
+"i": 76,
+"uz": "Lyu Xen"
+},
+{
+"i": 77,
+"uz": "Lyu Si"
+},
+{
+"i": 78,
+"uz": "Lyu Che"
+},
+{
+"i": 79,
+"uz": "Lyu Fulin"
+},
+{
+"i": 80,
+"uz": "Lyu Xe"
+},
+{
+"i": 81,
+"uz": "Lyu Bini"
+},
+{
+"i": 82,
+"uz": "Lyu Shi"
+},
+{
+"i": 83,
+"uz": "Lyu Ao"
+},
+{
+"i": 84,
+"uz": "Lyu Sin"
+},
+{
+"i": 85,
+"uz": "Lyu Kan"
+},
+{
+"i": 86,
+"uz": "Lyu Syuan"
+},
+{
+"i": 87,
+"uz": "Lyu Syu"
+},
+{
+"i": 88,
+"uz": "Lyu Chjuan"
+},
+{
+"i": 89,
+"uz": "Lyu Da"
+},
+{
+"i": 90,
+"uz": "Lyu Chjao"
+},
+{
+"i": 91,
+"uz": "Lyu Lun"
+},
+{
+"i": 92,
+"uz": "Lyu Xu"
+},
+{
+"i": 93,
+"uz": "Lyu I"
+},
+{
+"i": 94,
+"uz": "Lyu Bao"
+},
+{
+"i": 95,
+"uz": "Lyu Bin"
+},
+{
+"i": 96,
+"uz": "Lyu Szuan"
+},
+{
+"i": 97,
+"uz": "Lyu Chji"
+},
+{
+"i": 98,
+"uz": "Lyu Byan"
+},
+{
+"i": 99,
+"uz": "Lyu Se"
+},
+{
+"i": 100,
+"uz": "Lyu Xun"
+},
+{
+"i": 101,
+"uz": "Boshlang'ich devorlar"
+},
+{
+"i": 102,
+"uz": "Allyuvial tekisliklar va daryo vodiylarini hisobga olmaganda, Pireney yarim orolida tosh mo'l bo'lib, undan har xil inshootlar qurishda keng foydalanilgan."
+},
+{
+"i": 103,
+"uz": "Ko'pchilik xaritalarda Iberlar o'yinni bazasi atrofidagi shahar devorlari bilan boshlaydi."
+},
+{
+"i": 104,
+"uz": "Ulkan minoralar"
+},
+{
+"i": 105,
+"uz": "Tosh minoralar: −50% yog'och narxi, +150% tosh narxi, +33% qurilish vaqti, +60% sog'liq, ichkariga sig'adigan birliklar soni +3 va boshlang'ich o'qlar soni +1."
+},
+{
+"i": 106,
+"uz": "Audaks"
+},
+{
+"i": 107,
+"uz": "Kalk"
+},
+{
+"i": 108,
+"uz": "Ditalk"
+},
+{
+"i": 109,
+"uz": "Litennon"
+},
+{
+"i": 110,
+"uz": "Minur"
+},
+{
+"i": 111,
+"uz": "Olindik"
+},
+{
+"i": 112,
+"uz": "Orison"
+},
+{
+"i": 113,
+"uz": "Tangin"
+},
+{
+"i": 114,
+"uz": "Tautal"
+},
+{
+"i": 115,
+"uz": "Kashta"
+},
+{
+"i": 116,
+"uz": "Alara"
+},
+{
+"i": 117,
+"uz": "Pebatma"
+},
+{
+"i": 118,
+"uz": "Shabaka"
+},
+{
+"i": 119,
+"uz": "Shebitku"
+},
+{
+"i": 120,
+"uz": "Kalxata"
+},
+{
+"i": 121,
+"uz": "Takaxatenamun"
+},
+{
+"i": 122,
+"uz": "Tantamani"
+},
+{
+"i": 123,
+"uz": "Atlanersa"
+},
+{
+"i": 124,
+"uz": "Nasalsa"
+},
+{
+"i": 125,
+"uz": "Malevibamani"
+},
+{
+"i": 126,
+"uz": "Shanakdaxeto"
+},
+{
+"i": 127,
+"uz": "Amanishaxeto"
+},
+{
+"i": 128,
+"uz": "Yirik devorbuzarlar"
+},
+{
+"i": 129,
+"uz": "Devorbuzarlar: zarba kuchi +20% va ichkariga sig'adigan birliklar soni +2."
+},
+{
+"i": 130,
+"uz": "Antipatr"
+},
+{
+"i": 131,
+"uz": "Filipp IV"
+},
+{
+"i": 132,
+"uz": "Lisimax"
+},
+{
+"i": 133,
+"uz": "Epirlik Pirr"
+},
+{
+"i": 134,
+"uz": "Antigon II Gonat"
+},
+{
+"i": 135,
+"uz": "Demetriy II Etolik"
+},
+{
+"i": 136,
+"uz": "Filipp V"
+},
+{
+"i": 137,
+"uz": "Persey"
+},
+{
+"i": 138,
+"uz": "Krater"
+},
+{
+"i": 139,
+"uz": "Meleagr"
+},
+{
+"i": 140,
+"uz": "Lisandr"
+},
+{
+"i": 141,
+"uz": "Bindusara Mauriya"
+},
+{
+"i": 142,
+"uz": "Brihadratha Mauriya"
+},
+{
+"i": 143,
+"uz": "Dasharatha Mauriya"
+},
+{
+"i": 144,
+"uz": "Devavarman Mauriya"
+},
+{
+"i": 145,
+"uz": "Kunala Mauriya"
+},
+{
+"i": 146,
+"uz": "Samprati Mauriya"
+},
+{
+"i": 147,
+"uz": "Shalishuka Mauriya"
+},
+{
+"i": 148,
+"uz": "Shatadhanvan Mauriya"
+},
+{
+"i": 149,
+"uz": "Tivala Mauriya"
+},
+{
+"i": 150,
+"uz": "Dariklar"
+},
+{
+"i": 151,
+"uz": "Quruqlik savdogarlari: savdo daromadi +25%."
+},
+{
+"i": 152,
+"uz": "Urush davri"
+},
+{
+"i": 153,
+"uz": "Forslar ko'p sonli otliq qo'shini bilan tanilgan."
+},
+{
+"i": 154,
+"uz": "Otxonada tayyorlanadigan birliklarni to'da qilib tayyorlash vaqti har bir bosqichga o'tishda qisqaradi."
+},
+{
+"i": 155,
+"uz": "Satrapliklar o'lponi"
+},
+{
+"i": 156,
+"uz": "Imperiya «satraplik» deb atalgan viloyatlarga bo'lingan; ular soliq sifatida Persepoldagi hukmron fors sulolasiga har yili o'lpon yuborib turgan."
+},
+{
+"i": 157,
+"uz": "Tanlagan resursingiz bepul kelib turishi uchun Taxt saroyini yaxshilang."
+},
+{
+"i": 158,
+"uz": "Kambiz II"
+},
+{
+"i": 159,
+"uz": "Bardiya"
+},
+{
+"i": 160,
+"uz": "Artaxshacha I"
+},
+{
+"i": 161,
+"uz": "Darayavahush II"
+},
+{
+"i": 162,
+"uz": "Darayavahush III"
+},
+{
+"i": 163,
+"uz": "Artaxshacha II"
+},
+{
+"i": 164,
+"uz": "Artaxshacha III"
+},
+{
+"i": 165,
+"uz": "Haxamanish"
+},
+{
+"i": 166,
+"uz": "Xsayarsa II"
+},
+{
+"i": 167,
+"uz": "Polybolos"
+},
+{
+"i": 168,
+"uz": "O'q-nayza otgichlar: zarba kuchi −45% va zarbalar orasidagi vaqt −50%."
+},
+{
+"i": 169,
+"uz": "Nil deltasi"
+},
+{
+"i": 170,
+"uz": "Nil deltasi — Misrning shimolida Nil daryosi bir necha tarmoqqa bo'linib, O'rta yer dengiziga quyiladigan hudud."
+},
+{
+"i": 171,
+"uz": "Uchta dehqonchilik texnologiyasi Qishloq bosqichidayoq mavjud."
+},
+{
+"i": 172,
+"uz": "Ptolemey Filadelf"
+},
+{
+"i": 173,
+"uz": "Ptolemey Epigon"
+},
+{
+"i": 174,
+"uz": "Ptolemey Everget"
+},
+{
+"i": 175,
+"uz": "Ptolemey Epifan"
+},
+{
+"i": 176,
+"uz": "Ptolemey Filometor"
+},
+{
+"i": 177,
+"uz": "Ptolemey Evpator"
+},
+{
+"i": 178,
+"uz": "Ptolemey Aleksandr"
+},
+{
+"i": 179,
+"uz": "Ptolemey Neos Dionis"
+},
+{
+"i": 180,
+"uz": "Ptolemey Neos Filopator"
+},
+{
+"i": 181,
+"uz": "Berenika Filopator"
+},
+{
+"i": 182,
+"uz": "Kleopatra Trifena"
+},
+{
+"i": 183,
+"uz": "Berenika Epifaneya"
+},
+{
+"i": 184,
+"uz": "Kleopatra Filopator"
+},
+{
+"i": 185,
+"uz": "Kleopatra Selena"
+},
+{
+"i": 186,
+"uz": "Kleopatra II Filometora Soteyra"
+},
+{
+"i": 187,
+"uz": "Arsinoya IV"
+},
+{
+"i": 188,
+"uz": "Arsinoya II"
+},
+{
+"i": 189,
+"uz": "Serfarzandlik"
+},
+{
+"i": 190,
+"uz": "Rim qadimgi dunyoning aholisi eng ko'p shaharlaridan biri bo'lgan."
+},
+{
+"i": 191,
+"uz": "Ayollar «Serfarzandlik bayrami»ni tadqiq qilmasdan ham uylarda tayyorlanadi."
+},
+{
+"i": 192,
+"uz": "Testudo safi"
+},
+{
+"i": 193,
+"uz": "Rimliklar mudofaada ko'pincha Testudo, ya'ni «toshbaqa» safidan foydalangan: legionerlar har tomonida o'n ikki kishidan turadigan, o'rtasi bo'sh to'rtburchak bo'lib saflangan va shu qadar zich turganki, qalqonlari baliq tangachalari kabi bir-birining ustiga chiqib turgan."
+},
+{
+"i": 194,
+"uz": "Rim legionerlari Testudo safini tuza oladi."
+},
+{
+"i": 195,
+"uz": "Senturionlar"
+},
+{
+"i": 196,
+"uz": "Senturionlar — senturiyaga, ya'ni 100 askardan iborat bo'linmaga javobgar zobitlar bo'lgan."
+},
+{
+"i": 197,
+"uz": "Saralangan darajali nayzachilar yoki qilichbozlarni saralangan senturionlarga aylantiring."
+},
+{
+"i": 198,
+"uz": "Lutsiy Yuniy Brut"
+},
+{
+"i": 199,
+"uz": "Lutsiy Tarkviniy Kollatin"
+},
+{
+"i": 200,
+"uz": "Gay Yuliy Sezar Oktavian"
+},
+{
+"i": 201,
+"uz": "Mark Vipsaniy Agrippa"
+},
+{
+"i": 202,
+"uz": "Gay Yuliy Yul"
+},
+{
+"i": 203,
+"uz": "Gay Serviliy Strukt Axala"
+},
+{
+"i": 204,
+"uz": "Publiy Korneliy Rufin"
+},
+{
+"i": 205,
+"uz": "Lutsiy Papiriy Kursor"
+},
+{
+"i": 206,
+"uz": "Avl Manliy Kapitolin"
+},
+{
+"i": 207,
+"uz": "Publiy Semproniy Tuditan"
+},
+{
+"i": 208,
+"uz": "Mark Korneliy Seteg"
+},
+{
+"i": 209,
+"uz": "Kvint Setsiliy Metell Piy"
+},
+{
+"i": 210,
+"uz": "Mark Litsiniy Krass"
+},
+{
+"i": 211,
+"uz": "Antiox I Soter"
+},
+{
+"i": 212,
+"uz": "Antiox II Teos"
+},
+{
+"i": 213,
+"uz": "Salavk II Kallinik"
+},
+{
+"i": 214,
+"uz": "Salavk III Keravn"
+},
+{
+"i": 215,
+"uz": "Salavk IV Filopator"
+},
+{
+"i": 216,
+"uz": "Antiox V Evpator"
+},
+{
+"i": 217,
+"uz": "Demetriy I Soter"
+},
+{
+"i": 218,
+"uz": "Aleksandr I Balas"
+},
+{
+"i": 219,
+"uz": "Antiox VI Dionis"
+},
+{
+"i": 220,
+"uz": "Diodot Trifon"
+},
+{
+"i": 221,
+"uz": "Antiox VII Sidet"
+},
+{
+"i": 222,
+"uz": "Aleksandr II Zabina"
+},
+{
+"i": 223,
+"uz": "Kleopatra Teya"
+},
+{
+"i": 224,
+"uz": "Salavk V Filometor"
+},
+{
+"i": 225,
+"uz": "Antiox VIII Grip"
+},
+{
+"i": 226,
+"uz": "Antiox IX Kizikli"
+},
+{
+"i": 227,
+"uz": "Salavk VI Epifan"
+},
+{
+"i": 228,
+"uz": "Antiox X Evseb"
+},
+{
+"i": 229,
+"uz": "Demetriy III Evker"
+},
+{
+"i": 230,
+"uz": "Antiox XI Epifan"
+},
+{
+"i": 231,
+"uz": "Filipp I Filadelf"
+},
+{
+"i": 232,
+"uz": "Antiox XII Dionis"
+},
+{
+"i": 233,
+"uz": "Salavk VII Kibiosakt"
+},
+{
+"i": 234,
+"uz": "Antiox XIII Osiyolik"
+},
+{
+"i": 235,
+"uz": "Filipp II Filoromey"
+},
+{
+"i": 236,
+"uz": "Demetriy II Nikator"
+},
+{
+"i": 237,
+"uz": "Marosim mashqlari"
+},
+{
+"i": 238,
+"uz": "Fuqaro-askarlar: sog'liq +40% va yaqin jangda chopish zarbasi +50%."
+},
+{
+"i": 239,
+"uz": "Likurg qonunlari"
+},
+{
+"i": 240,
+"uz": "Afsonaviy qonunchi Likurg yozgan konstitutsiyaga ko'ra, jamiyat Sparta davlatini himoya qiladigan tengsiz jangchilarni tayyorlash va kamol toptirish atrofida shakllangan."
+},
+{
+"i": 241,
+"uz": "Saralangan goplitlar Qishloq bosqichidayoq mavjud va ular juda tajribali Olimpiya chempionlariga aylanishi mumkin."
+},
+{
+"i": 242,
+"uz": "Agoge"
+},
+{
+"i": 243,
+"uz": "Agoge tizimi spartalik o'g'il bolalarni 6 yoshdan boshlab qattiq chiniqtirib, qo'rqinchli jangchilar qilib yetishtirish uchun joriy etilgan."
+},
+{
+"i": 244,
+"uz": "Saralangan goplitlar: zarbalar orasidagi vaqt -10%."
+},
+{
+"i": 245,
+"uz": "Agesilay"
+},
+{
+"i": 246,
+"uz": "Agesipolid"
+},
+{
+"i": 247,
+"uz": "Agis II"
+},
+{
+"i": 248,
+"uz": "Anaksandrid"
+},
+{
+"i": 249,
+"uz": "Arxidam"
+},
+{
+"i": 250,
+"uz": "Kleomen"
+},
+{
+"i": 251,
+"uz": "Diyenek"
+},
+{
+"i": 252,
+"uz": "Exestrat"
+},
+{
+"i": 253,
+"uz": "Evklid"
+},
+{
+"i": 254,
+"uz": "Evribiad"
+},
+{
+"i": 255,
+"uz": "Evrikrat"
+},
+{
+"i": 256,
+"uz": "Gilipp"
+},
+{
+"i": 257,
+"uz": "Leotixid"
+},
+{
+"i": 258,
+"uz": "Pavsaniy"
+},
+{
+"i": 259,
+"uz": "Afinaliklar"
+},
+{
+"i": 260,
+"uz": "Yunon shahar-davlati Afina san'at, ilm va falsafaning mashhur markazi hamda demokratiyaning eng ilk shakllaridan biri sifatida yodda qolgan. Lekin bu ular jangchi bo'lmagan degani emas. Afina eng gullagan davrida qadimgi dunyoning eng qudratli flotlaridan biriga ega bo'lgan va yerlarni bosib olib, mustamlakalar barpo etib, ulkan imperiya qurgan.\\nQadimgi Afina miloddan avvalgi V asr boshlarida bostirib kelgan forslarni ikki marta yengganidan so'ng imperiya darajasidagi qudratga erishgan va Xeroneya jangida Makedoniya shohi Filipp II ga yutqazgach, qulagan. Shundan keyin u avvalgi qudratini qayta tiklay olmagan bo'lsa-da, Afina baribir ilm-ma'rifati bilan dong taratgan, uning olimlarini esa ustoz sifatida hamma joyda izlashgan."
+},
+{
+"i": 261,
+"uz": "Britlar"
+},
+{
+"i": 262,
+"uz": "Britlar Britaniya orollaridagi kelt qabilalari edi. Jang aravalari, uzun qilichli jangchilar va kuchli yaqin jang askarlaridan foydalanib, ular o'z urf-odatlari va manfaatlarini himoya qilish uchun Rimga qarshi dahshatli qo'zg'olonlar ko'targan. Shuningdek, ular tepalik qo'rg'onlari, krannoglar va broxlar kabi minglab o'ziga xos inshootlar qurgan."
+},
+{
+"i": 263,
+"uz": "Karfagenliklar"
+},
+{
+"i": 264,
+"uz": "Hozirgi Tunis hududidagi shahar-davlat Karfagen O'rta yer dengizining g'arbida qudratli kuch bo'lgan va miloddan avvalgi III asrga kelib Shimoliy Afrikaning hamda hozirgi Ispaniyaning katta qismini egallagan. Karfagen dengizchilari ochiq dengizdagi eng ashaddiy raqiblardan va dengiz savdosining ustalaridan edi. Ular jang maydoniga ustiga minora o'rnatilgan jangovar fillarni olib chiqib, dushmanni dahshatga solgan, mudofaa devorlari esa shu qadar mustahkam ediki, ularni hech kim yorib o'ta olmagan."
+},
+{
+"i": 265,
+"uz": "Tabiat"
+},
+{
+"i": 266,
+"uz": "Gallar"
+},
+{
+"i": 267,
+"uz": "Gallar qit'a Yevropasidagi kelt qabilalari edi. Druidlar — kohinlar tabaqasi hukmronlik qilgan bu xalqning madaniyati yuksak bo'lib, metallga ishlov berish, dehqonchilik, savdo va hatto yo'l qurilishi rivojlangan edi. Og'ir piyoda va otliq qo'shinga ega gall jangchilari Sezarning bosqinchilik yurishiga va Rimning zo'ravon hukmronligiga mardonavor qarshilik ko'rsatgan."
+},
+{
+"i": 268,
+"uz": "Germanlar"
+},
+{
+"i": 269,
+"uz": "Bu davrda Yevropadagi eng katta ko'chish kimvrlar xalqining ko'chishi bo'lgan. Kimvrlar — asli hozirgi Daniyaning shimolidagi Yutlandiya o'lkasidan chiqqan german xalqlarining katta guruhi. Miloddan avvalgi II asr oxirida ularning janubga — Italiya va Fransiyaga ko'chishi Rim respublikasiga qarshi o'n yil davom etgan Kimvr urushini boshlab bergan va Rim xalqining yuragiga \"Terror Germanicus\" vahimasini solgan."
+},
+{
+"i": 270,
+"uz": "Xan"
+},
+{
+"i": 271,
+"uz": "Xan sulolasi Xitoyning ikkinchi imperatorlik sulolasi bo'lgan. Oddiy xalq vakili Lyu Ban asos solgan bu imperiya miloddan avvalgi 202-yildan milodiy 220-yilgacha, Van Man taxtni egallagan milodiy 9–23-yillardagi qisqa tanaffusni hisobga olmaganda, hukm surgan va shu bilan Xitoy tarixidagi eng uzoq yashagan imperatorlik sulolasiga aylangan. Xan davri nisbatan tinch, madaniyat va texnika rivojlangan davr bo'lgan, shu sababli u Xitoyning birinchi \"Oltin asri\" hisoblanadi. Bugungi kunda dunyodagi eng yirik etnik guruh — xan xitoyliklarining nomi ham aynan shu davrdan kelib chiqqan."
+},
+{
+"i": 272,
+"uz": "Iberlar"
+},
+{
+"i": 273,
+"uz": "Iberlar kelib chiqishi va tili sirli bo'lgan, chavandozlik va metallga ishlov berishning kuchli an'analariga ega xalq edi. Nisbatan tinchliksevar bo'lgan bu xalq odatda begonalarning janglarida faqat yollanma askar sifatida qatnashgan. Biroq Rim ularning yeri va erkinligini tortib olmoqchi bo'lganida, ular o'jar va matonatli ekanini ko'rsatgan: qarshilik ko'rsatar ekan, o'z davri uchun yangi bo'lgan partizan taktikasi va olovli nayzalardan foydalangan."
+},
+{
+"i": 274,
+"uz": "Kushitlar"
+},
+{
+"i": 275,
+"uz": "Kush podshohligi hozirgi Sudan hududida, Ko'k Nil, Oq Nil va Atbara daryolari qo'shiladigan joyda joylashgan Afrika podshohligi edi. U Misrning Yangi podshohligi qulaganidan so'ng yuksalgan, uning dastlabki poytaxti Napata bo'lgan. Miloddan avvalgi VIII asrda kushitlar Misrga bostirib kirib, Yigirma beshinchi sulolaga asos solgan va ossuriyaliklar quvib chiqarguniga qadar fir'avn sifatida hukmronlik qilgan. Poytaxt yunon geografiyasida Efiopiya nomi bilan ma'lum bo'lgan Meroe podshohligining markazi — Meroega ko'chirilgan. Ichki isyonlar tufayli zaiflashgan podshohlik milodiy IV asrgacha yashagan va uni Aksum podshohligi bosib olgan. Misr madaniyati ta'sirida bo'lgan kushitlar butun hukmronligi davomida piramidalar va ibodatxonalar qurgan hamda Amon kabi xudolarga sig'ingan."
+},
+{
+"i": 276,
+"uz": "Makedonlar"
+},
+{
+"i": 277,
+"uz": "Makedoniya — markazi Yunon yarim orolining shimoli-sharqiy qismida bo'lgan qadimgi yunon podshohligi. Iskandar Zulqarnayn (Buyuk Aleksandr) boshchiligida makedon qo'shinlari va ularning ittifoqchilari o'zlariga ma'lum dunyoning katta qismini, jumladan Misr, Fors va Hindiston yarim orolining bir qismini egallagan; bu esa uzoq yillar davomida ellin va sharq madaniyatlarining o'zaro qorishuviga yo'l ochgan."
+},
+{
+"i": 278,
+"uz": "Mauriyalar"
+},
+{
+"i": 279,
+"uz": "Miloddan avvalgi 322-yilda Chandragupta Mauriya asos solgan Mauriya imperiyasi Hindiston yarim orolining katta qismini birinchi bo'lib o'z qo'l ostida birlashtirgan va qadimgi dunyoning eng yirik hamda aholisi eng ko'p imperiyalaridan biri bo'lgan. Uning qo'shinida uzoqqa otadigan bambuk kamon bilan qurollangan kamonchilar, dovyurak jangchi ayollar, jang aravalari va minglab sovutli jangovar fillar bo'lgan. Uning faylasuflari, ayniqsa mashhur Acharya Chanakya, iqtisod, din, diplomatiya, harbiy ish va odil boshqaruv kabi turli sohalarga hissa qo'shgan. Buyuk Ashoka hukmronligi davrida imperiya 40 yil tinchlik, totuvlik va farovonlikda yashagan."
+},
+{
+"i": 280,
+"uz": "Forslar"
+},
+{
+"i": 281,
+"uz": "Ahamoniylar sulolasi hukmronligi davridagi Fors imperiyasi qadimgi dunyoning eng buyuk imperiyalaridan biri bo'lib, eng gullagan davrida sharqda Hind vodiysidan g'arbda Yunonistongacha cho'zilgan. Forslar qadimgi dunyoda imperiya qurishning ilk ustalari edi: ular urf-odati, qonunlari, dini va tili har xil bo'lgan turli xalqlar ustidan markazlashgan boshqaruvni muvaffaqiyatli o'rnatgan va shu xalqlarning har biridan to'plangan bo'linmalardan iborat ko'p millatli qo'shin tuzgan."
+},
+{
+"i": 282,
+"uz": "Ptolemeylar"
+},
+{
+"i": 283,
+"uz": "Ptolemeylar sulolasi — ellinizm davrida Misrdagi Ptolemeylar imperiyasini boshqargan makedon-yunon shoh xonadoni. Ularning hukmronligi miloddan avvalgi 305-yildan 30-yilgacha, 275 yil davom etgan. Ular qadimgi Misrning so'nggi sulolasi bo'lgan."
+},
+{
+"i": 284,
+"uz": "Rimliklar"
+},
+{
+"i": 285,
+"uz": "Rimliklar qadimgi dunyoning eng yirik imperiyalaridan birini boshqargan; u eng gullagan davrida Shotlandiyaning janubidan Sahroi Kabirgacha cho'zilgan va unda 60 milliondan 80 milliongacha odam — o'sha paytdagi Yer aholisining to'rtdan biri yashagan. Bundan tashqari, Rim deyarli 800 yil davomida yer yuzidagi eng qudratli davlatlardan biri bo'lib qolgan. Rimliklar qadimgi dunyoning eng zo'r quruvchilari edi, qamal urushida tengsiz bo'lgan, piyoda qo'shini va floti esa a'lo darajada edi."
+},
+{
+"i": 286,
+"uz": "Salavkiylar"
+},
+{
+"i": 287,
+"uz": "Iskandarning sobiq imperiyasining katta qismini boshqargan makedon-yunon sulolasi."
+},
+{
+"i": 288,
+"uz": "Spartaliklar"
+},
+{
+"i": 289,
+"uz": "Sparta Qadimgi Yunonistonning ko'zga ko'ringan shahar-davlati bo'lib, uning harbiy ustunligi miloddan avvalgi VII asrda boshlangan. U miloddan avvalgi V asr oxirida, Peloponnes urushlaridan so'ng cho'qqisiga chiqqan, ammo ko'p o'tmay tanazzulga yuz tutgan va miloddan avvalgi 371-yilda Levktra yonidagi jangda Fivaga yutqazishi bilan bu ustunlik barham topgan.\\nSparta madaniyati butunlay harbiy tayyorgarlikka qaratilgan edi: barcha spartalik o'g'il bolalar yetti yoshida qattiq mashg'ulotlarga olingan, harbiy xizmati esa oltmish yoshgacha davom etgan. Barcha hunar va ishlarni ularning qaram dehqonlari — ilotlar bajargan. Spartaliklar boshqa ko'plab sivilizatsiyalardan ajralgan holda qat'iy tartibli va kamtarona hayot kechirgan; bunga afsonaviy qonunchi Likurg joriy etgan temir pul kabi islohotlar sabab bo'lgan."
+}
+]

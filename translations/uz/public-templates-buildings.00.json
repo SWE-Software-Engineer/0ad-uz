@@ -1,0 +1,2074 @@
+[
+{
+"i": 0,
+"uz": "Hoplothēkē"
+},
+{
+"i": 1,
+"uz": "Stratopedon"
+},
+{
+"i": 2,
+"uz": "Agora"
+},
+{
+"i": 3,
+"uz": "Epaulos"
+},
+{
+"i": 4,
+"uz": "Pyrgion"
+},
+{
+"i": 5,
+"uz": "Limēn"
+},
+{
+"i": 6,
+"uz": "Agros"
+},
+{
+"i": 7,
+"uz": "Chalkeōn"
+},
+{
+"i": 8,
+"uz": "Phrourion"
+},
+{
+"i": 9,
+"uz": "Gimnasiy"
+},
+{
+"i": 10,
+"uz": "Gymnasion"
+},
+{
+"i": 11,
+"uz": "Saralangan jangchilarni tayyorlang."
+},
+{
+"i": 12,
+"uz": "Oikos"
+},
+{
+"i": 13,
+"uz": "Emporion"
+},
+{
+"i": 14,
+"uz": "Prophylagma"
+},
+{
+"i": 15,
+"uz": "Kengash palatasi"
+},
+{
+"i": 16,
+"uz": "Prytaneion"
+},
+{
+"i": 17,
+"uz": "Qahramonlarni tayyorlang va texnologiyalarni tadqiq qiling."
+},
+{
+"i": 18,
+"uz": "Kengash"
+},
+{
+"i": 19,
+"uz": "Stratopedon tōn Psilōn"
+},
+{
+"i": 20,
+"uz": "Pyrgidion"
+},
+{
+"i": 21,
+"uz": "Hippōn"
+},
+{
+"i": 22,
+"uz": "Apothēkē"
+},
+{
+"i": 23,
+"uz": "Theatron"
+},
+{
+"i": 24,
+"uz": "Pyrgíon"
+},
+{
+"i": 25,
+"uz": "Pylai"
+},
+{
+"i": 26,
+"uz": "Teichos"
+},
+{
+"i": 27,
+"uz": "Pyrgos"
+},
+{
+"i": 28,
+"uz": "Parthenōn"
+},
+{
+"i": 29,
+"uz": "O'rindiq"
+},
+{
+"i": 30,
+"uz": "Yog'och o'rindiq"
+},
+{
+"i": 31,
+"uz": "Miletucerdon"
+},
+{
+"i": 32,
+"uz": "Coriosessa"
+},
+{
+"i": 33,
+"uz": "Tigernotreba"
+},
+{
+"i": 34,
+"uz": "Cagion"
+},
+{
+"i": 35,
+"uz": "Orol manzilgohi"
+},
+{
+"i": 36,
+"uz": "Cranogion"
+},
+{
+"i": 37,
+"uz": "O'z, betaraf yoki ittifoqchi hududdagi qirg'oq bo'yiga quring. Katta hududlarni egallaydi. Hudud o'zagi. Tinch aholini tayyorlang, kemalar quring va fuqarolik texnologiyalarini tadqiq qiling. Qo'shimcha o'q otish uchun ichkariga askarlar joylang."
+},
+{
+"i": 38,
+"uz": "Uxelon"
+},
+{
+"i": 39,
+"uz": "Counos"
+},
+{
+"i": 40,
+"uz": "Buta"
+},
+{
+"i": 41,
+"uz": "Olca"
+},
+{
+"i": 42,
+"uz": "Gobanion"
+},
+{
+"i": 43,
+"uz": "Dunon"
+},
+{
+"i": 44,
+"uz": "Qahramonlarni tayyorlang. Qo'shimcha o'q otish uchun ichkariga askarlar joylang."
+},
+{
+"i": 45,
+"uz": "Tegia"
+},
+{
+"i": 46,
+"uz": "Cunattegia"
+},
+{
+"i": 47,
+"uz": "Magos"
+},
+{
+"i": 48,
+"uz": "Antosolicon"
+},
+{
+"i": 49,
+"uz": "Budinadon"
+},
+{
+"i": 50,
+"uz": "Eposton"
+},
+{
+"i": 51,
+"uz": "Capanon"
+},
+{
+"i": 52,
+"uz": "Nemeton"
+},
+{
+"i": 53,
+"uz": "Duoricos"
+},
+{
+"i": 54,
+"uz": "Rate"
+},
+{
+"i": 55,
+"uz": "Emain Macha"
+},
+{
+"i": 56,
+"uz": "Ko'p qavatli uy"
+},
+{
+"i": 57,
+"uz": "Bet"
+},
+{
+"i": 58,
+"uz": "Maḥanēt"
+},
+{
+"i": 59,
+"uz": "Merkāz"
+},
+{
+"i": 60,
+"uz": "Rēfet"
+},
+{
+"i": 61,
+"uz": "Mijdil"
+},
+{
+"i": 62,
+"uz": "Savdo porti"
+},
+{
+"i": 63,
+"uz": "Namel"
+},
+{
+"i": 64,
+"uz": "Yollanma askarlarni tayyorlang."
+},
+{
+"i": 65,
+"uz": "Kelt elchixonasi"
+},
+{
+"i": 66,
+"uz": "Kelt yollanma askarlarini tayyorlang."
+},
+{
+"i": 67,
+"uz": "Iber elchixonasi"
+},
+{
+"i": 68,
+"uz": "Iber yollanma askarlarini tayyorlang."
+},
+{
+"i": 69,
+"uz": "Italiya elchixonasi"
+},
+{
+"i": 70,
+"uz": "Italiyalik yollanma askarlarni tayyorlang."
+},
+{
+"i": 71,
+"uz": "Aḥuzāh"
+},
+{
+"i": 72,
+"uz": "Šadd"
+},
+{
+"i": 73,
+"uz": "Ḥamet"
+},
+{
+"i": 74,
+"uz": "Ikkinchi qavat qo'shib, aholi sig'imi kattaroq bo'lgan ko'p qavatli uyga aylantiring."
+},
+{
+"i": 75,
+"uz": "Šūq"
+},
+{
+"i": 76,
+"uz": "Past devor"
+},
+{
+"i": 77,
+"uz": "Tosh devor"
+},
+{
+"i": 78,
+"uz": "Maḥṣabah"
+},
+{
+"i": 79,
+"uz": "Harbiy kemasozlik ustaxonasi"
+},
+{
+"i": 80,
+"uz": "Cothon"
+},
+{
+"i": 81,
+"uz": "O'z, betaraf yoki ittifoqchi hududdagi qirg'oq bo'yiga quring. Katta hududlarni egallaydi. Hudud o'zagi. Harbiy kemalar quring va texnologiyalarni tadqiq qiling."
+},
+{
+"i": 82,
+"uz": "Kemasozlik ustaxonasi"
+},
+{
+"i": 83,
+"uz": "Maqdaš"
+},
+{
+"i": 84,
+"uz": "Tabiblar va saralangan jangchilarni tayyorlang hamda davolash texnologiyalarini tadqiq qiling."
+},
+{
+"i": 85,
+"uz": "Qurbonlik ibodatxonasi"
+},
+{
+"i": 86,
+"uz": "Tophet"
+},
+{
+"i": 87,
+"uz": "Mijdil-šaʿar"
+},
+{
+"i": 88,
+"uz": "Homah"
+},
+{
+"i": 89,
+"uz": "Jdar"
+},
+{
+"i": 90,
+"uz": "Baal Hammon ibodatxonasi"
+},
+{
+"i": 91,
+"uz": "Kulba"
+},
+{
+"i": 92,
+"uz": "Uzun uy"
+},
+{
+"i": 93,
+"uz": "Ustun"
+},
+{
+"i": 94,
+"uz": "Dorik ustun"
+},
+{
+"i": 95,
+"uz": "Qulagan dorik ustun"
+},
+{
+"i": 96,
+"uz": "To'siq"
+},
+{
+"i": 97,
+"uz": "Uzun taxta to'siq"
+},
+{
+"i": 98,
+"uz": "Xarsangtosh to'siq"
+},
+{
+"i": 99,
+"uz": "Kalta taxta to'siq"
+},
+{
+"i": 100,
+"uz": "Tosh to'siq"
+},
+{
+"i": 101,
+"uz": "Chetan to'siq"
+},
+{
+"i": 102,
+"uz": "Shahzodalar kengashi"
+},
+{
+"i": 103,
+"uz": "Remogantion"
+},
+{
+"i": 104,
+"uz": "Saralangan karnaychilar va qahramonlarni tayyorlang."
+},
+{
+"i": 105,
+"uz": "Coriosedlon"
+},
+{
+"i": 106,
+"uz": "Lissos"
+},
+{
+"i": 107,
+"uz": "Brauon"
+},
+{
+"i": 108,
+"uz": "Mayxona"
+},
+{
+"i": 109,
+"uz": "Taberna"
+},
+{
+"i": 110,
+"uz": "Korent ziyoratgohi"
+},
+{
+"i": 111,
+"uz": "Celicnon"
+},
+{
+"i": 112,
+"uz": "Bug'doy dalasi"
+},
+{
+"i": 113,
+"uz": "Wēpnasfriþuz"
+},
+{
+"i": 114,
+"uz": "Druthislegra"
+},
+{
+"i": 115,
+"uz": "Fulkasrēdaz"
+},
+{
+"i": 116,
+"uz": "Kurnahūsą"
+},
+{
+"i": 117,
+"uz": "Warīnīz Staupilaz"
+},
+{
+"i": 118,
+"uz": "Habanō"
+},
+{
+"i": 119,
+"uz": "Aravalar qarorgohi"
+},
+{
+"i": 120,
+"uz": "O'z yoki betaraf hududda qurish mumkin. Fuqarolar va aravalarni tayyorlang hamda texnologiyalarni tadqiq qiling."
+},
+{
+"i": 121,
+"uz": "Qarorgoh"
+},
+{
+"i": 122,
+"uz": "Aravalar qarorgohini uchi o'tkir xodalardan yasalgan to'siq bilan mustahkamlang. Bu qarorgohning sog'lig'ini +50% oshiradi, chopuvchi zarbaga chidamliligini +5 ga ko'taradi va qarorgohda xoda devorbuzarlarni tayyorlash imkonini beradi."
+},
+{
+"i": 123,
+"uz": "Mustahkamlangan aravalar qarorgohi"
+},
+{
+"i": 124,
+"uz": "Mustahkamlangan"
+},
+{
+"i": 125,
+"uz": "Fuldō"
+},
+{
+"i": 126,
+"uz": "Smiþjǭ"
+},
+{
+"i": 127,
+"uz": "Burgz"
+},
+{
+"i": 128,
+"uz": "Ulkan zal"
+},
+{
+"i": 129,
+"uz": "Kuningashallō"
+},
+{
+"i": 130,
+"uz": "Saralangan jangchilar va yengil qamal qurollarini tayyorlang."
+},
+{
+"i": 131,
+"uz": "Hūsą"
+},
+{
+"i": 132,
+"uz": "Kaupôsbōþlą"
+},
+{
+"i": 133,
+"uz": "Staupilaz"
+},
+{
+"i": 134,
+"uz": "Stallaz"
+},
+{
+"i": 135,
+"uz": "Skattasfriþuz"
+},
+{
+"i": 136,
+"uz": "Hailagastadiz"
+},
+{
+"i": 137,
+"uz": "Yodgorlik"
+},
+{
+"i": 138,
+"uz": "Serann totemi"
+},
+{
+"i": 139,
+"uz": "Irminsu"
+},
+{
+"i": 140,
+"uz": "Wallaz"
+},
+{
+"i": 141,
+"uz": "Wallaz Staupilaz"
+},
+{
+"i": 142,
+"uz": "Muzaffar Germaniya"
+},
+{
+"i": 143,
+"uz": "Imperator akademiyasi"
+},
+{
+"i": 144,
+"uz": "Tàixué"
+},
+{
+"i": 145,
+"uz": "Akademiya"
+},
+{
+"i": 146,
+"uz": "Bīnggōng Chǎng"
+},
+{
+"i": 147,
+"uz": "Jūn Yíng"
+},
+{
+"i": 148,
+"uz": "Guān Shǔ"
+},
+{
+"i": 149,
+"uz": "Qahramonlarni tayyorlash imkonini beradi, guruhlab tayyorlash vaqtini qisqartiradi hamda aynan shu Fuqarolik markazining sog'lig'ini, bosib olinishga chidamliligini va ichkariga joylash sig'imini ancha oshiradi."
+},
+{
+"i": 150,
+"uz": "Imperator saroyi"
+},
+{
+"i": 151,
+"uz": "Cháotíng"
+},
+{
+"i": 152,
+"uz": "Imperator saroyi"
+},
+{
+"i": 153,
+"uz": "Xù Lán"
+},
+{
+"i": 154,
+"uz": "Fángyù Tǎ"
+},
+{
+"i": 155,
+"uz": "Bu minora uzoqroqqa otadi, kuchliroq zarba beradi, sog'lig'i ko'proq va uni bosib olish ikki baravar qiyin."
+},
+{
+"i": 156,
+"uz": "Buyuk minora"
+},
+{
+"i": 157,
+"uz": "Dà Fángyù Tǎ"
+},
+{
+"i": 158,
+"uz": "Buyuk minora"
+},
+{
+"i": 159,
+"uz": "Mǎtóu"
+},
+{
+"i": 160,
+"uz": "Nóng Shè"
+},
+{
+"i": 161,
+"uz": "Dàotián"
+},
+{
+"i": 162,
+"uz": "Sholipoya"
+},
+{
+"i": 163,
+"uz": "Tián"
+},
+{
+"i": 164,
+"uz": "Duànzào Chǎng"
+},
+{
+"i": 165,
+"uz": "Bǎolěi"
+},
+{
+"i": 166,
+"uz": "Mín Jū"
+},
+{
+"i": 167,
+"uz": "Laozi darvozasi"
+},
+{
+"i": 168,
+"uz": "Lǎozǐ Mén"
+},
+{
+"i": 169,
+"uz": "Jíshì"
+},
+{
+"i": 170,
+"uz": "Imperator vazirligi"
+},
+{
+"i": 171,
+"uz": "Gōngdiàn"
+},
+{
+"i": 172,
+"uz": "Imperator vazirligi"
+},
+{
+"i": 173,
+"uz": "To'qqiz vazirni tayyorlang. Hudud o'zagi. Kuchli ma'muriy texnologiyalar to'plamini tadqiq qiling."
+},
+{
+"i": 174,
+"uz": "Wànglóu"
+},
+{
+"i": 175,
+"uz": "Bambuk to'siq"
+},
+{
+"i": 176,
+"uz": "Bambuk to'siq darvozasi"
+},
+{
+"i": 177,
+"uz": "Bambuk to'siq minorasi"
+},
+{
+"i": 178,
+"uz": "Bǎ Chǎng"
+},
+{
+"i": 179,
+"uz": "Shào Tǎ"
+},
+{
+"i": 180,
+"uz": "Mǎ Yuàn"
+},
+{
+"i": 181,
+"uz": "Cāngkù"
+},
+{
+"i": 182,
+"uz": "Sìmiào"
+},
+{
+"i": 183,
+"uz": "Chéng Mén"
+},
+{
+"i": 184,
+"uz": "Chéng Yuán"
+},
+{
+"i": 185,
+"uz": "Chéng Lóu"
+},
+{
+"i": 186,
+"uz": "Yōng"
+},
+{
+"i": 187,
+"uz": "Míngtáng Bìyōng"
+},
+{
+"i": 188,
+"uz": "Muhtasham ibodatxona"
+},
+{
+"i": 189,
+"uz": "Naos Parthenos"
+},
+{
+"i": 190,
+"uz": "Birliklarni tez davolash uchun ularni ichkariga joylang."
+},
+{
+"i": 191,
+"uz": "Portik"
+},
+{
+"i": 192,
+"uz": "Propiley"
+},
+{
+"i": 193,
+"uz": "Ellin stoasi"
+},
+{
+"i": 194,
+"uz": "Kaserna"
+},
+{
+"i": 195,
+"uz": "Iltun"
+},
+{
+"i": 196,
+"uz": "Saroe"
+},
+{
+"i": 197,
+"uz": "Dorre"
+},
+{
+"i": 198,
+"uz": "Kai"
+},
+{
+"i": 199,
+"uz": "Baserri"
+},
+{
+"i": 200,
+"uz": "Soro"
+},
+{
+"i": 201,
+"uz": "Harotz"
+},
+{
+"i": 202,
+"uz": "Castro"
+},
+{
+"i": 203,
+"uz": "Etxe"
+},
+{
+"i": 204,
+"uz": "Arruga"
+},
+{
+"i": 205,
+"uz": "Muqaddas yodgorlik"
+},
+{
+"i": 206,
+"uz": "Gur Oroigarri"
+},
+{
+"i": 207,
+"uz": "Ola"
+},
+{
+"i": 208,
+"uz": "Loki"
+},
+{
+"i": 209,
+"uz": "Biko Sarbide"
+},
+{
+"i": 210,
+"uz": "Zabal Horma"
+},
+{
+"i": 211,
+"uz": "Cancho Roano"
+},
+{
+"i": 212,
+"uz": "Bobilning Ishtar darvozasi"
+},
+{
+"i": 213,
+"uz": "Hudud o'zagi."
+},
+{
+"i": 214,
+"uz": "Pr-ỉwn n ms"
+},
+{
+"i": 215,
+"uz": "Pr-msʿyw"
+},
+{
+"i": 216,
+"uz": "Blemmiylar qarorgohi"
+},
+{
+"i": 217,
+"uz": "Blemmiy yollanma askarlarini tayyorlang."
+},
+{
+"i": 218,
+"uz": "Noba qishlog'i"
+},
+{
+"i": 219,
+"uz": "Noba yollanma askarlarini tayyorlang."
+},
+{
+"i": 220,
+"uz": "Pr-nsw"
+},
+{
+"i": 221,
+"uz": "Ihy"
+},
+{
+"i": 222,
+"uz": "Tsmt ʿȝ"
+},
+{
+"i": 223,
+"uz": "Mryt"
+},
+{
+"i": 224,
+"uz": "Ỉḥ Abu"
+},
+{
+"i": 225,
+"uz": "Sht"
+},
+{
+"i": 226,
+"uz": "Hmw hʿy n rȝ-ʿ"
+},
+{
+"i": 227,
+"uz": "Htm"
+},
+{
+"i": 228,
+"uz": "Pr"
+},
+{
+"i": 229,
+"uz": "Pr-sbt"
+},
+{
+"i": 230,
+"uz": "Trtr"
+},
+{
+"i": 231,
+"uz": "Katta piramida"
+},
+{
+"i": 232,
+"uz": "mr ʿȝ"
+},
+{
+"i": 233,
+"uz": "Piramida"
+},
+{
+"i": 234,
+"uz": "Kichik piramida"
+},
+{
+"i": 235,
+"uz": "mr"
+},
+{
+"i": 236,
+"uz": "Pr-Pdt"
+},
+{
+"i": 237,
+"uz": "Tsmt"
+},
+{
+"i": 238,
+"uz": "Ziyoratgoh"
+},
+{
+"i": 239,
+"uz": "Ḥwt-nṯr"
+},
+{
+"i": 240,
+"uz": "Ỉḥ Ssmt"
+},
+{
+"i": 241,
+"uz": "Wdȝt"
+},
+{
+"i": 242,
+"uz": "Apedemak ibodatxonasi"
+},
+{
+"i": 243,
+"uz": "Pr-ʿIprmk"
+},
+{
+"i": 244,
+"uz": "Tabiblar va Apedemak saralangan jangchilarini tayyorlang hamda davolash texnologiyalarini tadqiq qiling."
+},
+{
+"i": 245,
+"uz": "Apedemak ibodatxonasi"
+},
+{
+"i": 246,
+"uz": "Amunning ulug' ibodatxonasi"
+},
+{
+"i": 247,
+"uz": "Pr-ʿImn"
+},
+{
+"i": 248,
+"uz": "Amun saralangan jangchilari va oliy tabiblarni tayyorlang. Davolash texnologiyalarini tadqiq qiling."
+},
+{
+"i": 249,
+"uz": "Amun ibodatxonasi"
+},
+{
+"i": 250,
+"uz": "ʿryt"
+},
+{
+"i": 251,
+"uz": "Sbty"
+},
+{
+"i": 252,
+"uz": "Sȝwt"
+},
+{
+"i": 253,
+"uz": "Mnw nht"
+},
+{
+"i": 254,
+"uz": "Bibliothēkē"
+},
+{
+"i": 255,
+"uz": "Anaktoron ton Aigai"
+},
+{
+"i": 256,
+"uz": "Sainyavasa"
+},
+{
+"i": 257,
+"uz": "Rajadhanika"
+},
+{
+"i": 258,
+"uz": "Gotra"
+},
+{
+"i": 259,
+"uz": "Udarka"
+},
+{
+"i": 260,
+"uz": "Naukasthanaka"
+},
+{
+"i": 261,
+"uz": "Vāraṇaśālā"
+},
+{
+"i": 262,
+"uz": "Kshetra"
+},
+{
+"i": 263,
+"uz": "Lohakāra"
+},
+{
+"i": 264,
+"uz": "Durg"
+},
+{
+"i": 265,
+"uz": "Griham"
+},
+{
+"i": 266,
+"uz": "Vipana"
+},
+{
+"i": 267,
+"uz": "Uparaksana"
+},
+{
+"i": 268,
+"uz": "Saroy"
+},
+{
+"i": 269,
+"uz": "Harmya"
+},
+{
+"i": 270,
+"uz": "Qahramonlarni va ularning zaharli qiz soqchilarini tayyorlang. Hudud o'zagi."
+},
+{
+"i": 271,
+"uz": "Tosh ustun"
+},
+{
+"i": 272,
+"uz": "Ashokaning farmon ustuni"
+},
+{
+"i": 273,
+"uz": "Śāsana Stambha Aśokā"
+},
+{
+"i": 274,
+"uz": "Khalla"
+},
+{
+"i": 275,
+"uz": "Devalaya"
+},
+{
+"i": 276,
+"uz": "Shinakli minora"
+},
+{
+"i": 277,
+"uz": "Sog'lig'i yuqori, 16 tagacha kamonchi sig'adigan shinakli minora. Ko'rinib turgan holda joylashgan kamonchilar otish masofasi va himoya bo'yicha ustunlik oladi. Ichkariga faqat kamonchilar kira oladi. Minora poyini himoya qilish uchun “O'lim tuynuklari” texnologiyasi kerak."
+},
+{
+"i": 278,
+"uz": "Dwara"
+},
+{
+"i": 279,
+"uz": "Shilabanda"
+},
+{
+"i": 280,
+"uz": "Puratta"
+},
+{
+"i": 281,
+"uz": "Sānchi Mahāstūpa"
+},
+{
+"i": 282,
+"uz": "Galikarnas maqbarasi"
+},
+{
+"i": 283,
+"uz": "Mausōleion"
+},
+{
+"i": 284,
+"uz": "Yollanma askarlar qarorgohi"
+},
+{
+"i": 285,
+"uz": "Misrlik yollanma askarlar qarorgohi"
+},
+{
+"i": 286,
+"uz": "Stratopedeia Misthophorōn"
+},
+{
+"i": 287,
+"uz": "Ellinistik Misrdan yollanma askarlar tayyorlash uchun bu inshootni bosib oling."
+},
+{
+"i": 288,
+"uz": "Snwt"
+},
+{
+"i": 289,
+"uz": "Epoikion"
+},
+{
+"i": 290,
+"uz": "Kantu"
+},
+{
+"i": 291,
+"uz": "Villa"
+},
+{
+"i": 292,
+"uz": "Kaštašta"
+},
+{
+"i": 293,
+"uz": "Melonas"
+},
+{
+"i": 294,
+"uz": "Obelisk"
+},
+{
+"i": 295,
+"uz": "Misr obeliski"
+},
+{
+"i": 296,
+"uz": "Yog'och minora"
+},
+{
+"i": 297,
+"uz": "Yog'och to'siq darvozasi"
+},
+{
+"i": 298,
+"uz": "Birliklarga yog'och to'siqdan o'tish imkonini beradi. O'tishni to'sish uchun qulflab qo'yish mumkin."
+},
+{
+"i": 299,
+"uz": "Yog'och to'siq darvozasiga aylantirish mumkin."
+},
+{
+"i": 300,
+"uz": "Qiya qoziq"
+},
+{
+"i": 301,
+"uz": "Kichik qoziqlar"
+},
+{
+"i": 302,
+"uz": "Baland qoziqlar"
+},
+{
+"i": 303,
+"uz": "Kuzatuv minorasi"
+},
+{
+"i": 304,
+"uz": "Ko'p xonadonli uy"
+},
+{
+"i": 305,
+"uz": "Padgan"
+},
+{
+"i": 306,
+"uz": "Viloyat hokimi"
+},
+{
+"i": 307,
+"uz": "Xšaçapāvan"
+},
+{
+"i": 308,
+"uz": "Gaiāšta"
+},
+{
+"i": 309,
+"uz": "Pāyaud"
+},
+{
+"i": 310,
+"uz": "Nāvašta"
+},
+{
+"i": 311,
+"uz": "Kaštrya"
+},
+{
+"i": 312,
+"uz": "Arštišta"
+},
+{
+"i": 313,
+"uz": "Didā"
+},
+{
+"i": 314,
+"uz": "Barcha xalqlar darvozasi"
+},
+{
+"i": 315,
+"uz": "Duvarθi Visadahyu"
+},
+{
+"i": 316,
+"uz": "Zal"
+},
+{
+"i": 317,
+"uz": "Huvādā"
+},
+{
+"i": 318,
+"uz": "Karvonsaroy"
+},
+{
+"i": 319,
+"uz": "Muzxona"
+},
+{
+"i": 320,
+"uz": "Yakhchāl"
+},
+{
+"i": 321,
+"uz": "Muzxona"
+},
+{
+"i": 322,
+"uz": "Ardatašta"
+},
+{
+"i": 323,
+"uz": "Didebani"
+},
+{
+"i": 324,
+"uz": "Paraspa"
+},
+{
+"i": 325,
+"uz": "Asiyah"
+},
+{
+"i": 326,
+"uz": "Qishki saroy"
+},
+{
+"i": 327,
+"uz": "Taçara"
+},
+{
+"i": 328,
+"uz": "Qahramonlarni tayyorlang va “Satrapiya o'lponi” imkoniyatidan foydalaning."
+},
+{
+"i": 329,
+"uz": "Tobe xalqlaringizdan xazinangizga bepul oziq-ovqat o'lponi oling."
+},
+{
+"i": 330,
+"uz": "Tobe xalqlaringizdan xazinangizga bepul yog'och o'lponi oling."
+},
+{
+"i": 331,
+"uz": "Tobe xalqlaringizdan xazinangizga bepul tosh o'lponi oling."
+},
+{
+"i": 332,
+"uz": "Tobe xalqlaringizdan xazinangizga bepul metall o'lponi oling."
+},
+{
+"i": 333,
+"uz": "Āyadanam"
+},
+{
+"i": 334,
+"uz": "Duvarθiš"
+},
+{
+"i": 335,
+"uz": "Para"
+},
+{
+"i": 336,
+"uz": "Omborxona"
+},
+{
+"i": 337,
+"uz": "Bobilning osma bog'lari"
+},
+{
+"i": 338,
+"uz": "Qaroqchilar porti"
+},
+{
+"i": 339,
+"uz": "Stathmos tōn Elepantōn"
+},
+{
+"i": 340,
+"uz": "Mayoq"
+},
+{
+"i": 341,
+"uz": "Pharos"
+},
+{
+"i": 342,
+"uz": "O'z, betaraf yoki ittifoqchi hududdagi qirg'oq bo'yiga quring. Ko'rish doirasi juda keng."
+},
+{
+"i": 343,
+"uz": "Yollanma askarlar qarorgohi"
+},
+{
+"i": 344,
+"uz": "Kazarmaga o'xshash arzon inshoot: betaraf hududda qurish mumkin, lekin hududga ta'sir ko'rsatmaydi. Yollanma askarlarni tayyorlang."
+},
+{
+"i": 345,
+"uz": "Klērouchia"
+},
+{
+"i": 346,
+"uz": "Isida ibodatxonasi"
+},
+{
+"i": 347,
+"uz": "Qahramonlar va tabiblarni tayyorlang. Maxsus texnologiyalarni tadqiq qiling."
+},
+{
+"i": 348,
+"uz": "Isida ibodatxonasi"
+},
+{
+"i": 349,
+"uz": "Mktr-n-ḏw"
+},
+{
+"i": 350,
+"uz": "Hieron tou Hōrou"
+},
+{
+"i": 351,
+"uz": "Amphitheātrum"
+},
+{
+"i": 352,
+"uz": "Zafar arki"
+},
+{
+"i": 353,
+"uz": "Arcus Triumphālis"
+},
+{
+"i": 354,
+"uz": "Zafar arki"
+},
+{
+"i": 355,
+"uz": "Qo'shin qarorgohi"
+},
+{
+"i": 356,
+"uz": "Qo'shin qarorgohi"
+},
+{
+"i": 357,
+"uz": "Castra"
+},
+{
+"i": 358,
+"uz": "Betaraf yoki dushman hududida quring. Tajribali yaqin jang piyodalari va Mariy legionerlarini tayyorlang. Devorbuzarlar yasang. Qo'shimcha o'q otish uchun ichkariga askarlar joylang."
+},
+{
+"i": 359,
+"uz": "Ballistārium"
+},
+{
+"i": 360,
+"uz": "Castrum"
+},
+{
+"i": 361,
+"uz": "Forum"
+},
+{
+"i": 362,
+"uz": "Saeptum"
+},
+{
+"i": 363,
+"uz": "Turris Laterīcia"
+},
+{
+"i": 364,
+"uz": "Portus"
+},
+{
+"i": 365,
+"uz": "Vīlla"
+},
+{
+"i": 366,
+"uz": "Ager"
+},
+{
+"i": 367,
+"uz": "Armāmentārium"
+},
+{
+"i": 368,
+"uz": "Castellum"
+},
+{
+"i": 369,
+"uz": "Domus"
+},
+{
+"i": 370,
+"uz": "Mercātus"
+},
+{
+"i": 371,
+"uz": "Vigilārium"
+},
+{
+"i": 372,
+"uz": "Turris Līgnea"
+},
+{
+"i": 373,
+"uz": "Qamal devori darvozasi"
+},
+{
+"i": 374,
+"uz": "Porta Circummūnītiōnis"
+},
+{
+"i": 375,
+"uz": "Qamal devori"
+},
+{
+"i": 376,
+"uz": "Qamal devori"
+},
+{
+"i": 377,
+"uz": "Mūrus Circummūnītiōnis"
+},
+{
+"i": 378,
+"uz": "Qamal devori minorasi"
+},
+{
+"i": 379,
+"uz": "Turris Circummūnītiōnis"
+},
+{
+"i": 380,
+"uz": "Equīle"
+},
+{
+"i": 381,
+"uz": "Receptāculum"
+},
+{
+"i": 382,
+"uz": "Aedēs"
+},
+{
+"i": 383,
+"uz": "Mars ibodatxonasi"
+},
+{
+"i": 384,
+"uz": "Aedēs Mārtiālis"
+},
+{
+"i": 385,
+"uz": "Mars ibodatxonasi"
+},
+{
+"i": 386,
+"uz": "Vesta ibodatxonasi"
+},
+{
+"i": 387,
+"uz": "Aedēs Vestālis"
+},
+{
+"i": 388,
+"uz": "Vesta ibodatxonasi"
+},
+{
+"i": 389,
+"uz": "Tabernāculum"
+},
+{
+"i": 390,
+"uz": "Askarlar uchun vaqtinchalik boshpana."
+},
+{
+"i": 391,
+"uz": "Porta"
+},
+{
+"i": 392,
+"uz": "Moenia"
+},
+{
+"i": 393,
+"uz": "Turris Lapidea"
+},
+{
+"i": 394,
+"uz": "Hududni devor bilan o'rab oling. O'z, betaraf yoki dushman hududida quring."
+},
+{
+"i": 395,
+"uz": "Aedēs Iovis Optimi Maximi"
+},
+{
+"i": 396,
+"uz": "Hieron tou Apollōnos Pythiou"
+},
+{
+"i": 397,
+"uz": "Kolonnada"
+},
+{
+"i": 398,
+"uz": "Korinf kolonnadasi"
+},
+{
+"i": 399,
+"uz": "Tosh halqa"
+},
+{
+"i": 400,
+"uz": "Bǎotǎ"
+},
+{
+"i": 401,
+"uz": "Ziyoratgoh shiyponi"
+},
+{
+"i": 402,
+"uz": "Naos"
+},
+{
+"i": 403,
+"uz": "Aedēs Sanitatem"
+},
+{
+"i": 404,
+"uz": "Olov ibodatxonasi"
+},
+{
+"i": 405,
+"uz": "Sparta senati"
+},
+{
+"i": 406,
+"uz": "Gerousia"
+},
+{
+"i": 407,
+"uz": "Texnologiyalarni tadqiq qiling va qahramonlarni tayyorlang."
+},
+{
+"i": 408,
+"uz": "\\\"Fors\\\" stoasi"
+},
+{
+"i": 409,
+"uz": "Stoa Persikē"
+},
+{
+"i": 410,
+"uz": "Harbiy oshxona"
+},
+{
+"i": 411,
+"uz": "Syssition"
+},
+{
+"i": 412,
+"uz": "Syssiton"
+},
+{
+"i": 413,
+"uz": "Hieron tēs Artemidos Orthias"
+},
+{
+"i": 414,
+"uz": "Katta rasta"
+},
+{
+"i": 415,
+"uz": "O'rta rasta"
+},
+{
+"i": 416,
+"uz": "Kichik rasta"
+},
+{
+"i": 417,
+"uz": "Stounhenj"
+},
+{
+"i": 418,
+"uz": "Stol"
+},
+{
+"i": 419,
+"uz": "To'rtburchak stol"
+},
+{
+"i": 420,
+"uz": "Kvadrat stol"
+},
+{
+"i": 421,
+"uz": "Arab qo'shin chodiri"
+},
+{
+"i": 422,
+"uz": "Chodir"
+},
+{
+"i": 423,
+"uz": "Askarlar uchun vaqtinchalik boshpana. Aholi sig'imiga +5 qo'shadi."
+},
+{
+"i": 424,
+"uz": "Badaviy chodiri"
+},
+{
+"i": 425,
+"uz": "Sahro qo'shin chodiri"
+},
+{
+"i": 426,
+"uz": "Makedon qo'shin chodiri"
+},
+{
+"i": 427,
+"uz": "Rim qo'shin chodiri"
+},
+{
+"i": 428,
+"uz": "Kelt mayxonasi"
+},
+{
+"i": 429,
+"uz": "Sahro bozori"
+},
+{
+"i": 430,
+"uz": "Uffington oq oti"
+},
+{
+"i": 431,
+"uz": "Rodos kolossi"
+},
+{
+"i": 432,
+"uz": "Ho Kolossòs Rhódios"
+},
+{
+"i": 433,
+"uz": "Fuqarolik inshooti"
+},
+{
+"i": 434,
+"uz": "Fuqarolik"
+},
+{
+"i": 435,
+"uz": "Kamon"
+},
+{
+"i": 436,
+"uz": "Fuqarolik markazi"
+},
+{
+"i": 437,
+"uz": "Fuqarolik markazi"
+},
+{
+"i": 438,
+"uz": "O'z yoki betaraf hududda quring. Katta hududlarni egallaydi. Hudud o'zagi. Tinch aholini tayyorlang va texnologiyalarni tadqiq qiling. Qo'shimcha o'q otish uchun ichkariga askarlar joylang."
+},
+{
+"i": 439,
+"uz": "Mudofaa"
+},
+{
+"i": 440,
+"uz": "Harbiy koloniya"
+},
+{
+"i": 441,
+"uz": "Koloniya"
+},
+{
+"i": 442,
+"uz": "Uy"
+},
+{
+"i": 443,
+"uz": "Qishloq"
+},
+{
+"i": 444,
+"uz": "Stoa"
+},
+{
+"i": 445,
+"uz": "Shaharcha"
+},
+{
+"i": 446,
+"uz": "Ibodatxona"
+},
+{
+"i": 447,
+"uz": "Tabiblarni tayyorlang va davolash texnologiyalarini tadqiq qiling."
+},
+{
+"i": 448,
+"uz": "Mudofaa inshooti"
+},
+{
+"i": 449,
+"uz": "Kuzatuv posti"
+},
+{
+"i": 450,
+"uz": "O'z yoki betaraf hududda quring."
+},
+{
+"i": 451,
+"uz": "Yog'och to'siq"
+},
+{
+"i": 452,
+"uz": "Hududni devor bilan o'rab oling. O'z yoki betaraf hududda quring."
+},
+{
+"i": 453,
+"uz": "Minora"
+},
+{
+"i": 454,
+"uz": "Tosh"
+},
+{
+"i": 455,
+"uz": "Artilleriya minorasi"
+},
+{
+"i": 456,
+"uz": "Artilleriya minorasi"
+},
+{
+"i": 457,
+"uz": "Ballista o'qi"
+},
+{
+"i": 458,
+"uz": "O'q otar minora"
+},
+{
+"i": 459,
+"uz": "O'q otar minora"
+},
+{
+"i": 460,
+"uz": "Qorovul minorasi"
+},
+{
+"i": 461,
+"uz": "Qo'shimcha o'q otish uchun ichkariga piyodalar joylang. Minora poyini himoya qilish uchun “O'lim tuynuklari” texnologiyasi kerak."
+},
+{
+"i": 462,
+"uz": "Qorovul minorasi"
+},
+{
+"i": 463,
+"uz": "Tosh bilan mustahkamlab, mudofaa minorasiga aylantiring."
+},
+{
+"i": 464,
+"uz": "Tosh minora"
+},
+{
+"i": 465,
+"uz": "Tosh minora"
+},
+{
+"i": 466,
+"uz": "Devor"
+},
+{
+"i": 467,
+"uz": "Mustahkam mudofaa uchun shaharchangizni devor bilan o'rab oling."
+},
+{
+"i": 468,
+"uz": "Darvoza"
+},
+{
+"i": 469,
+"uz": "Birliklarga devordan o'tish imkonini beradi. O'tishni to'sish uchun qulflab qo'yish mumkin."
+},
+{
+"i": 470,
+"uz": "Darvozaga aylantirish mumkin."
+},
+{
+"i": 471,
+"uz": "Devor minorachasi"
+},
+{
+"i": 472,
+"uz": "Iqtisodiy inshoot"
+},
+{
+"i": 473,
+"uz": "Iqtisodiy"
+},
+{
+"i": 474,
+"uz": "Xo'jalik ombori"
+},
+{
+"i": 475,
+"uz": "Oziq-ovqat yig'ish texnologiyalarini tadqiq qiling."
+},
+{
+"i": 476,
+"uz": "Bozor"
+},
+{
+"i": 477,
+"uz": "Resurslarni ayirboshlang. Savdo yo'llarini oching. Savdogarlarni tayyorlang hamda savdo va ayirboshlash texnologiyalarini tadqiq qiling."
+},
+{
+"i": 478,
+"uz": "Savdo"
+},
+{
+"i": 479,
+"uz": "Ombor"
+},
+{
+"i": 480,
+"uz": "Resurs yig'ish texnologiyalarini tadqiq qiling."
+},
+{
+"i": 481,
+"uz": "Harbiy inshoot"
+},
+{
+"i": 482,
+"uz": "Harbiy"
+},
+{
+"i": 483,
+"uz": "Qurol-yarog' ustaxonasi"
+},
+{
+"i": 484,
+"uz": "Saralangan piyoda arbaletchilarni tayyorlang, qamal qurollarini yasang va qamal qurollari texnologiyalarini tadqiq qiling."
+},
+{
+"i": 485,
+"uz": "Shahar"
+},
+{
+"i": 486,
+"uz": "Kazarma"
+},
+{
+"i": 487,
+"uz": "Piyodalarni tayyorlang va piyodalar texnologiyalarini tadqiq qiling."
+},
+{
+"i": 488,
+"uz": "Bandargoh"
+},
+{
+"i": 489,
+"uz": "O'z, betaraf yoki ittifoqchi hududdagi qirg'oq bo'yiga quring. Savdo yo'llarini oching. Kemalar quring va kema texnologiyalarini tadqiq qiling."
+},
+{
+"i": 490,
+"uz": "Dengiz"
+},
+{
+"i": 491,
+"uz": "Filxona"
+},
+{
+"i": 492,
+"uz": "Fillarni tayyorlang va fil texnologiyalarini tadqiq qiling."
+},
+{
+"i": 493,
+"uz": "Filxona"
+},
+{
+"i": 494,
+"uz": "Elchixona"
+},
+{
+"i": 495,
+"uz": "Temirchilik ustaxonasi"
+},
+{
+"i": 496,
+"uz": "Zarba kuchi va zarbaga chidamlilik texnologiyalarini tadqiq qiling."
+},
+{
+"i": 497,
+"uz": "Qal'a"
+},
+{
+"i": 498,
+"uz": "Qo'shimcha o'q otish uchun ichkariga askarlar joylang."
+},
+{
+"i": 499,
+"uz": "Itxona"
+},
+{
+"i": 500,
+"uz": "Jangovar itlarni tayyorlang."
+},
+{
+"i": 501,
+"uz": "Mashq maydoni"
+},
+{
+"i": 502,
+"uz": "Uzoqdan otuvchi piyodalarni tayyorlang va texnologiyalarni tadqiq qiling."
+},
+{
+"i": 503,
+"uz": "O'q otish maydoni"
+},
+{
+"i": 504,
+"uz": "Otxona"
+},
+{
+"i": 505,
+"uz": "Otliqlarni tayyorlang va otliqlar texnologiyalarini tadqiq qiling."
+},
+{
+"i": 506,
+"uz": "Resurs inshooti"
+},
+{
+"i": 507,
+"uz": "Resurs"
+},
+{
+"i": 508,
+"uz": "Qo'ra"
+},
+{
+"i": 509,
+"uz": "Oziq-ovqat uchun uy hayvonlarini boqing. Oz-ozdan oziq-ovqat olib turish uchun ichkariga hayvonlarni joylang."
+},
+{
+"i": 510,
+"uz": "Ekin dalasi"
+},
+{
+"i": 511,
+"uz": "Oziq-ovqat uchun g'alla o'ring. Har bir keyingi yig'uvchi kamroq samara bilan ishlaydi."
+},
+{
+"i": 512,
+"uz": "Maxsus inshoot"
+},
+{
+"i": 513,
+"uz": "Amfiteatr"
+},
+{
+"i": 514,
+"uz": "Kutubxona"
+},
+{
+"i": 515,
+"uz": "Teatr"
+},
+{
+"i": 516,
+"uz": "Mo'jiza"
+},
+{
+"i": 517,
+"uz": "Sivilizatsiyangizga shon-shuhrat keltiring va imperiyangizga katta yerlarni qo'shing."
+}
+]

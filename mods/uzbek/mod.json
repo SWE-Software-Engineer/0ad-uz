@@ -1,0 +1,9 @@
+{
+	"name": "uzbek",
+	"version": "1.0.0",
+	"label": "O'zbek tili (Uzbek language)",
+	"url": "https://github.com/SWE-Software-Engineer/0ad-uz",
+	"description": "0 A.D. uchun to'liq o'zbekcha tarjima. Full Uzbek translation for 0 A.D.",
+	"dependencies": ["0ad=0.28.0"],
+	"ignoreInCompatibilityChecks": true
+}

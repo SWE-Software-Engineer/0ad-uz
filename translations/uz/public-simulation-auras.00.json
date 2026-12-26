@@ -1,0 +1,1146 @@
+[
+{
+"i": 0,
+"uz": "Ustaxonada ta'mirlash"
+},
+{
+"i": 1,
+"uz": "Ichkaridagi qamal qurollari: sog'liq tiklanish tezligi +3."
+},
+{
+"i": 2,
+"uz": "Zobitlar turar joyi"
+},
+{
+"i": 3,
+"uz": "Ichkaridagi qahramonlar: sog'liq tiklanish tezligi +6."
+},
+{
+"i": 4,
+"uz": "Kemasozlik ustaxonasida ta'mirlash"
+},
+{
+"i": 5,
+"uz": "Ichkaridagi kemalar: sog'liq tiklanish tezligi +10."
+},
+{
+"i": 6,
+"uz": "Qo'raga joylang — asta-sekin +3 oziq-ovqat kelib turadi."
+},
+{
+"i": 7,
+"uz": "Chorva boqish va qo'rada saqlash"
+},
+{
+"i": 8,
+"uz": "Qo'raga joylang — asta-sekin +2 oziq-ovqat kelib turadi."
+},
+{
+"i": 9,
+"uz": "Qo'raga joylang — asta-sekin +1 oziq-ovqat kelib turadi."
+},
+{
+"i": 10,
+"uz": "Abadiy olov"
+},
+{
+"i": 11,
+"uz": "Inshootlar: egallash ballari +50%."
+},
+{
+"i": 12,
+"uz": "Ekin yerlari"
+},
+{
+"i": 13,
+"uz": "Egallab olingan aylanma tegirmon atrofidagi ishchilar: don yig'ish tezligi +75% ga oshadi."
+},
+{
+"i": 14,
+"uz": "Diniy g'ayrat"
+},
+{
+"i": 15,
+"uz": "Askarlar: yaqin jang va uzoqdan zarba kuchi +20%."
+},
+{
+"i": 16,
+"uz": "Vatanparvarlik"
+},
+{
+"i": 17,
+"uz": "Ishchilar: yig'ish tezligi +15% ga oshadi."
+},
+{
+"i": 18,
+"uz": "Ruhlantiruvchi huzur"
+},
+{
+"i": 19,
+"uz": "Askarlar: ezish, chopish va sanchishdan himoya +1, yaqin jang va uzoqdan zarba kuchi +10%."
+},
+{
+"i": 20,
+"uz": "Qudratli kohinlar"
+},
+{
+"i": 21,
+"uz": "Qahramonlar: sog'liq −5%."
+},
+{
+"i": 22,
+"uz": "Tibbiy muolaja"
+},
+{
+"i": 23,
+"uz": "Odamlar: sog'liq tiklanish tezligi +1."
+},
+{
+"i": 24,
+"uz": "Inshootlar: texnologiyalarning resurs narxi va tadqiqot vaqti −15%."
+},
+{
+"i": 25,
+"uz": "Ilm-ma'rifat markazi"
+},
+{
+"i": 26,
+"uz": "Sadoqat"
+},
+{
+"i": 27,
+"uz": "Inshootlar: ichkaridagi birliklar hisobiga egallash ballarining tiklanish tezligi +50%."
+},
+{
+"i": 28,
+"uz": "Ashoka farmoni"
+},
+{
+"i": 29,
+"uz": "Savdogarlar: harakat tezligi +20%."
+},
+{
+"i": 30,
+"uz": "Satrapliklar o'lponi"
+},
+{
+"i": 31,
+"uz": "Tanlagan resursingiz bepul kelib turishi uchun Qishki saroyni yaxshilang."
+},
+{
+"i": 32,
+"uz": "Inshootlar: hudud ta'sir radiusi +20%."
+},
+{
+"i": 33,
+"uz": "Ellinlashtirish"
+},
+{
+"i": 34,
+"uz": "Devor himoyasi"
+},
+{
+"i": 35,
+"uz": "Devor ustidagi askarlar: ezish, chopish va sanchishdan himoya +3, ko'rish masofasi +20."
+},
+{
+"i": 36,
+"uz": "Shonli kengayish"
+},
+{
+"i": 37,
+"uz": "Eng yuqori aholi chegarasi +20% («Shonli kengayish» texnologiyasi kerak)."
+},
+{
+"i": 38,
+"uz": "Qattiq mashg'ulot"
+},
+{
+"i": 39,
+"uz": "Birliklar bino ichida turganida tajriba orttiradi."
+},
+{
+"i": 40,
+"uz": "Demokratiya"
+},
+{
+"i": 41,
+"uz": "Fuqarolik markazi texnologiyalari: tadqiqot vaqti −50% va narxi −30%."
+},
+{
+"i": 42,
+"uz": "Druidlar"
+},
+{
+"i": 43,
+"uz": "Tabiblar: resurs narxi −20%."
+},
+{
+"i": 44,
+"uz": "Yollanma askarlarni tashish"
+},
+{
+"i": 45,
+"uz": "Yollanma askarlar: tayyorlash vaqti −50%."
+},
+{
+"i": 46,
+"uz": "Galliya mahsulotlari"
+},
+{
+"i": 47,
+"uz": "Temirchilik ustaxonalari: texnologiyalarning resurs narxi va tadqiqot vaqti −15%."
+},
+{
+"i": 48,
+"uz": "O'g'irlangan qurollar"
+},
+{
+"i": 49,
+"uz": "Barcha turdagi qilichbozlar va boltachilar: metall narxi -5."
+},
+{
+"i": 50,
+"uz": "Buyuk ipak yo'li"
+},
+{
+"i": 51,
+"uz": "Ittifoqchilar: xalqaro savdo bonusi +20%."
+},
+{
+"i": 52,
+"uz": "Saripeko"
+},
+{
+"i": 53,
+"uz": "Fuqaro nayza otuvchilar: resurs narxi −10%."
+},
+{
+"i": 54,
+"uz": "Fil yetkazib beruvchilar"
+},
+{
+"i": 55,
+"uz": "Fillar: resurs narxi va tayyorlash vaqti −20%."
+},
+{
+"i": 56,
+"uz": "Mexanik yangiliklar"
+},
+{
+"i": 57,
+"uz": "Qamal qurollari va qurol-yarog' ustaxonalari: resurs narxi va qurilish vaqti −25%."
+},
+{
+"i": 58,
+"uz": "Ashokaning dinga homiyligi"
+},
+{
+"i": 59,
+"uz": "Ibodatxonalar: resurs narxi va qurilish vaqti −50%; Ibodatxona texnologiyalari: resurs narxi va tadqiqot vaqti −50%."
+},
+{
+"i": 60,
+"uz": "Mashg'ulot tartibi"
+},
+{
+"i": 61,
+"uz": "Kazarmalar va otxonalar: yog'och va tosh narxi hamda qurilish vaqti −20%."
+},
+{
+"i": 62,
+"uz": "O'rta yer dengizining non savati"
+},
+{
+"i": 63,
+"uz": "Oziq-ovqat o'z-o'zidan kelish tezligi +1.0."
+},
+{
+"i": 64,
+"uz": "Harbiy chaqiruv"
+},
+{
+"i": 65,
+"uz": "Fuqaro piyodalar: tayyorlash vaqti −10%."
+},
+{
+"i": 66,
+"uz": "Suriya to'rt shahri"
+},
+{
+"i": 67,
+"uz": "Fuqarolik markazlari va mustamlakalar: resurs narxi −20% va qurilish vaqti −30%."
+},
+{
+"i": 68,
+"uz": "Peloponnes ittifoqi"
+},
+{
+"i": 69,
+"uz": "Qahramonlar bepul tayyorlanadi."
+},
+{
+"i": 70,
+"uz": "Vahimali sado"
+},
+{
+"i": 71,
+"uz": "Dushman askarlari: zarba kuchi va egallash kuchi −10%."
+},
+{
+"i": 72,
+"uz": "Iqtisodiy islohotlar"
+},
+{
+"i": 73,
+"uz": "Solon savdo va dehqonchilikni rag'batlantiruvchi bir qancha iqtisodiy islohotlar o'tkazgan.\nIshchilar: yig'ish tezligi +15% ga oshadi."
+},
+{
+"i": 74,
+"uz": "Iqtisodiy omad"
+},
+{
+"i": 75,
+"uz": "Solon yangi o'lchov va tarozi tizimini joriy etgan, otalar esa o'g'illariga hunar o'rgatishga da'vat etilgan.\nIqtisodiy texnologiyalar: resurs narxi −10%."
+},
+{
+"i": 76,
+"uz": "Mustahkam o'rnashib olgan mudofaa Rim qo'shiniga qarshi foydasiz ekanini ko'rgan Kassivelaun partizan urushi usullariga o'tgan. Keyinchalik buni boshqa sardorlar ham qo'llagan.\nAskarlar: harakat tezligi +15% va ko'rish masofasi +15%."
+},
+{
+"i": 77,
+"uz": "Partizan taktikasi"
+},
+{
+"i": 78,
+"uz": "Yengil jangchilar bilan tinkani quritish"
+},
+{
+"i": 79,
+"uz": "Kassivelaun Rim qo'shinlari va yem-xashak izlovchilarini bezovta qilish uchun tez harakatlanuvchi yengil jangchilarni ishga solgan.\nNayza otuvchilar: otish masofasi +20%."
+},
+{
+"i": 80,
+"uz": "Og'ir otliq qo'shin sarkardasi"
+},
+{
+"i": 81,
+"uz": "Trebiya va Kann yonidagi janglarda Karfagen og'ir otliq qo'shiniga boshchilik qilgan; u yerda uning uch karra hujumi dushmanga halokatli zarba bergan.\nYaqin jang otliqlari: ezish, chopish va sanchishdan himoya +1, sog'liq +10%."
+},
+{
+"i": 82,
+"uz": "Pistirmadagi qirg'in"
+},
+{
+"i": 83,
+"uz": "Rimliklar bilan urushar ekan, Ambioriks ochiq jangning befoydaligini tushunib, pistirma taktikasiga o'tgan. Gallar qayerda va qachon kutilmagan hujum uyushtirishni tezda o'rganib olgan.\nAskarlar: yaqin jang va uzoqdan zarba kuchi +5%, unvon oshishi uchun tajriba −25%."
+},
+{
+"i": 84,
+"uz": "Rimga o'lpon"
+},
+{
+"i": 85,
+"uz": "Rim qo'shinining oziq-ovqati tugab qolganida, gall qabilalariga shundoq ham oz bo'lgan hosilining bir qismini topshirish buyurilgan. Ambioriks boshchiligidagi eburonlar bunga ko'nmagan, shu sababli Sezar hosilni kuch bilan tortib olish uchun qo'shin yuborgan.\nIshchilar: don yig'ish tezligi 10% ga kamayadi."
+},
+{
+"i": 86,
+"uz": "Muqaddas chakalakzorlar"
+},
+{
+"i": 87,
+"uz": "German xalqlari chakalakzorlarni muqaddas va sirli deb bilgan, ko'pincha ularning soya-salqin qo'ynida diniy marosimlar o'tkazgan.\nIshchilar: yog'och yig'ish tezligi +20% va yog'och ko'tarish sig'imi +10."
+},
+{
+"i": 88,
+"uz": "Ildiz otgan kohinlar tabaqasi"
+},
+{
+"i": 89,
+"uz": "Ganna german jamiyatida katta kuch va hurmatga ega bo'lgan kohinlar tabaqasidan edi.\nTabiblar: sog'liq +50%."
+},
+{
+"i": 90,
+"uz": "Hududni kengaytirish"
+},
+{
+"i": 91,
+"uz": "Imperiya eng gullagan davrida uning chegaralari g'arbda Farg'ona vodiysidan sharqda Koreyagacha, janubda esa Shimoliy Vyetnamgacha yetgan.\nHudud ta'siri bonusi +20%."
+},
+{
+"i": 92,
+"uz": "Imperator musiqa mahkamasi"
+},
+{
+"i": 93,
+"uz": "Musiqa mahkamasiga imperator U ning shaxsan o'zi musiqa, she'riyat, ko'ngilochar tomoshalar va diniy marosimlar bilan bog'liq turli vazifalarni yuklagan.\nTexnologiyalar: resurs narxi va tadqiqot vaqti −50%."
+},
+{
+"i": 94,
+"uz": "Yollanma askarlar sarkardasi"
+},
+{
+"i": 95,
+"uz": "Mandoniy akasi Indibil bilan birga Puni urushlarida qatnashgan iber askarlari va yollanma jangchilariga qo'mondonlik qilgan.\nIttifoqchilarning fuqaro yollanma askarlari: metall narxi −25%."
+},
+{
+"i": 96,
+"uz": "Jonlarni qutqaruvchi"
+},
+{
+"i": 97,
+"uz": "Indibil jangda halok bo'lgach, Mandoniy omon qolganlarni xavfsiz joyga olib chiqqan.\nAskarlar: sog'liq +10%."
+},
+{
+"i": 98,
+"uz": "Nubiyaning ilk malikasi"
+},
+{
+"i": 99,
+"uz": "Meroe saltanatida to'la hokimiyat bilan hukm surgan va Meroe dinida ham muhim o'rin tutgan Shanakdaxeto Kush qudratining timsoli edi — bu qudratni mensimaslik mumkin emas edi.\nDushmanning tinch aholisi: yig'ish tezligi 15% ga kamayadi."
+},
+{
+"i": 100,
+"uz": "Nakadagi ibodatxona"
+},
+{
+"i": 101,
+"uz": "Barcha madaniyatlardagi kabi Kushda ham din muhim o'rin tutgan. Shanakdaxeto bu ibodatxonani miloddan avvalgi 160-yillar atrofida Meroe taraqqiyotining ramzi sifatida qurdirgan.\nIbodatxonalar: ichkaridagi birliklarni davolash tezligi +1."
+},
+{
+"i": 102,
+"uz": "Shaharlarni talovchi"
+},
+{
+"i": 103,
+"uz": "Birinchi Makedoniya urushi davrida Filipp o'z qo'shini bilan Etoliyaning diniy va siyosiy markazi — Termni talon-toroj qilgan.\nOdamlar, qamal qurollari, kemalar va inshootlardan +5 oziq-ovqat va yog'och o'ljasi olinadi."
+},
+{
+"i": 104,
+"uz": "Moliyani qayta tashkil etish"
+},
+{
+"i": 105,
+"uz": "Rim bilan ittifoq tuzgan Filipp mamlakatning ichki ishlari va moliyasini qayta tartibga solgan; undan qayta ochilgan konlar va yangi pul birligi meros qolgan.\nAsta-sekin metall kelib turadi."
+},
+{
+"i": 106,
+"uz": "Imperiyani mustahkamlovchi"
+},
+{
+"i": 107,
+"uz": "Chandragupta Mauriyaning o'g'li Bindusara imperiyani mustahkamlab, o'g'li Ashokaga meros qoladigan barqaror davlat barpo etgan.\nInshootlar: hudud ta'sir radiusi +20%."
+},
+{
+"i": 108,
+"uz": "Vamba Moriyar"
+},
+{
+"i": 109,
+"uz": "Aytishlaricha, Bindusara imperiyaning janubidagi yerlarni zabt etgan.\nAskarlar: egallash kuchi +15%."
+},
+{
+"i": 110,
+"uz": "Buyuk bunyodkor"
+},
+{
+"i": 111,
+"uz": "Artakserks butun hukmronligi davomida boyligining katta qismini qurilishlarga sarflagan. U Suzadagi Doro I saroyini va qadimiy Ekbatana shahrini tiklagan.\nInshootlar: resurs narxi −10% va sog'liq +5%."
+},
+{
+"i": 112,
+"uz": "Buyuk kutubxonachi"
+},
+{
+"i": 113,
+"uz": "O'zidan oldingilarning Iskandariya Buyuk kutubxonasi borasidagi ishini davom ettirib, u shaharga olib kelingan har bir kitobni musodara qilgan va shu tariqa xalqiga ulkan bilim xazinasini qoldirgan.\nInshoot texnologiyalari: resurs narxi −10%."
+},
+{
+"i": 114,
+"uz": "Lukretsiya qasoskori"
+},
+{
+"i": 115,
+"uz": "Shoh Tarkviniy Mag'rurning o'g'li Lukretsiyaning nomusiga tekkanidan va u o'z joniga qasd qilganidan so'ng, Brut uning qasosini olishga va shoh hokimiyatini ag'darishga ont ichgan.\nTinch aholi: oziq-ovqat narxi −20% va yig'ish tezligi +10% ga oshadi."
+},
+{
+"i": 116,
+"uz": "Respublika asoschisi va himoyachisi"
+},
+{
+"i": 117,
+"uz": "Brut shoh hokimiyatini ag'darish va Rim respublikasiga asos solishda asosiy shaxslardan biri bo'lgan. Keyinchalik konsul sifatida u Rim qo'shinini taxtni qaytarib olmoqchi bo'lgan etrusk shohi Tarkviniyga qarshi g'alabaga boshlagan.\nOdamlar va qamal qurollari: ezish, chopish va sanchishdan himoya +1."
+},
+{
+"i": 118,
+"uz": "Ezida ibodatxonasi asoschisi"
+},
+{
+"i": 119,
+"uz": "Antiox I Borsippadagi Ezida ibodatxonasiga poydevor qo'ygan.\nIbodatxonalar: resurs narxi −10%; Ibodatxona texnologiyalari: resurs narxi −10%."
+},
+{
+"i": 120,
+"uz": "Ko'chib kelish"
+},
+{
+"i": 121,
+"uz": "Antiox yunonlarning o'z saltanatiga ko'chib kelishini rag'batlantirgan va gallarga qarshi muvozanat sifatida Kichik Osiyoda ko'plab yangi shaharlar barpo etgan.\nEng yuqori aholi chegarasi +5%."
+},
+{
+"i": 122,
+"uz": "Basileus Megas"
+},
+{
+"i": 123,
+"uz": "Salavk Nikatorning o'g'li Antiox imperiyani yaxlit saqlab qolishdek mushkul vazifani uddalagan, shu bilan birga ibodatxonalar qurdirgan va bostirib kelgan gallarni jangovar fillar bilan tor-mor etgan.\nSaralangan fillar: resurs narxi −10%."
+},
+{
+"i": 124,
+"uz": "Likurg bir qancha harbiy islohotlar o'tkazgan; uning boshqaruvi davrida fuqarolarning Spartaga to'liq va so'zsiz sadoqati qaror topgan.\nFuqaro piyoda nayzachilar: resurs narxi −10%."
+},
+{
+"i": 125,
+"uz": "Likurgning harbiy islohotlari"
+},
+{
+"i": 126,
+"uz": "Saralangan piyoda nayzachilar: resurs narxi −5%."
+},
+{
+"i": 127,
+"uz": "Temir pelanorlar"
+},
+{
+"i": 128,
+"uz": "Tenglikni yanada mustahkamlash uchun Likurg oltin va kumushdan foydalanishni taqiqlab, pelanor deb atalgan yangi temir pulni joriy etgan.\nIshchilar: metall yig'ish tezligi +15%."
+},
+{
+"i": 129,
+"uz": "Deas Celtica"
+},
+{
+"i": 130,
+"uz": "Askarlar: zarba kuchi +5%."
+},
+{
+"i": 131,
+"uz": "Yaqin jang askarlari: zarba kuchi +10%, barcha askarlar: unvon oshishi uchun tajriba ballari −25%."
+},
+{
+"i": 132,
+"uz": "Jangda yetakchilik"
+},
+{
+"i": 133,
+"uz": "Askarlar: zarba kuchi +10% va unvon oshishi uchun tajriba ballari −25%."
+},
+{
+"i": 134,
+"uz": "Senturiya manyovrlari"
+},
+{
+"i": 135,
+"uz": "Mariy legionerlari va senturionlar: harakat tezligi +10%."
+},
+{
+"i": 136,
+"uz": "O'lim bashorati"
+},
+{
+"i": 137,
+"uz": "Odamlar: sog'liq tiklanish tezligi -2."
+},
+{
+"i": 138,
+"uz": "Odam qurbonligi"
+},
+{
+"i": 139,
+"uz": "[color=\"red\"]«Kishanlar chakalakzori» kerak. [/color]Odamlar: sog'liq tiklanish tezligi -1."
+},
+{
+"i": 140,
+"uz": "Qurbonlik marosimlari"
+},
+{
+"i": 141,
+"uz": "Askarlar va tabiblar: daraja oshishi uchun kerakli tajriba −20%."
+},
+{
+"i": 142,
+"uz": "Qurilish dasturlari"
+},
+{
+"i": 143,
+"uz": "Quruvchilar binolarni +10% tezroq quradi."
+},
+{
+"i": 144,
+"uz": "Xalq ustidan vazir"
+},
+{
+"i": 145,
+"uz": "Yig'uvchilar: yig'ish tezligi +10% ga oshadi."
+},
+{
+"i": 146,
+"uz": "Tabobat otasi"
+},
+{
+"i": 147,
+"uz": "Odamlar: sog'liq tiklanish tezligi +0.5."
+},
+{
+"i": 148,
+"uz": "Gippokrat qasami"
+},
+{
+"i": 149,
+"uz": "O'z va ittifoqchi tabiblar: davolash kuchi +3."
+},
+{
+"i": 150,
+"uz": "Saf islohotlari"
+},
+{
+"i": 151,
+"uz": "Askarlar: ezish, chopish va sanchishdan himoya +2."
+},
+{
+"i": 152,
+"uz": "Peltastlar islohoti"
+},
+{
+"i": 153,
+"uz": "Piyoda nayza otuvchilar: harakat tezligi +15%."
+},
+{
+"i": 154,
+"uz": "Periklning mudofaa strategiyasi"
+},
+{
+"i": 155,
+"uz": "Askarlar, kemalar, qamal qurollari va inshootlar o'lja bermaydi, inshootlarning egallash ballari +50%."
+},
+{
+"i": 156,
+"uz": "Ilm-fan va san'at"
+},
+{
+"i": 157,
+"uz": "Texnologiyalar: resurs narxi −10%, tadqiqot vaqti −50%."
+},
+{
+"i": 158,
+"uz": "Dengiz tayyorgarligi"
+},
+{
+"i": 159,
+"uz": "Kemalar: metall narxi va qurish vaqti −50%, harakat tezligi +15%."
+},
+{
+"i": 160,
+"uz": "Femistokl devorlari"
+},
+{
+"i": 161,
+"uz": "Devorlar va yog'och to'siqlar: resurs narxi −50% va qurilish vaqti −20%."
+},
+{
+"i": 162,
+"uz": "Saralangan qo'shin"
+},
+{
+"i": 163,
+"uz": "Saralangan jangchilar: egallash kuchi +2, yaqin jang va uzoqdan zarba kuchi +20%, harakat tezligi +10%."
+},
+{
+"i": 164,
+"uz": "Partizanlar sardori"
+},
+{
+"i": 165,
+"uz": "Askarlar va qamal qurollari: ezish, chopish va sanchishdan himoya +1, harakat tezligi +15%."
+},
+{
+"i": 166,
+"uz": "Britannorum Rex"
+},
+{
+"i": 167,
+"uz": "Odamlar: sog'liq tiklanish tezligi +0.8."
+},
+{
+"i": 168,
+"uz": "Chaqmoq sarkarda"
+},
+{
+"i": 169,
+"uz": "Askarlar va qamal qurollari: harakat tezligi +15%."
+},
+{
+"i": 170,
+"uz": "Yollanma askarlarni bo'ysundiruvchi"
+},
+{
+"i": 171,
+"uz": "Dushmanning yollanma askarlari: yaqin jang va uzoqdan zarba kuchi −20%."
+},
+{
+"i": 172,
+"uz": "Taktik"
+},
+{
+"i": 173,
+"uz": "O'z va ittifoqchi askarlar hamda qamal qurollari: egallash kuchi +1, yaqin jang va uzoqdan zarba kuchi +20%."
+},
+{
+"i": 174,
+"uz": "Otliq qo'shin sarkardasi"
+},
+{
+"i": 175,
+"uz": "Yaqin jang otliqlari: yaqin jang zarba kuchi +30%."
+},
+{
+"i": 176,
+"uz": "Rimni talagan"
+},
+{
+"i": 177,
+"uz": "Odamlar, qamal qurollari va kemalardan +15 metall o'ljasi olinadi."
+},
+{
+"i": 178,
+"uz": "Kelt lashkarboshisi"
+},
+{
+"i": 179,
+"uz": "Askarlar va qamal qurollari: egallash kuchi +1, yaqin jang va uzoqdan zarba kuchi +20%."
+},
+{
+"i": 180,
+"uz": "Urushga tayyorgarlik"
+},
+{
+"i": 181,
+"uz": "Balandlik"
+},
+{
+"i": 182,
+"uz": "Uzoqdan otuvchi birliklar: masofa +5, yaqin jang birliklari: masofa +2."
+},
+{
+"i": 183,
+"uz": "Arauzion qahramoni"
+},
+{
+"i": 184,
+"uz": "Askarlar: zarba kuchi +10%"
+},
+{
+"i": 185,
+"uz": "Talonchilik bosqinlari"
+},
+{
+"i": 186,
+"uz": "Odamlar, qamal qurollari va kemalardan +15 oziq-ovqat va yog'och o'ljasi olinadi."
+},
+{
+"i": 187,
+"uz": "Terror Cimbricus"
+},
+{
+"i": 188,
+"uz": "Dushman askarlari, kemalari, qamal qurollari va inshootlari: ko'rish masofasi -20 metr."
+},
+{
+"i": 189,
+"uz": "Furor Teutonicus"
+},
+{
+"i": 190,
+"uz": "Yaqin jang fuqaro piyodalari: tezlik +25%."
+},
+{
+"i": 191,
+"uz": "Jangchi shoh"
+},
+{
+"i": 192,
+"uz": "Tevtobod qudratli jangchi edi. Tevtobod: sog'liq +500 va harakat tezligi +30%"
+},
+{
+"i": 193,
+"uz": "Shimoliy qo'shin"
+},
+{
+"i": 194,
+"uz": "Askarlar: unvon oshishi uchun tajriba −20%."
+},
+{
+"i": 195,
+"uz": "Janubiy qo'shin"
+},
+{
+"i": 196,
+"uz": "O'z va ittifoqchi askarlar: ko'rish masofasi +25%."
+},
+{
+"i": 197,
+"uz": "Devorlar: sog'liq tiklanish tezligi +10."
+},
+{
+"i": 198,
+"uz": "Konfutsiycha islohotlar"
+},
+{
+"i": 199,
+"uz": "Otliqlar: zarba kuchi +20%."
+},
+{
+"i": 200,
+"uz": "Osmon amri"
+},
+{
+"i": 201,
+"uz": "Saralangan jangchilar: egallash kuchi +2, yaqin jang va uzoqdan zarba kuchi +20%."
+},
+{
+"i": 202,
+"uz": "Dushman otliqlari: yaqin jang va uzoqdan zarba kuchi −10%."
+},
+{
+"i": 203,
+"uz": "Ruhlangan mudofaa"
+},
+{
+"i": 204,
+"uz": "U ichkarida turganida, inshootda ichkaridagi birliklar hisobiga egallash ballarining tiklanish tezligi +1 bo'ladi."
+},
+{
+"i": 205,
+"uz": "U ichkarida turganida, inshoot yoki qamal minorasining o'qlar soni +75% bo'ladi."
+},
+{
+"i": 206,
+"uz": "Mard himoyachi"
+},
+{
+"i": 207,
+"uz": "Askarlar: ezish, chopish va sanchishdan himoya +1."
+},
+{
+"i": 208,
+"uz": "Jang ishtiyoqi"
+},
+{
+"i": 209,
+"uz": "Safarbarlik"
+},
+{
+"i": 210,
+"uz": "Askarlar: resurs narxi −15%, tayyorlash vaqti −20%."
+},
+{
+"i": 211,
+"uz": "Askarlar: harakat tezligi +20%."
+},
+{
+"i": 212,
+"uz": "O'lja"
+},
+{
+"i": 213,
+"uz": "Askarlar va qamal qurollari +100% resurs o'ljasi oladi."
+},
+{
+"i": 214,
+"uz": "Jangchi malika"
+},
+{
+"i": 215,
+"uz": "Apedemak izdoshi"
+},
+{
+"i": 216,
+"uz": "Apedemak ibodatxonasi: resurs narxi va qurilish vaqti −30%. Apedemak ibodatxonasi soqchisi: resurs narxi va tayyorlash vaqti −30%."
+},
+{
+"i": 217,
+"uz": "Dindorlar qirg'ini"
+},
+{
+"i": 218,
+"uz": "Dushman tabiblari: davolash kuchi −100%."
+},
+{
+"i": 219,
+"uz": "Kush xaloskori"
+},
+{
+"i": 220,
+"uz": "Askarlar va fillar: yaqin jang va uzoqdan zarba kuchi +15%, +50% resurs o'ljasi oladi."
+},
+{
+"i": 221,
+"uz": "Harbiy kemalar tuhfasi"
+},
+{
+"i": 222,
+"uz": "Kushit triremalari: yog'och va metall narxi −50."
+},
+{
+"i": 223,
+"uz": "Shiddatli istilo"
+},
+{
+"i": 224,
+"uz": "Askarlar: zarba kuchi +10%, harakat tezligi +15%."
+},
+{
+"i": 225,
+"uz": "Yengilmas"
+},
+{
+"i": 226,
+"uz": "Dushman askarlari va inshootlari: zarba kuchi −10%."
+},
+{
+"i": 227,
+"uz": "Fotih"
+},
+{
+"i": 228,
+"uz": "Dushmanning Fuqarolik markazlari: ichkaridagi birliklar hisobiga egallash ballarining tiklanish tezligi −50%."
+},
+{
+"i": 229,
+"uz": "Taxiarchès"
+},
+{
+"i": 230,
+"uz": "Piyoda uzun nayzachilar: egallash kuchi +20%, yaqin jang zarba kuchi +20%."
+},
+{
+"i": 231,
+"uz": "Qamalchi"
+},
+{
+"i": 232,
+"uz": "Qamal qurollari: ezish, chopish va sanchishdan himoya +1, yaqin jang va uzoqdan zarba kuchi +20%, otish masofasi +10%, ko'rish masofasi +10%."
+},
+{
+"i": 233,
+"uz": "Makedoniyaning yuksalishi"
+},
+{
+"i": 234,
+"uz": "Pirr g'alabasi"
+},
+{
+"i": 235,
+"uz": "Askarlar: yaqin jang va uzoqdan zarba kuchi +20%, sog'liq −15%."
+},
+{
+"i": 236,
+"uz": "Ibodatxonalar: resurs narxi va qurilish vaqti −50%. Ibodatxona texnologiyalari: resurs narxi va tadqiqot vaqti −50%."
+},
+{
+"i": 237,
+"uz": "Buddizm"
+},
+{
+"i": 238,
+"uz": "Barcha texnologiyalar: resurs narxi −20% va tadqiqot vaqti −30%."
+},
+{
+"i": 239,
+"uz": "Ustoz"
+},
+{
+"i": 240,
+"uz": "Tiklanish"
+},
+{
+"i": 241,
+"uz": "Imperiya bunyodkori"
+},
+{
+"i": 242,
+"uz": "Fillar va askarlar: ezish, chopish va sanchishdan himoya +1."
+},
+{
+"i": 243,
+"uz": "Fillar korpusi"
+},
+{
+"i": 244,
+"uz": "Fillar: zarba berish tezligi +15%, harakat tezligi +10%."
+},
+{
+"i": 245,
+"uz": "Oldingi safdagi yo'lboshchi"
+},
+{
+"i": 246,
+"uz": "Otliqlar: egallash kuchi +1, yaqin jang va uzoqdan zarba kuchi +20%."
+},
+{
+"i": 247,
+"uz": "Yetakchilik"
+},
+{
+"i": 248,
+"uz": "Askarlar, qamal qurollari, savdogarlar va savdo kemalari: harakat tezligi +15%."
+},
+{
+"i": 249,
+"uz": "Boshqaruvchi"
+},
+{
+"i": 250,
+"uz": "Ishchilar: qurish tezligi +25% va yig'ish tezligi +15% ga oshadi."
+},
+{
+"i": 251,
+"uz": "Yunonistonga bostirib kirgan"
+},
+{
+"i": 252,
+"uz": "Devorbuzarlar, fillar va saralangan piyodalar: sog'liq +25%."
+},
+{
+"i": 253,
+"uz": "Vatanparvar"
+},
+{
+"i": 254,
+"uz": "Askarlar va qamal qurollari: yaqin jang va uzoqdan zarbalar orasidagi vaqt −20%."
+},
+{
+"i": 255,
+"uz": "Ittifoqchi qahramonlar: sog'liq +10%."
+},
+{
+"i": 256,
+"uz": "Hukmdor rafiqasi"
+},
+{
+"i": 257,
+"uz": "Dushman qahramonlari: sog'liq −10%."
+},
+{
+"i": 258,
+"uz": "Qurilish homiysi"
+},
+{
+"i": 259,
+"uz": "Quruvchilar: qurish tezligi +10%."
+},
+{
+"i": 260,
+"uz": "Yollanma askarlar homiysi"
+},
+{
+"i": 261,
+"uz": "Yollanma askarlar: resurs narxi −35%."
+},
+{
+"i": 262,
+"uz": "Rafiya"
+},
+{
+"i": 263,
+"uz": "Uzun nayzachilar: sog'liq +40%."
+},
+{
+"i": 264,
+"uz": "Otliqlar: yaqin jang va uzoqdan zarba kuchi +15%."
+},
+{
+"i": 265,
+"uz": "Rim qilichi"
+},
+{
+"i": 266,
+"uz": "Dushman piyodalari: yaqin jang va uzoqdan zarba kuchi −10%."
+},
+{
+"i": 267,
+"uz": "Rim qalqoni"
+},
+{
+"i": 268,
+"uz": "Odamlar va inshootlar: ezish, chopish va sanchishdan himoya +1."
+},
+{
+"i": 269,
+"uz": "Triumf"
+},
+{
+"i": 270,
+"uz": "Askarlar va qamal qurollari: egallash kuchi +2, yaqin jang va uzoqdan zarba kuchi +20%."
+},
+{
+"i": 271,
+"uz": "Ilarchès"
+},
+{
+"i": 272,
+"uz": "Otliqlar: ezish, chopish va sanchishdan himoya +2."
+},
+{
+"i": 273,
+"uz": "Dong'i ketgan fotih"
+},
+{
+"i": 274,
+"uz": "Dushman inshootlari, kemalari va qamal qurollari: sog'liq −20%."
+},
+{
+"i": 275,
+"uz": "Zooiarchos"
+},
+{
+"i": 276,
+"uz": "Saralangan fillar: yaqin jang zarba kuchi +20%, harakat tezligi +20%."
+},
+{
+"i": 277,
+"uz": "Buyuk qo'zg'olon"
+},
+{
+"i": 278,
+"uz": "Askarlar: metall narxi va tayyorlash vaqti −25%."
+},
+{
+"i": 279,
+"uz": "Agis: sog'liq +50%."
+},
+{
+"i": 280,
+"uz": "So'nggi jang"
+},
+{
+"i": 281,
+"uz": "Ilotlar islohoti"
+},
+{
+"i": 282,
+"uz": "Fuqaro piyoda nayza otuvchilar: ezish, chopish va sanchishdan himoya +1, uzoqdan sanchish zarbasi +25%."
+},
+{
+"i": 283,
+"uz": "Nayzachilar: egallash kuchi +1, yaqin jang zarba kuchi +25%."
+},
+{
+"i": 284,
+"uz": "Devorbuzar jamoasi"
+},
+{
+"i": 285,
+"uz": "Devorbuzarlar: ichkaridagi har bir askar uchun tezlik +0.15."
+}
+]

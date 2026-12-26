@@ -1,0 +1,1298 @@
+[
+{
+"i": 0,
+"uz": "Turli (vaqtli) ta'sirlar."
+},
+{
+"i": 1,
+"uz": "Holat ta'siri"
+},
+{
+"i": 2,
+"uz": "Nishonning bosib olish ochkolarini kamaytiradi."
+},
+{
+"i": 3,
+"uz": "Bosib olish"
+},
+{
+"i": 4,
+"uz": "Nishonning sog'lig'ini kamaytiradi."
+},
+{
+"i": 5,
+"uz": "Zarar"
+},
+{
+"i": 6,
+"uz": "Ezish"
+},
+{
+"i": 7,
+"uz": "Qo'pol kuch bilan yetkaziladigan zarar, masalan, to'qmoq bilan urish yoki oyoq ostida toptash."
+},
+{
+"i": 8,
+"uz": "Olov"
+},
+{
+"i": 9,
+"uz": "Yonayotgan narsalar, masalan, mash'ala yoki olovli o'q yetkazadigan zarar."
+},
+{
+"i": 10,
+"uz": "Chopish"
+},
+{
+"i": 11,
+"uz": "O'tkir narsalar bilan kesish yoki chopish orqali yetkaziladigan zarar, masalan, qilich yoki bolta bilan."
+},
+{
+"i": 12,
+"uz": "Sanchish"
+},
+{
+"i": 13,
+"uz": "Uchi o'tkir narsalar, masalan, o'q yoki nayza yetkazadigan zarar."
+},
+{
+"i": 14,
+"uz": "Zahar"
+},
+{
+"i": 15,
+"uz": "Zaharli yoki zaharlangan narsalar, masalan, ilon yoki zaharlangan qurol yetkazadigan zarar."
+},
+{
+"i": 16,
+"uz": "Bu birlik olov zarari yetkazadi."
+},
+{
+"i": 17,
+"uz": "Yonmoqda"
+},
+{
+"i": 18,
+"uz": "Bu birlik yonmoqda."
+},
+{
+"i": 19,
+"uz": "Bu birlik zahar zarari yetkazadi."
+},
+{
+"i": 20,
+"uz": "Zaharlangan"
+},
+{
+"i": 21,
+"uz": "Bu birlik zaharlangan."
+},
+{
+"i": 22,
+"uz": "Iskandar Zulqarnayn qo'shini."
+},
+{
+"i": 23,
+"uz": "Iskandar Zulqarnayn qo'shini"
+},
+{
+"i": 24,
+"uz": "Strategik xaritada qo'shin mana shunday ko'rinadi."
+},
+{
+"i": 25,
+"uz": "Makedoniya qo'shini"
+},
+{
+"i": 26,
+"uz": "Makedoniya qo'shini"
+},
+{
+"i": 27,
+"uz": "Leonid I qo'shini."
+},
+{
+"i": 28,
+"uz": "Leonid I qo'shini"
+},
+{
+"i": 29,
+"uz": "Bozor"
+},
+{
+"i": 30,
+"uz": "Manzilgoh"
+},
+{
+"i": 31,
+"uz": "Kichik yunon polisi"
+},
+{
+"i": 32,
+"uz": "Bu kichik yunon shahri."
+},
+{
+"i": 33,
+"uz": "Yunon polisi"
+},
+{
+"i": 34,
+"uz": "Bu yirik yunon shahri."
+},
+{
+"i": 35,
+"uz": "Diniy ziyoratgoh"
+},
+{
+"i": 36,
+"uz": "Yunon diniy ziyoratgohi"
+},
+{
+"i": 37,
+"uz": "Panjalar"
+},
+{
+"i": 38,
+"uz": "Qora ayiq"
+},
+{
+"i": 39,
+"uz": "Ursus americanus"
+},
+{
+"i": 40,
+"uz": "Qo'ng'ir ayiq"
+},
+{
+"i": 41,
+"uz": "Ursus arctos"
+},
+{
+"i": 42,
+"uz": "Oq ayiq"
+},
+{
+"i": 43,
+"uz": "Ursus maritimus"
+},
+{
+"i": 44,
+"uz": "Qoziq tishlar"
+},
+{
+"i": 45,
+"uz": "Yovvoyi cho'chqa"
+},
+{
+"i": 46,
+"uz": "Sus scrofa"
+},
+{
+"i": 47,
+"uz": "Bir o'rkachli tuya"
+},
+{
+"i": 48,
+"uz": "Camelus dromedarius"
+},
+{
+"i": 49,
+"uz": "Shoxlar"
+},
+{
+"i": 50,
+"uz": "Buqa"
+},
+{
+"i": 51,
+"uz": "Bos taurus taurus"
+},
+{
+"i": 52,
+"uz": "Sigir"
+},
+{
+"i": 53,
+"uz": "Sanga qoramoli"
+},
+{
+"i": 54,
+"uz": "Bos taurus africanus"
+},
+{
+"i": 55,
+"uz": "Zebu"
+},
+{
+"i": 56,
+"uz": "Bos taurus indicus"
+},
+{
+"i": 57,
+"uz": "Tovuq"
+},
+{
+"i": 58,
+"uz": "Gallus gallus domesticus"
+},
+{
+"i": 59,
+"uz": "Tishlar"
+},
+{
+"i": 60,
+"uz": "Nil timsohi"
+},
+{
+"i": 61,
+"uz": "Crocodylus niloticus"
+},
+{
+"i": 62,
+"uz": "Asl bug'u"
+},
+{
+"i": 63,
+"uz": "Cervus elaphus"
+},
+{
+"i": 64,
+"uz": "So'yloq tishlar"
+},
+{
+"i": 65,
+"uz": "Mastif"
+},
+{
+"i": 66,
+"uz": "Canis lupus familiaris"
+},
+{
+"i": 67,
+"uz": "Bo'ribosar"
+},
+{
+"i": 68,
+"uz": "Eshak"
+},
+{
+"i": 69,
+"uz": "Equus africanus asinus"
+},
+{
+"i": 70,
+"uz": "Xartum"
+},
+{
+"i": 71,
+"uz": "Afrika savanna fili"
+},
+{
+"i": 72,
+"uz": "Loxodonta africana"
+},
+{
+"i": 73,
+"uz": "Afrika savanna filining bolasi"
+},
+{
+"i": 74,
+"uz": "Osiyo fili"
+},
+{
+"i": 75,
+"uz": "Elephas maximus"
+},
+{
+"i": 76,
+"uz": "Osiyo filining bolasi"
+},
+{
+"i": 77,
+"uz": "Afrika o'rmon fili"
+},
+{
+"i": 78,
+"uz": "Loxodonta cyclotis"
+},
+{
+"i": 79,
+"uz": "Qutb tulkisi"
+},
+{
+"i": 80,
+"uz": "Vulpes lagopus"
+},
+{
+"i": 81,
+"uz": "Malla tulki"
+},
+{
+"i": 82,
+"uz": "Vulpes vulpes"
+},
+{
+"i": 83,
+"uz": "Tomson g'izoli"
+},
+{
+"i": 84,
+"uz": "Eudorcas thomsonii"
+},
+{
+"i": 85,
+"uz": "Jirafa"
+},
+{
+"i": 86,
+"uz": "Giraffa camelopardalis"
+},
+{
+"i": 87,
+"uz": "Yosh jirafa"
+},
+{
+"i": 88,
+"uz": "Echki"
+},
+{
+"i": 89,
+"uz": "Capra aegagrus hircus"
+},
+{
+"i": 90,
+"uz": "Begemot"
+},
+{
+"i": 91,
+"uz": "Hippopotamus amphibius"
+},
+{
+"i": 92,
+"uz": "Ot"
+},
+{
+"i": 93,
+"uz": "Equus ferus caballus"
+},
+{
+"i": 94,
+"uz": "Poni"
+},
+{
+"i": 95,
+"uz": "Sher"
+},
+{
+"i": 96,
+"uz": "Panthera leo"
+},
+{
+"i": 97,
+"uz": "Urg'ochi sher"
+},
+{
+"i": 98,
+"uz": "Mushk ho'kizi"
+},
+{
+"i": 99,
+"uz": "Ovibos moschatus"
+},
+{
+"i": 100,
+"uz": "Tovus"
+},
+{
+"i": 101,
+"uz": "Pavo cristatus"
+},
+{
+"i": 102,
+"uz": "Cho'chqa"
+},
+{
+"i": 103,
+"uz": "Sus scrofa domesticus"
+},
+{
+"i": 104,
+"uz": "Yonayotgan cho'chqa"
+},
+{
+"i": 105,
+"uz": "Cho'chqa bolasi"
+},
+{
+"i": 106,
+"uz": "Quyon"
+},
+{
+"i": 107,
+"uz": "Oryctolagus cuniculus"
+},
+{
+"i": 108,
+"uz": "Shox"
+},
+{
+"i": 109,
+"uz": "Oq karkidon"
+},
+{
+"i": 110,
+"uz": "Ceratotherium simum"
+},
+{
+"i": 111,
+"uz": "Katta oq akula"
+},
+{
+"i": 112,
+"uz": "Carcharodon carcharias"
+},
+{
+"i": 113,
+"uz": "Qo'y"
+},
+{
+"i": 114,
+"uz": "Ovis aries"
+},
+{
+"i": 115,
+"uz": "Yo'lbars"
+},
+{
+"i": 116,
+"uz": "Panthera tigris"
+},
+{
+"i": 117,
+"uz": "Morj"
+},
+{
+"i": 118,
+"uz": "Odobenus rosmarus"
+},
+{
+"i": 119,
+"uz": "Finval kiti"
+},
+{
+"i": 120,
+"uz": "Balaenoptera physalus"
+},
+{
+"i": 121,
+"uz": "Bukri kit"
+},
+{
+"i": 122,
+"uz": "Megaptera novaeangliae"
+},
+{
+"i": 123,
+"uz": "Ko'k gnu"
+},
+{
+"i": 124,
+"uz": "Connochaetes taurinus"
+},
+{
+"i": 125,
+"uz": "Bo'ri"
+},
+{
+"i": 126,
+"uz": "Canis lupus"
+},
+{
+"i": 127,
+"uz": "Qutb bo'risi"
+},
+{
+"i": 128,
+"uz": "Oddiy zebra"
+},
+{
+"i": 129,
+"uz": "Equus quagga"
+},
+{
+"i": 130,
+"uz": "Tilapiya"
+},
+{
+"i": 131,
+"uz": "Tunes"
+},
+{
+"i": 132,
+"uz": "Olma"
+},
+{
+"i": 133,
+"uz": "Banan"
+},
+{
+"i": 134,
+"uz": "Rezavorlar"
+},
+{
+"i": 135,
+"uz": "Xurmo palmasi"
+},
+{
+"i": 136,
+"uz": "Anjir"
+},
+{
+"i": 137,
+"uz": "Uzum"
+},
+{
+"i": 138,
+"uz": "Xo'roz"
+},
+{
+"i": 139,
+"uz": "Dorik ustun"
+},
+{
+"i": 140,
+"uz": "Apollon"
+},
+{
+"i": 141,
+"uz": "Disk otuvchi"
+},
+{
+"i": 142,
+"uz": "Isidaning sig'inish haykali"
+},
+{
+"i": 143,
+"uz": "Poseydon"
+},
+{
+"i": 144,
+"uz": "Kapitoliy bo'risi"
+},
+{
+"i": 145,
+"uz": "Buyuk piramida"
+},
+{
+"i": 146,
+"uz": "Kichik piramida"
+},
+{
+"i": 147,
+"uz": "Rim minbari"
+},
+{
+"i": 148,
+"uz": "Kelt tik toshi"
+},
+{
+"i": 149,
+"uz": "Rim ustuni"
+},
+{
+"i": 150,
+"uz": "Misr haykali"
+},
+{
+"i": 151,
+"uz": "Kushit haykali"
+},
+{
+"i": 152,
+"uz": "Tosh resursi"
+},
+{
+"i": 153,
+"uz": "Kushit qush haykali"
+},
+{
+"i": 154,
+"uz": "Apedemak sher haykali"
+},
+{
+"i": 155,
+"uz": "Ammon-Ra qo'chqor haykali"
+},
+{
+"i": 156,
+"uz": "Lamassu haykali"
+},
+{
+"i": 157,
+"uz": "Rim haykali"
+},
+{
+"i": 158,
+"uz": "Vayron bo'lgan xo'jalik ombori"
+},
+{
+"i": 159,
+"uz": "Vayron bo'lgan uy"
+},
+{
+"i": 160,
+"uz": "Vayron bo'lgan inshoot"
+},
+{
+"i": 161,
+"uz": "Vayron bo'lgan minora"
+},
+{
+"i": 162,
+"uz": "Bitmagan yunon ibodatxonasi"
+},
+{
+"i": 163,
+"uz": "Oziq-ovqat xazinasi"
+},
+{
+"i": 164,
+"uz": "Yarim ko'milgan bochkalar"
+},
+{
+"i": 165,
+"uz": "Fors oziq-ovqat zaxiralari"
+},
+{
+"i": 166,
+"uz": "Fors oziq-ovqat xazinasi"
+},
+{
+"i": 167,
+"uz": "Oltin po'stin"
+},
+{
+"i": 168,
+"uz": "Sirli quti"
+},
+{
+"i": 169,
+"uz": "Fors mollari"
+},
+{
+"i": 170,
+"uz": "Fors gilamlari"
+},
+{
+"i": 171,
+"uz": "Temir qurollar"
+},
+{
+"i": 172,
+"uz": "Pegas"
+},
+{
+"i": 173,
+"uz": "Cho'kkan kema"
+},
+{
+"i": 174,
+"uz": "Cho'kkan kema yuki"
+},
+{
+"i": 175,
+"uz": "Argo"
+},
+{
+"i": 176,
+"uz": "Afsonaviy xazina"
+},
+{
+"i": 177,
+"uz": "Qahramon Tesey va uning argonavtlarining afsonaviy kemasi."
+},
+{
+"i": 178,
+"uz": "Tosh xazinasi"
+},
+{
+"i": 179,
+"uz": "Yo'nilgan granit"
+},
+{
+"i": 180,
+"uz": "Yo'nilgan tosh"
+},
+{
+"i": 181,
+"uz": "Yo'nilgan qumtosh"
+},
+{
+"i": 182,
+"uz": "Yog'och xazinasi"
+},
+{
+"i": 183,
+"uz": "Arralangan taxta"
+},
+{
+"i": 184,
+"uz": "Akatsiya"
+},
+{
+"i": 185,
+"uz": "Qari akatsiya"
+},
+{
+"i": 186,
+"uz": "Halab qarag'ayi"
+},
+{
+"i": 187,
+"uz": "Bambuk"
+},
+{
+"i": 188,
+"uz": "Ajdar bambuk"
+},
+{
+"i": 189,
+"uz": "Banyan"
+},
+{
+"i": 190,
+"uz": "Baobab"
+},
+{
+"i": 191,
+"uz": "Baobab ko'chati"
+},
+{
+"i": 192,
+"uz": "Yosh baobab"
+},
+{
+"i": 193,
+"uz": "Chidamli buta"
+},
+{
+"i": 194,
+"uz": "Butazor"
+},
+{
+"i": 195,
+"uz": "Quruq butazor"
+},
+{
+"i": 196,
+"uz": "Shoxdaraxt"
+},
+{
+"i": 197,
+"uz": "Atlas kedri ko'chati"
+},
+{
+"i": 198,
+"uz": "Atlas kedri"
+},
+{
+"i": 199,
+"uz": "Gullagan olcha"
+},
+{
+"i": 200,
+"uz": "Krit xurmo palmasi"
+},
+{
+"i": 201,
+"uz": "Sarv"
+},
+{
+"i": 202,
+"uz": "Bargli daraxt"
+},
+{
+"i": 203,
+"uz": "Qayrag'och"
+},
+{
+"i": 204,
+"uz": "Yevropa qora qayini"
+},
+{
+"i": 205,
+"uz": "Oq qayin"
+},
+{
+"i": 206,
+"uz": "Oq qarag'ay"
+},
+{
+"i": 207,
+"uz": "Oq qarag'ay ko'chati"
+},
+{
+"i": 208,
+"uz": "Tikanli archa"
+},
+{
+"i": 209,
+"uz": "Mangra daraxti"
+},
+{
+"i": 210,
+"uz": "Zarang"
+},
+{
+"i": 211,
+"uz": "O'rta yer dengizi yelpig'ich palmasi"
+},
+{
+"i": 212,
+"uz": "Eman"
+},
+{
+"i": 213,
+"uz": "Tosh eman"
+},
+{
+"i": 214,
+"uz": "Vengriya emani"
+},
+{
+"i": 215,
+"uz": "Katta eman"
+},
+{
+"i": 216,
+"uz": "Zaytun"
+},
+{
+"i": 217,
+"uz": "Areka palmasi"
+},
+{
+"i": 218,
+"uz": "Dum palmasi"
+},
+{
+"i": 219,
+"uz": "Palmira palmasi"
+},
+{
+"i": 220,
+"uz": "Qirol palmasi"
+},
+{
+"i": 221,
+"uz": "Palma"
+},
+{
+"i": 222,
+"uz": "Tropik palma"
+},
+{
+"i": 223,
+"uz": "Qarag'ay"
+},
+{
+"i": 224,
+"uz": "Qora qarag'ay"
+},
+{
+"i": 225,
+"uz": "Dengiz bo'yi qarag'ayi"
+},
+{
+"i": 226,
+"uz": "Terak"
+},
+{
+"i": 227,
+"uz": "Qora terak"
+},
+{
+"i": 228,
+"uz": "Senegal xurmo palmasi"
+},
+{
+"i": 229,
+"uz": "Bo'g'uvchi anjir"
+},
+{
+"i": 230,
+"uz": "Yulg'un"
+},
+{
+"i": 231,
+"uz": "Tik daraxti"
+},
+{
+"i": 232,
+"uz": "Tuna daraxti"
+},
+{
+"i": 233,
+"uz": "Tropik o'rmon daraxti"
+},
+{
+"i": 234,
+"uz": "Quruvchi"
+},
+{
+"i": 235,
+"uz": "Buta"
+},
+{
+"i": 236,
+"uz": "Katafrakt otliq"
+},
+{
+"i": 237,
+"uz": "Katafrakt"
+},
+{
+"i": 238,
+"uz": "Jang aravasi"
+},
+{
+"i": 239,
+"uz": "O't olgan"
+},
+{
+"i": 240,
+"uz": "Uzun qilich"
+},
+{
+"i": 241,
+"uz": "Yollanma askar"
+},
+{
+"i": 242,
+"uz": "Qaroqchi"
+},
+{
+"i": 243,
+"uz": "Aylanma tegirmon"
+},
+{
+"i": 244,
+"uz": "Aylanma tegirmon"
+},
+{
+"i": 245,
+"uz": "Yig'ilgan oziq-ovqat topshiriladigan joy. Atrofda oziq-ovqat yetishtirishni oshirish uchun bulardan birini bosib oling."
+},
+{
+"i": 246,
+"uz": "Ziyoratgoh"
+},
+{
+"i": 247,
+"uz": "Oliy tabiblarni tayyorlang va ichkariga joylangan birliklarni davolang."
+},
+{
+"i": 248,
+"uz": "Savdo posti"
+},
+{
+"i": 249,
+"uz": "Harakat to'sig'i"
+},
+{
+"i": 250,
+"uz": "Harakatlanish va qurilishga yo'l qo'ymaydigan joylashtirish to'sig'i."
+},
+{
+"i": 251,
+"uz": "To'sqich"
+},
+{
+"i": 252,
+"uz": "Qurilishga yo'l qo'ymaydigan, lekin harakatlanishga xalal bermaydigan joylashtirish to'sig'i"
+},
+{
+"i": 253,
+"uz": "Joylashtirish to'sig'i"
+},
+{
+"i": 254,
+"uz": "Shunday uylari bor sivilizatsiyalarda 10 aholilik uyga aylanadi, boshqa sivilizatsiyalarda o'chiriladi"
+},
+{
+"i": 255,
+"uz": "Shunday uylari bor sivilizatsiyalarda 5 aholilik uyga aylanadi, boshqa sivilizatsiyalarda o'chiriladi"
+},
+{
+"i": 256,
+"uz": "Faqat yaqin jang piyodalari uchun, kamida 16 ta kerak."
+},
+{
+"i": 257,
+"uz": "Otliqlarga qarshi"
+},
+{
+"i": 258,
+"uz": "Otliqlarga qarshi jang qilish uchun yaqin jang piyodalarining kvadrat safi."
+},
+{
+"i": 259,
+"uz": "Jang safi"
+},
+{
+"i": 260,
+"uz": "Old tomondan hujum qilish uchun odatiy saf."
+},
+{
+"i": 261,
+"uz": "Kamida 4 ta askar yoki qamal quroli kerak."
+},
+{
+"i": 262,
+"uz": "To'rtburchak"
+},
+{
+"i": 263,
+"uz": "Hamma tomonni himoya qiladigan kvadrat saf."
+},
+{
+"i": 264,
+"uz": "Tezlashtirilgan yurish"
+},
+{
+"i": 265,
+"uz": "Xavfli yurishlar uchun zich kolonna safi."
+},
+{
+"i": 266,
+"uz": "Ochiq kolonna"
+},
+{
+"i": 267,
+"uz": "Ochiq maydonni kesib o'tish uchun siyrak saf."
+},
+{
+"i": 268,
+"uz": "Kamida 8 ta askar yoki qamal quroli kerak."
+},
+{
+"i": 269,
+"uz": "Qanot"
+},
+{
+"i": 270,
+"uz": "Yon tomonlarni himoya qilish yoki dushman qanotiga kutilmaganda hujum qilish uchun saf."
+},
+{
+"i": 271,
+"uz": "Zich saf"
+},
+{
+"i": 272,
+"uz": "Moslashuvchan zich chiziqli saf."
+},
+{
+"i": 273,
+"uz": "Siyrak saf"
+},
+{
+"i": 274,
+"uz": "Ochiq maydondagi jang uchun siyrak saf."
+},
+{
+"i": 275,
+"uz": "Safsiz"
+},
+{
+"i": 276,
+"uz": "Faqat hoplit piyodalar uchun, kamida 10 ta kerak."
+},
+{
+"i": 277,
+"uz": "Falanga"
+},
+{
+"i": 278,
+"uz": "Hoplit piyodalarning qalqon devorini hosil qiluvchi jips safi."
+},
+{
+"i": 279,
+"uz": "Tarqalish"
+},
+{
+"i": 280,
+"uz": "Faqat nayzachi piyodalar uchun, kamida 10 ta kerak."
+},
+{
+"i": 281,
+"uz": "Qalqon devori"
+},
+{
+"i": 282,
+"uz": "Nayzachi piyodalarning qalqon devorini hosil qiluvchi jips safi."
+},
+{
+"i": 283,
+"uz": "Kamida 4 ta kema kerak."
+},
+{
+"i": 284,
+"uz": "Manyovr kolonnasi"
+},
+{
+"i": 285,
+"uz": "Flot manyovrlari uchun kolonna safi."
+},
+{
+"i": 286,
+"uz": "Kamida 8 ta kema kerak."
+},
+{
+"i": 287,
+"uz": "Qanot safi"
+},
+{
+"i": 288,
+"uz": "Yon tomonlarni himoya qilish yoki dushman qanotlariga kutilmaganda hujum qilish uchun saf."
+},
+{
+"i": 289,
+"uz": "Flot jang safi"
+},
+{
+"i": 290,
+"uz": "Old tomondan hujum qilish uchun odatiy flot safi."
+},
+{
+"i": 291,
+"uz": "Faqat uzoqdan otuvchi askarlar uchun, kamida 2 ta kerak."
+},
+{
+"i": 292,
+"uz": "Tarqoq jang"
+},
+{
+"i": 293,
+"uz": "Razvedka, pistirma yoki «ur-qoch» usuli uchun siyrak saf."
+},
+{
+"i": 294,
+"uz": "Faqat uzun nayzachi piyodalar uchun, kamida 16 ta kerak."
+},
+{
+"i": 295,
+"uz": "Sintagma"
+},
+{
+"i": 296,
+"uz": "Uzun nayzachi piyodalarning mudofaa devorini hosil qiluvchi jips safi."
+},
+{
+"i": 297,
+"uz": "Toshbaqa"
+},
+{
+"i": 298,
+"uz": "Yaqin jang piyodalarining qalqon qobig'ini hosil qiluvchi jips safi."
+},
+{
+"i": 299,
+"uz": "Faqat otliqlar uchun, kamida 6 ta kerak."
+},
+{
+"i": 300,
+"uz": "Pona"
+},
+{
+"i": 301,
+"uz": "Dushman saflarini yorib o'tish uchun uchburchak otliqlar safi."
+},
+{
+"i": 302,
+"uz": "Yig'ilish nuqtasi bayrog'i"
+},
+{
+"i": 303,
+"uz": "Josus"
+},
+{
+"i": 304,
+"uz": "Kamida 2 ta askar yoki qamal quroli kerak."
+},
+{
+"i": 305,
+"uz": "Tabiat"
+},
+{
+"i": 306,
+"uz": "Baliq"
+},
+{
+"i": 307,
+"uz": "Oziq-ovqat uchun baliq tuting."
+},
+{
+"i": 308,
+"uz": "Meva"
+},
+{
+"i": 309,
+"uz": "Oziq-ovqat uchun meva tering."
+},
+{
+"i": 310,
+"uz": "Metall koni"
+},
+{
+"i": 311,
+"uz": "Metall uchun ruda qazing."
+},
+{
+"i": 312,
+"uz": "Tosh koni"
+},
+{
+"i": 313,
+"uz": "Tosh uchun qoya toshlarini kesing."
+},
+{
+"i": 314,
+"uz": "Vayronalar"
+},
+{
+"i": 315,
+"uz": "Tosh uchun vayronalarni buzing."
+},
+{
+"i": 316,
+"uz": "Xazina"
+},
+{
+"i": 317,
+"uz": "Resurslar uchun xazinalarni yig'ing."
+},
+{
+"i": 318,
+"uz": "Daraxt"
+},
+{
+"i": 319,
+"uz": "Yog'och uchun daraxt kesing."
+},
+{
+"i": 320,
+"uz": "Inshoot"
+},
+{
+"i": 321,
+"uz": "Birlik"
+},
+{
+"i": 322,
+"uz": "Devor"
+},
+{
+"i": 323,
+"uz": "Hududni devor bilan o'rab oling."
+}
+]

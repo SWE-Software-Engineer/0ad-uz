@@ -22,7 +22,7 @@ msgstr "[font=\"sans-bold-16\"]Grafika sozlamalari[font=\"sans-14\"]"
 
 #: gui/manual/intro.txt:5
 msgid "You can switch between fullscreen and windowed mode by pressing Alt + Enter. In windowed mode, you can resize the window. If the game runs too slowly, you can change some settings in the options window: try disabling the “High-quality water effects” and “Shadows” options."
-msgstr "Alt + Enter tugmalarini bosib, to'liq ekran va oyna rejimi o'rtasida almashishingiz mumkin. Oyna rejimida oyna o'lchamini o'zgartirsa bo'ladi. Agar o'yin juda sekin ishlasa, sozlamalar oynasida ayrim sozlamalarni o'zgartirishingiz mumkin: “Yuqori sifatli suv effektlari” va “Soyalar” sozlamalarini o'chirib ko'ring."
+msgstr "Option + Return tugmalarini bosib, to'liq ekran va oyna rejimi o'rtasida almashishingiz mumkin. Oyna rejimida oyna o'lchamini o'zgartirsa bo'ladi. Agar o'yin juda sekin ishlasa, sozlamalar oynasida ayrim sozlamalarni o'zgartirishingiz mumkin: “Yuqori sifatli suv effektlari” va “Soyalar” sozlamalarini o'chirib ko'ring."
 
 #: gui/manual/intro.txt:7
 msgid "[font=\"sans-bold-16\"]Playing the game[font=\"sans-14\"]"
@@ -54,7 +54,7 @@ msgstr "• Kamerani siljitish uchun strelka tugmalari yoki WASD tugmalari"
 
 #: gui/manual/intro.txt:15
 msgid "• Ctrl + arrow keys, or shift + mouse wheel, to rotate the camera"
-msgstr "• Kamerani burish uchun Ctrl + strelka tugmalari yoki Shift + sichqoncha g'ildiragi"
+msgstr "• Kamerani burish uchun Control + strelka tugmalari yoki Shift + sichqoncha g'ildiragi"
 
 #: gui/manual/intro.txt:16
 msgid "• Mouse wheel, or “hotkey.camera.zoom.in” and “hotkey.camera.zoom.out” keys, to zoom"
@@ -190,11 +190,11 @@ msgstr "  Chap tugmani uch marta bosish \\[birlik ustida] – Ekrandagi shu turd
 
 #: gui/manual/intro.txt:59
 msgid "  Alt + Double Left Click \\[on unit] – Select all your units of the same kind on the entire map (even if they have different ranks)"
-msgstr "  Alt + chap tugmani ikki marta bosish \\[birlik ustida] – Butun xaritadagi shu turdagi barcha birliklaringizni tanlash (darajalari har xil bo'lsa ham)"
+msgstr "  Option + chap tugmani ikki marta bosish \\[birlik ustida] – Butun xaritadagi shu turdagi barcha birliklaringizni tanlash (darajalari har xil bo'lsa ham)"
 
 #: gui/manual/intro.txt:60
 msgid "  Alt + Triple Left Click \\[on unit] – Select all your units of the same kind and rank on the entire map"
-msgstr "  Alt + chap tugmani uch marta bosish \\[birlik ustida] – Butun xaritadagi shu turdagi va shu darajadagi barcha birliklaringizni tanlash"
+msgstr "  Option + chap tugmani uch marta bosish \\[birlik ustida] – Butun xaritadagi shu turdagi va shu darajadagi barcha birliklaringizni tanlash"
 
 #: gui/manual/intro.txt:61
 msgid "  hotkey.quicksave – Quicksave"

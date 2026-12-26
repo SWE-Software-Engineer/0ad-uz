@@ -2440,7 +2440,7 @@ msgstr "Ish stoliga chiqish uchun maxsus tugma"
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
 msgid "Custom hotkey to trigger exit-to-desktop. The native hotkeys (Alt+F4 / Cmd+Q / etc.) are always active."
-msgstr "O'yindan ish stoliga chiqish uchun maxsus tezkor tugma. Tizimning o'z tugmalari (Alt+F4 / Cmd+Q va h.k.) doim ishlaydi."
+msgstr "O'yindan ish stoliga chiqish uchun maxsus tezkor tugma. Tizimning o'z tugmalari (Command+Q va h.k.) doim ishlaydi."
 
 #: gui/hotkeys/spec/engine.json
 msgctxt "hotkey metadata"
@@ -6360,7 +6360,7 @@ msgstr "DIPLOMATIYA RANGLARI"
 
 #: gui/reference/tips/texts/diplomacy_colors.txt:2
 msgid "Enable diplomacy colors by clicking the icon beside the minimap or pressing Alt+X."
-msgstr "Diplomatiya ranglarini kichik xarita yonidagi belgini bosib yoki Alt+X tugmalari bilan yoqing."
+msgstr "Diplomatiya ranglarini kichik xarita yonidagi belgini bosib yoki Option+X tugmalari bilan yoqing."
 
 #: gui/reference/tips/texts/diplomacy_colors.txt:3
 msgid "Allies are shown in green, enemies in red, and your own units in blue."
@@ -7112,7 +7112,7 @@ msgstr "O'LPONLAR"
 
 #: gui/reference/tips/texts/tributes.txt:2
 msgid "In multiplayer games use the diplomacy panel (Ctrl-H) to tribute resources to allies."
-msgstr "Ko'p kishilik o'yinlarda ittifoqchilarga resurs o'lpon qilish uchun diplomatiya panelidan (Ctrl-H) foydalaning."
+msgstr "Ko'p kishilik o'yinlarda ittifoqchilarga resurs o'lpon qilish uchun diplomatiya panelidan (Control-H) foydalaning."
 
 #: gui/reference/tips/texts/tributes.txt:3
 msgid "By default, multiples of 100 units are sent. Holding Shift increases this to multiples of 500 units."

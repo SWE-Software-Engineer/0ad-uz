@@ -75,6 +75,8 @@ O‘yin to‘liq o‘zbek tiliga tarjima qilingan: menyular, sozlamalar, binolar
 2. O‘yinda **Settings → Mod Selection** ni oching, **uzbek** modini tanlab **Enable**, keyin **Save and Restart** bosing.
 3. **Settings → Language** da **oʻzbek** tilini tanlang.
 
+**Tugmalar Mac klaviaturasi bo‘yicha.** Mod tugma nomlarini Mac’dagi yozuvi bilan ko‘rsatadi: Ctrl o‘rniga **Control**, Alt o‘rniga **Option**, Super o‘rniga **Command**. Windows yoki Linux’da o‘ynasangiz, `user.cfg` fayliga `uzbek.mackeys = "false"` qatorini qo‘shing.
+
 **Inglizchaga qaytarish:** `./install-uzbek.sh --remove`
 
 Mod ko‘p kishilik o‘yinga xalaqit bermaydi: tarjimasi yo‘q o‘yinchilar bilan ham birga o‘ynay olasiz.

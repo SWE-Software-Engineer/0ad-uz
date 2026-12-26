@@ -364,7 +364,7 @@ msgstr "Ekin dalalarini qurish uchun Xo'jalik ombori atrofida yetarlicha bo'sh j
 #: maps/tutorials/starting_economy_walkthrough.js:278
 #, javascript-format
 msgid "If you try to select the three idle Civilians by clicking and dragging a selection rectangle over them, you might accidentally select additional units. To avoid that, hold %(hotkey)s while selecting so that only idle units are selected. If you accidentally select a cavalry unit, hold Ctrl and click on the cavalry unit icon of the selection panel at the bottom of the screen to remove the cavalry unit from the current selection."
-msgstr "Bo'sh turgan uchta Tinch fuqaroni ustidan tanlov to'rtburchagini chizib tanlamoqchi bo'lsangiz, bexosdan boshqa birliklar ham tanlanib qolishi mumkin. Bunga yo'l qo'ymaslik uchun tanlayotganda %(hotkey)s tugmasini bosib turing — shunda faqat bo'sh turgan birliklar tanlanadi. Agar bexosdan otliq birlik tanlanib qolsa, Ctrl tugmasini bosib turib, ekran pastidagi tanlov panelida otliq birlik belgisiga bosing — u tanlovdan chiqariladi."
+msgstr "Bo'sh turgan uchta Tinch fuqaroni ustidan tanlov to'rtburchagini chizib tanlamoqchi bo'lsangiz, bexosdan boshqa birliklar ham tanlanib qolishi mumkin. Bunga yo'l qo'ymaslik uchun tanlayotganda %(hotkey)s tugmasini bosib turing — shunda faqat bo'sh turgan birliklar tanlanadi. Agar bexosdan otliq birlik tanlanib qolsa, Control tugmasini bosib turib, ekran pastidagi tanlov panelida otliq birlik belgisiga bosing — u tanlovdan chiqariladi."
 
 #: maps/tutorials/starting_economy_walkthrough.js:295
 msgid "When the Farmstead construction is finished, its builders will automatically look for food, and in this case, they will go after the nearby goats.\n"

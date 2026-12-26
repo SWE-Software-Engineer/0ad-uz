@@ -75,6 +75,8 @@ The game is fully translated into Uzbek: menus, settings, buildings, units, tech
 2. In the game open **Settings → Mod Selection**, enable **uzbek**, then **Save and Restart**.
 3. Pick **oʻzbek** under **Settings → Language**.
 
+**Mac key names.** The mod shows keys the way a Mac keyboard labels them: **Control** for Ctrl, **Option** for Alt, **Command** for Super. On Windows or Linux add `uzbek.mackeys = "false"` to `user.cfg`.
+
 **Back to English:** `./install-uzbek.sh --remove`
 
 The mod is ignored in multiplayer compatibility checks, so you can still play with people who do not have it.
